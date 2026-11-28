@@ -12,13 +12,19 @@ El bloque §19–§21 se completó en la rama `mec-09d/codex-continuation`. Para
 
 ## Verificación
 
-| Verificación | Estado |
-|---|---|
-| MEC-09D.4, referencia histórica | 1.333/1.333 y `release:verify` 302/302, según el informe anterior |
-| Línea de partida `d7cc4cb3` | Suite completa y `release:verify` en ejecución |
-| Continuación `a278839e` | Cinco pruebas de fotografía aprobadas. Suite completa y `release:verify` en ejecución |
+| Revisión | Suite completa | `release:verify` |
+|---|---:|---:|
+| MEC-09D.4, referencia histórica (`39c4e25b`) | 1.333/1.333 (143 archivos) | 302/302 |
+| Línea de partida (`d7cc4cb3`) | 1.348/1.348 (145 archivos) | 302/302 |
+| Continuación (`a278839e`) | **1.353/1.353** (146 archivos) | **302/302** |
 
-Las pruebas se ejecutaron con Node.js 24.22.3. La configuración inicial del sandbox devolvía `spawnSync git EPERM` al recuperar ciertas revisiones históricas. Se repitió la verificación con el acceso de ejecución necesario para Git. Se conservó el inventario de pruebas históricas y se excluyeron de los commits los JSON de evidencia que algunas pruebas heredadas vuelven a generar.
+Recuentos por casos únicos. Se ejecutó `node --test --test-reporter=tap --test-concurrency=2 tests/*.test.cjs` y `npm run release:verify` en las dos revisiones. La primera orden aprobó 1.339 casos en la base y 1.344 en la continuación. La segunda aprobó 293 casos en cada revisión y verificó el manifiesto de integridad. Ambas omitieron los mismos nueve casos de navegador al buscar Chromium y Playwright en las rutas predeterminadas. Esos nueve se ejecutaron aparte en cada revisión con `CHROME` y `PLAYWRIGHT` configurados. La medición de cambio de pestaña de MEC-09C superó el límite de 250 ms bajo carga concurrente en ambas revisiones y aprobó en las repeticiones focalizadas. Se conservaron el umbral y las aserciones.
+
+La comparación por nombre entre las suites de la base y la continuación encontró 1.348 casos en común y las cinco incorporaciones de fotografía. Las 15 pruebas heredadas de `d7cc4cb3` explican el incremento anterior desde 1.333. Las diferencias históricas aprobadas mantienen su trazabilidad en [matriz-221.csv](matriz-221.csv). El único ajuste de prueba de este bloque exige un tipo de regla válido de calendario donde bastaba un valor no vacío.
+
+La suite verificó guardado y persistencia, economía y transacciones, progresión, actividades, integridad de contenido y PWA offline. El trabajador de `www/` verificó los 7.246 recursos del manifiesto y sirvió recursos desde la caché sin red, rechazó una revisión parcial y comprobó la política de instalación. La revisión de caché es `gran-atlas-v5.6.9-naturalist-384cc2df684e`.
+
+Se usó Node.js 24.22.3 y Chromium 156. El sandbox inicial devolvía `spawnSync git EPERM` al recuperar algunas revisiones históricas. La repetición con el acceso de ejecución necesario para Git resolvió ese problema de entorno. Los JSON de evidencia que algunas pruebas heredadas regeneraron se restauraron en ambas copias locales.
 
 ## Preview web
 

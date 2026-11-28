@@ -22,7 +22,7 @@
 
 1145 pruebas: 924 pasan y 221 fallan. Sin tiempos agotados. Resultado por prueba en `docs/mec09c/resultado-suite-mec09c.json`.
 
-## 2. Resultado actual (suite completa, 133 archivos; tras la Continuación 1, commit `fc047aa`)
+## 2. Resultado de la Continuación 1 (suite completa, 133 archivos, commit `fc047aa`)
 
 | | MEC-09C | Ahora |
 |---|---|---|
@@ -248,5 +248,7 @@ No hubo cambios en el juego: solo pruebas, scripts de análisis y documentación
 ## 10. MEC-09D.5 · Encargos, calendario y fotografía
 
 La rama de continuación `mec-09d/codex-continuation` parte de `d7cc4cb3`. Ese commit ya incluía 15 pruebas y el informe de §19–§20. El bloque concluye con cinco pruebas de §21 y tres correcciones en el juego. La fabricación registra la procedencia de las placas, la cámara consume el lote correspondiente al catalogarse y el diálogo de revelado indica si la imagen procede del destino de la placa.
+
+La [verificación de continuidad](CONTINUIDAD-CODEX.md#verificación) cubre 1.348 casos de la base y **1.353 de la continuación**, con **302 de 302** comprobaciones de release en cada revisión, incluidos los nueve casos de navegador ejecutados aparte.
 
 Quedan la auditoría de interfaz (§22–§31), rendimiento, integración y migraciones (§32–§34) y los entregables de verificación (§35–§39). La consolidación de funciones de §7 conserva su estado parcial de la tabla.
