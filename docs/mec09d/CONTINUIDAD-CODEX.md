@@ -42,6 +42,14 @@ Chromium verificó el enlace remoto y la copia local con ventanas de 1366×900 y
 
 ## Pendientes
 
-- Próximo bloque, §22–§31, pendiente de iniciar. Después quedan §32–§39 y la validación final. §7 conserva la consolidación parcial documentada en el índice.
+- §32–§39 y la validación final quedan pendientes. §7 conserva la consolidación parcial documentada en el índice.
 - El propietario tiene pendiente la decisión histórica sobre DAG-13 a DAG-16 y la discrepancia entre el catálogo y el revelado de DAG-20.
 - Los legendarios, rendimiento y duración de expediciones, rotación de la Caravana, fuentes únicas de coleccionables, economía y tiempos de progresión siguen en [reservado-bal.md](reservado-bal.md). O1 (relicto del cocodrilo enano africano) y O2 (Arco del mar Rojo con siete especies) esperan decisión del propietario. [Informe MEC-09D.3](README.md#8-mec-09d3--integridad-zoológica-y-grafo-de-progresión)
+
+
+## MEC-09D.6 · Continuación de interfaz
+
+- Base mecánica verificada `f38b4145` y rama de trabajo `mec-09d/codex-interface`.
+- A `59584b53` conserva la línea base, la matriz y los hallazgos. B `fbbe99a8` corrige cuatro recorridos. C `64a7ea6b` añade foco de teclado, requisitos visibles, texto coherente en Museo y comparativas.
+- [Informe de interfaz](interfaz-22-31.md). Falta el texto numerado original para el cotejo individual de §22–31. Todo el avance de interfaz corresponde a la versión V5.6.9 Beta.
+- [Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/190fd28a2385182da06c249dcf012d524cf35ef7/index.html), despliegue `190fd28a` sobre `preview-mec09d-03`, fuente `64a7ea6b`. Al abrir el enlace, Githack puede pedir **Open the page**. La copia usa las claves históricas de preview y desactiva la instalación PWA. Se probó en Chromium a 1280×800 y 390×844 con avistamiento y recarga.

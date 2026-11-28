@@ -49,3 +49,11 @@ INT-04 muestra el requisito de instalación junto al botón. Los controles de ev
 | Cuaderno | [Récord](capturas-interfaz/antes/record.png) | [Acceso a la ficha de especie](capturas-interfaz/despues/record.png) |
 | Cuaderno | [Evidencia](capturas-interfaz/antes/evidencia.png) | [Acceso al instrumento y requisitos](capturas-interfaz/despues/evidencia.png) |
 | Museo | [Información anterior](capturas-interfaz/antes/museo.png) | [Información coherente](capturas-interfaz/despues/museo.png) |
+
+## D · Validación
+
+Se repitió la matriz de 180 visitas sobre `64a7ea6b`. Volvió a dar cero desbordamientos de página, recortes detectados y errores de ejecución. [Matriz antes y después](interfaz-matriz.csv)
+
+Se registraron 312 observaciones de subpantallas en las cuatro partidas a 390×844 y 768×1024. Se recorrieron los mapas continentales, los selectores y hallazgos de Campo, fichas del Bestiario, cinco instalaciones, Inventario, salas del Museo, vistas de Sociedad y ramas de Investigación. Un intento en la partida final a 390×844 agotó el tiempo de un clic bajo carga. El recorrido completo pasó en la repetición. [Observaciones de subpantallas](interfaz-flujos.csv)
+
+**Preview 03** se abre en Chromium a 1280×800 y 390×844. La comprobación navegó a Campo y Sociedad, obtuvo un avistamiento, recargó y verificó el guardado aislado. La preview tiene instalación PWA desactivada. [Abrir Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/190fd28a2385182da06c249dcf012d524cf35ef7/index.html)
