@@ -258,4 +258,4 @@ Quedan la auditoría de interfaz (§22–§31), rendimiento, integración y migr
 
 La rama `mec-09d/codex-interface` parte de `f38b4145`. El bloque incorpora la auditoría en cinco resoluciones y cuatro partidas de referencia, correcciones de navegación en Inventario, Museo y Cuaderno, y mejoras de foco y legibilidad. El texto original numerado de §22–31 queda pendiente de localizar para cotejar cada apartado.
 
-[Informe, evidencias y regresiones](interfaz-22-31.md) · [MEC-09D Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/190fd28a2385182da06c249dcf012d524cf35ef7/index.html)
+[Informe, evidencias y regresiones](interfaz-22-31.md) · [MEC-09D Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/e9f7ba8f1c3145c0503ed2d6ee2149022a65c2e9/index.html)
