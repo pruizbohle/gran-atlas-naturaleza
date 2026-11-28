@@ -1,6 +1,6 @@
 # MEC-09D · Informe de avance (estado parcial para auditoría)
 
-**Preview web jugable:** [MEC-09D Preview 01](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/700f983cf3ac5ab145eb3c1f3d3fd0cc3802ee55/index.html) (detalles en [preview-01.md](preview-01.md)).
+**Preview web de §19–§21** · [MEC-09D Preview 02](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/45912709d9bac35fc10e0228b1b9b345170727bc/index.html). [Registro de continuidad](CONTINUIDAD-CODEX.md) · [Preview 01 histórica](preview-01.md).
 
 **Estado: EN CURSO. No está cerrada.** Este documento registra el punto exacto en que se interrumpió el trabajo, para que pueda auditarse antes de continuar.
 
@@ -12,7 +12,8 @@
 - La versión pública no cambia: GitHub Pages sigue publicando `main`.
 - Cambios en `www` respecto de `1500e42`:
   - Hasta MEC-09D C1 no hubo ninguno. El laboratorio `www/js/lab/dimorphism-production.js` se regeneró y después se devolvió a su contenido de `1500e42`, porque regenerarlo rompía la cadena de laboratorios históricos de pulido 3.19.9 (ver «Observaciones»).
-  - Desde MEC-09D.2 hay uno solo: la consolidación de `taxonomyInfo` en `www/js/app.js`. Su resultado es idéntico para las 1000 especies. Se regeneraron `atlas-integrity.json` y la revisión de caché de `sw.js`.
+  - MEC-09D.2 consolidó `taxonomyInfo` en `www/js/app.js` con un resultado idéntico para las 1000 especies.
+  - MEC-09D.5 corrigió la procedencia y el consumo de las placas y el texto del revelado en `www/js/app.js`. Se regeneraron `atlas-integrity.json` y la revisión de caché de `sw.js` con las fuentes vigentes.
 - Fuera de `www`, `tests/` y `docs/` cambian:
   - `scripts/gm05-runtime.cjs`, un auxiliar de pruebas que fabrica las credenciales cartográficas de INV 3.40;
   - `scripts/build-preview-mec09d.cjs`, que construye la Preview.
