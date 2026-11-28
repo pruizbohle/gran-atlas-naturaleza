@@ -1,8 +1,8 @@
 {
   "label": "MEC-09D Preview 03",
   "version": "5.6.9",
-  "sourceCommit": "64a7ea6b",
-  "builtAt": "2026-11-28T22:29:31.391Z",
+  "sourceCommit": "44333f9f",
+  "builtAt": "2026-11-28T22:41:18.365Z",
   "storageKeys": [
     "gran_atlas_v05_preview_mec09d",
     "gran_atlas_backup_before_update_preview_mec09d",
