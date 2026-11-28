@@ -145,9 +145,9 @@ La matriz está en `docs/mec09d/matriz-221.csv`, con una fila por prueba: estado
 | §16 récords y comportamientos | **Hecho** (MEC-09D.3): [records-conductas.md](records-conductas.md) |
 | §17 grafo de dependencias | **Hecho** (MEC-09D.3): [grafo-progresion.md](grafo-progresion.md) |
 | §18 rutas, expediciones y yacimientos | **Hecho** (MEC-09D.4): [actividades.md](actividades.md) |
-| §19 `AVAIL` y encargos por perfil | Pendiente |
-| §20 calendario y tiempo sin conexión | Pendiente |
-| §21 placas y fotografía | Pendiente |
+| §19 `AVAIL` y encargos por perfil | Hecho (MEC-09D.5). Seis perfiles y 36 encargos permanentes. [Informe](encargos-calendario.md) |
+| §20 calendario y tiempo sin conexión | Hecho (MEC-09D.5). Diez eventos y progreso sin conexión. [Informe](encargos-calendario.md) |
+| §21 placas y fotografía | Hecho (MEC-09D.5). Procedencia, consumo FIFO, revelado y recarga. [Informe](fotografia.md) |
 | §22–31 correcciones de interfaz | Pendiente |
 | §32 rendimiento prolongado | Pendiente |
 | §33 integración entre sistemas | Pendiente |
@@ -244,9 +244,8 @@ No hubo cambios en el juego en MEC-09D.3: solo pruebas, el script de análisis y
 
 No hubo cambios en el juego: solo pruebas, scripts de análisis y documentación.
 
-## 10. Próximo paso propuesto (a la espera de autorización)
+## 10. MEC-09D.5 · Encargos, calendario y fotografía
 
-Quedan:
-- **§19–§21:** encargos y `AVAIL`, calendario, fotografía;
-- **§22–§31:** correcciones de interfaz;
-- **§32–§39:** rendimiento, integración entre sistemas, migraciones, preparación de MEC-09E, documentación Android, etiqueta de versión y capturas.
+La rama de continuación `mec-09d/codex-continuation` parte de `d7cc4cb3`. Ese commit ya incluía 15 pruebas y el informe de §19–§20. El bloque concluye con cinco pruebas de §21 y tres correcciones en el juego. La fabricación registra la procedencia de las placas, la cámara consume el lote correspondiente al catalogarse y el diálogo de revelado indica si la imagen procede del destino de la placa.
+
+Quedan la auditoría de interfaz (§22–§31), rendimiento, integración y migraciones (§32–§34) y los entregables de verificación (§35–§39). La consolidación de funciones de §7 conserva su estado parcial de la tabla.

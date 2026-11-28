@@ -4669,6 +4669,7 @@ function rollLoot(voyage=null,random=Math.random){
  for(const [id,weight] of weighted){roll-=weight;if(roll<0)return id;}
  return weighted[weighted.length-1][0];
 }
+let mec01Source=null;
 function addInventory(id, qty=1){state.inventory[id]=(state.inventory[id]||0)+qty;}
 // MEC-01 · ganchos que instala el bloque final de app.js; sin datos beta no hacen nada.
 function mec01FieldDrops(id,manual){return [];}
@@ -7535,7 +7536,7 @@ craftItem=function(id){
    state.inventory[mat]-=n;
    if(state.inventory[mat]===0)for(const slot of ['instrument','hat','necklace'])if(state.equipment[slot]===mat)state.equipment[slot]=null;
   }
-  addInventory(id,1);state.craftedItems[id]=true;pushLog('Fabricado: '+ITEMS[id].name);achievementMark3360('research');return true;
+  addInventory(id,1,'fabricación');state.craftedItems[id]=true;pushLog('Fabricado: '+ITEMS[id].name);achievementMark3360('research');return true;
  });
  if(ok)inventoryActionSeq3400++;renderCounters();renderPanel();return ok;
 };
@@ -7959,7 +7960,6 @@ if(globalThis.AtlasMuseumCuration3380){
  // MEC-01 · Drops. maybeSpeciesDrop conserva intacta la tabla histórica (SPECIES_DROPS) y su
  // tirada. Los nuevos materiales, los coleccionables y las rarezas tiran después, cada uno en
  // su propio canal y con su propia configuración (tasas provisionales, sin calibrar).
- let mec01Source=null;
  if(CAT){
   // Los 8 materiales históricos que la beta repartió entre más especies (owl_feather, wolf_tooth…)
   // quedan fuera de los canales nuevos: solo caen como antes, por SPECIES_DROPS.
@@ -9265,7 +9265,13 @@ if(globalThis.AtlasMuseumCuration3380){
   // Catalogar un artefacto nuevo exige el nivel de Taller de su configuración (los históricos, nivel I).
   const readyBefore606=museumCollectionReady;
   museumCollectionReady=function(piece){const a=piece&&X6.ARTIFACTS[piece.id];if(a&&wl()<a.minWorkshop)return false;return readyBefore606(piece);};
-  catalogMuseumCollection=atomic(catalogMuseumCollection);craftMuseumFossil=atomic(craftMuseumFossil);
+  const catalogBefore606=catalogMuseumCollection;
+  catalogMuseumCollection=atomic(function(id){
+   const catalogued=catalogBefore606(id);
+   if(catalogued&&id==='camara_daguerrotipos')platesMEC09B('reconcile');
+   return catalogued;
+  });
+  craftMuseumFossil=atomic(craftMuseumFossil);
   // Componentes: nivel de Taller por complejidad (las recetas no cambian).
   for(const [id,c] of Object.entries(X6.COMPONENTS))if(RECIPES[id])RECIPES[id].minWorkshop=c.minWorkshop;
   // 5. Fabricar un artefacto con sus subcomponentes: plan completo y una sola transacción.
@@ -9319,7 +9325,8 @@ if(globalThis.AtlasMuseumCuration3380){
   };
   const runStudy=(sid,now=Date.now(),random=Math.random)=>{
    const c=studyCheck(sid,now);if(!c||!c.ok)return false;const t=X6.STUDIES[sid];
-   const rw=[t.reward.knowledge?t.reward.knowledge+' conocimiento':'',t.reward.money?'£'+t.reward.money:'',...Object.entries(t.reward.items||{}).map(([k,n])=>name(k)+' ×'+n),t.reward.mapPiece?'1 '+(mapTarget()?name(mapTarget().piece):'parte de mapa'):'',t.reward.photo?Math.round(c.chance*100)+' % de un daguerrotipo de un territorio accesible':''].filter(Boolean).join(', ');
+   const photoSource=t.requires?.placa_daguerrotipo&&!c.consume.placa_daguerrotipo?'del destino de la placa expuesta':'de un territorio accesible';
+   const rw=[t.reward.knowledge?t.reward.knowledge+' conocimiento':'',t.reward.money?'£'+t.reward.money:'',...Object.entries(t.reward.items||{}).map(([k,n])=>name(k)+' ×'+n),t.reward.mapPiece?'1 '+(mapTarget()?name(mapTarget().piece):'parte de mapa'):'',t.reward.photo?Math.round(c.chance*100)+' % de un daguerrotipo '+photoSource:''].filter(Boolean).join(', ');
    if(!window.confirm(t.label+'\nSe consumen: '+(Object.keys(c.consume).length?tradeMaterials3300(c.consume):'nada')+'.\nRecompensa: '+rw+'. ¿Confirmar?'))return false;
    return tradeTransaction3300(()=>{
     for(const [k,v] of Object.entries(c.consume)){if((state.inventory[k]||0)<v)return false;state.inventory[k]-=v;}
@@ -10205,10 +10212,20 @@ if(globalThis.AtlasMuseumCuration3380){
  normalizePlates(state);
  // Entradas: cada alta del inventario crea un lote virgen con su origen (fuente del registro MEC-01).
  const addBefore609=addInventory;
- addInventory=function(id,qty=1){const r=addBefore609(id,qty);if(id===PLATE&&qty>0&&on()){const p=box(state);reconcile(state);
-  const l=p.lots.filter(x=>x.kind==='virgen').pop();if(l&&(l.origin===UNKNOWN||l.origin==='sin registrar')&&l.at===null&&l.qty===qty){l.origin=(typeof mec01Source==='string'&&mec01Source)||'otra fuente';l.at=Date.now();l.activity=l.origin;p.recoveries=p.recoveries.filter(x=>!(x.kind==='alta sin registrar'&&x.qty===qty));}}return r;};
+ addInventory=function(id,qty=1,source){
+  if(id!==PLATE||!(qty>0)||!on())return addBefore609(id,qty);
+  const p=reconcile(state),before=sumVirgin(p);
+  const result=addBefore609(id,qty),added=Math.floor(Number(state.inventory[PLATE]))-before;
+  if(added>0){
+   const origin=source||mec01Source||'otra fuente';
+   p.lots.push({id:newId(p),kind:'virgen',qty:added,origin,at:Date.now(),activity:origin,region:null,jobId:null});
+  }
+  return result;
+ };
  platesMEC09B=function(event,a,b){
-  if(!on())return null;const p=box(state);
+  if(!on())return null;
+  if(event==='reconcile')return reconcile(state);
+  const p=box(state);
   // Solo cuentan las placas expuestas de expediciones YA liquidadas (las de un viaje en curso siguen a bordo).
   if(event==='exposed')return p.lots.filter(l=>l.kind==='expuesta'&&Number.isFinite(l.settledAt)).reduce((t,l)=>t+l.qty,0);
   if(event==='expose'){const job=a;// el inventario ya bajó en 1: se toma el lote virgen más antiguo (FIFO)

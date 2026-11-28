@@ -10,7 +10,7 @@ function game(now,rng){const h=make({full:true,headless:true,now,...(rng?{rng}:{
 
 test('MEC09D-K20a 10 eventos anuales con su regla y duración; los eventos de coleccionables de MEC-03 siguen desactivados',()=>{
  assert.equal(X8.EVENTS.length,10);assert.equal(new Set(X8.EVENTS.map(e=>e.id)).size,10);
- for(const e of X8.EVENTS){assert.equal(e.recurrence,'anual');assert.ok(['fijo','equinoccio'].includes(e.rule.type)||e.rule.type,e.id);assert.ok(e.days>=3&&e.days<=14,e.id+' duración');}
+ for(const e of X8.EVENTS){assert.equal(e.recurrence,'anual');assert.ok(['fijo','equinoccio'].includes(e.rule.type),e.id);assert.ok(e.days>=3&&e.days<=14,e.id+' duración');}
  assert.ok(X3.EVENTS.length>0);assert.ok(X3.EVENTS.every(e=>e.active===false),'eventos de coleccionables desactivados (aprobado)');
 });
 
