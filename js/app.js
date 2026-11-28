@@ -1609,6 +1609,13 @@ function taxonomyInfo(id){
  if(kind==='boar')return g('Mammalia','Suidos');
  return g('Mammalia','Otros mamíferos');
 }
+// MEC-09D · Consolidación de taxonomyInfo: las especies de las capas regionales (na3220, sa3230, oc3290,
+// polar3310, marine3320, deep3330, abyssal3340, gm06) traen su taxonomía en la ficha. Antes cada entrega
+// añadía una envoltura que comparaba la procedencia; ahora cada entrega registra su procedencia en este
+// conjunto, en el mismo punto de carga, y una sola capa resuelve. Las procedencias son excluyentes, así
+// que el resultado es idéntico (prueba: tests/mec09d-consolidation.test.cjs sobre las 1000 especies).
+const OWN_TAXONOMY_ORIGINS=new Set();
+{const baseTaxonomy=taxonomyInfo;taxonomyInfo=function(id){const sp=SPECIES[id];return sp&&OWN_TAXONOMY_ORIGINS.has(sp.origin)?sp.taxonomy:baseTaxonomy(id);};}
 function taxonomyText(id){
   const st=stage(id); const t=taxonomyInfo(id);
   if(st<2) return 'Clasificación: por estudiar';
@@ -2054,8 +2061,7 @@ if(northAmerica3220){
  for(const region of northAmerica3220.regions){if(REGIONS.some(r=>r.id===region.id))throw Error('Duplicate North American region: '+region.id);REGIONS.push(JSON.parse(JSON.stringify(region)));}
  Object.assign(SEXUAL_DIMORPHISM,northAmerica3220.dimorphism);
  for(const [id,categories] of Object.entries(northAmerica3220.categories))SPECIMEN_CATEGORIES[id]=categories.slice();
- const legacyTaxonomy=taxonomyInfo;
- taxonomyInfo=function(id){return SPECIES[id]?.origin==='na3220'?SPECIES[id].taxonomy:legacyTaxonomy(id);};
+ OWN_TAXONOMY_ORIGINS.add('na3220'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 }
 // END AM-02 catalog installation.
 
@@ -2066,8 +2072,7 @@ if(southAmerica3230){
  for(const region of southAmerica3230.regions){if(REGIONS.some(r=>r.id===region.id))throw Error('Duplicate South American region: '+region.id);REGIONS.push(JSON.parse(JSON.stringify(region)));}
  Object.assign(SEXUAL_DIMORPHISM,southAmerica3230.dimorphism);
  for(const [id,categories] of Object.entries(southAmerica3230.categories))SPECIMEN_CATEGORIES[id]=categories.slice();
- const previousTaxonomy=taxonomyInfo;
- taxonomyInfo=function(id){return SPECIES[id]?.origin==='sa3230'?SPECIES[id].taxonomy:previousTaxonomy(id);};
+ OWN_TAXONOMY_ORIGINS.add('sa3230'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 }
 // AM-04 END catalog
 function installUniqueTaxa(species,duplicateMessage,categories){
@@ -2086,8 +2091,7 @@ if(!oceaniaReview||(!oceaniaReview.approvedForProduction&&!false))throw Error('O
  installUniqueTaxa(oceaniaReview.species,'Oceanian collision: ');
  for(const region of oceaniaReview.regions){if(REGIONS.some(r=>r.id===region.id))throw Error('Oceanian region collision');REGIONS.push(region);}
  Object.assign(SEXUAL_DIMORPHISM,oceaniaReview.dimorphism);Object.assign(SPECIMEN_CATEGORIES,oceaniaReview.categories);
- const previousOceaniaTaxonomy=taxonomyInfo;
- taxonomyInfo=function(id){return SPECIES[id]?.origin==='oc3290'?SPECIES[id].taxonomy:previousOceaniaTaxonomy(id);};
+ OWN_TAXONOMY_ORIGINS.add('oc3290'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 
 // OC3290 END AM-04 END catalog
 
@@ -2189,8 +2193,7 @@ const polar3310=globalThis.AtlasPolar3310;
 if(!polar3310)throw Error('Faltan los datos polares 3.31.0');
 for(const[id,sp]of Object.entries(polar3310.species)){if(SPECIES[id])throw Error('Identidad polar duplicada');SPECIES[id]=sp;SPECIMEN_CATEGORIES[id]=['Notable'];}
 for(const r of polar3310.regions){if(REGIONS.some(x=>x.id===r.id))throw Error('Región polar duplicada');REGIONS.push(r);}
-const taxonomyBefore3310=taxonomyInfo;
-taxonomyInfo=function(id){return SPECIES[id]?.origin==='polar3310'?SPECIES[id].taxonomy:taxonomyBefore3310(id);};
+OWN_TAXONOMY_ORIGINS.add('polar3310'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 RESEARCH_NODES.push({id:'polos_1',name:'Exploración de las regiones polares',desc:'Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas.',branch:'expediciones',money:4500,knowledge:4000,req:'oceania_1',once:true,effect(s){s.upgrades.polarUnlocked=1;}});
 // GM3310 END catalog
 // GM3320 BEGIN catalog
@@ -2198,8 +2201,7 @@ const marine3320=globalThis.AtlasMarine3320;
 if(!marine3320)throw Error('Faltan los datos marinos superficiales 3.32.0');
 installUniqueTaxa(marine3320.species,'Identidad marina duplicada: ',['Notable']);
 for(const r of marine3320.regions){if(REGIONS.some(x=>x.id===r.id))throw Error('Región marina duplicada');REGIONS.push(r);}
-const taxonomyBefore3320=taxonomyInfo;
-taxonomyInfo=function(id){return SPECIES[id]?.origin==='marine3320'?SPECIES[id].taxonomy:taxonomyBefore3320(id);};
+OWN_TAXONOMY_ORIGINS.add('marine3320'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 RESEARCH_NODES.push({id:'mares_superficiales_1',name:'Navegación de mares superficiales',desc:'Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales.',branch:'expediciones',money:5200,knowledge:4600,req:'polos_1',once:true,effect(s){s.upgrades.surfaceSeasUnlocked=1;}});
 // GM3320 END catalog
 // GM3330 BEGIN catalog
@@ -2207,8 +2209,7 @@ const deep3330=globalThis.AtlasDeep3330;
 if(!deep3330)throw Error('Faltan datos de océanos profundos');
 installUniqueTaxa(deep3330.species,'Identidad profunda duplicada: ',['Notable']);
 for(const r of deep3330.regions){if(REGIONS.some(x=>x.id===r.id))throw Error('Región profunda duplicada');REGIONS.push(r);}
-const taxonomyBefore3330=taxonomyInfo;
-taxonomyInfo=function(id){return SPECIES[id]?.origin==='deep3330'?SPECIES[id].taxonomy:taxonomyBefore3330(id);};
+OWN_TAXONOMY_ORIGINS.add('deep3330'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 RESEARCH_NODES.push({id:'exploracion_profunda_1',name:'Sondeo y muestreo de océanos profundos',desc:'Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado.',branch:'expediciones',money:6000,knowledge:5200,req:'mares_superficiales_1',once:true,effect(s){s.upgrades.deepUnlocked=1;}});
 // GM3330 END catalog
 // GM3340 BEGIN catalog
@@ -2216,8 +2217,7 @@ const abyssal3340=globalThis.AtlasAbyssal3340;
 if(!abyssal3340)throw Error('Faltan datos de fosas 3.34.0');
 installUniqueTaxa(abyssal3340.species,'Identidad abisal duplicada: ',['Notable']);
 for(const r of abyssal3340.regions){if(REGIONS.some(x=>x.id===r.id))throw Error('Región abisal duplicada');REGIONS.push(r);}
-const taxonomyBefore3340=taxonomyInfo;
-taxonomyInfo=function(id){return SPECIES[id]?.origin==='abyssal3340'?SPECIES[id].taxonomy:taxonomyBefore3340(id);};
+OWN_TAXONOMY_ORIGINS.add('abyssal3340'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 RESEARCH_NODES.push({id:'exploracion_abisal_1',name:'Sondeo extraordinario de fosas',desc:'Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las reconstrucciones hadales son una abstracción lúdica que excede las capacidades reales de 1842.',branch:'expediciones',money:6800,knowledge:5800,req:'exploracion_profunda_1',once:true,effect(s){s.upgrades.abyssalUnlocked=1;}});
 // GM3340 END catalog
 
@@ -2225,8 +2225,7 @@ RESEARCH_NODES.push({id:'exploracion_abisal_1',name:'Sondeo extraordinario de fo
 if(globalThis.AtlasGM06){
  globalThis.AtlasGM06.apply(SPECIES,REGIONS);
  for(const id of Object.keys(globalThis.AtlasGM06.species))SPECIMEN_CATEGORIES[id]=['Notable','Épico','Excepcional'];
- const taxonomyBeforeGM06=taxonomyInfo;
- taxonomyInfo=function(id){return SPECIES[id]?.origin==='gm06'?SPECIES[id].taxonomy:taxonomyBeforeGM06(id);};
+ OWN_TAXONOMY_ORIGINS.add('gm06'); // MEC-09D: antes, una envoltura de taxonomyInfo por entrega
 }
 
 const catalogA04=globalThis.AtlasGM07A04;
@@ -4670,6 +4669,7 @@ function rollLoot(voyage=null,random=Math.random){
  for(const [id,weight] of weighted){roll-=weight;if(roll<0)return id;}
  return weighted[weighted.length-1][0];
 }
+let mec01Source=null;
 function addInventory(id, qty=1){state.inventory[id]=(state.inventory[id]||0)+qty;}
 // MEC-01 · ganchos que instala el bloque final de app.js; sin datos beta no hacen nada.
 function mec01FieldDrops(id,manual){return [];}
@@ -7536,7 +7536,7 @@ craftItem=function(id){
    state.inventory[mat]-=n;
    if(state.inventory[mat]===0)for(const slot of ['instrument','hat','necklace'])if(state.equipment[slot]===mat)state.equipment[slot]=null;
   }
-  addInventory(id,1);state.craftedItems[id]=true;pushLog('Fabricado: '+ITEMS[id].name);achievementMark3360('research');return true;
+  addInventory(id,1,'fabricación');state.craftedItems[id]=true;pushLog('Fabricado: '+ITEMS[id].name);achievementMark3360('research');return true;
  });
  if(ok)inventoryActionSeq3400++;renderCounters();renderPanel();return ok;
 };
@@ -7960,7 +7960,6 @@ if(globalThis.AtlasMuseumCuration3380){
  // MEC-01 · Drops. maybeSpeciesDrop conserva intacta la tabla histórica (SPECIES_DROPS) y su
  // tirada. Los nuevos materiales, los coleccionables y las rarezas tiran después, cada uno en
  // su propio canal y con su propia configuración (tasas provisionales, sin calibrar).
- let mec01Source=null;
  if(CAT){
   // Los 8 materiales históricos que la beta repartió entre más especies (owl_feather, wolf_tooth…)
   // quedan fuera de los canales nuevos: solo caen como antes, por SPECIES_DROPS.
@@ -9266,7 +9265,13 @@ if(globalThis.AtlasMuseumCuration3380){
   // Catalogar un artefacto nuevo exige el nivel de Taller de su configuración (los históricos, nivel I).
   const readyBefore606=museumCollectionReady;
   museumCollectionReady=function(piece){const a=piece&&X6.ARTIFACTS[piece.id];if(a&&wl()<a.minWorkshop)return false;return readyBefore606(piece);};
-  catalogMuseumCollection=atomic(catalogMuseumCollection);craftMuseumFossil=atomic(craftMuseumFossil);
+  const catalogBefore606=catalogMuseumCollection;
+  catalogMuseumCollection=atomic(function(id){
+   const catalogued=catalogBefore606(id);
+   if(catalogued&&id==='camara_daguerrotipos')platesMEC09B('reconcile');
+   return catalogued;
+  });
+  craftMuseumFossil=atomic(craftMuseumFossil);
   // Componentes: nivel de Taller por complejidad (las recetas no cambian).
   for(const [id,c] of Object.entries(X6.COMPONENTS))if(RECIPES[id])RECIPES[id].minWorkshop=c.minWorkshop;
   // 5. Fabricar un artefacto con sus subcomponentes: plan completo y una sola transacción.
@@ -9320,7 +9325,8 @@ if(globalThis.AtlasMuseumCuration3380){
   };
   const runStudy=(sid,now=Date.now(),random=Math.random)=>{
    const c=studyCheck(sid,now);if(!c||!c.ok)return false;const t=X6.STUDIES[sid];
-   const rw=[t.reward.knowledge?t.reward.knowledge+' conocimiento':'',t.reward.money?'£'+t.reward.money:'',...Object.entries(t.reward.items||{}).map(([k,n])=>name(k)+' ×'+n),t.reward.mapPiece?'1 '+(mapTarget()?name(mapTarget().piece):'parte de mapa'):'',t.reward.photo?Math.round(c.chance*100)+' % de un daguerrotipo de un territorio accesible':''].filter(Boolean).join(', ');
+   const photoSource=t.requires?.placa_daguerrotipo&&!c.consume.placa_daguerrotipo?'del destino de la placa expuesta':'de un territorio accesible';
+   const rw=[t.reward.knowledge?t.reward.knowledge+' conocimiento':'',t.reward.money?'£'+t.reward.money:'',...Object.entries(t.reward.items||{}).map(([k,n])=>name(k)+' ×'+n),t.reward.mapPiece?'1 '+(mapTarget()?name(mapTarget().piece):'parte de mapa'):'',t.reward.photo?Math.round(c.chance*100)+' % de un daguerrotipo '+photoSource:''].filter(Boolean).join(', ');
    if(!window.confirm(t.label+'\nSe consumen: '+(Object.keys(c.consume).length?tradeMaterials3300(c.consume):'nada')+'.\nRecompensa: '+rw+'. ¿Confirmar?'))return false;
    return tradeTransaction3300(()=>{
     for(const [k,v] of Object.entries(c.consume)){if((state.inventory[k]||0)<v)return false;state.inventory[k]-=v;}
@@ -10206,10 +10212,20 @@ if(globalThis.AtlasMuseumCuration3380){
  normalizePlates(state);
  // Entradas: cada alta del inventario crea un lote virgen con su origen (fuente del registro MEC-01).
  const addBefore609=addInventory;
- addInventory=function(id,qty=1){const r=addBefore609(id,qty);if(id===PLATE&&qty>0&&on()){const p=box(state);reconcile(state);
-  const l=p.lots.filter(x=>x.kind==='virgen').pop();if(l&&(l.origin===UNKNOWN||l.origin==='sin registrar')&&l.at===null&&l.qty===qty){l.origin=(typeof mec01Source==='string'&&mec01Source)||'otra fuente';l.at=Date.now();l.activity=l.origin;p.recoveries=p.recoveries.filter(x=>!(x.kind==='alta sin registrar'&&x.qty===qty));}}return r;};
+ addInventory=function(id,qty=1,source){
+  if(id!==PLATE||!(qty>0)||!on())return addBefore609(id,qty);
+  const p=reconcile(state),before=sumVirgin(p);
+  const result=addBefore609(id,qty),added=Math.floor(Number(state.inventory[PLATE]))-before;
+  if(added>0){
+   const origin=source||mec01Source||'otra fuente';
+   p.lots.push({id:newId(p),kind:'virgen',qty:added,origin,at:Date.now(),activity:origin,region:null,jobId:null});
+  }
+  return result;
+ };
  platesMEC09B=function(event,a,b){
-  if(!on())return null;const p=box(state);
+  if(!on())return null;
+  if(event==='reconcile')return reconcile(state);
+  const p=box(state);
   // Solo cuentan las placas expuestas de expediciones YA liquidadas (las de un viaje en curso siguen a bordo).
   if(event==='exposed')return p.lots.filter(l=>l.kind==='expuesta'&&Number.isFinite(l.settledAt)).reduce((t,l)=>t+l.qty,0);
   if(event==='expose'){const job=a;// el inventario ya bajó en 1: se toma el lote virgen más antiguo (FIFO)
