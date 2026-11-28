@@ -57,3 +57,7 @@ Se repitió la matriz de 180 visitas sobre `64a7ea6b`. Volvió a dar cero desbor
 Se registraron 312 observaciones de subpantallas en las cuatro partidas a 390×844 y 768×1024. Se recorrieron los mapas continentales, los selectores y hallazgos de Campo, fichas del Bestiario, cinco instalaciones, Inventario, salas del Museo, vistas de Sociedad y ramas de Investigación. Un intento en la partida final a 390×844 agotó el tiempo de un clic bajo carga. El recorrido completo pasó en la repetición. [Observaciones de subpantallas](interfaz-flujos.csv)
 
 **Preview 03** se abre en Chromium a 1280×800 y 390×844. La comprobación navegó a Campo y Sociedad, obtuvo un avistamiento, recargó y verificó el guardado aislado. La preview tiene instalación PWA desactivada. [Abrir Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/190fd28a2385182da06c249dcf012d524cf35ef7/index.html)
+
+### Compatibilidad de Inventario
+
+La primera suite detectó una incompatibilidad en la marca de acción histórica de las tarjetas. Se conservó `data-action="inv-item"` y se añadió una marca local para distinguir las tarjetas del listado de los atajos contextuales. Se verificó la prueba histórica de Inventario junto con las seis pruebas del bloque: 13/13. La corrección conserva las capturas y los recorridos de validación visual.
