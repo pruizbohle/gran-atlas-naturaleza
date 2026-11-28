@@ -31,3 +31,9 @@ Se abrieron las nueve pantallas principales en las veinte combinaciones de resol
 | INT-04 | Cuaderno · evidencia científica · 320×568 · final | El requisito de instrumento se puede leer y la receta se puede consultar. El requisito queda en el título de un botón deshabilitado y falta el enlace al instrumento. [Matriz MEC-09C](../mec09c/matriz-navegacion.csv) | Media navegación y accesibilidad | Mostrar requisito y abrir la ficha con receta existente. Verificar que la consulta conserva evidencia. |
 | INT-05 | Coleccionables y Taller · fichas · 320×568 · final | Tab permanece dentro del modal y Escape devuelve el foco. Tab salió de la ficha de Rosa silvestre al documento. [Captura](capturas-interfaz/antes/ficha.png) | Media accesibilidad | Retener foco en el diálogo y restituirlo al cerrar. Probar Tab, Mayús+Tab y Escape. |
 | INT-06 | Museo · Gabinetes · 320×568 · final | La nota coincide con los efectos de las piezas expuestas. El panel de efectos y la nota «Por ahora las vitrinas no dan ingresos ni bonificaciones» coexisten. [Captura](capturas-interfaz/antes/museo.png) | Media información | Alinear la nota con los efectos activos de MEC-05. Verificar ambos textos en la sala. |
+
+## B · Correcciones de navegación
+
+INT-01 separa la selección de una tarjeta de los enlaces a materiales y requisitos. INT-02 abre Gabinetes con el filtro de la colección de la pieza y el foco en su gabinete. INT-03 reutiliza la ficha del Bestiario para especies descubiertas. INT-04 reutiliza la ficha de artefacto y su receta desde la evidencia pendiente.
+
+Las cuatro pruebas focalizadas de `tests/mec09d-interface.test.cjs` pasaron en Chromium. [Récord antes](capturas-interfaz/antes/record.png) · [Evidencia antes](capturas-interfaz/antes/evidencia.png)
