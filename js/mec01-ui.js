@@ -25,7 +25,7 @@ function detail(m){
  if(!m.discovered)return `<h3 id="mec01-dialog-title">Pieza sin descubrir</h3><p>Pertenece a la colección <b>${esc(m.collection)}</b> (${esc(m.cabinet)}).</p><p class="small">Aún no la has encontrado. Sus datos aparecerán al descubrirla.</p>${m.hint?`<p class="small">${esc(m.hint)}</p>`:''}`;
  // MEC-06: origen, lugar de hallazgo y lugar de compra (geografía de MEC-04) cuando el modelo los trae.
  const rows=[['Colección',m.collection],['Gabinete del Museo',m.cabinet],['Rareza',m.rarity],...(m.origin?[['Origen',m.origin],['Se encuentra en',m.findIn||'—'],['Se compra en',m.buyIn||'No se vende']]:[['Procedencia',m.continent||'Sin registrar']])];
- return `<div class="mec01-dialog-art" aria-hidden="true">${m.art||''}</div><h3 id="mec01-dialog-title">${esc(m.name)} <span class="mec01-beta">BETA</span></h3><p>${esc(m.description)}</p><dl class="mec01-dl">${rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><h4>Existencias</h4><dl class="mec01-dl"><dt>En inventario</dt><dd>${fmt(m.owned)}</dd><dt>En exhibición</dt><dd>${fmt(m.exhibited)}</dd><dt>Disponible</dt><dd>${fmt(m.available)}</dd><dt>Disponible para intercambios</dt><dd>${fmt(m.tradable)}${m.protected?' (1 protegida)':''}</dd><dt>Obtenidas en total</dt><dd>${fmt(m.obtained)}</dd></dl><h4>Fuentes</h4><ul class="small">${m.sources.map(s=>`<li>${esc(s)}</li>`).join('')||'<li>Sin fuente registrada.</li>'}</ul>${m.registry?.length?`<h4>Registro de procedencia</h4><ul class="small">${m.registry.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}<p class="small">${esc(m.firstSeen)}</p>`;
+ return `<div class="mec01-dialog-art" aria-hidden="true">${m.art||''}</div><h3 id="mec01-dialog-title">${esc(m.name)} <span class="mec01-beta">BETA</span></h3><p>${esc(m.description)}</p><dl class="mec01-dl">${rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p><button type="button" class="btn alt" data-mec01-cabinet-link>Ver ${esc(m.collection)} en el Museo</button></p><h4>Existencias</h4><dl class="mec01-dl"><dt>En inventario</dt><dd>${fmt(m.owned)}</dd><dt>En exhibición</dt><dd>${fmt(m.exhibited)}</dd><dt>Disponible</dt><dd>${fmt(m.available)}</dd><dt>Disponible para intercambios</dt><dd>${fmt(m.tradable)}${m.protected?' (1 protegida)':''}</dd><dt>Obtenidas en total</dt><dd>${fmt(m.obtained)}</dd></dl><h4>Fuentes</h4><ul class="small">${m.sources.map(s=>`<li>${esc(s)}</li>`).join('')||'<li>Sin fuente registrada.</li>'}</ul>${m.registry?.length?`<h4>Registro de procedencia</h4><ul class="small">${m.registry.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}<p class="small">${esc(m.firstSeen)}</p>`;
 }
 
 /* Museo → Gabinetes */
@@ -37,22 +37,39 @@ function cabinet(c){
  return `<details class="m27-section mec01-cabinet" data-mec01-cabinet="${key}"${c.open?' open':''}><summary>${key} · ${c.used}/${c.capacity} expuestas · ${fmt(c.candidates)} disponibles${c.full?' · completo':''}</summary><div class="m27-fold-body"><div class="mec01-capacity"><span>Capacidad utilizada: ${c.used} de ${c.capacity} casillas</span>${bar(c.used,c.capacity)}</div><h4>Expuestas</h4><div class="m27-grid">${c.shown.map(p=>piece(p,'mec01-cab-withdraw','Retirar',false)).join('')||'<p class="m27-empty">No hay piezas expuestas en este gabinete.</p>'}</div><h4>Elegir piezas</h4>${filters}${pager}<div class="m27-grid">${c.list.map(p=>piece(p,'mec01-cab-expose','Exponer',c.full)).join('')||'<p class="m27-empty">'+(c.candidates?'Ninguna pieza coincide con la búsqueda.':'No tienes piezas disponibles de este gabinete. Caen de los animales con el Gabinete de especímenes.')+'</p>'}</div></div></details>`;
 }
 function cabinets(m){
- return `<div class="m27-room-heading"><h3>Gabinetes de colección · BETA</h3><small>${m.capacity} casillas por gabinete · nivel ${m.level} del museo</small></div><p class="m27-note">Exponer una pieza reserva una unidad de tu inventario sin gastarla; al retirarla vuelve a estar disponible. Por ahora las vitrinas no dan ingresos ni bonificaciones.</p>${m.cabinets.map(cabinet).join('')}`;
+ const effects=m.effects?'Las piezas expuestas aportan los efectos indicados en Gabinetes de coleccionables.':'';
+ return `<div class="m27-room-heading"><h3>Gabinetes de colección · BETA</h3><small>${m.capacity} casillas por gabinete · nivel ${m.level} del museo</small></div><p class="m27-note">Exponer una pieza reserva una unidad de tu inventario. Al retirarla vuelve a estar disponible. ${effects}</p>${m.cabinets.map(cabinet).join('')}`;
 }
 
 /* Ventana emergente propia (fuera del panel, para sobrevivir a los repintados). */
-let box=null,lastFocus=null;
-function close(){if(!box)return;box.hidden=true;box.innerHTML='';try{lastFocus?.focus?.({preventScroll:true});}catch(_){}}
-function show(html){
+let box=null,lastFocus=null,openCabinet=null;
+function close({restore=true}={}){if(!box)return;box.hidden=true;box.innerHTML='';openCabinet=null;if(restore)try{lastFocus?.focus?.({preventScroll:true});}catch(_){}}
+function show(html,onCabinet=null){
  const doc=root.document;if(!doc?.createElement||!doc.body)return false;
  if(!box){
   box=doc.createElement('div');box.id='mec01-dialog';box.className='mec01-dialog';box.hidden=true;
   box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-labelledby','mec01-dialog-title');
-  box.addEventListener('click',e=>{if(e.target===box||e.target.closest?.('[data-mec01-close]'))close();});
-  box.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+  box.addEventListener('click',e=>{
+   if(e.target===box||e.target.closest?.('[data-mec01-close]'))close();
+   else if(openCabinet&&e.target.closest?.('[data-mec01-cabinet-link]')){
+    const navigate=openCabinet;close({restore:false});navigate();
+   }
+  });
+  box.addEventListener('keydown',e=>{
+   if(e.key==='Escape'){e.preventDefault();close();return;}
+   if(e.key!=='Tab')return;
+   const controls=[...box.querySelectorAll('button, input, select, textarea, summary, a[href], [tabindex]')]
+    .filter(el=>el.tabIndex>=0&&!el.matches(':disabled')&&el.getClientRects().length);
+   const boundary=e.shiftKey?controls[0]:controls.at(-1);
+   if(doc.activeElement===boundary){
+    e.preventDefault();
+    (e.shiftKey?controls.at(-1):controls[0])?.focus();
+   }
+  });
   doc.body.appendChild(box);
  }
- lastFocus=doc.activeElement;
+ if(box.hidden)lastFocus=doc.activeElement;
+ openCabinet=onCabinet;
  box.innerHTML=`<div class="mec01-dialog-card">${html}<button type="button" class="btn" data-mec01-close>Cerrar</button></div>`;
  box.hidden=false;box.querySelector?.('[data-mec01-close]')?.focus?.();
  return true;
