@@ -61,3 +61,18 @@ Se registraron 312 observaciones de subpantallas en las cuatro partidas a 390×8
 ### Compatibilidad de Inventario
 
 La primera suite detectó una incompatibilidad en la marca de acción histórica de las tarjetas. Se conservó `data-action="inv-item"` y se añadió una marca local para distinguir las tarjetas del listado de los atajos contextuales. Se verificó la prueba histórica de Inventario junto con las seis pruebas del bloque: 13/13. La corrección conserva las capturas y los recorridos de validación visual.
+
+### Resultados definitivos
+
+| Revisión | Suite completa | Casos de release |
+|---|---:|---:|
+| MEC-09D.5 · base `f38b4145` equivalente a `a278839e` | 1.353/1.353 | 302/302 |
+| MEC-09D.6 · fuente `44333f9f` | **1.359/1.359** | **302/302** |
+
+`node --test --test-reporter=tap --test-concurrency=2 tests/*.test.cjs` aprobó 1.344 casos. `npm run release:verify` aprobó 293 y verificó el manifiesto de 7.246 recursos. En ambas ejecuciones el arnés omitió las pruebas de navegador por las rutas predeterminadas. La ejecución complementaria `node --test --test-concurrency=1 tests/mec09c.test.cjs tests/mec09d-interface.test.cjs`, con Chromium y Playwright configurados y las suites intensivas cerradas, aprobó 21/21. Incluye los 15 casos omitidos de la suite y los nueve omitidos del comando de release. La comparación por nombre conservó los 1.353 casos históricos y añadió seis.
+
+Se verificaron compatibilidad de guardados y respaldos, economía, actividades, calendario, encargos, integridad del catálogo y PWA offline con la suite existente. `www/js/app.js`, `www/js/mec01-ui.js` y `www/css/mec08.css` contienen los cambios de presentación, con `www/sw.js` y `www/atlas-integrity.json` regenerados. La revisión es `gran-atlas-v5.6.9-naturalist-d691fd2feb51`. Las partidas de referencia, el formato de guardado, los recursos artísticos, Android y los datos de balance se conservaron.
+
+### Pendientes y preparación
+
+Las seis incidencias reproducidas quedaron corregidas. En Atlas se observó como detalle menor la repetición del rótulo «Ruta habilitada» en algunas fichas abiertas. Las pruebas físicas con lector de pantalla siguen registradas en MEC-09C. Ninguna incidencia crítica se reprodujo en los recorridos auditados. El cotejo individual de los diez apartados §22–31 sigue pendiente del original numerado. MEC-09D.7 queda pendiente de ese cierre.

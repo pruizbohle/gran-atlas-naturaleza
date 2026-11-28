@@ -149,7 +149,7 @@ La matriz está en `docs/mec09d/matriz-221.csv`, con una fila por prueba: estado
 | §19 `AVAIL` y encargos por perfil | Hecho (MEC-09D.5). Seis perfiles y 36 encargos permanentes. [Informe](encargos-calendario.md) |
 | §20 calendario y tiempo sin conexión | Hecho (MEC-09D.5). Diez eventos y progreso sin conexión. [Informe](encargos-calendario.md) |
 | §21 placas y fotografía | Hecho (MEC-09D.5). Procedencia, consumo FIFO, revelado y recarga. [Informe](fotografia.md) |
-| §22–31 correcciones de interfaz | MEC-09D.6 · auditoría en navegador y seis correcciones. Cotejo individual pendiente de la especificación original. [Informe](interfaz-22-31.md) |
+| §22–31 correcciones de interfaz | MEC-09D.6 · seis correcciones verificadas, 1.359/1.359 casos. Cotejo individual pendiente de la especificación original. [Informe](interfaz-22-31.md) |
 | §32 rendimiento prolongado | Pendiente |
 | §33 integración entre sistemas | Pendiente |
 | §34 migraciones | Parcial: las de 3.28–3.41 pasan; falta el informe |
@@ -251,7 +251,7 @@ La rama de continuación `mec-09d/codex-continuation` parte de `d7cc4cb3`. Ese c
 
 La [verificación de continuidad](CONTINUIDAD-CODEX.md#verificación) cubre 1.348 casos de la base y **1.353 de la continuación**, con **302 de 302** comprobaciones de release en cada revisión, incluidos los nueve casos de navegador ejecutados aparte.
 
-Quedan la auditoría de interfaz (§22–§31), rendimiento, integración y migraciones (§32–§34) y los entregables de verificación (§35–§39). La consolidación de funciones de §7 conserva su estado parcial de la tabla.
+Al cierre de MEC-09D.5 quedaban la auditoría de interfaz (§22–§31), rendimiento, integración y migraciones (§32–§34) y los entregables de verificación (§35–§39). La consolidación de funciones de §7 conserva su estado parcial de la tabla.
 
 
 ## 11. MEC-09D.6 · Interfaz
@@ -259,3 +259,5 @@ Quedan la auditoría de interfaz (§22–§31), rendimiento, integración y migr
 La rama `mec-09d/codex-interface` parte de `f38b4145`. El bloque incorpora la auditoría en cinco resoluciones y cuatro partidas de referencia, correcciones de navegación en Inventario, Museo y Cuaderno, y mejoras de foco y legibilidad. El texto original numerado de §22–31 queda pendiente de localizar para cotejar cada apartado.
 
 [Informe, evidencias y regresiones](interfaz-22-31.md) · [MEC-09D Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/e9f7ba8f1c3145c0503ed2d6ee2149022a65c2e9/index.html)
+
+Validación de la continuación: **1.359/1.359** casos y **302/302** comprobaciones de release, con las pruebas de Chromium ejecutadas en una corrida complementaria.

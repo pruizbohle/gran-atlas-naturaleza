@@ -50,6 +50,8 @@ Chromium verificó el enlace remoto y la copia local con ventanas de 1366×900 y
 ## MEC-09D.6 · Continuación de interfaz
 
 - Base mecánica verificada `f38b4145` y rama de trabajo `mec-09d/codex-interface`.
-- A `59584b53` conserva la línea base, la matriz y los hallazgos. B `fbbe99a8` corrige cuatro recorridos. C `64a7ea6b` añade foco de teclado, requisitos visibles, texto coherente en Museo y comparativas.
+- A `59584b53` conserva la línea base, la matriz y los hallazgos. B `fbbe99a8` corrige cuatro recorridos. C `64a7ea6b` añade foco de teclado, requisitos visibles, texto coherente en Museo y comparativas. D reúne `3057ed70` para evidencias, `44333f9f` para compatibilidad de Inventario y `83cf1c6d` para el enlace definitivo. Retomar desde la punta de la rama de interfaz.
 - [Informe de interfaz](interfaz-22-31.md). Falta el texto numerado original para el cotejo individual de §22–31. Todo el avance de interfaz corresponde a la versión V5.6.9 Beta.
 - [Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/e9f7ba8f1c3145c0503ed2d6ee2149022a65c2e9/index.html), despliegue `e9f7ba8f` sobre `preview-mec09d-03`, fuente `44333f9f`. Al abrir el enlace, Githack puede pedir **Open the page**. La copia usa las claves históricas de preview y desactiva la instalación PWA. Se probó en Chromium a 1280×800 y 390×844 con avistamiento y recarga.
+
+- Verificación final: **1.359/1.359** casos frente a 1.353/1.353 de MEC-09D.5 y **302/302** en release con la corrida complementaria de Chromium. El cotejo original de §22–31 sigue pendiente para cerrar MEC-09D.6.
