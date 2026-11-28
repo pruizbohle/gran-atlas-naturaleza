@@ -37,3 +37,15 @@ Se abrieron las nueve pantallas principales en las veinte combinaciones de resol
 INT-01 separa la selección de una tarjeta de los enlaces a materiales y requisitos. INT-02 abre Gabinetes con el filtro de la colección de la pieza y el foco en su gabinete. INT-03 reutiliza la ficha del Bestiario para especies descubiertas. INT-04 reutiliza la ficha de artefacto y su receta desde la evidencia pendiente.
 
 Las cuatro pruebas focalizadas de `tests/mec09d-interface.test.cjs` pasaron en Chromium. [Récord antes](capturas-interfaz/antes/record.png) · [Evidencia antes](capturas-interfaz/antes/evidencia.png)
+
+## C · Legibilidad y teclado
+
+INT-04 muestra el requisito de instalación junto al botón. Los controles de evidencia se ajustan en 320 px. INT-05 mantiene el foco del teclado dentro de la ficha y lo devuelve al control inicial al cerrar. INT-06 usa el modelo vigente para describir los efectos de Gabinetes.
+
+| Pantalla | Antes | Después |
+|---|---|---|
+| Inventario | [Consulta perdida](capturas-interfaz/antes/inventario.png) | [Consulta y selección conservadas](capturas-interfaz/despues/inventario.png) |
+| Ficha de pieza | [Solo acción de cierre](capturas-interfaz/antes/ficha.png) | [Acceso al gabinete y cierre](capturas-interfaz/despues/ficha.png) |
+| Cuaderno | [Récord](capturas-interfaz/antes/record.png) | [Acceso a la ficha de especie](capturas-interfaz/despues/record.png) |
+| Cuaderno | [Evidencia](capturas-interfaz/antes/evidencia.png) | [Acceso al instrumento y requisitos](capturas-interfaz/despues/evidencia.png) |
+| Museo | [Información anterior](capturas-interfaz/antes/museo.png) | [Información coherente](capturas-interfaz/despues/museo.png) |

@@ -89,7 +89,7 @@ browserTest('MEC-09D.6 INT-03 · los récords abren la ficha del Bestiario y la 
  const species = await link.innerText();
  await link.click();
  const title = page.locator('#b26-dialog-title');
- assert.match(await title.innerText(), new RegExp(species.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+ assert.ok((await title.innerText()).includes(species));
  await page.keyboard.press('Escape');
  assert.equal(await title.isVisible(), false);
  assert.ok(await link.evaluate(el => el === document.activeElement));
@@ -101,6 +101,8 @@ browserTest('MEC-09D.6 INT-04 · desde la evidencia pendiente se consulta la rec
  const evidence = section.locator('.mec07-evidence').first();
  const link = evidence.getByRole('button', {name: /^Consultar /});
  const instrument = (await link.innerText()).replace(/^Consultar /, '');
+ const blocked = section.locator('.mec07-evidence').filter({has: page.locator('button:disabled')}).first();
+ assert.match(await blocked.locator('.mec07-evidence-requirement').innerText(), /instalado en el Taller/);
  const before = await evidence.innerText();
  await link.click();
  const dialog = page.locator('#mec01-dialog');
@@ -108,4 +110,28 @@ browserTest('MEC-09D.6 INT-04 · desde la evidencia pendiente se consulta la rec
  assert.ok(await dialog.locator('dt').getByText('Receta', {exact: true}).isVisible());
  await page.keyboard.press('Escape');
  assert.equal(await evidence.innerText(), before);
+});
+
+browserTest('MEC-09D.6 INT-05 · Tab y Mayús+Tab permanecen en la ficha y Escape devuelve el foco', async t => {
+ const page = await open(t);
+ const dialog = await piece(page);
+ const wrap = dialog.getByRole('button', {name: /^Ver .* en el Museo$/});
+ const close = dialog.getByRole('button', {name: 'Cerrar'});
+ await close.focus();
+ await page.keyboard.press('Tab');
+ assert.ok(await wrap.evaluate(el => el === document.activeElement));
+ await page.keyboard.press('Shift+Tab');
+ assert.ok(await close.evaluate(el => el === document.activeElement));
+ await page.keyboard.press('Escape');
+ assert.equal(await dialog.isVisible(), false);
+ assert.ok(await page.locator('.mec01-card:not(.mec01-unknown)').first().evaluate(el => el === document.activeElement));
+});
+
+browserTest('MEC-09D.6 INT-06 · la nota de Gabinetes coincide con los efectos activos', async t => {
+ const page = await open(t);
+ await tab(page, 'museum');
+ await page.locator('[data-action="museum-tab"][data-id="samples"]').click();
+ assert.ok(await page.getByText('Las piezas expuestas aportan los efectos indicados en Gabinetes de coleccionables.', {exact: false}).isVisible());
+ assert.ok(await page.locator('#mec05-gabinetes').isVisible());
+ assert.equal(await page.getByText('Por ahora las vitrinas no dan ingresos ni bonificaciones.', {exact: false}).count(), 0);
 });

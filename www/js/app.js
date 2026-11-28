@@ -8101,7 +8101,7 @@ if(globalThis.AtlasMuseumCuration3380){
   const cabinetsHtml=()=>{
    M.normalizeCabinets(state,CAT,slots560());
    const n=slots560(),cab=state.museum.cabinets;
-   return UI.cabinets({capacity:n,level:state.museum.wing,cabinets:CAT.cabinets.map(g=>{
+   return UI.cabinets({capacity:n,level:state.museum.wing,effects:!!museumMEC05,cabinets:CAT.cabinets.map(g=>{
     const f=cabUI(g),shownIds=cab[g]||[],full=shownIds.length>=n;
     const ids=[...CAT.items.values()].filter(it=>it.collectible&&it.cabinet===g).map(it=>it.id);
     const candidates=ids.filter(id=>!shownIds.includes(id)&&M.pieceStatus(state,CAT,id).available>0);
@@ -9840,7 +9840,7 @@ if(globalThis.AtlasMuseumCuration3380){
     const speciesLink=state.discovered[x.e.species]?'<button type="button" class="ux3410-link" data-action="b26-record" data-id="'+esc7(x.e.species)+'" aria-label="Ver ficha de '+esc7(sp)+'">'+esc7(sp)+'</button>':esc7(sp);
     const marks=x.marks.length?' · <span class="mec07-marks" title="'+esc7(x.marks.map(regionName).join(', '))+'">◆ '+x.marks.length+(x.marks.length===1?' región':' regiones')+'</span>':'';
     if(x.kind==='behavior')return '<li class="mec07-row"><b>'+esc7(x.e.name)+'</b> · '+speciesLink+' · '+esc7(x.e.category)+(r.sex?' · '+(r.sex==='male'?'macho':'hembra')+' ('+esc7(r.sexSource||'observado')+')':'')+' · '+esc7(regionName(r.region))+' · '+r.count+' obs.'+marks+'</li>';
-    const ev=x.pending.map(p=>{const v=validationCheck(x.e.id,p.region);return '<span class="mec07-evidence">evidencia '+esc7(X7.fmt(x.e,p.value))+' ('+esc7(regionName(p.region))+') <button type="button" class="btn alt" data-action="mec07-validate" data-id="'+esc7(x.e.id+(p.region?'|'+p.region:''))+'"'+(v.ok?'':' disabled title="'+esc7(v.reasons.join(' · '))+'"')+'>Validar</button>'+(v.instrument?'<button type="button" class="ux3410-link" data-action="mec06-item" data-id="'+esc7(v.instrument.id)+'">Consultar '+esc7(nameOf(v.instrument.id))+'</button>':'')+'</span>';}).join(' ');
+    const ev=x.pending.map(p=>{const v=validationCheck(x.e.id,p.region);return '<span class="mec07-evidence">evidencia '+esc7(X7.fmt(x.e,p.value))+' ('+esc7(regionName(p.region))+') <button type="button" class="btn alt" data-action="mec07-validate" data-id="'+esc7(x.e.id+(p.region?'|'+p.region:''))+'"'+(v.ok?'':' disabled')+'>Validar</button>'+(!v.ok?'<span class="mec07-evidence-requirement">'+esc7(v.reasons.join(' · '))+'</span>':'')+(v.instrument?'<button type="button" class="ux3410-link" data-action="mec06-item" data-id="'+esc7(v.instrument.id)+'">Consultar '+esc7(nameOf(v.instrument.id))+'</button>':'')+'</span>';}).join(' ');
     const route=x.e.model?.basis==='rutas'?(()=>{const z=X7.routeZones(x.e,x.marks);return ' · ruta: '+(z.all.length?z.all.join(', '):'—')+(z.complete?' (reconstrucción completa)':' (faltan: '+z.missing.join(', ')+')');})():'';
     return '<li class="mec07-row"><b>'+esc7(x.e.name)+'</b> · '+speciesLink+' · mejor: '+esc7(r.best?X7.fmt(x.e,r.best.value):'—')+(r.best?' ('+esc7(regionName(r.best.region))+' · '+esc7(X7.METHODS[r.best.method]||r.best.method)+(r.best.validatedAt?' · validado':'')+')':'')+(r.achieved?' · ✓ hito':'')+' · '+r.count+' obs.'+route+marks+(ev?' · '+ev:'')+
      (r.best?.region&&REGIONS.some(z=>z.id===r.best.region)?' <button type="button" class="btn alt" data-action="mec07-atlas" data-id="'+esc7(r.best.region)+'">Atlas</button>':'')+'</li>';}).join('');

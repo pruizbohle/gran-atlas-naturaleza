@@ -8,6 +8,7 @@
 .mec07-pager{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
 .mec07-pager .btn,.mec07-filters select,.mec07-filters input{min-height:44px}
 .mec07-filters{display:flex;flex-wrap:wrap;gap:.4rem}
-.mec07-evidence{display:inline-flex;align-items:center;gap:.25rem}
+.mec07-evidence{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.25rem;max-width:100%}
+.mec07-evidence-requirement{flex-basis:100%}
 .mec07-marks{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.mec08-strip,.mec08-contract{transition:none!important;animation:none!important}}

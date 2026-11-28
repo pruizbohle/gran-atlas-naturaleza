@@ -37,7 +37,8 @@ function cabinet(c){
  return `<details class="m27-section mec01-cabinet" data-mec01-cabinet="${key}"${c.open?' open':''}><summary>${key} · ${c.used}/${c.capacity} expuestas · ${fmt(c.candidates)} disponibles${c.full?' · completo':''}</summary><div class="m27-fold-body"><div class="mec01-capacity"><span>Capacidad utilizada: ${c.used} de ${c.capacity} casillas</span>${bar(c.used,c.capacity)}</div><h4>Expuestas</h4><div class="m27-grid">${c.shown.map(p=>piece(p,'mec01-cab-withdraw','Retirar',false)).join('')||'<p class="m27-empty">No hay piezas expuestas en este gabinete.</p>'}</div><h4>Elegir piezas</h4>${filters}${pager}<div class="m27-grid">${c.list.map(p=>piece(p,'mec01-cab-expose','Exponer',c.full)).join('')||'<p class="m27-empty">'+(c.candidates?'Ninguna pieza coincide con la búsqueda.':'No tienes piezas disponibles de este gabinete. Caen de los animales con el Gabinete de especímenes.')+'</p>'}</div></div></details>`;
 }
 function cabinets(m){
- return `<div class="m27-room-heading"><h3>Gabinetes de colección · BETA</h3><small>${m.capacity} casillas por gabinete · nivel ${m.level} del museo</small></div><p class="m27-note">Exponer una pieza reserva una unidad de tu inventario sin gastarla; al retirarla vuelve a estar disponible. Por ahora las vitrinas no dan ingresos ni bonificaciones.</p>${m.cabinets.map(cabinet).join('')}`;
+ const effects=m.effects?'Las piezas expuestas aportan los efectos indicados en Gabinetes de coleccionables.':'';
+ return `<div class="m27-room-heading"><h3>Gabinetes de colección · BETA</h3><small>${m.capacity} casillas por gabinete · nivel ${m.level} del museo</small></div><p class="m27-note">Exponer una pieza reserva una unidad de tu inventario. Al retirarla vuelve a estar disponible. ${effects}</p>${m.cabinets.map(cabinet).join('')}`;
 }
 
 /* Ventana emergente propia (fuera del panel, para sobrevivir a los repintados). */
@@ -54,7 +55,17 @@ function show(html,onCabinet=null){
     const navigate=openCabinet;close({restore:false});navigate();
    }
   });
-  box.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+  box.addEventListener('keydown',e=>{
+   if(e.key==='Escape'){e.preventDefault();close();return;}
+   if(e.key!=='Tab')return;
+   const controls=[...box.querySelectorAll('button, input, select, textarea, summary, a[href], [tabindex]')]
+    .filter(el=>el.tabIndex>=0&&!el.matches(':disabled')&&el.getClientRects().length);
+   const boundary=e.shiftKey?controls[0]:controls.at(-1);
+   if(doc.activeElement===boundary){
+    e.preventDefault();
+    (e.shiftKey?controls.at(-1):controls[0])?.focus();
+   }
+  });
   doc.body.appendChild(box);
  }
  if(box.hidden)lastFocus=doc.activeElement;
