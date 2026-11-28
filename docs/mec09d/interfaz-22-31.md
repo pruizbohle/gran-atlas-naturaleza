@@ -75,4 +75,9 @@ Se verificaron compatibilidad de guardados y respaldos, economía, actividades, 
 
 ### Pendientes y preparación
 
-Las seis incidencias reproducidas quedaron corregidas. En Atlas se observó como detalle menor la repetición del rótulo «Ruta habilitada» en algunas fichas abiertas. Las pruebas físicas con lector de pantalla siguen registradas en MEC-09C. Ninguna incidencia crítica se reprodujo en los recorridos auditados. El cotejo individual de los diez apartados §22–31 sigue pendiente del original numerado. MEC-09D.7 queda pendiente de ese cierre.
+Las seis incidencias reproducidas quedaron corregidas. En Atlas se observó como detalle menor la repetición del rótulo «Ruta habilitada» en algunas fichas abiertas. Las pruebas físicas con lector de pantalla siguen registradas en MEC-09C. Ninguna incidencia crítica se reprodujo en los recorridos auditados. El cotejo individual de los diez apartados §22–31 sigue pendiente del original numerado.
+
+
+### Revisión documental desde MEC-09D.7
+
+Se revisaron el índice, ROADMAP, la matriz contextual de MEC-09C y los nombres y encabezados del historial local de las ramas de consolidación. Sigue faltando el texto original numerado. Se mantiene el cotejo individual abierto y se conservan las pruebas de los seis cambios, las 180 visitas comparadas y los recorridos de subpantallas. MEC-09D.7 continúa según el alcance autorizado, dado que en esos recorridos no se reprodujeron incidencias críticas.

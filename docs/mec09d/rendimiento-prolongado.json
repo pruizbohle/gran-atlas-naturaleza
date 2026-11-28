@@ -1,0 +1,477 @@
+{
+  "engine": {
+    "mode": "engine",
+    "node": "v24.22.3",
+    "results": [
+      {
+        "hours": 0,
+        "initialMs": 536.903505,
+        "ticks": {
+          "samples": 3600,
+          "medianMs": 14.57418399999733,
+          "p95Ms": 28.223167000000103
+        },
+        "moves": {
+          "samples": 12,
+          "medianMs": 14.74613600000157,
+          "p95Ms": 40.0701799999988
+        },
+        "writes": 3612,
+        "maxBytes": 766153,
+        "sightings": 4300,
+        "knowledge": 11640,
+        "pending": 0
+      },
+      {
+        "hours": 8,
+        "initialMs": 124.05105300000287,
+        "ticks": {
+          "samples": 51,
+          "medianMs": 252.22077600000193,
+          "p95Ms": 431.31972400000086
+        },
+        "moves": null,
+        "writes": 51,
+        "maxBytes": 771050,
+        "sightings": 26524,
+        "knowledge": 73468,
+        "pending": 0
+      },
+      {
+        "hours": 72,
+        "initialMs": 163.95413199999894,
+        "ticks": {
+          "samples": 51,
+          "medianMs": 262.61611200000334,
+          "p95Ms": 481.7502669999958
+        },
+        "moves": null,
+        "writes": 51,
+        "maxBytes": 771007,
+        "sightings": 26524,
+        "knowledge": 73468,
+        "pending": 0
+      }
+    ]
+  },
+  "mec09c": {
+    "mode": "browser",
+    "node": "v24.22.3",
+    "results": [
+      {
+        "profile": "nueva",
+        "startupMs": 871,
+        "before": {
+          "writes": 1,
+          "bytes": 4198,
+          "timerMs": 0,
+          "callbacks": 0,
+          "intervals": 2,
+          "heapBytes": 5108416,
+          "listeners": 111,
+          "nodes": 907
+        },
+        "idle": {
+          "writes": 6,
+          "bytes": 4240,
+          "timerMs": 13.299999998882413,
+          "callbacks": 8,
+          "intervals": 2,
+          "heapBytes": 5204992,
+          "listeners": 113,
+          "nodes": 916
+        },
+        "midpoint": {
+          "writes": 163,
+          "bytes": 13253,
+          "timerMs": 19.099999997764826,
+          "callbacks": 14,
+          "intervals": 2,
+          "heapBytes": 9911724,
+          "listeners": 144,
+          "nodes": 1459
+        },
+        "after": {
+          "writes": 319,
+          "bytes": 7746,
+          "timerMs": 21.299999997019768,
+          "callbacks": 20,
+          "intervals": 2,
+          "heapBytes": 10173580,
+          "listeners": 144,
+          "nodes": 1425
+        },
+        "dom": 1068,
+        "tabs": {
+          "field": {
+            "samples": 12,
+            "medianMs": 18.200000001117587,
+            "p95Ms": 29.5
+          },
+          "atlas": {
+            "samples": 12,
+            "medianMs": 31.5,
+            "p95Ms": 34.20000000111759
+          },
+          "journal": {
+            "samples": 12,
+            "medianMs": 27.90000000037253,
+            "p95Ms": 48.29999999888241
+          },
+          "bestiary": {
+            "samples": 12,
+            "medianMs": 34.59999999962747,
+            "p95Ms": 47.5
+          },
+          "objects": {
+            "samples": 12,
+            "medianMs": 44.30000000074506,
+            "p95Ms": 59.59999999962747
+          },
+          "research": {
+            "samples": 12,
+            "medianMs": 21.300000000745058,
+            "p95Ms": 39.40000000037253
+          },
+          "museum": {
+            "samples": 12,
+            "medianMs": 26,
+            "p95Ms": 59.40000000037253
+          },
+          "expeditions": {
+            "samples": 12,
+            "medianMs": 26,
+            "p95Ms": 46.40000000037253
+          },
+          "society": {
+            "samples": 12,
+            "medianMs": 31.09999999962747,
+            "p95Ms": 51.59999999962747
+          }
+        },
+        "manual": {
+          "samples": 240,
+          "medianMs": 5.200000001117587,
+          "p95Ms": 10
+        },
+        "reopenSightings": [
+          115,
+          115
+        ],
+        "errors": []
+      },
+      {
+        "profile": "final",
+        "startupMs": 792,
+        "before": {
+          "writes": 1,
+          "bytes": 771439,
+          "timerMs": 0,
+          "callbacks": 0,
+          "intervals": 2,
+          "heapBytes": 7700328,
+          "listeners": 111,
+          "nodes": 939
+        },
+        "idle": {
+          "writes": 6,
+          "bytes": 763292,
+          "timerMs": 166.00000000186265,
+          "callbacks": 8,
+          "intervals": 2,
+          "heapBytes": 8439296,
+          "listeners": 113,
+          "nodes": 950
+        },
+        "midpoint": {
+          "writes": 165,
+          "bytes": 760972,
+          "timerMs": 240.2000000011176,
+          "callbacks": 18,
+          "intervals": 2,
+          "heapBytes": 12549444,
+          "listeners": 140,
+          "nodes": 1408
+        },
+        "after": {
+          "writes": 324,
+          "bytes": 761118,
+          "timerMs": 293.8000000026077,
+          "callbacks": 28,
+          "intervals": 2,
+          "heapBytes": 12969416,
+          "listeners": 140,
+          "nodes": 1408
+        },
+        "dom": 1846,
+        "tabs": {
+          "field": {
+            "samples": 12,
+            "medianMs": 22.90000000037253,
+            "p95Ms": 37.19999999925494
+          },
+          "atlas": {
+            "samples": 12,
+            "medianMs": 30.199999999254942,
+            "p95Ms": 35.19999999925494
+          },
+          "journal": {
+            "samples": 12,
+            "medianMs": 29,
+            "p95Ms": 70.30000000074506
+          },
+          "bestiary": {
+            "samples": 12,
+            "medianMs": 28.699999999254942,
+            "p95Ms": 37.5
+          },
+          "objects": {
+            "samples": 12,
+            "medianMs": 30.59999999962747,
+            "p95Ms": 52.59999999962747
+          },
+          "research": {
+            "samples": 12,
+            "medianMs": 17,
+            "p95Ms": 26.90000000037253
+          },
+          "museum": {
+            "samples": 12,
+            "medianMs": 49,
+            "p95Ms": 66.09999999962747
+          },
+          "expeditions": {
+            "samples": 12,
+            "medianMs": 24.90000000037253,
+            "p95Ms": 35.30000000074506
+          },
+          "society": {
+            "samples": 12,
+            "medianMs": 26.09999999962747,
+            "p95Ms": 42.399999998509884
+          }
+        },
+        "manual": {
+          "samples": 240,
+          "medianMs": 21.5,
+          "p95Ms": 29.800000000745058
+        },
+        "reopenSightings": [
+          5683101,
+          5683101
+        ],
+        "errors": []
+      }
+    ]
+  },
+  "baseline": {
+    "mode": "browser",
+    "node": "v24.22.3",
+    "results": [
+      {
+        "profile": "nueva",
+        "startupMs": 794,
+        "before": {
+          "writes": 1,
+          "bytes": 4198,
+          "timerMs": 0,
+          "callbacks": 0,
+          "intervals": 2,
+          "heapBytes": 5104440,
+          "listeners": 111,
+          "nodes": 907
+        },
+        "idle": {
+          "writes": 6,
+          "bytes": 4240,
+          "timerMs": 19.50000000372529,
+          "callbacks": 8,
+          "intervals": 2,
+          "heapBytes": 5201040,
+          "listeners": 113,
+          "nodes": 916
+        },
+        "midpoint": {
+          "writes": 162,
+          "bytes": 13253,
+          "timerMs": 21.100000005215406,
+          "callbacks": 13,
+          "intervals": 2,
+          "heapBytes": 9784896,
+          "listeners": 144,
+          "nodes": 1431
+        },
+        "after": {
+          "writes": 318,
+          "bytes": 7746,
+          "timerMs": 23.80000000447035,
+          "callbacks": 18,
+          "intervals": 2,
+          "heapBytes": 10165164,
+          "listeners": 144,
+          "nodes": 1425
+        },
+        "dom": 1068,
+        "tabs": {
+          "field": {
+            "samples": 12,
+            "medianMs": 16,
+            "p95Ms": 40.40000000037253
+          },
+          "atlas": {
+            "samples": 12,
+            "medianMs": 30.90000000037253,
+            "p95Ms": 31.59999999962747
+          },
+          "journal": {
+            "samples": 12,
+            "medianMs": 29.199999999254942,
+            "p95Ms": 43
+          },
+          "bestiary": {
+            "samples": 12,
+            "medianMs": 31.09999999962747,
+            "p95Ms": 38.40000000037253
+          },
+          "objects": {
+            "samples": 12,
+            "medianMs": 30,
+            "p95Ms": 34.30000000074506
+          },
+          "research": {
+            "samples": 12,
+            "medianMs": 17.90000000037253,
+            "p95Ms": 22.5
+          },
+          "museum": {
+            "samples": 12,
+            "medianMs": 22.600000001490116,
+            "p95Ms": 31.700000001117587
+          },
+          "expeditions": {
+            "samples": 12,
+            "medianMs": 22.90000000037253,
+            "p95Ms": 28.40000000037253
+          },
+          "society": {
+            "samples": 12,
+            "medianMs": 31.200000001117587,
+            "p95Ms": 37
+          }
+        },
+        "manual": {
+          "samples": 240,
+          "medianMs": 5.099999999627471,
+          "p95Ms": 8
+        },
+        "reopenSightings": [
+          115,
+          115
+        ],
+        "errors": []
+      },
+      {
+        "profile": "final",
+        "startupMs": 734,
+        "before": {
+          "writes": 1,
+          "bytes": 771439,
+          "timerMs": 0,
+          "callbacks": 0,
+          "intervals": 2,
+          "heapBytes": 7695424,
+          "listeners": 111,
+          "nodes": 939
+        },
+        "idle": {
+          "writes": 6,
+          "bytes": 763292,
+          "timerMs": 138.29999999701977,
+          "callbacks": 8,
+          "intervals": 2,
+          "heapBytes": 8430064,
+          "listeners": 113,
+          "nodes": 950
+        },
+        "midpoint": {
+          "writes": 165,
+          "bytes": 758697,
+          "timerMs": 209.7999999988824,
+          "callbacks": 18,
+          "intervals": 2,
+          "heapBytes": 12597044,
+          "listeners": 140,
+          "nodes": 1714
+        },
+        "after": {
+          "writes": 324,
+          "bytes": 761122,
+          "timerMs": 280.5999999959022,
+          "callbacks": 28,
+          "intervals": 2,
+          "heapBytes": 12993712,
+          "listeners": 140,
+          "nodes": 1408
+        },
+        "dom": 1846,
+        "tabs": {
+          "field": {
+            "samples": 12,
+            "medianMs": 27.699999999254942,
+            "p95Ms": 49.69999999925494
+          },
+          "atlas": {
+            "samples": 12,
+            "medianMs": 28.800000000745058,
+            "p95Ms": 36.70000000111759
+          },
+          "journal": {
+            "samples": 12,
+            "medianMs": 28.199999999254942,
+            "p95Ms": 68.89999999850988
+          },
+          "bestiary": {
+            "samples": 12,
+            "medianMs": 29.40000000037253,
+            "p95Ms": 72.69999999925494
+          },
+          "objects": {
+            "samples": 12,
+            "medianMs": 27.59999999962747,
+            "p95Ms": 44.80000000074506
+          },
+          "research": {
+            "samples": 12,
+            "medianMs": 17.100000001490116,
+            "p95Ms": 74.5
+          },
+          "museum": {
+            "samples": 12,
+            "medianMs": 48.69999999925494,
+            "p95Ms": 52.5
+          },
+          "expeditions": {
+            "samples": 12,
+            "medianMs": 30,
+            "p95Ms": 48.5
+          },
+          "society": {
+            "samples": 12,
+            "medianMs": 27.40000000037253,
+            "p95Ms": 37.19999999925494
+          }
+        },
+        "manual": {
+          "samples": 240,
+          "medianMs": 21.700000001117587,
+          "p95Ms": 29.200000001117587
+        },
+        "reopenSightings": [
+          5683110,
+          5683114
+        ],
+        "errors": []
+      }
+    ]
+  }
+}
