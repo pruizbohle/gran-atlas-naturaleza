@@ -6,7 +6,7 @@ Rama `mec-09e/v5.7.0-beta`, desde INT-01 `17a1e731`. Se verificó la punta remot
 |---|---|
 | A · Game Master | Motor de pruebas, diagnóstico y aislamiento implementados y probados. Commit `1017a8c2`. [Preview privada](https://gran-atlas-mec09e-gm.muddyroadrunner17.chatgpt.site) · [Game Master](GAME-MASTER.md) |
 | B · Idiomas | Selector y cobertura parcial validados en dos tamaños. Commit `cbf6291d`. [Idiomas](IDIOMAS.md) |
-| C · Beta web | V5.7.0 Beta desplegada en la preview GM privada. PWA, arte y recorridos Chromium verificados. 1.393 casos de suite y 302 de release conciliados con sus repeticiones (`d9a25c1c`, `37078ca0`, `a7385a3d`). Ajuste del control GM `fb5dd0f6`. [Validación](VALIDACION.md) |
+| C · Beta web | V5.7.0 Beta desplegada en la preview GM privada. PWA, arte y recorridos Chromium verificados. 1.393 casos de suite y 302 de release verificados con el complemento Chromium (`d9a25c1c`, `37078ca0`, `a7385a3d`). Ajuste del control GM `fb5dd0f6`. [Validación](VALIDACION.md) |
 | D · Android privado | Preflight completado. SDK y acceso a la firma permanente pendientes. Commit `67bf04ec`. [Android privado](ANDROID-PRIVADO.md) |
 | E · Entrega | Preview privada V5.7.0 Beta disponible, con continuidad y protocolo Android. |
 
