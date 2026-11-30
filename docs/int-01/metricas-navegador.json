@@ -1,0 +1,98 @@
+[
+  {
+    "perfil": "nueva",
+    "viewport": "390×844",
+    "loadedMs": 1888,
+    "assets": 127,
+    "heapMiB": 6.94,
+    "errores": 0,
+    "campamento": [
+      "shipyard-1-384.webp",
+      "caravan-1-384.webp",
+      "workshop-1-384.webp",
+      "excavations-1-384.webp",
+      "surveys-1-384.webp",
+      "central-camp-1-384.webp"
+    ]
+  },
+  {
+    "perfil": "intermedia",
+    "viewport": "390×844",
+    "loadedMs": 1485,
+    "assets": 127,
+    "heapMiB": 7.79,
+    "errores": 0,
+    "campamento": [
+      "shipyard-4-384.webp",
+      "caravan-4-384.webp",
+      "workshop-4-384.webp",
+      "excavations-4-384.webp",
+      "surveys-4-384.webp",
+      "central-camp-1-384.webp"
+    ]
+  },
+  {
+    "perfil": "avanzada",
+    "viewport": "390×844",
+    "loadedMs": 2927,
+    "assets": 128,
+    "heapMiB": 7.72,
+    "errores": 0,
+    "campamento": [
+      "shipyard-4-384.webp",
+      "caravan-4-384.webp",
+      "workshop-4-384.webp",
+      "excavations-4-384.webp",
+      "surveys-4-384.webp",
+      "central-camp-1-384.webp"
+    ]
+  },
+  {
+    "perfil": "nueva",
+    "viewport": "1280×800",
+    "loadedMs": 1720,
+    "assets": 127,
+    "heapMiB": 6.98,
+    "errores": 0,
+    "campamento": [
+      "shipyard-1-384.webp",
+      "caravan-1-384.webp",
+      "workshop-1-384.webp",
+      "excavations-1-384.webp",
+      "surveys-1-384.webp",
+      "central-camp-1-384.webp"
+    ]
+  },
+  {
+    "perfil": "intermedia",
+    "viewport": "1280×800",
+    "loadedMs": 1696,
+    "assets": 127,
+    "heapMiB": 7.75,
+    "errores": 0,
+    "campamento": [
+      "shipyard-4-384.webp",
+      "caravan-4-384.webp",
+      "workshop-4-384.webp",
+      "excavations-4-384.webp",
+      "surveys-4-384.webp",
+      "central-camp-1-384.webp"
+    ]
+  },
+  {
+    "perfil": "avanzada",
+    "viewport": "1280×800",
+    "loadedMs": 2515,
+    "assets": 127,
+    "heapMiB": 7.55,
+    "errores": 0,
+    "campamento": [
+      "shipyard-4-384.webp",
+      "caravan-4-384.webp",
+      "workshop-4-384.webp",
+      "excavations-4-384.webp",
+      "surveys-4-384.webp",
+      "central-camp-1-384.webp"
+    ]
+  }
+]
