@@ -7160,8 +7160,9 @@ const eligibleBefore3310=eligibleSpecies,autoBefore3310=automaticEligibleSpecies
 function polarPresence3310(region,id){return polar3310.presences.find(p=>p.regionId===region&&p.speciesId===id);}
 eligibleSpecies=function(region,habitat,time,season){if(!region.startsWith('polar_'))return eligibleBefore3310(region,habitat,time,season);return REGIONS.find(r=>r.id===region)?.species.filter(id=>polarPresence3310(region,id).habitats.includes(habitat)&&SPECIES[id].times.includes(time)&&SPECIES[id].seasons.includes(season))||[];};
 automaticEligibleSpecies=function(region,season){if(!region.startsWith('polar_'))return autoBefore3310(region,season);return REGIONS.find(r=>r.id===region)?.species.filter(id=>SPECIES[id].seasons.includes(season)&&SPECIES[id].times.length&&polarPresence3310(region,id).habitats.length)||[];};
+const regionalHabitatLabels={agua_polar:'Aguas junto al hielo',banquisa_artica:'Banquisa ártica',banquisa_antartica:'Banquisa antártica',costa_antartica:'Costa antártica',hielo_interior:'Enclaves rocosos interiores'};
 const habitatBefore3310=habitatLabel;
-habitatLabel=function(h){return ({agua_polar:'Aguas junto al hielo',banquisa_artica:'Banquisa ártica',banquisa_antartica:'Banquisa antártica',costa_antartica:'Costa antártica',hielo_interior:'Enclaves rocosos interiores'}[h]||habitatBefore3310(h));};
+habitatLabel=function(h){return regionalHabitatLabels[h]||habitatBefore3310(h);};
 const objectsBefore3310=renderObjects;
 renderObjects=function(){return objectsBefore3310()+`<section class="card"><h3>Preparación polar · quinta herramienta</h3><p class="small">Abrigo de expedición polar: Capucha impermeable ×1 + Morral reforzado ×1 + Madera tallada ×3 + Pergamino antiguo ×2. Acreditación permanente; no se consume al abrir regiones.</p><button class="btn" data-action="craft-item" data-id="polar_coat" ${canCraft('polar_coat')?'':'disabled'}>Fabricar abrigo polar</button><p class="small">La capucha y el morral se fabrican en Taller. Sus materiales se obtienen en Europa. Los suministros comerciales actuales apoyan la preparación sin cambiar sus cuatro rutas.</p></section>`;};
 const fieldBefore3310=fieldBackdropMarkup,polarScenes3310=new Map();
@@ -7181,8 +7182,7 @@ const presenceIndex3320=new Map(marine3320.regions.map(r=>[r.id,marine3320.prese
 const eligibleBefore3320=eligibleSpecies,autoBefore3320=automaticEligibleSpecies;
 eligibleSpecies=function(region,habitat,time,season){const ps=presenceIndex3320.get(region);return ps?ps.filter(p=>p.habitats.includes(habitat)&&p.times.includes(time)&&p.seasons.includes(season)).map(p=>p.speciesId):eligibleBefore3320(region,habitat,time,season);};
 automaticEligibleSpecies=function(region,season){const ps=presenceIndex3320.get(region);return ps?ps.filter(p=>p.seasons.includes(season)&&p.times.length&&p.habitats.length).map(p=>p.speciesId):autoBefore3320(region,season);};
-const habitatBefore3320=habitatLabel;
-habitatLabel=function(h){return ({costa_marina:'Costa y praderas marinas',arrecife:'Arrecife',archipielago:'Archipiélago',oceano_abierto:'Océano abierto',mar_austral:'Mar austral',plataforma_marina:'Plataforma marina'}[h]||habitatBefore3320(h));};
+Object.assign(regionalHabitatLabels,{costa_marina:'Costa y praderas marinas',arrecife:'Arrecife',archipielago:'Archipiélago',oceano_abierto:'Océano abierto',mar_austral:'Mar austral',plataforma_marina:'Plataforma marina'});
 const bucketBefore3320=bestiaryTypeBucket;
 bestiaryTypeBucket=function(id){return taxonomyInfo(id).className==='Cephalopoda'?'Pez':bucketBefore3320(id);};
 const fieldBefore3320=fieldBackdropMarkup,marineScenes3320=new Map();
@@ -7227,8 +7227,7 @@ automaticEligibleSpecies=function(region,season,conditions=state){
  if(!deepRegionIndex3330.has(region))return autoBefore3330(region,season);
  return deepReady3330(region)?deepChoices3330(region,conditions.habitat,conditions.time,season,true,conditions.method):[];
 };
-const habitatBefore3330=habitatLabel;
-habitatLabel=function(h){return ({columna_mesopelagica:'Columna mesopelágica',columna_batial:'Aguas batiales',columna_profunda_fria:'Columna profunda fría',fondo_batial:'Fondo batial',fondo_profundo_frio:'Fondo profundo frío'}[h]||habitatBefore3330(h));};
+Object.assign(regionalHabitatLabels,{columna_mesopelagica:'Columna mesopelágica',columna_batial:'Aguas batiales',columna_profunda_fria:'Columna profunda fría',fondo_batial:'Fondo batial',fondo_profundo_frio:'Fondo profundo frío'});
 let deepResolving3330=false;
 const encounterBefore3330=encounter;
 encounter=function(source='manual',at=Date.now(),guaranteed=false,automatic=null){
@@ -7283,8 +7282,7 @@ const atlasBefore3340=atlasRegionModel;
 atlasRegionModel=function(r){const m=atlasBefore3340(r);if(abyssalRegionIndex3340.has(r.id)){m.name='⌁ '+r.name;m.requirements.unshift({label:'Investigación de sondeo extraordinario',met:!!state.upgrades.abyssalUnlocked});m.requirements.push({label:'Subáreas abisal y hadal; no distancias reales ni fauna intercambiable',met:true,context:true});if(m.status==='bloqueada')m.summary=m.requirements.find(x=>!x.met&&!x.context)?.label||'Preparación pendiente';}return m;};
 const setRegionBefore3340=setRegion;
 setRegion=function(id){const before=state.deepSurvey.method;setRegionBefore3340(id);if(state.currentRegion!==id)return;if(abyssalRegionIndex3340.has(id)){const choices=deepPresenceIndex3330.get(id).filter(p=>p.habitats.includes(state.habitat));if(!choices.some(p=>p.methods.includes(state.deepSurvey.method)))state.deepSurvey.method=choices[0]?.methods[0]||'extraordinario';}else if(state.deepSurvey.method==='extraordinario')state.deepSurvey.method='muestreo';if(before!==state.deepSurvey.method){if(tab==='field')renderPanel();persist();}};
-const habitatBefore3340=habitatLabel;
-habitatLabel=function(h){return ({llanura_abisal_periferica:'⌁ Planicie periférica · 4000–4720 m',hadal_marianas:'⌁ Marianas · 6898–7966 m',hadal_kermadec:'⌁ Kermadec · 6660–6770 m'}[h]||habitatBefore3340(h));};
+Object.assign(regionalHabitatLabels,{llanura_abisal_periferica:'⌁ Planicie periférica · 4000–4720 m',hadal_marianas:'⌁ Marianas · 6898–7966 m',hadal_kermadec:'⌁ Kermadec · 6660–6770 m'});
 const backdropBefore3340=fieldBackdropMarkup;
 const abyssalScene3340='<svg xmlns="http://www.w3.org/2000/svg" class="field-backdrop" viewBox="0 0 640 280" aria-hidden="true"><path fill="#ddd8c6" d="M0 0H640V280H0Z"/><path fill="#faf3df" stroke="#aaa089" d="M12 24H628V268H12Z"/><path fill="none" stroke="#a8b8b8" stroke-dasharray="4 5" d="M32 85H610M32 160H610M32 230H610"/><path fill="#8b9da0" stroke="#465969" stroke-width="2" d="M32 120H139L213 160 263 239 309 244 360 167 446 120H610V260H32Z"/><path stroke="#ad986d" stroke-width="3" d="M281 26V219"/><path fill="#baa77d" stroke="#465969" d="M275 216h12l-3 18h-6Z"/></svg>';
 fieldBackdropMarkup=function(h){return ['llanura_abisal_periferica','hadal_marianas','hadal_kermadec'].includes(h)?abyssalScene3340:backdropBefore3340(h);};

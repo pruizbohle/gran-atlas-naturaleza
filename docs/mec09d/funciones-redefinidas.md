@@ -52,3 +52,9 @@ Cualquier fusión futura de estas cadenas tendrá que mantener verdes esas prueb
 Se cambia `www/js/app.js`. Se regeneraron `www/atlas-integrity.json` y la revisión de caché de `www/sw.js` con `scripts/build-naturalist-release.cjs --write`. La versión sigue siendo 5.6.9.
 
 La Preview 01 no se toca: sigue fijada en su commit `700f983`.
+
+## Revisión de cierre MEC-09D.8
+
+El inventario CSV conserva la instantánea de C1. El analizador de MEC-09A volvió a contar 98 funciones con 185 redefiniciones en la base y 98 con 182 tras el ajuste. Se consolidaron las cuatro envolturas de etiquetas de hábitat en una. Cada bloque registra sus etiquetas en el punto original de carga, de modo que el diccionario presenta solo las etiquetas registradas hasta entonces y conserva la función de terreno como alternativa. La prueba nueva compara 31 etiquetas y cuatro entradas de reserva contra MEC-09C después de cada bloque (Polos, Océanos, Profundo y Abisal).
+
+Se mantiene parcial la consolidación general. `fieldBackdropMarkup` usa cachés distintos y, según la zona, estado de hora. `renderPanel` y los renderizados asociados controlan desplazamiento, foco y navegación contextual. Las cadenas prioritarias de acceso y normalización conservan el orden semántico descrito arriba. Se aplaza su reescritura hasta que haya un cambio funcional que la justifique con cobertura de equivalencia en los puntos de carga. Esta etapa no cambia esos contratos.

@@ -57,3 +57,28 @@ test('MEC09D-C1 normalizeMEC01 es idempotente y su cadena completa (MEC-01…MEC
   now.t.normalizeMEC01(now.g.state);const again=strip(now.g.state);assert.deepEqual(again,a,f+' idempotencia');
  }
 });
+
+test('MEC09D-C1 las etiquetas de hábitat mantienen los textos y el orden de incorporación de las cuatro capas regionales', () => {
+ const habitats = [
+  'selva', 'sabana', 'bosque', 'pradera', 'rio', 'costa', 'tundra', 'montana',
+  'estepa', 'mediterraneo', 'desierto', 'humedal', 'agua_polar', 'banquisa_artica',
+  'banquisa_antartica', 'costa_antartica', 'hielo_interior', 'costa_marina', 'arrecife',
+  'archipielago', 'oceano_abierto', 'mar_austral', 'plataforma_marina',
+  'columna_mesopelagica', 'columna_batial', 'columna_profunda_fria', 'fondo_batial',
+  'fondo_profundo_frio', 'llanura_abisal_periferica', 'hadal_marianas', 'hadal_kermadec',
+  'sin_catalogar', '', null, undefined
+ ];
+ const checkpoints = ['const objectsBefore3310=', 'const bucketBefore3320=', 'let deepResolving3330=', 'const backdropBefore3340='];
+ function run(source) {
+  const inputs = JSON.stringify(habitats.slice(0, -1));
+  for (const [index, marker] of checkpoints.entries()) {
+   assert.ok(source.includes(marker), marker);
+   source = source.replace(marker, `window.__habitats${index}=[...${inputs},undefined].map(h=>habitatLabel(h));\n` + marker);
+  }
+  const {window} = make({full:true, headless:true, app:source});
+  return checkpoints.map((_, index) => Array.from(window['__habitats' + index]));
+ }
+ const current = run(fs.readFileSync('www/js/app.js', 'utf8'));
+ assert.deepEqual(current, run(baseApp));
+ assert.equal(current.at(-1).filter((label, index) => label !== habitats[index]).length, 31);
+});

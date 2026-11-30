@@ -137,7 +137,7 @@ La matriz está en `docs/mec09d/matriz-221.csv`, con una fila por prueba: estado
 | §3 línea base y commit de partida | Hecho |
 | §4 integridad de contenido | **Hecho** (MEC-09D.3): [integridad-contenido.md](integridad-contenido.md) |
 | §5–6 las 221 pruebas | **Hecho** (Continuación 1): 221 de 221 resueltas y trazadas una por una, 0 pendientes |
-| §7 consolidación de las funciones redefinidas | Parcial (MEC-09D.2): inventario actual de 98/185 clasificado; `taxonomyInfo` consolidada (9 envolturas → 1 capa) con equivalencia sobre 1000 especies; cadenas de acceso, modelo de Atlas y normalización fijadas por equivalencia con `1500e42` ([funciones-redefinidas.md](funciones-redefinidas.md)) |
+| §7 consolidación de las funciones redefinidas | Parcial (MEC-09D.2): inventario histórico de 98/185 clasificado; cierre 98/182 con etiquetas de hábitat equivalentes; `taxonomyInfo` consolidada (9 envolturas → 1 capa) con equivalencia sobre 1000 especies; cadenas de acceso, modelo de Atlas y normalización fijadas por equivalencia con `1500e42` ([funciones-redefinidas.md](funciones-redefinidas.md)) |
 | §8 guardado diferido | Hecho (MEC-09D.2): [auditoria-guardado-transacciones.md](auditoria-guardado-transacciones.md) |
 | §9 auditoría transaccional | Hecho (MEC-09D.2); F10 se mantiene como política aprobada (P3) |
 | §10 fuente única de verdad | **Hecho** (MEC-09D.3): [fuente-unica.md](fuente-unica.md) |

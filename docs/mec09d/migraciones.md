@@ -23,3 +23,9 @@ node --test tests/mec09d-migrations.test.cjs
 ```
 
 Resultado focalizado **5/5**. La cobertura adicional no requirió cambios al juego ni al formato de respaldo.
+
+## Reserva V4.x al cierre
+
+MEC-09D.8 amplió la búsqueda a los nombres de JSON de todas las referencias Git locales, al árbol de V4.3.0 y a los archivos aportados en el espacio de trabajo. Se localizaron informes y respaldos de otros periodos. Sigue pendiente obtener un respaldo original V4.x.
+
+Cuando exista, registrar versión y procedencia verificable, calcular su SHA-256 y conservar el original de solo lectura fuera de los perfiles de prueba. En un perfil aislado, importar una copia mediante la pantalla de guardado de la beta, registrar saldos, especies, inventario, bloqueos y actividades antes y después, volver a abrir, reexportar y reimportar. Comparar el estado durable y documentar diferencias previstas de tiempo o migración. La fila V4.x solo se cambia a importación probada tras ese recorrido.

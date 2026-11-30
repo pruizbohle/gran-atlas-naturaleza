@@ -62,3 +62,13 @@ Para reproducir, configura `PLAYWRIGHT` y `CHROME` y ejecuta `node scripts/mec09
 ## §39 · Matriz final
 
 La [matriz de evidencias](MATRIZ-FINAL-MEC-09D.md) indica requisito, prueba, evidencia, resultado y reserva para los requisitos recuperables. El documento original numerado 1–26 no apareció en la búsqueda acotada de repositorio e historial. La equivalencia individual queda como pendiente documental.
+
+## Bloque D · Consolidación y reservas heredadas
+
+Las cuatro envolturas de rótulos de hábitat pasan a una con el mismo orden de incorporación. El cotejo compara resultados después de cada una de las cuatro capas regionales. La ejecución de consolidación y trabajador pasó **8/8** y se regeneraron manifiesto y caché. El alcance de §7 queda parcial con aplazamiento justificado para las cadenas de acceso, normalización y presentación con efectos de estado. [Detalle de §7](funciones-redefinidas.md)
+
+Las evidencias de §22–31 se conservan con sus seis arreglos, 180 visitas comparadas y 312 observaciones de subpantallas. El original numerado sigue pendiente. La búsqueda ampliada de V4.x encontró informes y esquema, con la importación directa reservada hasta obtener el respaldo auténtico. [Interfaz](interfaz-22-31.md) · [Procedimiento de migración](migraciones.md#reserva-v4x-al-cierre)
+
+Se mantienen bajo decisión del propietario la atribución histórica de DAG-13 a DAG-16, la documentación de DAG-20, el duplicado del cocodrilo enano africano y las siete especies del Arco del mar Rojo. Los valores de balance se conservan en su registro. [Fotografía](fotografia.md) · [Contenido](integridad-contenido.md) · [Balance](reservado-bal.md)
+
+Se verificaron la base común y las puntas de arte. El plan registra la secuencia OBJ → CAMP, los archivos compartidos, las pruebas por etapa y el requisito de regenerar las huellas desde el resultado. [Plan INT-01](PLAN-INT-01.md)
