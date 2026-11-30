@@ -55,3 +55,9 @@ Chromium verificó el enlace remoto y la copia local con ventanas de 1366×900 y
 - [Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/e9f7ba8f1c3145c0503ed2d6ee2149022a65c2e9/index.html), despliegue `e9f7ba8f` sobre `preview-mec09d-03`, fuente `44333f9f`. Al abrir el enlace, Githack puede pedir **Open the page**. La copia usa las claves históricas de preview y desactiva la instalación PWA. Se probó en Chromium a 1280×800 y 390×844 con avistamiento y recarga.
 
 - Verificación final: **1.359/1.359** casos frente a 1.353/1.353 de MEC-09D.5 y **302/302** en release con la corrida complementaria de Chromium. El cotejo original de §22–31 sigue pendiente para cerrar MEC-09D.6.
+
+## MEC-09D.7 · Estabilidad e integración
+
+- Rama `mec-09d/codex-stability` desde `0a50c4d1` (producción idéntica a `44333f9f`). Se recuperó el commit local A `517a9def` con el guion, la comparación Chromium y los resultados de §32. También se recuperó el borrador local de las pruebas de §33.
+- La búsqueda acotada mantuvo explícita la ausencia del texto numerado de §22–31. Se conserva la evidencia de MEC-09D.6 y se continúa con §32–34 según el alcance autorizado. [Informe de interfaz](interfaz-22-31.md)
+- §21: MEC-06 y MEC-09B confirman que el revelado virgen usa continentes con regiones desbloqueadas. La prueba añadida reproduce un resultado de Asia sin haber viajado a ella. La procedencia de placas expuestas sigue ligada a la expedición. [Cotejo de fotografía](fotografia.md#cotejo-de-placas-vírgenes-durante-mec-09d7)

@@ -136,3 +136,34 @@ test('MEC-09D §21 · los destinos fotográficos y las 20 imágenes resuelven su
   assert.ok(covered.has(piece.id), piece.id);
  }
 });
+
+test('MEC-09D §21 · una placa virgen puede revelar una imagen de un continente desbloqueado sin visita', () => {
+ const {h, g, s, workshop, plates, catalog} = ready();
+ const destination = 'Asia';
+ const photo = 'DAG-12';
+ const regions = g.REGIONS.filter(region => region.continent === destination);
+ assert.ok(regions.length && regions.every(region => !s.regionUnlocked[region.id]));
+ assert.ok(regions.every(region => !s.regionsVisited?.[region.id]));
+ assert.ok(catalog.pieces[photo].findIn.includes(destination));
+ assert.ok(!workshop.photoPool().includes(photo));
+
+ // Estado preparado exclusivamente en el arnés. Desbloquear una región no simula haber viajado.
+ s.regionUnlocked[regions[0].id] = true;
+ assert.ok(regions.every(region => !s.regionsVisited?.[region.id]));
+ assert.ok(workshop.buildArtifact('camara_oscura'));
+ assert.ok(workshop.setLocation('camara_oscura', 'taller'));
+ assert.ok(g.craftItem(PLATE));
+ assert.equal(plates.exposed(), 0);
+ assert.equal(workshop.studyCheck(STUDY).consume[PLATE], 1);
+
+ const pool = workshop.photoPool();
+ const index = pool.indexOf(photo);
+ assert.ok(index >= 0, 'el continente entra al conjunto al desbloquear una región');
+ const rolls = [0, (index + 0.5) / pool.length];
+ assert.ok(workshop.runStudy(STUDY, h.now, () => rolls.shift()));
+ const receipt = s.mec06.history.at(-1);
+ assert.equal(receipt.photo.id, photo);
+ assert.equal(receipt.photo.origin, destination);
+ assert.equal(plates.available(), 0);
+ assert.ok(regions.every(region => !s.regionsVisited?.[region.id]));
+});
