@@ -301,7 +301,13 @@ gmPanel.innerHTML=`
 <button type="button" data-gm="checkpoint">Guardar punto de prueba</button><button type="button" data-gm="restore">Restaurar punto de prueba</button>
 <button type="button" data-gm="export">Exportar diagnóstico</button><button type="button" data-gm="inspect">Actualizar diagnóstico</button>
 <details><summary>Registro cronológico</summary><pre id="gm-history"></pre></details></fieldset>`;
-document.body.append(gmLauncher,gmPanel);
+const gmToolbar=document.createElement('div');
+gmToolbar.id='gm-toolbar';
+const gmBuildLabel=document.createElement('span');
+gmBuildLabel.textContent='V'+document.querySelector('meta[name="atlas-version"]').content+' Beta';
+gmToolbar.append(gmLauncher,gmBuildLabel);
+document.body.prepend(gmToolbar);
+document.body.append(gmPanel);
 const gmElement=id=>gmPanel.querySelector('#gm-'+id);
 const gmStatus=gmElement('status'),gmResult=gmElement('result');
 const gmOptions=(select,rows)=>select.replaceChildren(...rows.map(([value,label])=>new Option(label,value)));

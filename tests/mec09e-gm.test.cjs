@@ -65,6 +65,12 @@ browserTest('MEC-09E GM · búsqueda real, cancelación, perfiles, reloj, cobro,
   assert.equal(await page.locator('#gm-open').count(),0);
   assert.equal(await page.evaluate(()=>typeof window.gmActions),'undefined');
   await page.goto(gmUrl);
+  const banner=await page.locator('#gm-toolbar').boundingBox();
+  const header=await page.locator('#app .topbar').boundingBox();
+  const launcher=await page.locator('#gm-open').boundingBox();
+  assert.ok(banner&&header&&launcher&&banner.y+banner.height<=header.y);
+  assert.ok(launcher.height>=44&&launcher.x>=0&&launcher.x+launcher.width<=width);
+  assert.equal(await page.locator('#mec09dPreviewBadge').isVisible(),false);
   const open=()=>page.locator('#gm-open').click();
   const read=()=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key);
   const diagnostics=async()=>JSON.parse(await page.locator('#gm-diagnostics').innerText());
