@@ -151,7 +151,7 @@ La matriz está en `docs/mec09d/matriz-221.csv`, con una fila por prueba: estado
 | §21 placas y fotografía | Hecho (MEC-09D.5). Procedencia, consumo FIFO, revelado y recarga. [Informe](fotografia.md) |
 | §22–31 correcciones de interfaz | MEC-09D.6 · seis correcciones verificadas, 1.359/1.359 casos. Cotejo individual pendiente de la especificación original. [Informe](interfaz-22-31.md) |
 | §32 rendimiento prolongado | Verificado en MEC-09D.7. [Informe y guion](rendimiento-prolongado.md) |
-| §33 integración entre sistemas | Pendiente |
+| §33 integración entre sistemas | Verificado en MEC-09D.7. [Recorridos A–H](integracion-sistemas.md) |
 | §34 migraciones | Parcial: las de 3.28–3.41 pasan; falta el informe |
 | §35 preparación de MEC-09E (solo puntos de integración) | Pendiente |
 | §36 documentación Android (sin compilar) | Pendiente; la identidad Android está verificada sin cambios respecto de `1500e42` |

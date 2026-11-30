@@ -1,0 +1,22 @@
+# MEC-09D.7 · §33 Integración entre sistemas
+
+Las cadenas usan el motor vigente y las acciones existentes. Los estados preparados y el azar controlado se limitan al arnés. Se reutilizó el controlador de MEC-09B para el progreso zoológico y las pruebas probadas de MEC-09D para calendario, cartografía y fotografía.
+
+| Recorrido | Condición inicial, acciones y resultado |
+|---|---|
+| A · Campo → Inventario → Taller | Gabinete de especímenes preparado en partida nueva. En una condición compatible de la región inicial, una búsqueda manual real obtiene el material de una receta de equipo. La fabricación consume las cantidades requeridas, el segundo intento queda bloqueado por falta de insumos y el equipo persiste tras recargar. |
+| B · Expediciones → Comercio → Coleccionables | Copia final de MEC-09B. Sale un reconocimiento costero, se liquida una vez y se registra el hallazgo con el ID del trabajo. Se prepara al borde una colección distinta. La oferta real de Caravana compra la pieza faltante, descuenta el precio publicado y completa la colección. El intercambio consume únicamente los excedentes que devuelve el plan real. Ninguna oferta se ejecuta dos veces. |
+| C · Coleccionables → Museo → Sociedad | Continuación de B. Se expone la pieza, baja en uno la existencia disponible, y el rango y el registro sobreviven a la recarga. El caso de 431 piezas y 32 colecciones activa el reconocimiento `pieces_431`, preserva las vitrinas y conserva cantidades de un millón por entrada de inventario. El grafo y el controlador verifican la cadena histórica hasta rango 20 y Museo V. |
+| D · Campo → Relictos → Indicios | Financiación y acceso preparados. Una tirada intermedia falla sin indicios. Se inicia y recoge una prospección que entrega un indicio sin registrar al animal. La misma tirada de Campo encuentra el relicto en su región, hábitat y turno. Una búsqueda posterior carece de un segundo hallazgo. |
+| E · Campamento → Actividades → Guardado | Salen un viaje, una ruta y una excavación antes de medianoche del 31 de diciembre. Los tres están vencidos tras 8 h o 72 h. Se fuerza un fallo de almacenamiento al procesarlos, con las colas y el guardado de la carga inicial conservados. Al reiniciar se liquidan ruta y viaje una vez y la excavación se recoge una vez. Tras otro reinicio y un retroceso del reloj, se conservan existencias y recibos. |
+| F · Calendario → Encargos → Recompensas | Año Nuevo con un destino por visitar. La oferta se rechaza antes del inicio y se acepta al abrir. Se recorren por separado viaje antes del cierre, abandono y vencimiento. Solo la edición completada abona su premio, exactamente una vez. El ciclo normal conserva los estados y la recarga impide repetir la edición. MEC09D-K20c completa la prueba con cinco zonas horarias. |
+| G · Fotografía → Expedición → Revelado | Se usan pruebas del bloque anterior. La cámara consume una placa FIFO al zarpar. Tras la ausencia, la imagen aparece una vez al regreso o la placa expuesta habilita el revelado de su destino en Taller. El cotejo nuevo verifica por separado que una virgen admite un continente con una región desbloqueada sin visita. [Fotografía](fotografia.md) |
+| H · Investigación → Atlas → Regiones | Partida nueva con recursos de arnés. Asia se bloquea antes de la investigación y el mapa. Se compra la cadena de prerrequisitos, se fabrica el mapa con sus fragmentos y se compra cartografía. El mapa se conserva. Solo entonces se desbloquea, visita y recarga la región. Las pruebas del grafo mantienen las otras compuertas y la evidencia integral del controlador. |
+
+## Pruebas y hallazgos
+
+Las ocho pruebas de `tests/mec09d-integration.test.cjs`, más calendario, grafo y fotografía, completaron **26/26** en ejecución focalizada. La cobertura de estrés suma el reloj, la hora de fin de año, el rechazo de escrituras, el reinicio, las existencias grandes, las colecciones y las 1.000 especies a la comparación de 8 h y 72 h.
+
+Dos premisas del borrador local necesitaban ajuste. La carga normal reconoce el acceso ya ganado por prestigio en el estado de arnés, de modo que la inyección de fallo compara el guardado después de esa carga. El vencimiento se prueba mediante el ciclo del juego, que actualiza y guarda el estado, y la prueba separa ese paso de la recarga. Las pruebas enfocadas identificaron esas diferencias de preparación. No demostraron un defecto de producción.
+
+Las observaciones de rareza, tiempos y economía de [reservado-bal.md](reservado-bal.md) y las reservas históricas de fotografía siguen en sus informes.
