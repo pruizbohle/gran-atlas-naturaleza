@@ -7891,7 +7891,7 @@ function settingsHTML9C(){
   '<section data-settings-section="idioma"><h3>Idioma</h3>'+(globalThis.AtlasI18n?.picker('cp9c-lang')||'<p>Español</p>')+'</section>'+
   '<section data-settings-section="preferencias"><h3>Preferencias</h3><div class="cp9c-row"><span>Brújula del naturalista</span><b>'+({visible:'Visible',collapsed:'Plegada',hidden:'Oculta'}[compass]||compass)+'</b></div><p class="cp9c-reserved">Se cambia desde la propia Brújula, en el Atlas.</p></section>'+
   '<section data-settings-section="guardado"><h3>Guardado y respaldos</h3><p>Guardado local automático; el progreso offline se procesa hasta 8 horas.</p><button type="button" class="btn alt" data-cp-save>Guardar y restaurar</button></section>'+
-  '<section data-settings-section="version"><h3>Versión</h3><p>5.6.9 Beta · compilación MEC-09C</p><p class="cp9c-reserved">Motor del perfil: '+esc(version)+'</p></section>'+
+  '<section data-settings-section="version"><h3>Versión</h3><p>5.7.0 Beta · compilación MEC-09E</p><p class="cp9c-reserved">Motor del perfil: '+esc(version)+'</p></section>'+
   '<section data-settings-section="game-master" hidden aria-hidden="true"><h3>Game Master</h3><p class="cp9c-reserved">Reservado para compilaciones de prueba (MEC-09E). No disponible.</p></section>'+
  '</div>';
 }

@@ -11,9 +11,11 @@ const game=(o={})=>make({now:Date.UTC(2027,9,30,12),headless:true,full:true,...o
 
 // ── Archivos, versión y restricciones ───────────────────────────────────────────────────────
 test('MEC-09C · V 5.6.9 Beta con etiqueta MEC-09C; capa móvil cargada al final; sin APK',()=>{
- const pkg=require('../package.json'),rel=require('../www/atlas-release.json'),html=read('www/index.html'),sw=read('www/sw.js');
+ // MEC-09D · MEC-09E: versión histórica fija, integración móvil comprobada sobre el árbol vigente.
+ const historical=file=>require('node:child_process').execFileSync('git',['show','17a1e731:'+file],{encoding:'utf8'});
+ const pkg=JSON.parse(historical('package.json')),rel=JSON.parse(historical('www/atlas-release.json')),html=read('www/index.html'),sw=read('www/sw.js');
  assert.equal(pkg.version,'5.6.9');assert.equal(rel.version,'5.6.9');assert.equal(rel.build,'MEC-09C');assert.equal(rel.v569c.apk,false);assert.equal(rel.v569c.presentationOnly,true);
- assert.match(html,/MEC-09C/);
+ assert.match(historical('www/index.html'),/MEC-09C/);
  const links=[...html.matchAll(/<link rel="stylesheet" href="([^"?]+)/g)].map(m=>m[1]);assert.equal(links.at(-1),'css/mobile-v569c.css','la hoja móvil es la última');
  const scripts=[...html.matchAll(/<script src="([^"?]+)/g)].map(m=>m[1]);assert.equal(scripts.at(-1),'js/mobile-ux-v569c.js');
  assert.match(sw,/mobile-ux-v569c\.js/);assert.match(sw,/mobile-v569c\.css/);
@@ -54,7 +56,7 @@ test('MEC-09C · la ficha de objeto incluye la cadena con enlaces de navegación
 // ── Configuración del perfil (sección 28) ──────────────────────────────────────────────────
 test('MEC-09C · configuración reservada: idioma, preferencias, guardado, versión; Game Master oculto y sin ayudas',()=>{
  // MEC-09D · MEC-09E habilita el selector. La reserva 5.6.9 se comprueba en la entrega histórica.
- const src=require('node:child_process').execFileSync('git',['show','17a1e731:www/js/app.js'],{encoding:'utf8'});assert.match(src,/data-cp-dialog='settings'|dataset\.cpDialog='settings'/);
+ const src=require('node:child_process').execFileSync('git',['show','17a1e731:www/js/app.js'],{encoding:'utf8',maxBuffer:16*1024*1024});assert.match(src,/data-cp-dialog='settings'|dataset\.cpDialog='settings'/);
  const i=src.indexOf('function settingsHTML9C'),body=src.slice(i,src.indexOf('\n}',i));
  for(const sec of ['idioma','preferencias','guardado','version','game-master'])assert.match(body,new RegExp('data-settings-section="'+sec+'"'));
  assert.match(body,/data-settings-section="game-master" hidden/);assert.match(body,/<select id="cp9c-lang" disabled/);

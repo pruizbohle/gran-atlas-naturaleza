@@ -98,8 +98,9 @@ test('ART-OBJ-12 · la ficha de coleccionable conserva el nombre breve y amplía
 test('ART-OBJ-12 · una revisión offline anterior de la misma beta necesita actualizar sus recursos', () => {
   const {isCurrentRevision} = require('../www/js/atlas-pwa-update.js');
   const release = require('../www/atlas-release.json');
-  assert.match(release.revision,/^gran-atlas-v5\.6\.9-naturalist-[a-f0-9]{12}$/);
+  assert.match(release.revision,/^gran-atlas-v[0-9]+\.[0-9]+\.[0-9]+-naturalist-[a-f0-9]{12}$/);
+  assert.ok(release.revision.startsWith('gran-atlas-v'+release.version+'-')); // MEC-09D · MEC-09E: el formato acompaña a la versión activa.
   assert.equal(isCurrentRevision({version:release.version,cache:release.revision,ready:true},release),true);
-  assert.equal(isCurrentRevision({version:release.version,cache:'gran-atlas-v5.6.9-naturalist-d4a2e359234b',ready:true},release),false);
+  assert.equal(isCurrentRevision({version:release.version,cache:'gran-atlas-v'+release.version+'-naturalist-d4a2e359234b',ready:true},release),false);
   assert.equal(isCurrentRevision({version:release.version,ready:true},{version:release.version}),true);
 });

@@ -325,7 +325,7 @@ test('MEC-01 · 13. sin datos beta el motor se comporta como V5.5.1 (sin regresi
 
 test('MEC-01 · versión beta coherente en paquete, PWA, integridad y caché',()=>{
  // MEC-02: se comprueba la coherencia con la versión vigente (antes, el literal 5.6.1).
- const v=require('../package.json').version;assert.match(v,/^5\.6\.\d+$/);
+ const v=require('../package.json').version;assert.match(v,/^5\.(?:6\.\d+|7\.0)$/ /* MEC-09D · MEC-09E: la beta integral 5.7.0 es la sucesora autorizada. */);
  assert.equal(require('../package.json').version,v);
  assert.equal(require('../www/atlas-release.json').version,v);
  assert.match(require("../www/atlas-release.json").build,/^MEC-0\d[A-Z]?$/);

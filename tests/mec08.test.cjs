@@ -313,7 +313,7 @@ test('MEC-08 · 32. catálogo completo intacto, versión, verificación y sin AP
  assert.equal(g.LEGENDARY_SPECIMENS.length,30);assert.equal(g.MUSEUM_RELICTS.length,20);assert.equal(Object.keys(K(full).pieces).length,431);
  assert.equal(X7(full).RECORDS.length,25);assert.equal(X7(full).BEHAVIORS.length,20);assert.equal(full.x.AtlasMEC04.RANKS.length,20);
  const pkg=require('../package.json'),rel=require('../www/atlas-release.json');
- assert.match(pkg.version,/^5\.6\.\d+$/);assert.equal(rel.version,pkg.version);assert.match(rel.build,/^MEC-0\d/);assert.equal(rel.v568.apk,false);
+ assert.match(pkg.version,/^5\.(?:6\.\d+|7\.0)$/ /* MEC-09D · MEC-09E: la beta integral 5.7.0 es la sucesora autorizada. */);assert.equal(rel.version,pkg.version);assert.match(rel.build,/^MEC-0\d/);assert.equal(rel.v568.apk,false);
  assert.ok(pkg.scripts['release:verify'].includes('tests/mec08.test.cjs'));
  assert.ok(fs.readFileSync('www/sw.js','utf8').includes("'./js/mec08-recognition.js'"));assert.ok(fs.readFileSync('www/index.html','utf8').includes('js/mec08-recognition.js?v='+pkg.version));
  assert.ok(fs.readFileSync('www/js/save-manager.js','utf8').includes("gameVersion: '"+pkg.version+"'"));assert.ok(!fs.existsSync('android'));
