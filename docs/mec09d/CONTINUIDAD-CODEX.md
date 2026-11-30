@@ -91,3 +91,4 @@ Quedan para la verificación siguiente §35–39 y la auditoría final. Para el 
 ## MEC-09D.8 · Cierre técnico
 
 La rama `mec-09d/codex-closure` parte de la punta remota `e781cb5c`. El Bloque A registra los contratos de integración futura y la auditoría documental Android. V5.6.9 Beta, 1.373/1.373 y 302/302 son la línea base; la nueva ejecución completa corresponde a la validación final. [Informe de cierre](CIERRE-MEC-09D.md)
+- Bloque A `e2481ca9`: contratos §35 y documentación §36. Bloque B: versión e integridad coincidentes, 13/13 pruebas focalizadas y PWA probada offline en Chromium. [Evidencia de §37](CIERRE-MEC-09D.md#37--versión-manifiesto-y-pwa)
