@@ -41,3 +41,11 @@ node --test --test-reporter=tap --test-concurrency=2 tests/*.test.cjs
 npm run release:verify
 PLAYWRIGHT=/ruta/a/playwright CHROME=/ruta/a/chromium node --test --test-concurrency=1 tests/mec09c.test.cjs tests/mec09d-interface.test.cjs
 ```
+
+## Preview integrada
+
+[Abrir El Gran Atlas — INT-01 Preview 01](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/2618989aad2bb622c3bc8e24199aefc5fe222eee/index.html). Si aparece el aviso de Githack, elegir **Open the page**.
+
+La rama `preview-int-01-01` fija el commit `2618989a`, construido desde `deca0f63` con `node scripts/build-preview-mec09d.cjs /tmp/atlas-int01-preview --label 'INT-01 Preview 01'`. Tiene 10.568 archivos. Conserva las claves `_preview_mec09d`, sin vínculo al manifiesto instalable y con el registro del trabajador y el actualizador desactivados. La prueba PWA real corresponde a `www/`.
+
+La validación remota en escritorio y móvil abrió y conservó una partida de Preview 05 incluso después de cerrar y reabrir Chromium. Se comprobaron el Campamento I y IV sobre el fondo definitivo, Fogón I, el daguerrotipo visible en el juego y los laboratorios de [objetos](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/2618989aad2bb622c3bc8e24199aefc5fe222eee/art-obj-12/) y [Campamento](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/2618989aad2bb622c3bc8e24199aefc5fe222eee/art-camp-02/). Ambos recorridos terminaron sin errores de página ni HTTP observados.
