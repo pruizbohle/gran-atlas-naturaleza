@@ -1,0 +1,282 @@
+{
+  "caravan": [
+    {
+      "id": "caravan-5",
+      "file": "caravan-5.png"
+    }
+  ],
+  "workshop": [
+    {
+      "id": "workshop-1",
+      "file": "workshop-1-4.png",
+      "box": [
+        0,
+        0,
+        768,
+        512
+      ],
+      "fill": 0.52
+    },
+    {
+      "id": "workshop-2",
+      "file": "workshop-1-4.png",
+      "box": [
+        768,
+        0,
+        1536,
+        512
+      ],
+      "fill": 0.65
+    },
+    {
+      "id": "workshop-3",
+      "file": "workshop-1-4.png",
+      "box": [
+        0,
+        512,
+        744,
+        1024
+      ],
+      "fill": 0.77
+    },
+    {
+      "id": "workshop-4",
+      "file": "workshop-1-4.png",
+      "box": [
+        744,
+        512,
+        1536,
+        1024
+      ],
+      "fill": 0.89
+    },
+    {
+      "id": "workshop-5",
+      "file": "workshop-5.png"
+    }
+  ],
+  "excavations": [
+    {
+      "id": "excavations-1",
+      "file": "excavations-1-4.png",
+      "box": [
+        0,
+        0,
+        750,
+        480
+      ],
+      "fill": 0.52,
+      "alphaFloor": 57,
+      "feather": 28
+    },
+    {
+      "id": "excavations-2",
+      "file": "excavations-1-4.png",
+      "box": [
+        750,
+        0,
+        1536,
+        480
+      ],
+      "fill": 0.65,
+      "alphaFloor": 57,
+      "feather": 28
+    },
+    {
+      "id": "excavations-3",
+      "file": "excavations-1-4.png",
+      "box": [
+        0,
+        480,
+        730,
+        1024
+      ],
+      "fill": 0.77,
+      "alphaFloor": 57,
+      "feather": 28
+    },
+    {
+      "id": "excavations-4",
+      "file": "excavations-1-4.png",
+      "box": [
+        730,
+        480,
+        1536,
+        1024
+      ],
+      "fill": 0.89,
+      "alphaFloor": 57,
+      "feather": 28
+    },
+    {
+      "id": "excavations-5",
+      "file": "excavations-5.png",
+      "alphaFloor": 38,
+      "feather": 20
+    }
+  ],
+  "surveys": [
+    {
+      "id": "surveys-1",
+      "file": "surveys-1-4.png",
+      "box": [
+        0,
+        0,
+        612,
+        587
+      ],
+      "fill": 0.52
+    },
+    {
+      "id": "surveys-2",
+      "file": "surveys-1-4.png",
+      "box": [
+        612,
+        0,
+        1312,
+        587
+      ],
+      "fill": 0.65
+    },
+    {
+      "id": "surveys-3",
+      "file": "surveys-1-4.png",
+      "fill": 0.77,
+      "polygon": [
+        [
+          0,
+          587
+        ],
+        [
+          589,
+          587
+        ],
+        [
+          589,
+          754
+        ],
+        [
+          602,
+          810
+        ],
+        [
+          606,
+          860
+        ],
+        [
+          609,
+          935
+        ],
+        [
+          588,
+          1030
+        ],
+        [
+          589,
+          1198
+        ],
+        [
+          0,
+          1198
+        ]
+      ]
+    },
+    {
+      "id": "surveys-4",
+      "file": "surveys-1-4.png",
+      "fill": 0.89,
+      "polygon": [
+        [
+          589,
+          587
+        ],
+        [
+          589,
+          754
+        ],
+        [
+          602,
+          810
+        ],
+        [
+          606,
+          860
+        ],
+        [
+          609,
+          935
+        ],
+        [
+          588,
+          1030
+        ],
+        [
+          589,
+          1198
+        ],
+        [
+          1311,
+          1198
+        ],
+        [
+          1311,
+          587
+        ]
+      ]
+    },
+    {
+      "id": "surveys-5",
+      "file": "surveys-5.png"
+    }
+  ],
+  "central-camp": [
+    {
+      "id": "central-camp-1",
+      "file": "central-camp-1-4.png",
+      "box": [
+        0,
+        0,
+        768,
+        512
+      ],
+      "fill": 0.52
+    },
+    {
+      "id": "central-camp-2",
+      "file": "central-camp-1-4.png",
+      "box": [
+        768,
+        0,
+        1536,
+        512
+      ],
+      "fill": 0.65
+    },
+    {
+      "id": "central-camp-3",
+      "file": "central-camp-1-4.png",
+      "box": [
+        0,
+        512,
+        768,
+        1024
+      ],
+      "fill": 0.77
+    },
+    {
+      "id": "central-camp-4",
+      "file": "central-camp-1-4.png",
+      "box": [
+        768,
+        512,
+        1536,
+        1024
+      ],
+      "fill": 0.89
+    },
+    {
+      "id": "central-camp-5",
+      "file": "central-camp-5.png"
+    }
+  ]
+}

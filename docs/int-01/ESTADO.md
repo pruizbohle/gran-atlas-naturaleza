@@ -6,6 +6,7 @@ Rama `integration/int-01` desde el cierre mecánico `26b5dafc`. V5.6.9 Beta. Bas
 |---|---|
 | A · Inventario | Verificadas las fuentes, IDs, archivos y huellas. [Inventario](inventario-recursos.md) |
 | B · ART-OBJ-13 | Integrados los 431 coleccionables. Arte 6/6, interfaz 6/6 y 118/119 en la corrida mecánica previa a regenerar integridad. [Integración](INTEGRACION.md) |
-| C–F | Pendientes. La Preview 05 de MEC-09D sigue siendo la referencia mecánica. |
+| C · ART-CAMP-03 | Integrados 30 niveles visuales, 60 WebP y fondo. Composiciones y copia de partida verificadas en dos tamaños. |
+| D–F | Pendientes. La Preview 05 de MEC-09D sigue siendo la referencia mecánica. |
 
-Bloque A: `71101f03`.
+A `71101f03` · B `400ccf31`.
