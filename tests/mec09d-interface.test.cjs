@@ -135,3 +135,24 @@ browserTest('MEC-09D.6 INT-06 · la nota de Gabinetes coincide con los efectos a
  assert.ok(await page.locator('#mec05-gabinetes').isVisible());
  assert.equal(await page.getByText('Por ahora las vitrinas no dan ingresos ni bonificaciones.', {exact: false}).count(), 0);
 });
+
+browserTest('INT-01 · la ficha abre sobre la lámina y mantiene el foco dentro del diálogo', async t => {
+ const page = await open(t);
+ const dialog = await piece(page);
+ const title = dialog.locator('#mec01-dialog-title');
+ const illustration = dialog.locator('.mec01-dialog-art img');
+ const visibleAtTop = await illustration.evaluate(image => {
+  const card = image.closest('.mec01-dialog-card');
+  const imageBox = image.getBoundingClientRect();
+  const cardBox = card.getBoundingClientRect();
+  return card.scrollTop === 0 && imageBox.top >= cardBox.top && imageBox.bottom <= cardBox.bottom;
+ });
+ assert.ok(visibleAtTop, 'apertura con lámina visible');
+ assert.ok(await title.evaluate(el => el === document.activeElement));
+ await page.keyboard.press('Shift+Tab');
+ const close = dialog.getByRole('button', {name:'Cerrar'});
+ assert.ok(await close.evaluate(el => el === document.activeElement));
+ await page.keyboard.press('Escape');
+ assert.equal(await dialog.isVisible(), false);
+ assert.ok(await page.locator('.mec01-card:focus').count());
+});

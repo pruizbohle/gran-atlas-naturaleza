@@ -26,6 +26,8 @@ function game(){
  return context.window.__v316;
 }
 const art=require('../www/js/item-art-v3198.js');
+require('../www/js/art-obj-12-assets.js'); // MEC-09D · INT-01: catálogo gráfico aprobado para las vistas vigentes.
+const objectArt=globalThis.AtlasObjectArtAssets; // MEC-09D · INT-01.
 const baseline=require('./fixtures/inventory-v3197.json');
 test('v3.19.8 preserves all 52 item definitions, recipes, eight studies and museum data',()=>{
  // MEC-09D: los catálogos crecieron en etapas aprobadas (ITEMS 52 → 524, RECIPES 16 → 28, colecciones 9 → 24).
@@ -38,7 +40,20 @@ test('60 original deterministic SVGs work in Node without window or external res
  const x=game(),ids=[...Object.keys(baseline.ITEMS),...Object.keys(x.V316_MATERIAL_STUDIES).map(id=>'study:'+id)];
  // MEC-09D: el módulo de arte creció a 76 ilustraciones en etapas aprobadas; las 60 originales siguen presentes y distintas.
  assert.equal(art.ids.length,76);for(const id of ids)assert.ok(art.ids.includes(id),id);assert.equal(new Set(ids.map(art.renderItemArt)).size,60);
- for(const id of ids){const svg=art.renderItemArt(id);assert.match(svg,/viewBox="0 0 100 100"/);assert.match(svg,/<\/svg>$/);assert.doesNotMatch(svg,/NaN|undefined|Infinity|<script|<image|<filter|<animate|url\(|href=/);assert.equal(svg,art.renderItemArt(id));/* MEC-09D: desde 4.0.0 el juego muestra la lámina naturalista aprobada (webp); el SVG queda como respaldo. */const game=x.renderItemArt(id);assert.ok(game===svg||/atlas-item-naturalist/.test(game),id);}
+ for(const id of ids){
+  const svg=art.renderItemArt(id);
+  assert.match(svg,/viewBox="0 0 100 100"/);
+  assert.match(svg,/<\/svg>$/);
+  assert.doesNotMatch(svg,/NaN|undefined|Infinity|<script|<image|<filter|<animate|url\(|href=/);
+  assert.equal(svg,art.renderItemArt(id));
+  const markup=x.renderItemArt(id);
+  const approved=objectArt[id]?.[64]; // MEC-09D · INT-01: conservar el SVG y verificar el ID y la ruta de su reemplazo.
+  if(approved){
+   const rendered=markup.match(/data-object-art="([^"]+)" src="([^"]+)"/);
+   assert.equal(rendered?.[1],id);
+   assert.ok(rendered[2].endsWith('/'+approved),id);
+  }else assert.ok(markup===svg||/atlas-item-naturalist/.test(markup),id);
+ }
  assert.equal(art.renderItemArt('<unknown>'),'');
  for(const slot of ['instrument','hat','necklace']){assert.match(art.renderEmptySlot(slot),/opacity=".3"/);assert.doesNotMatch(art.renderEmptySlot(slot),/data-item-art/);}
 });
@@ -46,7 +61,16 @@ test('inventory views use plates and preserve equip, upgrade, consumption and st
  const x=game();
  // MEC-09D: desde 3.40 cada vista lista solo lo que se posee; se registran las 52 definiciones históricas para mostrarlas.
  for(const id of Object.keys(baseline.ITEMS))x.state.inventory[id]=1;
- for(const view of ['equipo','animales','expedicion','coleccionables','taller']){x.state.inventoryView=view;const html=x.renderObjects();assert.match(html,/data-item-art=|atlas-item-naturalist/); /* MEC-09D: láminas 4.0.0 */for(const emoji of Object.values(x.ITEMS).map(i=>i.emoji))assert.ok(!html.includes('inventory-icon">'+emoji),view);}
+ for(const view of ['equipo','animales','expedicion','coleccionables','taller']){
+  x.state.inventoryView=view;
+  const html=x.renderObjects();
+  assert.match(html,/data-item-art=|atlas-item-naturalist|data-object-art=/); // MEC-09D · INT-01: láminas 4.0.0 o ART-OBJ.
+  for(const [,id,src] of html.matchAll(/data-object-art="([^"]+)" src="([^"]+)"/g)){
+   const approved=objectArt[id]?.[64];
+   assert.ok(approved&&src.endsWith('/'+approved),view+': '+id);
+  }
+  for(const {emoji} of Object.values(x.ITEMS))assert.ok(!html.includes('inventory-icon">'+emoji),view);
+ }
  for(const id of Object.keys(baseline.ITEMS))x.state.inventory[id]=0;
  Object.assign(x.state.inventory,{binoculars:1,polished_lens:2,brass_shard:2,parchment_scrap:2});x.equipItem('binoculars');assert.equal(x.state.equipment.instrument,'binoculars');assert.equal(x.manualEncounterBonus(),1.12);
  x.craftItem('field_telescope');assert.equal(x.state.inventory.binoculars,0);assert.equal(x.state.equipment.instrument,null);assert.equal(x.state.inventory.field_telescope,1);x.equipItem('field_telescope');assert.equal(x.manualEncounterBonus(),1.24);

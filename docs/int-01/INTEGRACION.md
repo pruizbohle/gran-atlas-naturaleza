@@ -27,3 +27,7 @@ Chromium abrió el laboratorio y comprobó las composiciones [I](capturas/camp-I
 La revisión `gran-atlas-v5.6.9-naturalist-56f646484075` incluye **9.112 recursos offline** y **430 ampliaciones bajo demanda**, con SHA-256 del manifiesto `47dfcdb39d3725ca23f23649165bb47d9be7607e7d640584ab8956ff69d33e89`. Las 2.069 rutas trazadas en el inventario coinciden en tamaño y SHA-256 con los originales y el manifiesto. Los casos de D aprobaron 35/35, incluida la comprobación de huella que esperaba la regeneración en B.
 
 En Chromium se instaló MEC-09D.8 y se actualizó a INT-01 en el mismo origen con autorización explícita, conservando los bytes del respaldo y el avistamiento. Con la red desactivada, Campo y Campamento abrieron desde el trabajador. Se obtuvieron del trabajador el fondo, el Taller, una lámina de Inventario y el respaldo retina de una ampliación aún sin consultar.
+
+## E · Apertura de fichas ilustradas
+
+La ficha larga daba foco a Cerrar en el extremo inferior y desplazaba la lámina fuera de vista. En las fichas con imagen, el foco inicial queda en el título sin desplazar el contenido. Shift+Tab mantiene el ciclo y Escape devuelve el foco a la tarjeta. Las fichas sin ilustración conservan el comportamiento anterior. La nueva aserción de Chromium comprueba que la imagen entera aparece al abrir, el foco y el cierre. Los resultados regenerados de caché y navegador figuran en [Validación](VALIDACION.md).
