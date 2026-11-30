@@ -87,3 +87,7 @@ Para comprobar la PWA vigente se sirvió `www/` en un origen local con un perfil
 Chromium comprobó el enlace remoto a 1280×800 y 390×844. Abrió Sociedad y Campo, registró un avistamiento y lo conservó tras cerrar y volver a abrir Chromium con el mismo perfil de prueba. En ambos tamaños comprobó el bloqueo del registro del trabajador PWA, la clave independiente y la ausencia de errores de página o HTTP.
 
 Quedan para la verificación siguiente §35–39 y la auditoría final. Para el cotejo individual de §22–31 falta la especificación original numerada. Para migración directa V4.x falta un respaldo original. Las [reservas de balance](reservado-bal.md), las dos decisiones de [fotografía histórica](fotografia.md) y la integración artística mantienen sus etapas asignadas.
+
+## MEC-09D.8 · Cierre técnico
+
+La rama `mec-09d/codex-closure` parte de la punta remota `e781cb5c`. El Bloque A registra los contratos de integración futura y la auditoría documental Android. V5.6.9 Beta, 1.373/1.373 y 302/302 son la línea base; la nueva ejecución completa corresponde a la validación final. [Informe de cierre](CIERRE-MEC-09D.md)

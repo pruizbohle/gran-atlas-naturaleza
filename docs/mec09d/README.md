@@ -153,8 +153,8 @@ La matriz está en `docs/mec09d/matriz-221.csv`, con una fila por prueba: estado
 | §32 rendimiento prolongado | Verificado en MEC-09D.7. [Informe y guion](rendimiento-prolongado.md) |
 | §33 integración entre sistemas | Verificado en MEC-09D.7. [Recorridos A–H](integracion-sistemas.md) |
 | §34 migraciones | Verificado con 21 archivos históricos y de referencia. V4.x tiene cotejo de esquema, con importación directa pendiente de un respaldo original. [Matriz de migraciones](migraciones.md) |
-| §35 preparación de MEC-09E (solo puntos de integración) | Pendiente |
-| §36 documentación Android (sin compilar) | Pendiente; la identidad Android está verificada sin cambios respecto de `1500e42` |
+| §35 preparación de MEC-09E (solo puntos de integración) | Documentado en MEC-09D.8. [Contratos](CIERRE-MEC-09D.md#35--contratos-para-futuras-etapas) |
+| §36 documentación Android (sin compilar) | Cotejo documental completo. Prueba física reservada para candidato autorizado. [Android](CIERRE-MEC-09D.md#36--android-auditoría-documental) |
 | §37 coherencia de versión, PWA e integridad | Pendiente (etiqueta MEC-09D) |
 | §38 capturas | Pendiente |
 | §39 pruebas 1–26 | Pendiente |
