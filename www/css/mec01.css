@@ -15,7 +15,7 @@
 .mec01-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px;min-width:0;border:1px solid #bba67e;border-radius:4px;background:#f6edda;color:#3e5744;font:inherit;text-align:center;cursor:pointer}
 .mec01-card strong{font-size:.82em;line-height:1.15;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .mec01-card small{font-size:.72em;color:var(--soft,#796d5a)}
-.mec01-card .mec01-art svg{width:52px;height:52px}
+.mec01-card .mec01-art svg,.mec01-card .mec01-art .atlas-object-art{width:52px;height:52px}
 .mec01-card.mec01-empty{opacity:.72}
 .mec01-card.mec01-shown{border-color:var(--gold,#b48a44);box-shadow:inset 0 0 0 1px var(--gold,#b48a44)}
 .mec01-unknown{background:#e9dfc8;border-style:dashed;color:#8a7b62}
@@ -35,3 +35,12 @@
 .mec01-dl dt{color:var(--soft,#796d5a)}
 .mec01-dl dd{margin:0}
 .mec01-beta{display:inline-block;padding:0 5px;border-radius:2px;background:#7b4332;color:#f4e7c5;font-size:.6em;letter-spacing:1px;vertical-align:middle}
+
+
+/* Ilustraciones de objetos en fichas y listas del Taller. */
+.atlas-object-art{object-fit:contain}
+.mec06-index .atlas-object-art,.mec02-row .atlas-object-art{width:36px;height:36px;vertical-align:middle;margin-inline-end:5px}
+.mec01-dialog-art .atlas-object-art{display:block;width:min(100%,256px);height:auto;margin-inline:auto}
+.m27-art .atlas-object-art,.m27-dialog-art .atlas-object-art{width:100%;height:100%;object-fit:contain}
+.m27-materials .atlas-object-art,.atlas-region strong>.atlas-object-art{width:36px;height:36px;vertical-align:middle}
+.mec06-instruments summary .atlas-object-art,.mec02-controls h4>.atlas-object-art{width:36px;height:36px;vertical-align:middle;margin-inline-end:5px}

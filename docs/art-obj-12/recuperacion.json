@@ -1,0 +1,359 @@
+{
+  "corrected": [
+    "ARM-02",
+    "ARM-11",
+    "ARQ-10"
+  ],
+  "objects": {
+    "MAT-N01": {
+      "origin": "OBJ-11",
+      "source": "mat-pluma-tropical",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N02": {
+      "origin": "OBJ-11",
+      "source": "mat-plumon",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N03": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "OBJ-11 solo registra el concepto mat-pluma-caudal."
+    },
+    "MAT-N04": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "OBJ-11 solo registra el concepto mat-pluma-marina."
+    },
+    "MAT-N05": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "OBJ-11 solo registra el concepto mat-pluma-facial."
+    },
+    "MAT-N08": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración"
+    },
+    "MAT-N09": {
+      "origin": "OBJ-11",
+      "source": "mat-pelo-guarda",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N10": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "OBJ-11 solo registra el concepto mat-lana."
+    },
+    "MAT-N11": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración"
+    },
+    "MAT-N12": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "OBJ-11 solo registra el concepto mat-pelo-subpelo."
+    },
+    "MAT-N14": {
+      "origin": "OBJ-11",
+      "source": "mat-muda-serpiente",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N15": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "OBJ-11 solo registra el concepto mat-muda-lagarto."
+    },
+    "MAT-N16": {
+      "origin": "OBJ-11",
+      "source": "mat-escudo-capara",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N18": {
+      "origin": "OBJ-11",
+      "source": "mat-puas",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N19": {
+      "origin": "OBJ-11",
+      "source": "mat-cascara-huevo",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N20": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración"
+    },
+    "MAT-N21": {
+      "origin": "OBJ-11",
+      "source": "mat-sepion",
+      "state": "Existente sin conexión"
+    },
+    "MAT-N22": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "Se reserva la huella de mamífero histórica para animal_trace. La nueva muestra es una impresión de ave en arcilla."
+    },
+    "MAT-N24": {
+      "origin": "ART-OBJ-12",
+      "state": "Pendiente de ilustración",
+      "note": "OBJ-11 solo registra el concepto mat-rastro-roedura."
+    },
+    "owl_feather": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/owl_feather.webp",
+      "previous": "iconoteca/arte/owl_feather.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "heron_feather": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/heron_feather.webp",
+      "previous": "iconoteca/arte/heron_feather.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "otter_whisker": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/otter_whisker.webp",
+      "previous": "iconoteca/arte/otter_whisker.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "beaver_tail_scale": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/beaver_tail_scale.webp",
+      "previous": "iconoteca/arte/beaver_tail_scale.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "antler_fragment": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/antler_fragment.webp",
+      "previous": "iconoteca/arte/antler_fragment.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "wolf_tooth": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/wolf_tooth.webp",
+      "previous": "iconoteca/arte/wolf_tooth.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "boar_tusk": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/boar_tusk.webp",
+      "previous": "iconoteca/arte/boar_tusk.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "animal_trace": {
+      "origin": "OBJ-11",
+      "icon": "iconoteca/arte/animal_trace.webp",
+      "previous": "iconoteca/arte/animal_trace.webp",
+      "base": "Ilustración integrada a 128 px",
+      "state": "Integrada en beta"
+    },
+    "carta_historica": {
+      "origin": "OBJ-11",
+      "previous": "iconoteca/arte/map_fragment.webp",
+      "base": "Icono prestado y dibujo esquemático",
+      "state": "Existente sin conexión"
+    },
+    "medallon_viajero": {
+      "origin": "OBJ-11",
+      "previous": "iconoteca/arte/museum_medallion.webp",
+      "base": "Icono prestado y dibujo esquemático",
+      "state": "Existente sin conexión"
+    },
+    "astrolabio_laton": {
+      "origin": "OBJ-11",
+      "previous": "iconoteca/arte/brass_compass.webp",
+      "base": "Icono prestado y dibujo esquemático",
+      "state": "Existente sin conexión"
+    },
+    "diario_explorador": {
+      "origin": "OBJ-11",
+      "previous": "iconoteca/arte/old_ink.webp",
+      "base": "Icono prestado y dibujo esquemático",
+      "state": "Existente sin conexión"
+    },
+    "globo_cartografico": {
+      "origin": "OBJ-11",
+      "previous": "iconoteca/arte/world_map.webp",
+      "base": "Icono prestado y dibujo esquemático",
+      "state": "Existente sin conexión"
+    },
+    "telescopio_astronomico": {
+      "origin": "OBJ-11",
+      "source": "idea-refractor-observatorio",
+      "state": "Existente sin conexión",
+      "note": "Refractor largo de observatorio de OBJ-11, con montura y contrapeso."
+    },
+    "camara_daguerrotipos": {
+      "state": "Reutilizable con adaptación",
+      "note": "El cuerpo de cajas deslizantes y el objetivo de latón corresponden al tipo daguerrotípico de 1839. Comparte lámina con la cámara de placas del catálogo.",
+      "origin": "OBJ-11",
+      "source": "INS-09"
+    },
+    "microscopio_compuesto": {
+      "note": "INS-11 es un microscopio portátil coleccionable. El concepto de gabinete de OBJ-11 carece de archivo.",
+      "origin": "ART-OBJ-12"
+    },
+    "installed-taller": {
+      "name": "Instrumentos instalados en el Taller",
+      "origin": "ART-OBJ-12"
+    },
+    "installed-campamento": {
+      "name": "Instrumentos instalados en el Campamento",
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de la valija, la cámara de placas, el globo celeste y el pergamino."
+    },
+    "globo_celeste": {
+      "origin": "ART-OBJ-12"
+    },
+    "esfera_armilar": {
+      "origin": "ART-OBJ-12"
+    },
+    "planetario_orrery": {
+      "origin": "ART-OBJ-12"
+    },
+    "automata_ave": {
+      "origin": "ART-OBJ-12"
+    },
+    "automata_escribiente": {
+      "origin": "ART-OBJ-12"
+    },
+    "estereoscopio_espejos": {
+      "origin": "ART-OBJ-12"
+    },
+    "linterna_magica": {
+      "origin": "ART-OBJ-12"
+    },
+    "camara_oscura": {
+      "origin": "ART-OBJ-12"
+    },
+    "maquina_electrostatica": {
+      "origin": "ART-OBJ-12"
+    },
+    "pila_volta": {
+      "origin": "ART-OBJ-12"
+    },
+    "galvanometro": {
+      "origin": "ART-OBJ-12"
+    },
+    "induccion_farad": {
+      "origin": "ART-OBJ-12"
+    },
+    "engranaje": {
+      "origin": "ART-OBJ-12"
+    },
+    "espejo": {
+      "origin": "ART-OBJ-12"
+    },
+    "carta_estelar": {
+      "origin": "ART-OBJ-12"
+    },
+    "placa_daguerrotipo": {
+      "origin": "ART-OBJ-12"
+    },
+    "modulo_luminoso": {
+      "origin": "ART-OBJ-12"
+    },
+    "componente_electrico": {
+      "origin": "ART-OBJ-12"
+    },
+    "analisis-plumas": {
+      "origin": "ART-OBJ-12"
+    },
+    "analisis-pelo": {
+      "origin": "ART-OBJ-12"
+    },
+    "analisis-escamas": {
+      "origin": "ART-OBJ-12"
+    },
+    "estudio-osteologico": {
+      "origin": "ART-OBJ-12"
+    },
+    "estudio-rastros": {
+      "origin": "ART-OBJ-12"
+    },
+    "registro-paisajistico": {
+      "origin": "ART-OBJ-12"
+    },
+    "revelado-placas": {
+      "origin": "ART-OBJ-12"
+    },
+    "demo-linterna": {
+      "origin": "ART-OBJ-12"
+    },
+    "demo-electrostatica": {
+      "origin": "ART-OBJ-12"
+    },
+    "demo-automata": {
+      "origin": "ART-OBJ-12"
+    },
+    "copia-informes": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de automata_escribiente, parchment_scrap, old_ink."
+    },
+    "observacion-astronomica": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de idea-refractor-observatorio, carta_estelar."
+    },
+    "calculo-derrotas": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de carta_historica, carta_estelar, astrolabio_laton."
+    },
+    "experimento-electrostatico": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de maquina_electrostatica, carved_wood, componente_electrico."
+    },
+    "experimento-pila": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de pila_volta, componente_electrico."
+    },
+    "medicion-galvanica": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de pila_volta, galvanometro, river_pebble."
+    },
+    "induccion": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de pila_volta, galvanometro, induccion_farad."
+    },
+    "demo-planetario": {
+      "origin": "Composición ART-OBJ-12",
+      "note": "Se reutilizan las láminas de carta_estelar, planetario_orrery."
+    }
+  },
+  "collectibles": {
+    "BOT-14": {
+      "origin": "OBJ-11",
+      "source": "com-vainilla-mexicana",
+      "state": "Existente sin conexión",
+      "note": "La lámina de vainilla de Veracruz muestra la flor diagnóstica y las vainas de la orquídea."
+    },
+    "NUM-09": {
+      "note": "El ID de la beta es un estátero lidio. OBJ-11 archivó un birr etíope bajo la misma clave."
+    },
+    "RAR-07": {
+      "origin": "OBJ-11",
+      "source": "FOS-05",
+      "state": "Reutilizable con adaptación",
+      "note": "El diente fósil de tiburón representa la identificación histórica de una glosopetra."
+    }
+  },
+  "descriptions": {
+    "RAR-01": "Cálculo que se forma en el aparato digestivo de algunos animales, en particular rumiantes. Se conservó como curiosidad de gabinete y durante siglos se le atribuyó la capacidad de contrarrestar venenos.",
+    "RAR-02": "Nombre dado al supuesto cuerno de unicornio. Muchos alicornios de colecciones europeas eran colmillos de narval, reconocibles por su forma alargada y su estría helicoidal.",
+    "RAR-03": "Material céreo que puede formarse en el aparato digestivo del cachalote. Los fragmentos recogidos en el mar o en la costa se apreciaron en perfumería por su olor tras el envejecimiento.",
+    "RAR-04": "Piedra que la tradición situaba en la cabeza del sapo. Los objetos históricos llamados así suelen ser pequeños dientes fosilizados de peces, en ocasiones montados como joyas.",
+    "RAR-05": "Objeto poroso al que se atribuyó la facultad de absorber el veneno de una mordedura. Las piezas de gabinete incluyen materiales de origen y composición diversos, como hueso carbonizado.",
+    "RAR-06": "Concreción ferruginosa con un núcleo suelto capaz de sonar al agitarse. También se llamó piedra de águila por la creencia de que algunas aves la llevaban al nido.",
+    "RAR-07": "Glosopetra, nombre histórico de ciertos dientes fósiles de tiburón. Su forma triangular dio origen a interpretaciones como lenguas petrificadas de dragones y serpientes.",
+    "RAR-08": "Cápsula córnea que protege el embrión de ciertas rayas y tiburones ovíparos. Una vez vacía, puede aparecer en la orilla con sus prolongaciones todavía visibles.",
+    "RAR-09": "Muestra histórica de una sustancia aromática producida por el ciervo almizclero macho. El gabinete registra su procedencia animal y su uso histórico en perfumería.",
+    "RAR-10": "Ejemplar de gabinete atribuido al basilisco legendario. Algunas falsificaciones históricas de criaturas semejantes se hicieron a partir de rayas secas y deformadas.",
+    "RAR-11": "Resina vegetal roja del drago de Socotra. La muestra representa el material comercializado históricamente como pigmento y como ingrediente de barnices.",
+    "RAR-12": "Pieza ofrecida como colmillo de una criatura extraordinaria. Se conserva como ejemplo de atribución de gabinete con procedencia e identificación pendientes."
+  }
+}
