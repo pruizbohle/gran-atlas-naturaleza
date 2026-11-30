@@ -36,3 +36,29 @@ La futura prueba física debe registrar dispositivo, versión Android y WebView,
 - Chromium a 390×844, en perfil desechable y origen local, realizó la instalación real desde el actualizador. La caché tenía los 7.246 recursos y el marcador de descarga completa. Con la red desactivada, la navegación respondió desde el trabajador, conservó el avistamiento previo y guardó otro. Esta prueba es de la PWA normal. La preview se verifica por separado con registro PWA bloqueado.
 
 Los archivos web y metadatos de versión coinciden con MEC-09D.7. La compatibilidad de los respaldos disponibles y el alcance V4.x están en la [matriz de migraciones](migraciones.md).
+
+## §38 · Evidencia visual
+
+Las capturas corresponden a Chromium 156. Se usó una partida nueva y una copia de C-avanzada de MEC-09C en perfiles desechables. Las cuatro combinaciones recorrieron las pestañas con clic real y Expediciones desde el Astillero. En las dos vistas móviles se comprobó que el diálogo de recursos cabe, se cierra y devuelve el foco.
+
+| Pantalla | Nueva móvil | Nueva escritorio | Avanzada móvil | Avanzada escritorio |
+|---|---|---|---|---|
+| Campo | [Abrir](capturas-cierre/nueva-390x844-field.jpg) | [Abrir](capturas-cierre/nueva-1280x800-field.jpg) | [Abrir](capturas-cierre/avanzada-390x844-field.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-field.jpg) |
+| Atlas | [Abrir](capturas-cierre/nueva-390x844-atlas.jpg) | [Abrir](capturas-cierre/nueva-1280x800-atlas.jpg) | [Abrir](capturas-cierre/avanzada-390x844-atlas.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-atlas.jpg) |
+| Cuaderno | [Abrir](capturas-cierre/nueva-390x844-journal.jpg) | [Abrir](capturas-cierre/nueva-1280x800-journal.jpg) | [Abrir](capturas-cierre/avanzada-390x844-journal.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-journal.jpg) |
+| Bestiario | [Abrir](capturas-cierre/nueva-390x844-bestiary.jpg) | [Abrir](capturas-cierre/nueva-1280x800-bestiary.jpg) | [Abrir](capturas-cierre/avanzada-390x844-bestiary.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-bestiary.jpg) |
+| Inventario | [Abrir](capturas-cierre/nueva-390x844-objects.jpg) | [Abrir](capturas-cierre/nueva-1280x800-objects.jpg) | [Abrir](capturas-cierre/avanzada-390x844-objects.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-objects.jpg) |
+| Campamento | [Abrir](capturas-cierre/nueva-390x844-campamento.jpg) | [Abrir](capturas-cierre/nueva-1280x800-campamento.jpg) | [Abrir](capturas-cierre/avanzada-390x844-campamento.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-campamento.jpg) |
+| Museo | [Abrir](capturas-cierre/nueva-390x844-museum.jpg) | [Abrir](capturas-cierre/nueva-1280x800-museum.jpg) | [Abrir](capturas-cierre/avanzada-390x844-museum.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-museum.jpg) |
+| Sociedad | [Abrir](capturas-cierre/nueva-390x844-society.jpg) | [Abrir](capturas-cierre/nueva-1280x800-society.jpg) | [Abrir](capturas-cierre/avanzada-390x844-society.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-society.jpg) |
+| Investigación | [Abrir](capturas-cierre/nueva-390x844-research.jpg) | [Abrir](capturas-cierre/nueva-1280x800-research.jpg) | [Abrir](capturas-cierre/avanzada-390x844-research.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-research.jpg) |
+| Expediciones | [Abrir](capturas-cierre/nueva-390x844-expeditions.jpg) | [Abrir](capturas-cierre/nueva-1280x800-expeditions.jpg) | [Abrir](capturas-cierre/avanzada-390x844-expeditions.jpg) | [Abrir](capturas-cierre/avanzada-1280x800-expeditions.jpg) |
+| Ventana de recursos | [Abrir](capturas-cierre/nueva-390x844-ventana.jpg) | — | [Abrir](capturas-cierre/avanzada-390x844-ventana.jpg) | — |
+
+Las 42 capturas tienen acciones visibles, cero desbordamientos horizontales de página y cero recortes horizontales fuera de contenedores desplazables según la medición de MEC-09C. Se revisó visualmente el encuadre y los estados de ambos perfiles. Las subpestañas de Sociedad se desplazan dentro de su carril móvil. En el Cuaderno avanzado, «Investigación pendiente · 5/5» se refiere al objetivo de etapa, mientras que la ficha muestra el progreso real 4/5 y el conocimiento pendiente. Se conserva como ambigüedad menor del rótulo. Ninguna visita registró error de JavaScript ni respuesta HTTP de error. [Mediciones](capturas-cierre/mediciones.json)
+
+Para reproducir, configura `PLAYWRIGHT` y `CHROME` y ejecuta `node scripts/mec09d-closure-capture.cjs` desde la raíz. Las medidas corresponden al primer encuadre de cada visita. El cotejo con tecnologías de asistencia y toda la cobertura de MEC-09D.6 se mantienen en sus informes.
+
+## §39 · Matriz final
+
+La [matriz de evidencias](MATRIZ-FINAL-MEC-09D.md) indica requisito, prueba, evidencia, resultado y reserva para los requisitos recuperables. El documento original numerado 1–26 no apareció en la búsqueda acotada de repositorio e historial. La equivalencia individual queda como pendiente documental.

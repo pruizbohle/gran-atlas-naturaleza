@@ -156,8 +156,8 @@ La matriz está en `docs/mec09d/matriz-221.csv`, con una fila por prueba: estado
 | §35 preparación de MEC-09E (solo puntos de integración) | Documentado en MEC-09D.8. [Contratos](CIERRE-MEC-09D.md#35--contratos-para-futuras-etapas) |
 | §36 documentación Android (sin compilar) | Cotejo documental completo. Prueba física reservada para candidato autorizado. [Android](CIERRE-MEC-09D.md#36--android-auditoría-documental) |
 | §37 coherencia de versión, PWA e integridad | Verificado en V5.6.9 Beta, con instalación autorizada y juego sin red en Chromium. [PWA](CIERRE-MEC-09D.md#37--versión-manifiesto-y-pwa) |
-| §38 capturas | Pendiente |
-| §39 pruebas 1–26 | Pendiente |
+| §38 capturas | 42 capturas y mediciones en móvil y escritorio. [Galería](CIERRE-MEC-09D.md#38--evidencia-visual) |
+| §39 pruebas 1–26 | Matriz de requisitos recuperables. Cotejo numerado pendiente del original. [Matriz](MATRIZ-FINAL-MEC-09D.md) |
 | §41 entregables | Parcial: este informe, la matriz y el registro |
 
 ## 7. MEC-09D.2 (tras la Preview 01)
