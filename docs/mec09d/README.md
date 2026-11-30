@@ -261,3 +261,11 @@ La rama `mec-09d/codex-interface` parte de `f38b4145`. El bloque incorpora la au
 [Informe, evidencias y regresiones](interfaz-22-31.md) · [MEC-09D Preview 03](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/e9f7ba8f1c3145c0503ed2d6ee2149022a65c2e9/index.html)
 
 Validación de la continuación: **1.359/1.359** casos y **302/302** comprobaciones de release, con las pruebas de Chromium ejecutadas en una corrida complementaria.
+
+## 12. MEC-09D.7 · Estabilidad e integración
+
+La rama `mec-09d/codex-stability` recupera la auditoría prolongada desde `0a50c4d1`, comprueba los ocho recorridos entre sistemas y añade pruebas de importación, reexportación, recarga y recuperación. V4.x conserva evidencia de esquema y de auditorías anteriores. La importación directa en la beta requiere un respaldo original V4.x. La versión de juego sigue en V5.6.9 Beta.
+
+[Rendimiento prolongado](rendimiento-prolongado.md) · [Integración entre sistemas](integracion-sistemas.md) · [Migraciones](migraciones.md) · [Registro de continuidad](CONTINUIDAD-CODEX.md#mec-09d7--estabilidad-e-integración)
+
+Validación de la continuación: **1.373/1.373** casos y **302/302** comprobaciones de release, con Chromium en una corrida complementaria. [MEC-09D Preview 04](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/bfb6053602944a9966d040078205152fd48e73c6/index.html).

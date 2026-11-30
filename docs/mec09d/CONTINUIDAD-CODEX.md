@@ -63,3 +63,27 @@ Chromium verificó el enlace remoto y la copia local con ventanas de 1366×900 y
 - §21: MEC-06 y MEC-09B confirman que el revelado virgen usa continentes con regiones desbloqueadas. La prueba añadida reproduce un resultado de Asia sin haber viajado a ella. La procedencia de placas expuestas sigue ligada a la expedición. [Cotejo de fotografía](fotografia.md#cotejo-de-placas-vírgenes-durante-mec-09d7)
 - Bloque B: se ejecutaron las cadenas A–H con 26 casos focalizados aprobados. Se corrigieron premisas del arnés de fallo y vencimiento. Los casos de 8 h y 72 h prueban el reinicio tras escrituras bloqueadas. [Integración entre sistemas](integracion-sistemas.md)
 - Bloque C: cinco pruebas focalizadas aprobadas. Se importaron y reexportaron 21 partidas archivadas o de referencia y se comprobó el respaldo de emergencia al fallar una importación. Para V4.x se cotejaron el formato y los informes históricos. Falta un archivo original de esa familia para verificar la importación directa en la beta actual. [Matriz de migraciones](migraciones.md)
+
+### Bloque D · Validación de MEC-09D.7
+
+| Bloque | Commit |
+|---|---|
+| A · Línea base y rendimiento | `517a9def` |
+| Cotejo §21 · Placas vírgenes | `3ddbdc68` |
+| B · Integración entre sistemas | `5cf0a69f` |
+| C · Migraciones y restauración | `898254f7` |
+
+| Validación | MEC-09D.6 | MEC-09D.7 |
+|---|---:|---:|
+| Suite completa, casos únicos | 1.359/1.359 | **1.373/1.373** |
+| `release:verify`, casos únicos | 302/302 | **302/302** |
+
+La corrida `node --test --test-reporter=tap --test-concurrency=2 tests/*.test.cjs` aprobó 1.358 casos y `npm run release:verify` aprobó 293, además de validar la integridad de release. El complemento `node --test --test-concurrency=1 tests/mec09c.test.cjs tests/mec09d-interface.test.cjs`, con `PLAYWRIGHT` y `CHROME` configurados, aprobó 21/21. Incluye los 15 omitidos por la primera corrida y los nueve omitidos por la segunda. Se cotejaron por nombre los 1.359 casos de la línea base. Se añadieron 14 (una prueba de fotografía, ocho de integración y cinco de migraciones) y se conservaron todos los anteriores. Se usó Node.js 24.22.3 y Chromium 156. Los tres JSON de informes ajenos a este bloque que se regeneraron en pruebas se restauraron.
+
+Para comprobar la PWA vigente se sirvió `www/` en un origen local con un perfil Chromium desechable a 390×844. Se abrió el actualizador, se autorizó la descarga, se instaló la revisión `gran-atlas-v5.6.9-naturalist-d691fd2feb51` y se comprobaron sus 7.246 archivos en caché. Con la red desactivada, el navegador cargó Campo desde el trabajador, conservó el avistamiento inicial y permitió registrar otro. La suite del trabajador cubre además la instalación sin autorización, los recursos alterados y la conservación de la revisión anterior.
+
+[Abrir MEC-09D Preview 04](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/bfb6053602944a9966d040078205152fd48e73c6/index.html). Si aparece el aviso de Githack, elegir **Open the page**. La rama separada `preview-mec09d-04` fija `bfb60536`, generada desde `898254f7` con `node scripts/build-preview-mec09d.cjs /tmp/atlas-mec09d-preview-04 --label 'MEC-09D Preview 04'`. El manifiesto remoto identifica 8.264 archivos y las claves `_preview_mec09d`. La copia conserva las partidas de las previews anteriores en el mismo origen y desactiva la instalación PWA.
+
+Chromium comprobó el enlace remoto a 1280×800 y 390×844. Abrió Sociedad y Campo, registró un avistamiento y lo conservó tras cerrar y volver a abrir Chromium con el mismo perfil de prueba. En ambos tamaños comprobó el bloqueo del registro del trabajador PWA, la clave independiente y la ausencia de errores de página o HTTP.
+
+Quedan para la verificación siguiente §35–39 y la auditoría final. Para el cotejo individual de §22–31 falta la especificación original numerada. Para migración directa V4.x falta un respaldo original. Las [reservas de balance](reservado-bal.md), las dos decisiones de [fotografía histórica](fotografia.md) y la integración artística mantienen sus etapas asignadas.
