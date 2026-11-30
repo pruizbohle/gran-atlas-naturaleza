@@ -11,3 +11,18 @@ npm run release:verify
 PLAYWRIGHT=/ruta/a/playwright CHROME=/ruta/a/chromium node --test --test-concurrency=1 tests/mec09c.test.cjs tests/mec09d-interface.test.cjs tests/mec09e-gm.test.cjs tests/mec09e-i18n.test.cjs
 node scripts/mec09e/build-gm.cjs /tmp/atlas-mec09e-gm
 ```
+
+## Vista privada y comprobaciones de navegador
+
+[Abrir V5.7.0 Beta · Game Master](https://gran-atlas-mec09e-gm.muddyroadrunner17.chatgpt.site). La sesión del propietario es necesaria. Sites confirmó el despliegue privado `appgdep_6b0d81b458e88191abfccee6f9d835b3` del árbol de preview `2cf6cc7e491b9a1eeab3153bfeb3481403d041e8`, generado desde `d9a25c1c`. Una petición sin sesión devolvió HTTP 401. Las pruebas Chromium usaron una copia local del mismo recurso web.
+
+| Tamaño | Búsquedas reales | Tiempo observado | Errores de página o consola |
+|---|---:|---:|---:|
+| 390 × 844 | 500 | 3,202 s | 0 |
+| 1280 × 800 | 500 | 2,587 s | 0 |
+
+Cada medición comprende el clic, los lotes, los guardados y la confirmación visible. Son mediciones puntuales en Chromium, con un perfil nuevo. El navegador también verificó cancelación, preservación de la partida ordinaria, reloj tras saltos de 8 h y 72 h, cobro único al volver tras recargar, restauración, fallo de escritura y persistencia del idioma. El límite histórico de cambio de pestaña (250 ms) dio 251 ms en Cuaderno con dos suites paralelas y pasó al repetir la misma aserción con las suites pausadas.
+
+Se cotejaron las 431 piezas con sus cuatro variantes y las 30 etapas. Los 2.077 WebP del inventario integrado se decodificaron y conservaron sus dimensiones, canal alfa y SHA-256 de INT-01. [Inventario de huellas](../int-01/recursos-sha256.csv)
+
+La PWA ordinaria pasó en Chromium la actualización real desde V5.6.9 de INT-01. Solicitó autorización, guardó un respaldo exacto y conservó el avistamiento previo. El trabajador sirvió la portada, Campo, Campamento y cuatro WebP sin red. La caché `gran-atlas-v5.7.0-naturalist-c2eae39a2962` tenía 9.113 recursos de precarga y marcador de instalación completa. El manifiesto conserva 430 ampliaciones opcionales. La preview GM abrió sin registro de trabajador y mantiene un almacenamiento independiente.
