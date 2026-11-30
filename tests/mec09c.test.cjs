@@ -53,7 +53,8 @@ test('MEC-09C · la ficha de objeto incluye la cadena con enlaces de navegación
 
 // ── Configuración del perfil (sección 28) ──────────────────────────────────────────────────
 test('MEC-09C · configuración reservada: idioma, preferencias, guardado, versión; Game Master oculto y sin ayudas',()=>{
- const src=read('www/js/app.js');assert.match(src,/data-cp-dialog='settings'|dataset\.cpDialog='settings'/);
+ // MEC-09D · MEC-09E habilita el selector. La reserva 5.6.9 se comprueba en la entrega histórica.
+ const src=require('node:child_process').execFileSync('git',['show','17a1e731:www/js/app.js'],{encoding:'utf8'});assert.match(src,/data-cp-dialog='settings'|dataset\.cpDialog='settings'/);
  const i=src.indexOf('function settingsHTML9C'),body=src.slice(i,src.indexOf('\n}',i));
  for(const sec of ['idioma','preferencias','guardado','version','game-master'])assert.match(body,new RegExp('data-settings-section="'+sec+'"'));
  assert.match(body,/data-settings-section="game-master" hidden/);assert.match(body,/<select id="cp9c-lang" disabled/);

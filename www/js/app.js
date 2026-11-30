@@ -7851,7 +7851,7 @@ persist=function(options){
  try{cpPaintAvatar3430();cpRefresh3430();}catch(error){console.error('Campamento save presentation:',error);}
  return ok;
 };window.AtlasSaveBridge.persistBeforeUpdate=persist;
-function cpOpenDialog3430(which){cpMenu3430.hidden=true;cpAvatarButton3430.setAttribute('aria-expanded','false');cpDialog3430.hidden=false;const title={profile:'Perfil del naturalista',stats:'Estadísticas de tu expedición',about:'Sobre El Gran Atlas'}[which];document.getElementById('cp3430-dialog-title').textContent=title;document.getElementById('cp3430-dialog-content').innerHTML=which==='profile'?cpUI3430.profileForm(cpUI3430.profile(state),cpTitle3430()):which==='stats'?cpUI3430.stats(cpStats3430()):cpUI3430.about(cpUI3430.version);document.getElementById('cp3430-dialog-title').focus({preventScroll:true});}
+function cpOpenDialog3430(which){cpMenu3430.hidden=true;cpAvatarButton3430.setAttribute('aria-expanded','false');cpDialog3430.hidden=false;const title={profile:'Perfil del naturalista',stats:'Estadísticas de tu expedición',about:'Sobre El Gran Atlas'}[which];document.getElementById('cp3430-dialog-title').textContent=title;document.getElementById('cp3430-dialog-content').innerHTML=which==='profile'?cpUI3430.profileForm(cpUI3430.profile(state),cpTitle3430())+(globalThis.AtlasI18n?.picker('cp-profile-lang')||''):which==='stats'?cpUI3430.stats(cpStats3430()):cpUI3430.about(cpUI3430.version);document.getElementById('cp3430-dialog-title').focus({preventScroll:true});}
 function cpRestore3430(){cp3430.active=false;cp3430.facility=null;cp3430.pending=null;cp3430.paintKey='';cpClose3430(false);}
 const cpOriginalRestore3430=window.AtlasSaveBridge.restoreGame;
 window.AtlasSaveBridge.restoreGame=function(data){cpRestore3430();const result=cpOriginalRestore3430.call(this,data);try{cpPaintAvatar3430();}catch(error){console.error('Campamento restore presentation:',error);}return result;};
@@ -7888,7 +7888,7 @@ if(cpMenuNav9C&&!cpMenuNav9C.querySelector('[data-cp-dialog="settings"]')){const
 function settingsHTML9C(){
  const rel=globalThis.AtlasRelease||{},version=(cpUI3430.version||'')+'';const compass=uxCompassPreference3410();
  return '<div class="cp3430-settings" data-settings>'+
-  '<section data-settings-section="idioma"><h3>Idioma</h3><div class="cp9c-row"><label for="cp9c-lang">Idioma del juego</label><select id="cp9c-lang" disabled aria-describedby="cp9c-lang-note"><option selected>Español</option></select></div><p id="cp9c-lang-note" class="cp9c-reserved">Inglés, portugués, francés y alemán se incorporarán en MEC-09E.</p></section>'+
+  '<section data-settings-section="idioma"><h3>Idioma</h3>'+(globalThis.AtlasI18n?.picker('cp9c-lang')||'<p>Español</p>')+'</section>'+
   '<section data-settings-section="preferencias"><h3>Preferencias</h3><div class="cp9c-row"><span>Brújula del naturalista</span><b>'+({visible:'Visible',collapsed:'Plegada',hidden:'Oculta'}[compass]||compass)+'</b></div><p class="cp9c-reserved">Se cambia desde la propia Brújula, en el Atlas.</p></section>'+
   '<section data-settings-section="guardado"><h3>Guardado y respaldos</h3><p>Guardado local automático; el progreso offline se procesa hasta 8 horas.</p><button type="button" class="btn alt" data-cp-save>Guardar y restaurar</button></section>'+
   '<section data-settings-section="version"><h3>Versión</h3><p>5.6.9 Beta · compilación MEC-09C</p><p class="cp9c-reserved">Motor del perfil: '+esc(version)+'</p></section>'+

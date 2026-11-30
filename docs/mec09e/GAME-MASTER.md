@@ -20,3 +20,5 @@ El indicador PARTIDA GM acompaña todas las vistas. La copia usa `gran_atlas_v05
 | GM-07 | Contadores, verificación de integridad, errores recientes, historial GM, exportación de diagnóstico, reinicio y un punto local de restauración. |
 
 La primera prueba detectó una referencia a un contador antes de inicializar el panel. Se convirtió el contador en función para respetar el orden de inicio y se repitieron los recorridos en Chromium.
+
+La prueba del canal ordinario y los recorridos Chromium aprobaron 2/2. El despliegue privado del Bloque A se construyó desde `1017a8c2`. Sites confirmó acceso privado. Una visita sin sesión respondió HTTP 401. [Abrir Game Master](https://gran-atlas-mec09e-gm.muddyroadrunner17.chatgpt.site)

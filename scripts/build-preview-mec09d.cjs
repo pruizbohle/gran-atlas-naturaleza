@@ -15,7 +15,7 @@ const ROOT=path.join(__dirname,'..'),WWW=path.join(ROOT,'www');
 const out=path.resolve(process.argv[2]||'');if(!process.argv[2])throw Error('Indica el directorio de salida');
 const rel=path.relative(ROOT,out);if(!rel.startsWith('..')&&!path.isAbsolute(rel))throw Error('La salida debe estar fuera del repositorio');
 const label=(process.argv.includes('--label')?process.argv[process.argv.indexOf('--label')+1]:'MEC-09D Preview 01');
-const KEYS=['gran_atlas_v05','gran_atlas_backup_before_update','gran_atlas_backup_pre_import_v301','gran_atlas_restore_receipt_v34','gran_atlas_v07_backup_before_v08'];
+const KEYS=['gran_atlas_v05','gran_atlas_backup_before_update','gran_atlas_backup_pre_import_v301','gran_atlas_restore_receipt_v34','gran_atlas_v07_backup_before_v08','gran_atlas_language_v570'];
 const SUFFIX='_preview_mec09d';
 const commit=cp.execFileSync('git',['rev-parse','--short','HEAD'],{cwd:ROOT}).toString().trim();
 const version=JSON.parse(fs.readFileSync(path.join(WWW,'atlas-release.json'),'utf8')).version;
