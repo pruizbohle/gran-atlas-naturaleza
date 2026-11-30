@@ -1,8 +1,10 @@
-# MEC-09D · Informe de avance (estado parcial para auditoría)
+# MEC-09D · Consolidación mecánica
 
-**Preview web de §19–§21** · [MEC-09D Preview 02](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/45912709d9bac35fc10e0228b1b9b345170727bc/index.html). [Registro de continuidad](CONTINUIDAD-CODEX.md) · [Preview 01 histórica](preview-01.md).
+[Abrir MEC-09D Preview 05](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/549664034f3bfc9f897cea4bb2e4b3201282c31e/index.html) · [Cierre técnico](CIERRE-MEC-09D.md) · [Matriz final](MATRIZ-FINAL-MEC-09D.md) · [Continuidad](CONTINUIDAD-CODEX.md) · [Plan INT-01](PLAN-INT-01.md)
 
-**Estado: EN CURSO. No está cerrada.** Este documento registra el punto exacto en que se interrumpió el trabajo, para que pueda auditarse antes de continuar.
+**Estado: técnicamente validado con reservas.** Suite 1.374/1.374 y release 302/302, incluido Chromium. Los resultados de cierre corresponden a `mec-09d/codex-closure`, desde `e781cb5c`. Las secciones siguientes conservan el registro histórico de la continuación mecánica.
+
+## Registro de partida de MEC-09D
 
 - Rama: `mec-09d/consolidation`, creada desde `1500e42` (cierre de MEC-09C).
 - Versión: V5.6.9 Beta, sin cambios. La etiqueta de compilación MEC-09D todavía no se aplica.
@@ -158,7 +160,7 @@ La matriz está en `docs/mec09d/matriz-221.csv`, con una fila por prueba: estado
 | §37 coherencia de versión, PWA e integridad | Verificado en V5.6.9 Beta, con instalación autorizada y juego sin red en Chromium. [PWA](CIERRE-MEC-09D.md#37--versión-manifiesto-y-pwa) |
 | §38 capturas | 42 capturas y mediciones en móvil y escritorio. [Galería](CIERRE-MEC-09D.md#38--evidencia-visual) |
 | §39 pruebas 1–26 | Matriz de requisitos recuperables. Cotejo numerado pendiente del original. [Matriz](MATRIZ-FINAL-MEC-09D.md) |
-| §41 entregables | Parcial: este informe, la matriz y el registro |
+| §41 entregables | Informe de cierre, matriz de evidencia, capturas, continuidad, preview y plan INT-01. Las reservas documentales constan en el cierre. |
 
 ## 7. MEC-09D.2 (tras la Preview 01)
 

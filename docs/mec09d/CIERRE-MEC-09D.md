@@ -1,5 +1,7 @@
 # MEC-09D.8 · Cierre técnico
 
+**Estado: técnicamente validado con reservas.** La validación final no reprodujo fallos bloqueantes. INT-01 queda preparado para una etapa independiente.
+
 La rama `mec-09d/codex-closure` deriva de `e781cb5c`, punta remota verificada de MEC-09D.7. Los dos árboles de trabajo locales estaban limpios y el registro de stashes estaba vacío. La evidencia conservada de MEC-09D.7 confirma 1.373 casos y 302 comprobaciones de release, incluidos los complementos Chromium. Fuente web V5.6.9 Beta. [Continuidad](CONTINUIDAD-CODEX.md)
 
 ## §35 · Contratos para futuras etapas
@@ -72,3 +74,43 @@ Las evidencias de §22–31 se conservan con sus seis arreglos, 180 visitas comp
 Se mantienen bajo decisión del propietario la atribución histórica de DAG-13 a DAG-16, la documentación de DAG-20, el duplicado del cocodrilo enano africano y las siete especies del Arco del mar Rojo. Los valores de balance se conservan en su registro. [Fotografía](fotografia.md) · [Contenido](integridad-contenido.md) · [Balance](reservado-bal.md)
 
 Se verificaron la base común y las puntas de arte. El plan registra la secuencia OBJ → CAMP, los archivos compartidos, las pruebas por etapa y el requisito de regenerar las huellas desde el resultado. [Plan INT-01](PLAN-INT-01.md)
+
+## Bloque E · Validación final y Preview 05
+
+La nueva revisión `gran-atlas-v5.6.9-naturalist-959d5aa76914` fijó la huella SHA-256 `68e291f1eea3f3305a2446e149e803559be509a064f8808bf97c56e5a4754fe5`. Chromium volvió a autorizar la descarga en localhost y comprobó 7.246 recursos en caché, la navegación servida por el trabajador y el paso de uno a dos avistamientos con la red desactivada. La medición visual del Bloque C se tomó antes del ajuste de §7. La prueba de equivalencia de D y el complemento de navegador E cubren la revisión consolidada.
+
+[Preview 05](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/549664034f3bfc9f897cea4bb2e4b3201282c31e/index.html) · `preview-mec09d-05` en `54966403`, construida desde `5af155a1`. Si se muestra el aviso de Githack, elegir **Open the page**. La copia tiene 8.264 archivos, conserva las claves `_preview_mec09d` y desactiva el manifiesto instalable, el registro del trabajador y las páginas del actualizador. El bloqueo solo retira registros del ámbito propio. En Chromium, las dos resoluciones guardaron un avistamiento en Preview 04, abrieron la misma partida en Preview 05, navegaron por Sociedad y Campo y recuperaron el avistamiento al volver a iniciar el navegador. El actualizador vigente y una entrada histórica quedaron desactivados en ambas resoluciones.
+
+| Verificación | MEC-09D.7 | MEC-09D.8 |
+|---|---:|---:|
+| Suite completa, casos únicos | 1.373/1.373 | **1.374/1.374** |
+| `release:verify`, casos únicos | 302/302 | **302/302** |
+
+La corrida principal aprobó 1.359 casos y omitió 15 por las rutas predeterminadas de navegador. `release:verify` aprobó 293 y omitió nueve. El complemento Chromium aprobó **21/21**, incluidos por nombre todos los casos omitidos. El cotejo con MEC-09D.7 conserva los 1.373 títulos anteriores y suma una prueba de etiquetas de hábitat. Sin fallos ni casos pendientes de las corridas. Los tres informes ajenos al bloque que la suite regeneró se restauraron.
+
+En la revisión consolidada pasaron la persistencia y las pruebas de fallo de escritura, los ocho recorridos integrados y las actividades simultáneas de 8 h y 72 h, el corpus de 21 respaldos y los casos históricos de importación disponibles. Se comprobaron también el catálogo, las tablas de progreso y la caché final. [Matriz de evidencias](MATRIZ-FINAL-MEC-09D.md)
+
+### Reproducción
+
+Desde la raíz de la rama de cierre, en Node.js 24 con los objetos del historial Git accesibles:
+
+```sh
+node --test --test-reporter=tap --test-concurrency=2 tests/*.test.cjs
+npm run release:verify
+PLAYWRIGHT=/ruta/a/playwright CHROME=/ruta/a/chromium node --test --test-concurrency=1 tests/mec09c.test.cjs tests/mec09d-interface.test.cjs
+node scripts/build-preview-mec09d.cjs /tmp/atlas-mec09d-preview-05 --label 'MEC-09D Preview 05'
+```
+
+Para repetir la prueba offline, servir `www/` en localhost en un perfil desechable, guardar un avistamiento en Campo y abrir `actualizar-atlas.html`. Autorizar descarga y activación con las demás pestañas cerradas. Comprobar la caché y el marcador de descarga completa, poner el contexto sin red, volver a Campo y comprobar los avistamientos anterior y nuevo. Para la continuidad de preview, hacer la observación inicial en Preview 04 y abrir 05 en el mismo perfil y origen. Verificar el mismo registro y la ausencia de las claves de producción, del enlace al manifiesto y de un trabajador activo.
+
+### Reservas de cierre
+
+| Categoría | Pendiente |
+|---|---|
+| Documental | Texto original numerado de §22–31 y de las pruebas §39, 1–26. La auditoría funcional de interfaz y la matriz transcrita desde los requisitos disponibles conservan su evidencia. |
+| Cobertura de migración | Respaldo original V4.x para el recorrido de importación directa. Hay comparación de esquemas y evidencia histórica, junto con 21 respaldos de otros periodos que sí pasaron el ciclo actual. |
+| Cobertura física | Validación Android en dispositivo y lector de pantalla, reservada a las etapas con candidato autorizado. |
+| Consolidación diferida | §7 conserva las cadenas con efectos de carga, guardado o interfaz. `taxonomyInfo` y las etiquetas de hábitat ya quedaron consolidadas con equivalencia. |
+| Menor | Etiqueta de etapa objetivo en Cuaderno y rótulo repetido «Ruta habilitada» que figura en MEC-09D.6. Los controles y estados auditados permanecen operativos. |
+| Propietario | DAG-13 a DAG-16, documentación de DAG-20, cocodrilo enano africano y Arco del mar Rojo. |
+| Balance | Tasas, costes, recompensas, duraciones y economía permanecen reservados en [BAL](reservado-bal.md). |

@@ -1,5 +1,7 @@
 # MEC-09D · Continuidad Codex
 
+Para retomar desde el final de la auditoría, usar la rama `mec-09d/codex-closure` y sus [resultados de cierre](#mec-09d8--cierre-técnico). Se conserva a continuación el historial de cada etapa.
+
 El bloque §19–§21 se completó en la rama `mec-09d/codex-continuation`. Para retomar, usar la punta de esa rama. El commit `a278839e` contiene los cambios de juego y las pruebas nuevas. Su padre `d7cc4cb3` es la entrega parcial de Claude y añade 15 pruebas a la línea histórica de 1.333 de MEC-09D.4 (`39c4e25b`).
 
 | Sección | Evidencia |
@@ -94,3 +96,9 @@ La rama `mec-09d/codex-closure` parte de la punta remota `e781cb5c`. El Bloque A
 - Bloque A `e2481ca9`: contratos §35 y documentación §36. Bloque B: versión e integridad coincidentes, 13/13 pruebas focalizadas y PWA probada offline en Chromium. [Evidencia de §37](CIERRE-MEC-09D.md#37--versión-manifiesto-y-pwa)
 - Bloque B `e2dbbf69`. Bloque C: 42 capturas con dos resoluciones y dos partidas, más matriz de requisitos comprobables. El original numerado de las pruebas 1–26 sigue pendiente. [Galería](CIERRE-MEC-09D.md#38--evidencia-visual) · [Matriz](MATRIZ-FINAL-MEC-09D.md)
 - Bloque C `51789dd2`. Bloque D: consolidación equivalente de etiquetas de hábitat, reservas con respaldo documental y plan de integración INT-01. Pruebas focalizadas de consolidación y trabajador: 8/8. [§7](funciones-redefinidas.md) · [Plan INT-01](PLAN-INT-01.md)
+
+Bloque D `6a943974`. Bloque E: aislamiento de la preview `5af155a1` y este registro de cierre. La comparación de nombres conserva los 1.373 casos previos y añade uno. La validación aprueba **1.374/1.374** y **302/302** en release. Chromium aprueba 21/21 en el complemento, con todos los casos omitidos por las rutas predeterminadas. La PWA real vuelve a funcionar sin red en la revisión `gran-atlas-v5.6.9-naturalist-959d5aa76914`.
+
+[Preview 05](https://rawcdn.githack.com/pruizbohle/gran-atlas-naturaleza/549664034f3bfc9f897cea4bb2e4b3201282c31e/index.html) en `54966403`, rama `preview-mec09d-05`. Verificada a 390×844 y 1280×800, con continuidad desde Preview 04 y después del reinicio. La publicación pública mantiene su punta y las ramas artísticas mantienen sus SHA.
+
+**Cierre técnicamente validado con reservas.** Quedan pendientes los originales numerados de §22–31 y §39, el respaldo V4.x y la futura prueba física Android. §7 conserva el aplazamiento de cadenas con efectos de estado. Siguen registradas las decisiones del propietario y de balance. Retomar INT-01 solo al abrir la etapa. [Cierre](CIERRE-MEC-09D.md) · [Plan INT-01](PLAN-INT-01.md)
