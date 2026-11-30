@@ -1,5 +1,6 @@
 (function(){
 const STORAGE_KEY='gran_atlas_v05';
+const acceptsSaveChannel=save=>!Object.hasOwn(save,'gmTest');
 const MAX_OFFLINE_MS=8*60*60*1000;
 const MAX_AUTOMATIC_SIGHTINGS_PER_SPECIES_PER_HOUR=100;
 const THRESHOLDS=[10,50,100,200,500];
@@ -2427,6 +2428,7 @@ function load(){
     if(!raw) return normalizeSpecialDiscoveries(base);
     const saved=JSON.parse(raw);
     if(!saved||typeof saved!=='object'||Array.isArray(saved))throw new Error('Formato de partida ilegible');
+    if(!acceptsSaveChannel(saved))throw new Error('La partida pertenece a otro canal.');
     const merged={...base,...saved,cartography3400:saved.cartography3400};
     merged.upgrades={...base.upgrades,...(saved.upgrades||{})};
     merged.purchases={...base.purchases,...(saved.purchases||{})};
@@ -2512,6 +2514,7 @@ window.AtlasSaveBridge={
    if(!imported || typeof imported!=='object'||!Number.isFinite(imported.money)||
        !Number.isFinite(imported.prestige)||!Number.isFinite(imported.knowledge))
      throw new Error('La partida que llegó al motor no es válida.');
+   if(!acceptsSaveChannel(imported))throw new Error('La partida pertenece a otro canal.');
    imported=JSON.parse(JSON.stringify(imported));
    const before=state;
    const wasUnreadable=unreadableSave,wasCorrupt=corruptSave;

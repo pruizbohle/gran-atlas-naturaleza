@@ -5,6 +5,7 @@
   const EMERGENCY_KEY = 'gran_atlas_backup_pre_import_v301';
   const FORMAT = 'el-gran-atlas-save';
   const FORMAT_VERSION = 1;
+  const acceptsSaveChannel=data=>!Object.hasOwn(data,'gmTest');
   const MAX_BYTES = 4 * 1024 * 1024;
   const root = document.getElementById('saveManager');
   const open = document.getElementById('saveManagerOpen');
@@ -55,6 +56,7 @@
   }
   function normalizeGame(data) {
     if (!plainObject(data)) throw new Error('El archivo no contiene un objeto de partida.');
+    if(!acceptsSaveChannel(data)) throw new Error('La partida pertenece a otro canal.');
     const base=Object.create(null);
     if (!validNumber(data.money) || !validNumber(data.knowledge) || !validNumber(data.prestige))
       throw new Error('Faltan libras, conocimiento o prestigio válidos.');

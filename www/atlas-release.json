@@ -1,6 +1,6 @@
 {
   "version": "5.6.9",
-  "revision": "gran-atlas-v5.6.9-naturalist-cfd966007cec",
+  "revision": "gran-atlas-v5.6.9-naturalist-c2880efe7541",
   "build": "MEC-09C",
   "int01": {"collectibles":431,"campStages":30,"campWebP":60,"campBackdrop":"img/campamento-art-camp-03.webp"},
   "artObj12": {"laboratory":"art-obj-12/","workshop":73,"collectibles":302,"experimental":true},

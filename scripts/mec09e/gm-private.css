@@ -1,0 +1,14 @@
+#gm-open { position:fixed; top:1.3rem; left:50%; transform:translateX(-50%); z-index:5000;
+ background:#702f35; color:#fff; border:1px solid #ffdaca; border-radius:7px;
+ padding:.4rem .8rem; font:600 .84rem system-ui; cursor:pointer; }
+#gm-panel { color:#223c33; background:#f5efd9; width:min(41rem,94vw); max-height:85dvh;
+ border:2px solid #702f35; border-radius:10px; padding:1rem; font:1rem/1.35 system-ui; }
+#gm-panel::backdrop { background:#122522ad; }
+#gm-panel header { display:flex; justify-content:space-between; align-items:center; gap:.7rem; }
+#gm-panel h2,#gm-panel h3 { margin:.4rem 0; }
+#gm-panel fieldset { border:1px solid #a69774; margin:.6rem 0; min-width:0; }
+#gm-panel button,#gm-panel select,#gm-panel input { font:inherit; max-width:100%; min-height:2.5rem; }
+#gm-panel button { margin:.15rem .2rem .15rem 0; }
+#gm-panel label { display:block; margin:.3rem 0; }
+#gm-panel pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:.82rem; }
+#gm-panel [role="status"] { min-height:1.5rem; }

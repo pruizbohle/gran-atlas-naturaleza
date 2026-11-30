@@ -1,0 +1,11 @@
+# MEC-09E · Continuidad
+
+Rama `mec-09e/v5.7.0-beta`, desde INT-01 `17a1e731`. Se verificó la punta remota antes de crearla. Línea base de 1.388 casos y 302 de release, 1.000 especies, 125 regiones, 431 piezas, 32 colecciones, 30 legendarios, 20 relictos y 30 etapas visuales.
+
+| Bloque | Estado |
+|---|---|
+| A · Game Master | Motor de pruebas, diagnóstico y aislamiento implementados. [Game Master](GAME-MASTER.md) |
+| B · Idiomas | Pendiente |
+| C · Beta web | Pendiente |
+| D · Android privado | Pendiente de la validación web y la comprobación de firma y entorno |
+| E · Entrega | Pendiente |
