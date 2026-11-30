@@ -26,3 +26,13 @@ Cada medición comprende el clic, los lotes, los guardados y la confirmación vi
 Se cotejaron las 431 piezas con sus cuatro variantes y las 30 etapas. Los 2.077 WebP del inventario integrado se decodificaron y conservaron sus dimensiones, canal alfa y SHA-256 de INT-01. [Inventario de huellas](../int-01/recursos-sha256.csv)
 
 La PWA ordinaria pasó en Chromium la actualización real desde V5.6.9 de INT-01. Solicitó autorización, guardó un respaldo exacto y conservó el avistamiento previo. El trabajador sirvió la portada, Campo, Campamento y cuatro WebP sin red. La caché `gran-atlas-v5.7.0-naturalist-c2eae39a2962` tenía 9.113 recursos de precarga y marcador de instalación completa. El manifiesto conserva 430 ampliaciones opcionales. La preview GM abrió sin registro de trabajador y mantiene un almacenamiento independiente.
+
+## Resultados por caso
+
+| Comprobación | INT-01 | MEC-09E |
+|---|---:|---:|
+| Suite, casos únicos | 1.388/1.388 | 1.393/1.393 |
+| `npm run release:verify` | 302/302 | 302/302 |
+| Complemento con Chromium | 22/22 | 26/26 |
+
+Se conservaron por título los 1.388 casos y se añadieron cinco, dos de GM, dos de idioma y uno de identidad de release. El recuento combina la ejecución completa y las repeticiones focalizadas, conciliadas por título. La primera ejecución de Node dio 1.374 aprobados, un fallo de identidad histórica del gestor de guardado y 18 casos omitidos por ruta de Chromium. Release dio 290 aprobados, tres fallos de aserciones de versión anteriores y nueve omitidos por la misma ruta. El gestor de guardado, las tres aserciones y los casos omitidos aprobaron al repetirlos en las revisiones y entornos correspondientes. El único fallo inicial de Chromium fue la medición de 251 ms. La aserción se repitió sin cambiar el límite.
