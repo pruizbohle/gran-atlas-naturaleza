@@ -31,6 +31,26 @@ test('MEC09D trabajador: instalación autorizada verifica cada archivo del manif
  // Sin red: los recursos se sirven desde la revisión inmutable, sin consultar la red y sin importar la consulta.
  w.net.online=false;const before=w.requests.length;
  const js=await w.get(scope+'js/app.js?v=consulta-antigua');assert.equal(await js.text(),fs.readFileSync(path.join(WWW,'js/app.js'),'utf8'));assert.equal(w.requests.length,before);
+ // ART-OBJ-12: las láminas y la biblioteca comparten la revisión verificada.
+ const artFiles=['MAT-N03/inventario-64','globo_celeste/clasica-512','engranaje/inventario-128','induccion/clasica-256','ARM-02/inventario-64'];
+ for(const file of artFiles){
+  const rel='objetos-cientificos/arte/'+file+'.webp';
+  const response=await w.get(scope+rel);
+  assert.deepEqual(Buffer.from(await response.arrayBuffer()),fs.readFileSync(path.join(WWW,rel)),rel);
+ }
+ const lab=await w.get(scope+'art-obj-12/?lote=A','navigate');
+ assert.match(await lab.text(),/Biblioteca de ilustraciones/);
+ // ART-CAMP-03: las treinta etapas, sus dos resoluciones y el fondo se entregan desde la caché.
+ require('../www/art-camp-02/assets.js');
+ const campFiles=globalThis.AtlasCampArt.files;
+ assert.equal(campFiles.length,61);
+ for(const file of campFiles){
+  const response=await w.get(scope+file);
+  assert.deepEqual(Buffer.from(await response.arrayBuffer()),fs.readFileSync(path.join(WWW,file)),file);
+ }
+ const campLab=await w.get(scope+'art-camp-02/','navigate');
+ assert.match(await campLab.text(),/ART-CAMP-03/);
+ assert.equal(w.requests.length,before);
  // Un script inexistente nunca se convierte en HTML: devuelve error de red.
  const missing=await w.get(scope+'js/no-existe.js');assert.equal(missing.type,'error');
  // Una navegación sin red cae en index.html de la revisión.
@@ -42,4 +62,28 @@ test('MEC09D trabajador: instalación autorizada verifica cada archivo del manif
 test('MEC09D trabajador: un archivo alterado aborta la descarga y no deja una revisión parcial',{timeout:600000},async()=>{
  const w=world({corrupt:'js/app.js',keys:['gran-atlas-v5.6.8-anterior']});await assert.rejects(w.fire('install',{}),/no coincide/);
  assert.equal(w.stores.has(CACHE),false);assert.ok(w.deleted.includes(CACHE));assert.ok(w.stores.has('gran-atlas-v5.6.8-anterior'),'la revisión anterior sigue disponible');
+});
+
+test('ART-OBJ-13 · una ampliación consultada queda offline sin precargar todas las de 512', async () => {
+ const w=world();
+ const manifest=JSON.parse(fs.readFileSync(path.join(WWW,'atlas-integrity.json'),'utf8'));
+ const used='objetos-cientificos/arte/ARM-02/clasica-512.webp';
+ const unused='objetos-cientificos/arte/ARM-11/clasica-512.webp';
+ assert.ok(manifest.onDemand[used]);
+ assert.equal(manifest.files[used],undefined);
+ await w.fire('install',{});
+ assert.ok(!w.requests.includes(scope+used));
+ assert.ok(!w.requests.includes(scope+unused));
+ const online=await w.get(scope+used);
+ assert.deepEqual(Buffer.from(await online.arrayBuffer()),fs.readFileSync(path.join(WWW,used)));
+ w.net.online=false;
+ const requests=w.requests.length;
+ const offline=await w.get(scope+used);
+ assert.deepEqual(Buffer.from(await offline.arrayBuffer()),fs.readFileSync(path.join(WWW,used)));
+ assert.equal(w.requests.length,requests);
+ await assert.rejects(w.get(scope+unused),/offline/);
+ const compact=unused.replace('clasica-512.webp','clasica-256.webp');
+ const adaptive=await w.get(scope+unused+'?retina=1');
+ assert.deepEqual(Buffer.from(await adaptive.arrayBuffer()),fs.readFileSync(path.join(WWW,compact)));
+ assert.ok(!w.stores.get(CACHE+'-collectibles').has(scope+unused));
 });
