@@ -16,6 +16,8 @@ const sdk = process.env.ANDROID_HOME || process.env.ANDROID_SDK_ROOT;
 assert.ok(sdk && fs.existsSync(path.join(sdk, 'platforms/android-35/android.jar')), 'Falta SDK Android 35');
 assert.ok(fs.existsSync(path.join(sdk, 'build-tools/35.0.0/apksigner')), 'Falta build-tools 35.0.0');
 assert.ok(!fs.existsSync(path.join(buildDir, 'android')), 'Usa un directorio de compilación sin un proyecto Android previo');
+const javac = process.env.JAVA_HOME ? path.join(process.env.JAVA_HOME, 'bin/javac') : 'javac';
+assert.match(execFileSync(javac,['-version'],{encoding:'utf8'}), /^javac 21[.\s]/, 'Activa un JDK 21 completo');
 fs.mkdirSync(buildDir, {recursive:true});
 
 function run(command, args) {
