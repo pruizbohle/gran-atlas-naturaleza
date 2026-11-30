@@ -1,7 +1,7 @@
 /* El Gran Atlas · V5.6.1 Beta — MEC-01 · presentación de colecciones y gabinetes.
  * Solo genera HTML a partir de modelos que prepara app.js; no modifica la partida.
- * Sin arte definitivo: las piezas usan la lámina genérica «?» y las no descubiertas,
- * una silueta sin nombre. */
+ * Las piezas pendientes usan la lámina genérica «?». Las no descubiertas
+ * se muestran con una silueta sin nombre. */
 (function(root){'use strict';
 const esc=x=>String(x??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const fmt=n=>new Intl.NumberFormat('es-CL').format(Math.floor(Number(n)||0));
@@ -61,7 +61,8 @@ function show(html,onCabinet=null){
    const controls=[...box.querySelectorAll('button, input, select, textarea, summary, a[href], [tabindex]')]
     .filter(el=>el.tabIndex>=0&&!el.matches(':disabled')&&el.getClientRects().length);
    const boundary=e.shiftKey?controls[0]:controls.at(-1);
-   if(doc.activeElement===boundary){
+   const title=box.querySelector('#mec01-dialog-title');
+   if(doc.activeElement===boundary||(e.shiftKey&&doc.activeElement===title)){
     e.preventDefault();
     (e.shiftKey?controls.at(-1):controls[0])?.focus();
    }
@@ -71,7 +72,12 @@ function show(html,onCabinet=null){
  if(box.hidden)lastFocus=doc.activeElement;
  openCabinet=onCabinet;
  box.innerHTML=`<div class="mec01-dialog-card">${html}<button type="button" class="btn" data-mec01-close>Cerrar</button></div>`;
- box.hidden=false;box.querySelector?.('[data-mec01-close]')?.focus?.();
+ box.hidden=false;
+ const illustratedTitle=box.querySelector?.('.mec01-dialog-art img')&&box.querySelector('#mec01-dialog-title');
+ if(illustratedTitle){
+  illustratedTitle.setAttribute('tabindex','-1');
+  illustratedTitle.focus({preventScroll:true});
+ }else box.querySelector?.('[data-mec01-close]')?.focus?.();
  return true;
 }
 root.AtlasMEC01UI=Object.freeze({collections,detail,cabinets,show,close});

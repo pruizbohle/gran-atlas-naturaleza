@@ -4067,7 +4067,7 @@ function renderMuseumCollections(tab){
   '<div class="list">'+pieces.map(p=>{
    const saved=!!state.museum?.collections?.[p.id],ready=museumCollectionReady(p);
    const materials=Object.entries(p.requires).map(([id,qty])=>itemArtInline(id)+' '+ITEMS[id].name+' '+(state.inventory?.[id]||0)+'/'+qty).join(' · ');
-   return '<div class="atlas-region"><div><strong>'+iconArt530(p.id,p.icon)+' '+p.name+'</strong><div class="small">'+
+   return '<div class="atlas-region"><div><strong>'+(globalThis.AtlasObjectArt?.image(p.id)||iconArt530(p.id,p.icon))+' '+p.name+'</strong><div class="small">'+
      p.description+'</div><div class="small">'+materials+' · Conocimiento '+state.knowledge+'/'+p.knowledge+
      '</div></div><div class="museum-v311-workactions"><button class="btn '+(saved?'alt':ready?'gold':'alt')+'" data-action="catalog-museum" data-id="'+p.id+
      '" '+(ready?'':'disabled')+'>'+(saved?'Catalogada':ready?'Catalogar':'Pendiente')+'</button>'+
@@ -4498,6 +4498,7 @@ function museumModalModel3270(token){
  if(p.kind==='collection'){const collection=MUSEUM_COLLECTIONS.find(r=>r.id===p.id);if(collection&&state.museum.collections[p.id])model=museumCollection3270(collection);}
  if(p.kind==='relict'){const relict=MUSEUM_RELICTS.find(r=>r.id===p.id);if(relict&&museumRelictOwned(p.id))model=museumRelict3270(relict);}
  if(!model)return null;
+ if(p.kind==='collection')model.art=globalThis.AtlasObjectArt?.image(p.id,256)||model.art;
  model.materials=model.referenceMaterials||model.materials||[];
  if(p.kind==='animal')model.actions.push({action:'m27-candidates',label:'Ver Muestras',alt:true});
  else if(p.kind==='recipe')model.actions.push({action:'m27-workshop',token,label:'Consultar reconstrucción',alt:true});
@@ -8000,12 +8001,14 @@ if(globalThis.AtlasMuseumCuration3380){
    (it.beta?'<rect x="26" y="70" width="48" height="13" rx="2" fill="#7b4332"/><text x="50" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" font-weight="700" letter-spacing="1.5" fill="#f4e7c5">BETA</text>':'')+
    '</svg>';
  };
- renderItemArt=function(id){
-  const art=artBefore560(id);
+ renderItemArt=function(id,size=64){
+  const art=globalThis.AtlasObjectArt?.image(id,size)||artBefore560(id);
   return !art||/^<svg[^>]*><\/svg>$/.test(art)?genericArt560(id):art;
  };
  const museumArtBefore560=museumCardArt;
- museumCardArt=function(kind,id){return betaArtifacts560.has(id)?genericArt560(id):museumArtBefore560(kind,id);};
+ museumCardArt=function(kind,id){
+  return globalThis.AtlasObjectArt?.image(id,128)||(betaArtifacts560.has(id)?genericArt560(id):museumArtBefore560(kind,id));
+ };
 
  // MEC-01 · Hitos naturales. Estructura reutilizable para velocidad, tamaño, peso, longevidad,
  // profundidad, altitud, distancia y conductas extraordinarias. Solo existe el hito del guepardo,
@@ -8123,8 +8126,8 @@ if(globalThis.AtlasMuseumCuration3380){
   const detailModel=id=>{
    const it=CAT.items.get(id);if(!it?.collectible)return null;
    const st=M.pieceStatus(state,CAT,id),reg=state.collectionRegistry?.pieces?.[id];
-   return {...st,name:it.name,collection:it.collection,cabinet:it.cabinet,rarity:RARITY[it.rarity],continent:it.continent,art:art(id),
-    description:'Pieza de la colección «'+it.collection+'», destinada al gabinete de '+it.cabinet+'. Ficha provisional: sin ilustración definitiva.',
+   return {...st,name:it.name,collection:it.collection,cabinet:it.cabinet,rarity:RARITY[it.rarity],continent:it.continent,art:renderItemArt(id,256),
+    description:globalThis.AtlasObjectArtDescriptions?.[id]||'Pieza de la colección «'+it.collection+'», destinada al gabinete de '+it.cabinet+'.',
     sources:sourcesText(id),
     firstSeen:reg?(reg.firstAt?'Descubierta el '+new Date(reg.firstAt).toLocaleDateString('es-CL')+'.':'Registrada al migrar una partida anterior a MEC-01.'):''};
   };
@@ -8487,7 +8490,7 @@ if(globalThis.AtlasMuseumCuration3380){
     const classes=Object.keys(RECIPES).map(recipeClass602).filter(Boolean),by={};for(const c of classes)by[c.category]=(by[c.category]||0)+1;
     out.push('<details class="mec02-controls"><summary>Recetas clasificadas · '+classes.length+'</summary><p class="small">'+Object.entries(by).map(([k,n])=>k.replace('-',' ')+': '+n).join(' · ')+'. Ninguna receta histórica exige nivel de Taller.</p></details>');
     const batches=(fx(id).craftBatches||[]).filter(n=>n>1);
-    if(batches.length){const ready=Object.keys(RECIPES).filter(r=>canCraft(r)&&ITEMS[r]);out.push('<details class="mec02-controls"><summary>Fabricación múltiple</summary>'+(ready.map(r=>'<div class="mec02-row"><span>'+CUI.esc(ITEMS[r].name)+'</span>'+batches.map(n=>b('mec02-craft',r+'|'+n,'×'+n)).join(' ')+'</div>').join('')||'<p class="small">No hay recetas listas para fabricar.</p>')+'</details>');}
+    if(batches.length){const ready=Object.keys(RECIPES).filter(r=>canCraft(r)&&ITEMS[r]);out.push('<details class="mec02-controls"><summary>Fabricación múltiple</summary>'+(ready.map(r=>'<div class="mec02-row"><span>'+(globalThis.AtlasObjectArt?.image(r)||'')+CUI.esc(ITEMS[r].name)+'</span>'+batches.map(n=>b('mec02-craft',r+'|'+n,'×'+n)).join(' ')+'</div>').join('')||'<p class="small">No hay recetas listas para fabricar.</p>')+'</details>');}
     if(fx(id).componentCrafting){const tree=Object.keys(RECIPES).filter(r=>ITEMS[r]&&!canCraft(r)&&Object.values(RECIPES[r].requires).length&&Object.keys(RECIPES[r].requires).some(x=>RECIPES[x])&&(()=>{const p=recipePlan3400(r);return p&&!Object.keys(p.missing).length;})());out.push('<details class="mec02-controls"><summary>Fabricar con subcomponentes</summary>'+(tree.map(r=>'<div class="mec02-row"><span>'+CUI.esc(ITEMS[r].name)+'</span>'+b('mec02-craft-tree',r,'Fabricar')+'</div>').join('')||'<p class="small">Ninguna receta necesita ahora fabricar componentes intermedios.</p>')+'</details>');}
     if((fx(id).studyBatches||[]).length>2)out.push('<p class="small">Estudios de materiales en lote: ×'+fx(id).studyBatches.join(', ×')+' (en «Estudios de materiales repetidos»).</p>');
    }
@@ -8528,12 +8531,12 @@ if(globalThis.AtlasMuseumCuration3380){
     const base=modelsBefore602();
     for(const id of Object.keys(base)){
      if(!C.facility(id))continue;
-     const a=activities602(id),parts=[C.ROMAN[C.level(state,id)]+'/V'];
+     const a=activities602(id),artLevel=C.level(state,id),parts=[C.ROMAN[artLevel]+'/V'];
      if(a&&a.running)parts.push(a.running+' en curso');
      if(a&&a.finished)parts.push(a.finished+(a.finished===1?' terminada':' terminadas'));
      if(!a||(!a.running&&!a.finished))parts.push(base[id].label);
      if(C.check(state,id).ok)parts.push('↑ mejora');
-     base[id]={...base[id],label:parts.join(' · ')};
+     base[id]={...base[id],artLevel,label:parts.join(' · ')};
     }
     return base;
    });
@@ -9484,7 +9487,8 @@ if(globalThis.AtlasMuseumCuration3380){
    const a=audit(id),st=states(id),qty=state.inventory?.[id]||0,link=x=>'<button type="button" class="btn alt" data-action="mec06-item" data-id="'+esc6(x)+'">'+esc6(name(x))+'</button>';
    const recipe=a.recipe?Object.entries(a.recipe).map(([m,n])=>link(m)+' ×'+n).join(' '):'—';
    const loc=X6.ARTIFACTS[id]?(X6.PLACES[st.location]?.label||'Sin catalogar'):st.location||'—';
-   return '<h3 id="mec01-dialog-title">'+esc6(a.name)+'</h3><p class="small">'+esc6(a.category)+' · Taller '+C.ROMAN[a.workshop]+' · <span data-art="'+esc6(a.art)+'">arte: '+esc6(a.art)+'</span></p>'+
+   const art=globalThis.AtlasObjectArt?.image(id,256);
+   return (art?'<div class="mec01-dialog-art">'+art+'</div>':'')+'<h3 id="mec01-dialog-title">'+esc6(a.name)+'</h3><p class="small">'+esc6(a.category)+' · Taller '+C.ROMAN[a.workshop]+' · <span data-art="'+esc6(a.art)+'">arte: '+esc6(a.art)+'</span></p>'+
     '<dl class="mec01-dl"><dt>Cantidad</dt><dd>'+(X6.ARTIFACTS[id]?(st.catalogued?'Catalogado (único)':'Sin catalogar'):qty)+'</dd><dt>Estado</dt><dd>'+esc6(loc)+(st.equipped?' · equipado':'')+(st.exhibited?' · exhibido':'')+'</dd>'+
     '<dt>Para qué sirve</dt><dd>'+esc6(a.benefit||a.uses.map(u=>u.label).slice(0,3).join('; ')||'Sin uso conocido')+'</dd><dt>Receta</dt><dd>'+recipe+'</dd></dl>'+
     '<details><summary>Cómo se obtiene · '+a.sources.length+'</summary><ul class="small">'+(a.sources.map(x=>'<li>'+esc6(x)+'</li>').join('')||'<li>Sin fuente registrada</li>')+'</ul></details>'+
@@ -9493,22 +9497,29 @@ if(globalThis.AtlasMuseumCuration3380){
   const ROMAN=C.ROMAN,fold6={};
   const op=k=>' data-mec06-fold="'+k+'"'+(fold6[k]?' open':'');
   if(typeof panel!=='undefined'&&panel?.addEventListener)panel.addEventListener('toggle',e=>{const k=e.target?.dataset?.mec06Fold;if(k)fold6[k]=e.target.open;},true);
+  const icon=id=>globalThis.AtlasObjectArt?.image(id)||'';
   const panel6=()=>{
    const now=Date.now(),arts=Object.values(X6.ARTIFACTS).filter(a=>catalogued(a.id));
-   const inst=arts.map(a=>{const loc=location(a.id);return '<div class="mec02-row"><span><button type="button" class="btn alt" data-action="mec06-item" data-id="'+a.id+'">'+esc6(name(a.id))+'</button> · '+esc6(X6.PLACES[loc].label)+'</span><span>'+
+   const inst=arts.map(a=>{const loc=location(a.id);return '<div class="mec02-row"><span><button type="button" class="btn alt" data-action="mec06-item" data-id="'+a.id+'">'+icon(a.id)+esc6(name(a.id))+'</button> · '+esc6(X6.PLACES[loc].label)+'</span><span>'+
     [...a.places,'almacen'].filter((p,i,l)=>l.indexOf(p)===i&&p!==loc).map(p=>{const full=(p==='taller'||p==='campamento')&&used(p)>=capacity(p);return '<button type="button" class="btn alt" data-action="mec06-place" data-id="'+a.id+'|'+p+'"'+(full?' disabled':'')+'>'+({museo:'Vitrina',taller:'Taller',campamento:'Campamento',almacen:'Almacén'})[p]+'</button>';}).join('')+'</span></div>';}).join('');
-   const pending=Object.values(X6.ARTIFACTS).filter(a=>!catalogued(a.id)).map(a=>{const p=planArtifact(a.id);return '<div class="mec02-row"><span>'+esc6(name(a.id))+' · Taller '+ROMAN[a.minWorkshop]+(p&&!p.ok?' · '+esc6(p.reasons.slice(0,2).join(' · ')):'')+'</span><button type="button" class="btn alt" data-action="mec06-build" data-id="'+a.id+'"'+(p&&p.ok?'':' disabled')+'>Fabricar</button></div>';}).join('');
-   const studies=Object.values(X6.STUDIES).map(t=>{const c=studyCheck(t.id,now);return '<div class="mec02-row"><span>'+esc6(t.label)+(c.ok?'':' · <span class="small">'+esc6(c.reasons.slice(0,2).join(' · '))+'</span>')+'</span><button type="button" class="btn alt" data-action="mec06-study" data-id="'+t.id+'"'+(c.ok?'':' disabled')+'>Realizar</button></div>';}).join('');
-   const demos=Object.values(X6.DEMOS).map(d=>{const c=demoCheck(d.id,now);return '<div class="mec02-row"><span>'+esc6(d.label)+(c.ok?'':' · <span class="small">'+esc6(c.reasons.join(' · '))+'</span>')+'</span><button type="button" class="btn alt" data-action="mec06-demo" data-id="'+d.id+'"'+(c.ok?'':' disabled')+'>Presentar</button></div>';}).join('');
+   const pending=Object.values(X6.ARTIFACTS).filter(a=>!catalogued(a.id)).map(a=>{const p=planArtifact(a.id);return '<div class="mec02-row"><span>'+icon(a.id)+esc6(name(a.id))+' · Taller '+ROMAN[a.minWorkshop]+(p&&!p.ok?' · '+esc6(p.reasons.slice(0,2).join(' · ')):'')+'</span><button type="button" class="btn alt" data-action="mec06-build" data-id="'+a.id+'"'+(p&&p.ok?'':' disabled')+'>Fabricar</button></div>';}).join('');
+   const studies=Object.values(X6.STUDIES).map(t=>{const c=studyCheck(t.id,now);return '<div class="mec02-row"><span>'+icon(t.id)+esc6(t.label)+(c.ok?'':' · <span class="small">'+esc6(c.reasons.slice(0,2).join(' · '))+'</span>')+'</span><button type="button" class="btn alt" data-action="mec06-study" data-id="'+t.id+'"'+(c.ok?'':' disabled')+'>Realizar</button></div>';}).join('');
+   const demos=Object.values(X6.DEMOS).map(d=>{const c=demoCheck(d.id,now);return '<div class="mec02-row"><span>'+icon(d.id)+esc6(d.label)+(c.ok?'':' · <span class="small">'+esc6(c.reasons.join(' · '))+'</span>')+'</span><button type="button" class="btn alt" data-action="mec06-demo" data-id="'+d.id+'"'+(c.ok?'':' disabled')+'>Presentar</button></div>';}).join('');
    const cats={};for(const id of Object.keys(ITEMS)){if(K3()?.pieces?.[id])continue;const c=categoryOf(id);(cats[c]=cats[c]||[]).push(id);}
-   const index=Object.entries(cats).map(([c,ids])=>'<details><summary>'+esc6(c)+' · '+ids.length+'</summary><p>'+ids.map(id=>'<button type="button" class="btn alt" data-action="mec06-item" data-id="'+esc6(id)+'">'+esc6(name(id))+((state.inventory[id]||0)?' ×'+state.inventory[id]:'')+'</button>').join(' ')+'</p></details>').join('');
+   const index=Object.entries(cats).map(([c,ids])=>'<details><summary>'+esc6(c)+' · '+ids.length+'</summary><p>'+ids.map(id=>'<button type="button" class="btn alt" data-action="mec06-item" data-id="'+esc6(id)+'">'+icon(id)+esc6(name(id))+((state.inventory[id]||0)?' ×'+state.inventory[id]:'')+'</button>').join(' ')+'</p></details>').join('');
    const pol=state.mec06.camera||'preguntar',camRow=catalogued('camara_daguerrotipos')?'<div class="mec02-row"><span>Cámara en expediciones</span><span>'+['preguntar','siempre','nunca'].map(p=>'<button type="button" class="btn alt" data-action="mec06-camera" data-id="'+p+'"'+(p===pol?' aria-pressed="true" disabled':'')+'>'+p[0].toUpperCase()+p.slice(1)+'</button>').join('')+'</span></div>':'';
-   return '<details class="mec02-controls mec06-instruments"'+op('inst')+'><summary>Instrumentos y artefactos · Taller '+used('taller')+'/'+capacity('taller')+' · Campamento '+used('campamento')+'/'+capacity('campamento')+'</summary>'+camRow+(inst||'<p class="small">Cataloga artefactos para instalarlos o exponerlos.</p>')+(pending?'<details'+op('build')+'><summary>Por fabricar</summary>'+pending+'</details>':'')+'</details>'+
+   return '<details class="mec02-controls mec06-instruments"'+op('inst')+'><summary>'+icon('installed-taller')+'Instrumentos y artefactos · Taller '+used('taller')+'/'+capacity('taller')+' · Campamento '+used('campamento')+'/'+capacity('campamento')+'</summary>'+camRow+(inst||'<p class="small">Cataloga artefactos para instalarlos o exponerlos.</p>')+(pending?'<details'+op('build')+'><summary>Por fabricar</summary>'+pending+'</details>':'')+'</details>'+
     '<details class="mec02-controls mec06-studies"'+op('studies')+'><summary>Estudios científicos</summary>'+studies+'</details>'+
     '<details class="mec02-controls mec06-demos"'+op('demos')+'><summary>Demostraciones del Museo · atractivo £'+attractionRate().toFixed(2)+'/s</summary>'+demos+'</details>'+
     '<details class="mec02-controls mec06-index"'+op('index')+'><summary>Índice de objetos</summary>'+index+'</details>';
   };
-  globalThis.AtlasCampMEC02Hooks?.controls.push((id)=>id==='workshop'?panel6():'');
+  const campInstalled6=()=>{
+   const instruments=Object.values(X6.ARTIFACTS).filter(a=>location(a.id)==='campamento');
+   if(!instruments.length)return '';
+   return '<section class="mec02-controls"><h4>'+icon('installed-campamento')+'Instrumentos instalados</h4>'+
+    instruments.map(a=>'<div class="mec02-row"><button type="button" class="btn alt" data-action="mec06-item" data-id="'+a.id+'">'+icon(a.id)+esc6(name(a.id))+'</button></div>').join('')+'</section>';
+  };
+  globalThis.AtlasCampMEC02Hooks?.controls.push(id=>id==='workshop'?panel6():id==='shipyard'?campInstalled6():'');
   const actionBefore606=mec02Action;
   mec02Action=function(act,id){
    if(act==='mec06-item'){if(U)U.show(ficha(id));return;}

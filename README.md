@@ -1,5 +1,5 @@
-# El Gran Atlas · MEC-09D Preview 05
+# El Gran Atlas — INT-01 Preview 01
 
-Revisión web V5.6.9 Beta de cierre mecánico. Fuente `mec-09d/codex-closure`, commit `5af155a1`.
+V5.6.9 Beta con 431 coleccionables ilustrados, Campamento evolutivo y cierre mecánico. Fuente `integration/int-01`, commit `deca0f63`.
 
-El constructor `scripts/build-preview-mec09d.cjs` copia `www/` con las claves de las previews MEC-09D, la identificación de esta revisión y los accesos PWA desactivados. El manifiesto identifica los archivos de la copia. GitHub Pages publica la versión pública desde `main`.
+Copia de pruebas con las claves aisladas de las previews MEC-09D e instalación PWA desactivada. La página de juego es `index.html`. Los laboratorios de comparación siguen disponibles en `art-obj-12/` y `art-camp-02/`.
