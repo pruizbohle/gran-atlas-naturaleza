@@ -100,10 +100,9 @@
     overscroll-behavior-x:contain;gap:var(--ux-gap-s);padding:var(--ux-gap-s) 2px
   }
   .cp3430-section nav button{min-height:var(--ux-tap);padding:4px 10px;white-space:nowrap}
-  .cp3430-title{margin:0 0 var(--ux-gap-s)}
-  .cp3430-title h1{font-size:var(--ux-h1);margin:0}
-  .cp3430-title>span{display:none}
-  .cp3430-title p,.cp3430-summary{margin:var(--ux-gap-s) 0}
+  /* El título del marco ya identifica el Campamento. */
+  .cp3430-title,.cp3430-camp>.cp3430-note,.cp3430-section>p{display:none}
+  .cp3430-summary{margin:var(--ux-gap-s) 0}
   .cp3430-summary,.society-content{padding:var(--ux-gap)}
   .mec02-card{margin:0;padding:var(--ux-gap)}
   .mec02-card>header,.mec02-row{gap:var(--ux-gap)}
@@ -206,3 +205,12 @@
 .field-goal,.field-progress small,.ux3410-show small{color:#3f4636!important}
 .j25-specimen small,.j25-meta small{color:#45412f!important}
 .er28-project-index small,.er28-project-index span,.er28-costs small{font-size:11px!important;color:#2c3f2f!important;opacity:1!important}
+
+
+/* Las fichas de consulta usan los mismos desplegables y colores del juego. */
+.ux01b-detail{margin-block:var(--ux-gap-s);min-width:0}
+.ux01b-detail>summary{cursor:pointer;padding:var(--ux-gap-s) 0;overflow-wrap:anywhere}
+.ux01b-detail>p{margin:var(--ux-gap-s) 0}
+@media(max-width:700px){
+  .ux01b-detail>summary{min-height:var(--ux-tap);align-content:center}
+}
