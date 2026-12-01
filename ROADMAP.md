@@ -10,7 +10,7 @@ Estado de partida: **V5.5.1** publicada. **V5.6.1 Beta — MEC-01** aprobada en 
 | --- | --- | --- |
 | MEC-09C | Optimización móvil, navegación y rendimiento | En revisión |
 | MEC-09D | Consolidación integral y cierre técnico. Incluye las observaciones de MEC-09B: 143 piezas individuales, niveles de evidencia, 30 legendarios, 20 relictos, rutas comerciales, grafo, `AVAIL`, revelado fotográfico, funciones redefinidas, 221 pruebas históricas y guardado diferido. Incluye también las de MEC-09C (`docs/mec09c/pendientes-mec09d.md`) | Tras aprobar MEC-09C |
-| MEC-09E | **V5.7.0 Beta** como versión integral propuesta. Contenido:<br>• APK privada de prueba instalable, conservando la versión pública;<br>• selección de idioma desde el perfil, con traducciones centralizadas;<br>• modo Game Master exclusivo de compilaciones de prueba, con partidas GM identificadas y aisladas de la progresión normal;<br>• herramientas GM: 500 avistamientos en un clic, 500 búsquedas aceleradas con el motor real, saltos temporales, finalización de actividades, diagnóstico y desbloqueo | Única etapa autorizada para generar APK (privada, de prueba) |
+| MEC-09E | **V5.7.0 Beta** como versión integral propuesta. Contenido:<br>• APK privada de prueba instalable, conservando la versión pública;<br>• selección de idioma desde el perfil, con traducciones centralizadas;<br>• modo Game Master exclusivo de compilaciones de prueba, con partidas GM identificadas y aisladas de la progresión normal;<br>• herramientas GM: 500 avistamientos en un clic, 500 búsquedas aceleradas con el motor real, saltos temporales, finalización de actividades, diagnóstico y desbloqueo | Antecedente de la APK privada GM V5.7.0 |
 | TEST-01 | Revisión personal del propietario y correcciones (incluye la prueba física con lector de pantalla) | Tras MEC-09E |
 | BAL-01 | Simulación de progresión | No antes de completar MEC-09E y TEST-01 |
 | BAL-02 | Ajustes económicos y probabilísticos | Tras BAL-01 |
@@ -19,17 +19,17 @@ Estado de partida: **V5.5.1** publicada. **V5.6.1 Beta — MEC-01** aprobada en 
 
 ## Serie UX-01 · experiencia móvil
 
-La revisión parte de V5.7.0 Beta GM. Las acciones principales, el estado de actividades, el tiempo restante y los resultados reclamables tienen prioridad visual. El contenido que exceda el área disponible conserva desplazamiento, y los detalles secundarios podrán consultarse bajo demanda. La serie mantiene la identidad naturalista y los recursos gráficos del juego. [Auditoría UX-01A](docs/ux01a/diagnostico.md) · [Entrega y observaciones](docs/ux01a/README.md)
+La revisión parte de V5.7.0 Beta GM. Durante UX-01, la publicación de versiones públicas queda congelada. Cada intervención se revisa mediante una vista web privada, con commits independientes y un punto de recuperación. La próxima APK GM privada se reserva exclusivamente al cierre de UX-01G, después de integrar todas las etapas anteriores, incluido el rediseño de Inventario de UX-01F. La serie transcurre sin APK intermedias. Las acciones principales, el estado de actividades, el tiempo restante y los resultados reclamables tienen prioridad visual. El contenido que exceda el área disponible conserva desplazamiento, y los detalles secundarios podrán consultarse bajo demanda. La serie mantiene la identidad naturalista y los recursos gráficos del juego. [Auditoría UX-01A](docs/ux01a/diagnostico.md) · [Entrega y observaciones](docs/ux01a/README.md)
 
 | Etapa | Alcance | Estado |
 | --- | --- | --- |
 | UX-01A | Estabilidad de Taller y Sociedad, acceso GM, estructura global, viewport y desplazamiento | Implementada para revisión del propietario. Validación Android pendiente |
-| UX-01B | Compactación global, jerarquía de acciones y textos bajo demanda | Pendiente de autorización |
+| UX-01B | Compactación global, jerarquía de acciones y textos bajo demanda | Implementada para revisión del propietario. [Entrega UX-01B](docs/ux01b/README.md) |
 | UX-01C | Museo, coleccionables, artefactos, muestras paleontológicas e ingredientes | Pendiente |
 | UX-01D | Atlas, encuadre adaptativo y composición de Campo | Pendiente |
 | UX-01E | Campamento, escala y prioridad de actividades, traslado de mejoras a Investigación | Pendiente |
 | UX-01F | Rediseño de Inventario | Pendiente de especificación del propietario |
-| UX-01G | Auditoría visual y funcional integral y nueva APK GM de validación | Pendiente |
+| UX-01G | Auditoría visual y funcional integral y nueva APK GM privada de validación | Pendiente de integrar UX-01A a UX-01F, incluido Inventario |
 
 ## Completado
 

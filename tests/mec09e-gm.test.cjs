@@ -174,3 +174,79 @@ browserTest('MEC-09E GM · búsqueda real, cancelación, perfiles, reloj, cobro,
   await context.close();
  }
 });
+
+browserTest('UX-01B · fabricación visible y prospecciones en curso y listas sin desplazar el marco',async t=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'atlas-ux01b-check-'));
+ t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+ const build=spawnSync(process.execPath,['scripts/mec09e/build-gm.cjs',dir],{cwd:process.cwd(),encoding:'utf8'});
+ assert.equal(build.status,0,build.stderr);
+ const server=await serve(dir);
+ const browser=await playwright.chromium.launch({executablePath:chrome,args:['--no-sandbox']});
+ t.after(async()=>{await browser.close();server.close();});
+ const page=await browser.newPage({viewport:{width:360,height:780},isMobile:true,hasTouch:true});
+ const errors=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ page.on('dialog',dialog=>dialog.accept());
+ await page.goto('http://127.0.0.1:'+server.address().port+'/');
+ const openGM=()=>page.locator('#gm-open').tap();
+ const closeGM=()=>page.locator('[data-gm=close]').tap();
+ const dock=page.locator('.mobile-dock');
+ const go=id=>dock.locator('[data-tab="'+id+'"]').tap();
+ const visit=async id=>{await go('expeditions');await page.locator('.cp3430-plan [data-cp-open='+id+']').tap();};
+ const read=()=>page.evaluate(()=>window.AtlasSaveBridge.getSaveData());
+ const fits=async locator=>{
+  const rectangle=await locator.boundingBox();
+  return rectangle&&rectangle.y>=0&&rectangle.y+rectangle.height<=(await dock.boundingBox()).y+1;
+ };
+ await openGM();
+ await page.locator('#gm-scenario').selectOption('avanzada');
+ await page.locator('[data-gm=scenario]').tap();
+ await page.waitForFunction(()=>document.querySelector('#gm-status').textContent.includes('Operación completada.'));
+ await closeGM();
+
+ await visit('workshop');
+ const studies=page.locator('.ux01b-workshop-operations .mec06-studies');
+ assert.equal(await studies.count(),1);
+ assert.ok((await studies.boundingBox()).y<(await page.locator('.inv340-root').boundingBox()).y);
+ const craft=page.locator('.ux01b-workshop [data-action=inv-craft]:enabled');
+ assert.ok(await fits(craft));
+ const recipe=(await craft.getAttribute('data-id')).split('|')[0];
+ const quantity=(await read()).inventory[recipe]||0;
+ await craft.tap();
+ assert.equal((await read()).inventory[recipe],quantity+1);
+ assert.equal(await page.locator('.topbar').evaluate(el=>el.getBoundingClientRect().top),0);
+
+ await visit('shipyard');
+ const sail=page.locator('[data-action=sail]:enabled');
+ assert.ok(await fits(sail));
+ await sail.tap();
+ await sail.tap();
+ const fleet=page.locator('.er28-jobs .er28-job');
+ assert.equal(await fleet.count(),2);
+ const lastShip=await fleet.last().boundingBox();
+ assert.ok(lastShip.y<(await page.locator('.er28-route-select').boundingBox()).y);
+
+ await visit('surveys');
+ await page.locator('[data-action=mec03-prospect][data-id=regional]').tap();
+ await page.locator('[data-action=mec03-prospect][data-id=especializada]').tap();
+ const jobs=page.locator('[data-prospect-end]');
+ assert.equal(await jobs.count(),2);
+ assert.equal(await jobs.locator('[data-action=mec03-prospect-collect]:enabled').count(),0);
+ await openGM();
+ await page.locator('[data-gm=jump][data-hours="1"]').tap();
+ await page.waitForFunction(()=>window.AtlasSaveBridge.getSaveData().gmTest.offset===3600000);
+ await closeGM();
+ const ready=jobs.filter({has:page.locator('[data-action=mec03-prospect-collect]:enabled')});
+ assert.equal(await ready.count(),1);
+ assert.ok(await fits(ready.locator('[data-action=mec03-prospect-collect]')));
+ const active=await jobs.last().boundingBox();
+ const selection=await page.locator('[data-mec03-region]').boundingBox();
+ assert.ok(active.y<selection.y);
+ await ready.locator('[data-action=mec03-prospect-collect]').tap();
+ assert.equal(await jobs.count(),1);
+ await go('society');
+ await page.locator('.society-tabs [data-id=achievements]').tap();
+ assert.ok(await page.locator('#panel').evaluate(el=>{el.scrollTop=el.scrollHeight;return el.scrollTop>0;}));
+ assert.equal(await page.locator('.topbar').evaluate(el=>el.getBoundingClientRect().top),0);
+ assert.deepEqual(errors,[]);
+});
