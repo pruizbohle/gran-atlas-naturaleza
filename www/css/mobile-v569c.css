@@ -214,3 +214,28 @@
 @media(max-width:700px){
   .ux01b-detail>summary{min-height:var(--ux-tap);align-content:center}
 }
+
+.cp3430-level{font:600 12px system-ui,sans-serif;color:var(--ux-ink-soft);white-space:nowrap}
+.ux01b-workshop label{display:grid;gap:var(--ux-gap-s)}
+.ux01b-workshop select{width:100%;min-width:0}
+.ux01b-prospect-start .mec02-row>details{flex-basis:100%;margin:0}
+.ux01b-prospect-start h3{margin:0}
+.ux01b-prospect-start .mec02-row p{margin:var(--ux-gap-s) 0}
+@media(max-width:700px){
+  .cp3430-section h1{display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--ux-gap-s) var(--ux-gap)}
+  .cp3430-section~.er28-root .er28-stats{margin:0;padding:0;border:0}
+  .cp3430-section~.trade-root{padding:var(--ux-gap)}
+  .cp3430-section~.trade-root>h3{display:none}
+  .cp3430-section~.trade-root>p,.cp3430-section~.trade-root>h4{margin:var(--ux-gap-s) 0}
+  .supply-root .supply-tabs{
+    display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;
+    gap:var(--ux-gap-s);padding:2px;margin:var(--ux-gap-s) 0
+  }
+  .supply-root .supply-tabs>button{flex:none;min-height:var(--ux-tap);padding:4px 10px}
+  .ux01b-workshop,.ux01b-workshop .inv340-recipe{padding:var(--ux-gap)}
+  .ux01b-workshop .inv340-recipe h5,.ux01b-workshop .inv340-recipe p{margin:var(--ux-gap-s) 0}
+  .ux01b-workshop [data-action="inv-craft"],
+  .er28-route-actions [data-action="sail"],.er28-project-purchase [data-action="buy-node"],
+  .supply-root [data-action="trade-start"],.m27-job button,.ux01b-prospect-start button,
+  .m27-sites [data-action="start-excavation"]{min-height:var(--ux-tap)!important}
+}
