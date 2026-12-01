@@ -23,9 +23,13 @@ test('MEC-09C · V 5.6.9 Beta con etiqueta MEC-09C; capa móvil cargada al final
  const apk=[];const walk=d=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){if(['node_modules','.git'].includes(e.name))continue;const f=path.join(d,e.name);if(e.isDirectory())walk(f);else if(/\.apk$/i.test(e.name))apk.push(f);}};walk(ROOT);assert.equal(apk.length,0);
 });
 test('MEC-09C · la capa móvil es solo presentación: no toca estado, costos ni probabilidades',()=>{
- const js=read('www/js/mobile-ux-v569c.js'),css=read('www/css/mobile-v569c.css');
+ const js=read('www/js/mobile-ux-v569c.js'),css=read('www/css/mobile-v569c.css'),frame=read('www/css/frame-v550.css');
  assert.doesNotMatch(js,/\bstate\.|persist\(|localStorage|Math\.random/);
- assert.match(css,/--ux-tap:44px/);assert.match(css,/env\(safe-area-inset-bottom/);assert.match(css,/100dvh/);
+ assert.match(css,/--ux-tap:44px/);
+ assert.match(frame,/--frame-safe-bottom:env\(safe-area-inset-bottom/);
+ assert.match(frame,/--frame-vh:100dvh/);
+ assert.match(css,/var\(--frame-safe-bottom\)/);
+ assert.match(css,/var\(--frame-vh\)/);
  // Las reglas de texto nunca ocultan requisitos, costos, consumos ni recompensas.
  for(const m of js.matchAll(/re:\/(.*?)\/,act:'(hide|info)'/g))assert.doesNotMatch(m[1],/requisit|cost|consum|recompensa ×|£\\d/i,m[1]);
 });
