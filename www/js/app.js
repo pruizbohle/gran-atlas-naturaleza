@@ -8558,8 +8558,8 @@ if(globalThis.AtlasMuseumCuration3380){
     const classes=Object.keys(RECIPES).map(recipeClass602).filter(Boolean),by={};for(const c of classes)by[c.category]=(by[c.category]||0)+1;
     out.push('<details class="mec02-controls"><summary>Recetas clasificadas · '+classes.length+'</summary><p class="small">'+Object.entries(by).map(([k,n])=>k.replace('-',' ')+': '+n).join(' · ')+'. Ninguna receta histórica exige nivel de Taller.</p></details>');
     const batches=(fx(id).craftBatches||[]).filter(n=>n>1);
-    if(batches.length){const ready=Object.keys(RECIPES).filter(r=>canCraft(r)&&ITEMS[r]);out.push('<details class="mec02-controls"><summary>Fabricación múltiple</summary>'+(ready.map(r=>'<div class="mec02-row"><span>'+(globalThis.AtlasObjectArt?.image(r)||'')+CUI.esc(ITEMS[r].name)+'</span>'+batches.map(n=>b('mec02-craft',r+'|'+n,'×'+n)).join(' ')+'</div>').join('')||'<p class="small">No hay recetas listas para fabricar.</p>')+'</details>');}
-    if(fx(id).componentCrafting){const tree=Object.keys(RECIPES).filter(r=>ITEMS[r]&&!canCraft(r)&&Object.values(RECIPES[r].requires).length&&Object.keys(RECIPES[r].requires).some(x=>RECIPES[x])&&(()=>{const p=recipePlan3400(r);return p&&!Object.keys(p.missing).length;})());out.push('<details class="mec02-controls"><summary>Fabricar con subcomponentes</summary>'+(tree.map(r=>'<div class="mec02-row"><span>'+CUI.esc(ITEMS[r].name)+'</span>'+b('mec02-craft-tree',r,'Fabricar')+'</div>').join('')||'<p class="small">Ninguna receta necesita ahora fabricar componentes intermedios.</p>')+'</details>');}
+    if(batches.length){const ready=Object.keys(RECIPES).filter(r=>canCraft(r)&&ITEMS[r]);out.push('<details class="mec02-controls" data-workshop-operation><summary>Fabricación múltiple</summary>'+(ready.map(r=>'<div class="mec02-row"><span>'+(globalThis.AtlasObjectArt?.image(r)||'')+CUI.esc(ITEMS[r].name)+'</span>'+batches.map(n=>b('mec02-craft',r+'|'+n,'×'+n)).join(' ')+'</div>').join('')||'<p class="small">No hay recetas listas para fabricar.</p>')+'</details>');}
+    if(fx(id).componentCrafting){const tree=Object.keys(RECIPES).filter(r=>ITEMS[r]&&!canCraft(r)&&Object.values(RECIPES[r].requires).length&&Object.keys(RECIPES[r].requires).some(x=>RECIPES[x])&&(()=>{const p=recipePlan3400(r);return p&&!Object.keys(p.missing).length;})());out.push('<details class="mec02-controls" data-workshop-operation><summary>Fabricar con subcomponentes</summary>'+(tree.map(r=>'<div class="mec02-row"><span>'+CUI.esc(ITEMS[r].name)+'</span>'+b('mec02-craft-tree',r,'Fabricar')+'</div>').join('')||'<p class="small">Ninguna receta necesita ahora fabricar componentes intermedios.</p>')+'</details>');}
     if((fx(id).studyBatches||[]).length>2)out.push('<p class="small">Estudios de materiales en lote: ×'+fx(id).studyBatches.join(', ×')+' (en «Estudios de materiales repetidos»).</p>');
    }
    if(id==='excavations'){
@@ -8618,6 +8618,18 @@ if(globalThis.AtlasMuseumCuration3380){
     if(id==='workshop'){
      const picker=panel.querySelector('.ux01b-workshop'),recipe=panel.querySelector('.inv340-detail .inv340-recipe');
      if(picker&&recipe&&!picker.querySelector('.inv340-recipe'))picker.append(recipe);
+     if(picker){
+      const operations=[...card.querySelectorAll('[data-workshop-operation]')];
+      const materialStudies=panel.querySelector('.inv340-studies');
+      if(materialStudies)operations.push(materialStudies);
+      if(operations.length){
+       const access=document.createElement('section');
+       access.className='card ux01b-workshop-operations';
+       access.setAttribute('aria-label','Preparaciones, instrumentos y estudios');
+       access.append(...operations);
+       picker.after(access);
+      }
+     }
     }
     if(id==='excavations'||id==='surveys'){
      const room=panel.querySelector('#m27-room');
@@ -8921,7 +8933,7 @@ if(globalThis.AtlasMuseumCuration3380){
    }
    if(id==='excavations')out.push(findsHtml('numismática, objetos de civilizaciones, fósiles menores, armería, máscaras, ámbar, rocas y, en la modalidad especial, las siete maravillas',['excavaciones']));
    if(id==='workshop'){
-    out.push('<details class="mec02-controls"><summary>Preparaciones de colección</summary>'+Object.entries(X.PREPARATIONS).map(([k,t])=>'<div class="mec02-row"><span>'+U.esc(t.label)+' · '+U.esc(tradeMaterials3300(t.requires))+' → «'+U.esc(t.collection)+'» (Taller '+C.ROMAN[t.minWorkshop]+')</span>'+b('mec03-prepare',k,'Preparar',canPrepare(k))+'</div>').join('')+'</details>');
+    out.push('<details class="mec02-controls" data-workshop-operation><summary>Preparaciones de colección</summary>'+Object.entries(X.PREPARATIONS).map(([k,t])=>'<div class="mec02-row"><span>'+U.esc(t.label)+' · '+U.esc(tradeMaterials3300(t.requires))+' → «'+U.esc(t.collection)+'» (Taller '+C.ROMAN[t.minWorkshop]+')</span>'+b('mec03-prepare',k,'Preparar',canPrepare(k))+'</div>').join('')+'</details>');
     out.push(findsHtml('herbarios, muestras de madera, minerales pulidos, fósiles reconstruidos y daguerrotipos',['taller']));
    }
    if(id==='surveys'){
@@ -9609,9 +9621,9 @@ if(globalThis.AtlasMuseumCuration3380){
    const cats={};for(const id of Object.keys(ITEMS)){if(K3()?.pieces?.[id])continue;const c=categoryOf(id);(cats[c]=cats[c]||[]).push(id);}
    const index=Object.entries(cats).map(([c,ids])=>'<details><summary>'+esc6(c)+' · '+ids.length+'</summary><p>'+ids.map(id=>'<button type="button" class="btn alt" data-action="mec06-item" data-id="'+esc6(id)+'">'+icon(id)+esc6(name(id))+((state.inventory[id]||0)?' ×'+state.inventory[id]:'')+'</button>').join(' ')+'</p></details>').join('');
    const pol=state.mec06.camera||'preguntar',camRow=catalogued('camara_daguerrotipos')?'<div class="mec02-row"><span>Cámara en expediciones</span><span>'+['preguntar','siempre','nunca'].map(p=>'<button type="button" class="btn alt" data-action="mec06-camera" data-id="'+p+'"'+(p===pol?' aria-pressed="true" disabled':'')+'>'+p[0].toUpperCase()+p.slice(1)+'</button>').join('')+'</span></div>':'';
-   return '<details class="mec02-controls mec06-instruments"'+op('inst')+'><summary>'+icon('installed-taller')+'Instrumentos y artefactos · Taller '+used('taller')+'/'+capacity('taller')+' · Campamento '+used('campamento')+'/'+capacity('campamento')+'</summary>'+camRow+(inst||'<p class="small">Cataloga artefactos para instalarlos o exponerlos.</p>')+(pending?'<details'+op('build')+'><summary>Por fabricar</summary>'+pending+'</details>':'')+'</details>'+
-    '<details class="mec02-controls mec06-studies"'+op('studies')+'><summary>Estudios científicos</summary>'+studies+'</details>'+
-    '<details class="mec02-controls mec06-demos"'+op('demos')+'><summary>Demostraciones del Museo · atractivo £'+attractionRate().toFixed(2)+'/s</summary>'+demos+'</details>'+
+   return '<details class="mec02-controls mec06-instruments" data-workshop-operation'+op('inst')+'><summary>'+icon('installed-taller')+'Instrumentos y artefactos · Taller '+used('taller')+'/'+capacity('taller')+' · Campamento '+used('campamento')+'/'+capacity('campamento')+'</summary>'+camRow+(inst||'<p class="small">Cataloga artefactos para instalarlos o exponerlos.</p>')+(pending?'<details'+op('build')+'><summary>Por fabricar</summary>'+pending+'</details>':'')+'</details>'+
+    '<details class="mec02-controls mec06-studies" data-workshop-operation'+op('studies')+'><summary>Estudios científicos</summary>'+studies+'</details>'+
+    '<details class="mec02-controls mec06-demos" data-workshop-operation'+op('demos')+'><summary>Demostraciones del Museo · atractivo £'+attractionRate().toFixed(2)+'/s</summary>'+demos+'</details>'+
     '<details class="mec02-controls mec06-index"'+op('index')+'><summary>Índice de objetos</summary>'+index+'</details>';
   };
   const campInstalled6=()=>{
@@ -10279,8 +10291,10 @@ if(globalThis.AtlasMuseumCuration3380){
    const pendingRewards=state.mec08.contracts.filter(c=>c.kind==='evento'&&c.status==='completado'&&!occ.some(o=>'ev-'+o.id===c.id));
    const next=X8.upcoming(now,8).map(o=>'<li>'+new Date(o.start).toLocaleDateString('es-CL')+' · '+esc8(X8.EVENTS_BY_ID[o.event].name)+' ('+X8.EVENTS_BY_ID[o.event].days+' días)</li>').join('');
    const medals=Object.entries(state.mec08.medals).map(([id,ys])=>'<li>'+esc8(X8.EVENTS_BY_ID[id].name)+': '+ys.join(', ')+'</li>').join('');
-   return '<section class="mec08-events"><h3 class="section">Eventos especiales</h3><p class="small">Calendario local del dispositivo. Los eventos no cambian las estaciones del mundo y ningún contenido es exclusivo de un evento.</p>'+(cur||'<p class="small">No hay eventos activos.</p>')+
-    (pendingRewards.length?'<h4>Recompensas pendientes de eventos terminados</h4><div class="mec08-grid">'+pendingRewards.map(c=>contractCard(c,mm)).join('')+'</div>':'')+'<h4>Próximos eventos</h4><ul class="small">'+next+'</ul>'+(medals?'<h4>Medallas conmemorativas</h4><ul class="small">'+medals+'</ul>':'')+'</section>';};
+   return '<section class="mec08-events"><h3 class="section">Eventos especiales</h3>'+
+    (pendingRewards.length?'<h4>Recompensas pendientes de eventos terminados</h4><div class="mec08-grid">'+pendingRewards.map(c=>contractCard(c,mm)).join('')+'</div>':'')+
+    (cur||'<p class="small">No hay eventos activos.</p>')+'<h4>Próximos eventos</h4><ul class="small">'+next+'</ul>'+(medals?'<h4>Medallas conmemorativas</h4><ul class="small">'+medals+'</ul>':'')+
+    '<details class="ux01b-detail" data-ux-detail="event-calendar"><summary>Cómo funciona el calendario</summary><p class="small">Calendario local del dispositivo. Los eventos no cambian las estaciones del mundo y ningún contenido es exclusivo de un evento.</p></details></section>';};
   const societyBefore608=renderSociety;
   renderSociety=function(...a){
    syncContracts();
