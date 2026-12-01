@@ -57,7 +57,7 @@
   researched:['Investigada','Researched'],explorationProjects:['Proyectos de Exploración','Exploration projects'],
   project:['Proyecto','Project'],researchStatus:['Estado','Status'],select:['Seleccionar','Select'],
   shipyard:['Astillero','Shipyard'],caravan:['Caravana','Caravan'],dig:['Excavaciones','Excavations'],
-  survey:['Prospecciones','Surveys'],shop:['Tienda','Shop'],campBack:['← Volver al Campamento','Back to Camp'],
+  survey:['Prospecciones','Surveys'],shop:['Tienda','Shop'],campBack:['Volver al Campamento','Back to Camp'],
   campOverview:['Elige una instalación para preparar tu próxima salida.','Choose a facility to prepare your next expedition.'],
   campPlan:['Plano del Campamento','Camp map'],campLevel:['Nivel máximo alcanzado.','Maximum level reached.'],
   campFunctions:['Funciones disponibles','Available functions'],campJobs:['Actividades','Activities'],

@@ -47,8 +47,8 @@
   const activeTabs=new WeakMap();
   function keepActiveVisible(){
     if(!mq.matches)return;
-    for(const row of panel.querySelectorAll('.inventory-subtabs,.society-tabs,.er28-branches')){
-      const active=row.querySelector('.active,.selected,[aria-pressed=true],[aria-selected=true]');
+    for(const row of panel.querySelectorAll('.inventory-subtabs,.society-tabs,.er28-branches,.cp3430-section nav')){
+      const active=row.querySelector('.active,.selected,[aria-pressed=true],[aria-selected=true],[aria-current=page]');
       const width=row.clientWidth;
       const previous=activeTabs.get(row);
       if(!active||(previous?.active===active&&previous.width===width))continue;
