@@ -17,7 +17,7 @@
 
 @media (max-width:700px){
   /* ── Marco: 52 + 46 + 44 + 58 = 200 px fijos (antes 212), respetando áreas seguras ─────────── */
-  #app .topbar{height:calc(52px + env(safe-area-inset-top,0px));min-height:calc(52px + env(safe-area-inset-top,0px));padding:calc(4px + env(safe-area-inset-top,0px)) 12px 4px!important}
+  #app .topbar{height:calc(52px + var(--frame-safe-top));min-height:calc(52px + var(--frame-safe-top));padding:calc(4px + var(--frame-safe-top)) calc(12px + var(--frame-safe-right)) 4px calc(12px + var(--frame-safe-left))!important}
   .topbar .brand::after{font-size:18px}
   .frame-region{font-size:11px}
   .frame-cur{height:46px;padding:4px 10px;gap:6px}
@@ -27,25 +27,29 @@
   .frame-title h1{font-size:var(--ux-h1)}
   .frame-tools{gap:4px}
   .frame-tool{width:var(--ux-tap-min);height:var(--ux-tap-min)}
-  .mobile-dock{padding-left:max(2px,env(safe-area-inset-left,0px));padding-right:max(2px,env(safe-area-inset-right,0px))}
+  .mobile-dock{padding-left:max(2px,var(--frame-safe-left));padding-right:max(2px,var(--frame-safe-right))}
   .mobile-dock .mobile-dock-link{height:48px;position:relative;border-radius:10px}
   /* Pestaña activa: no depende solo del color (marca inferior). */
   .mobile-dock .mobile-dock-link.active::after{content:"";position:absolute;left:28%;right:28%;bottom:2px;height:3px;border-radius:2px;background:var(--ux-ink)}
   .mobile-dock .mobile-dock-link.active{outline:1px solid var(--ux-accent)}
-  main#panel.panel{padding:8px 8px calc(10px + env(safe-area-inset-bottom,0px))}
-  html,body{max-width:100%;overflow-x:hidden}
+  main#panel.panel{padding:8px calc(8px + var(--frame-safe-right)) 10px calc(8px + var(--frame-safe-left))}
+  .frame-cur,.frame-title{margin-inline:var(--frame-safe-left) var(--frame-safe-right)}
 
   /* ── Ventanas emergentes del marco: encabezado compacto, cierre visible, nunca fuera de pantalla ── */
-  .frame-pop{top:calc(104px + env(safe-area-inset-top,0px));max-height:calc(100dvh - 190px);left:10px;right:10px;padding:10px 12px 12px}
+  .frame-pop{top:calc(104px + var(--frame-safe-top));max-height:calc(var(--frame-vh) - 190px - var(--frame-safe-top) - var(--frame-safe-bottom));left:calc(10px + var(--frame-safe-left));right:calc(10px + var(--frame-safe-right));padding:10px 12px 12px}
   .frame-pop .ux9c-close,.ux9c-dialog-close{position:absolute;top:4px;right:4px;width:var(--ux-tap);height:var(--ux-tap);border:0;background:none;font-size:24px;line-height:1;color:var(--ux-ink-soft);cursor:pointer;border-radius:10px}
   .frame-pop b.fp-t{padding-right:40px}
-  body.fr-pop-guia .ux3410-guide,body.fr-pop-brujula .ux3410-compass{top:calc(104px + env(safe-area-inset-top,0px));max-height:calc(100dvh - 190px);left:10px;right:10px}
-  body[data-frame-tab=atlas].fr-sheet .atlas-region-panel{bottom:calc(66px + env(safe-area-inset-bottom,0px));max-height:min(58dvh,calc(100dvh - 190px))}
+  body.fr-pop-guia .ux3410-guide,body.fr-pop-brujula .ux3410-compass{top:calc(104px + var(--frame-safe-top));max-height:calc(var(--frame-vh) - 190px - var(--frame-safe-top) - var(--frame-safe-bottom));left:calc(10px + var(--frame-safe-left));right:calc(10px + var(--frame-safe-right))}
+  body[data-frame-tab=atlas].fr-sheet .atlas-region-panel{bottom:calc(66px + var(--frame-safe-bottom));max-height:min(58dvh,calc(var(--frame-vh) - 190px - var(--frame-safe-top) - var(--frame-safe-bottom)));left:calc(10px + var(--frame-safe-left));right:calc(10px + var(--frame-safe-right))}
+  body[data-frame-tab=museum].fr-sheet .m27-heading{top:calc(104px + var(--frame-safe-top));left:calc(10px + var(--frame-safe-left));right:calc(10px + var(--frame-safe-right));max-height:calc(var(--frame-vh) - 175px - var(--frame-safe-top) - var(--frame-safe-bottom))}
+  #cp3430-menu{top:calc(63px + var(--frame-safe-top));right:calc(10px + var(--frame-safe-right));max-width:calc(100% - 20px - var(--frame-safe-left) - var(--frame-safe-right));max-height:calc(var(--frame-vh) - 73px - var(--frame-safe-top) - var(--frame-safe-bottom));overflow:auto}
+  #cp3430-dialog,#mec01-dialog{padding:calc(16px + var(--frame-safe-top)) calc(16px + var(--frame-safe-right)) calc(16px + var(--frame-safe-bottom)) calc(16px + var(--frame-safe-left))}
   /* Diálogos de módulo (perfil, Bestiario, Museo, MEC-01): ancho del teléfono y altura máxima. */
-  #cp3430-dialog section[role=dialog],.mec01-dialog,[class*=dialog][aria-modal=true]{max-width:calc(100vw - 16px);max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box}
+  #cp3430-dialog section[role=dialog],.mec01-dialog-card,[class*=dialog][aria-modal=true]:not(.mec01-dialog){max-width:calc(100vw - 16px - var(--frame-safe-left) - var(--frame-safe-right));max-height:calc(var(--frame-vh) - 32px - var(--frame-safe-top) - var(--frame-safe-bottom));overflow:auto;box-sizing:border-box}
 
   /* ── Avisos (logros, eventos): una línea sobre la barra inferior, sin tapar el contenido central ── */
-  .ach-toast{top:auto!important;bottom:calc(66px + env(safe-area-inset-bottom,0px));right:8px;left:8px;width:auto!important;border-width:1px;box-shadow:0 4px 14px #0003}
+  .ach-toast{top:auto!important;bottom:calc(66px + var(--frame-safe-bottom));right:8px;left:8px;width:auto!important;border-width:1px;box-shadow:0 4px 14px #0003}
+  .enc-notice{position:fixed;z-index:22;bottom:calc(66px + var(--frame-safe-bottom));left:calc(8px + var(--frame-safe-left));right:calc(8px + var(--frame-safe-right));margin:0}
   .ach-toast-open{padding:6px 10px;gap:1px}
   .ach-toast-open span{font-size:10.5px}
   .ach-toast-open strong{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -59,7 +63,8 @@
   .inventory-subtabs>* img,.society-tabs>* img,.er28-branches>* img{width:20px!important;height:20px!important}
   /* Selección inequívoca: fondo + borde inferior + aria-pressed/selected (no solo color). */
   .inventory-subtabs>.active,.society-tabs>.active,.er28-branches>.selected{box-shadow:inset 0 -3px 0 var(--ux-ink)!important}
-  body[data-frame-tab=society] .society-tabs{position:sticky;top:-8px;z-index:4;background:var(--ux-paper-2);margin:0 -8px 8px!important;padding:6px 8px!important;border-bottom:1px solid #e4d8b6}
+  body[data-frame-tab=society] main#panel{scroll-padding-top:56px}
+  body[data-frame-tab=society] .society-tabs{position:sticky;top:0;z-index:4;background:var(--ux-paper-2);padding:6px 8px!important;border-bottom:1px solid #e4d8b6;overscroll-behavior-x:contain}
 
   /* ── Textos redundantes (clase D): el título de la pestaña ya figura en el marco ───────────── */
   .inventory-v33-kicker,.society-kicker,.b26-eyebrow,.er28-eyebrow,.atlas-kicker,.m27-heading>span:first-child{display:none!important}

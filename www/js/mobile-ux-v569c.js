@@ -44,10 +44,20 @@
     }
   }
   function dock(){for(const b of document.querySelectorAll('.mobile-dock-link')){const on=b.classList.contains('active');if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}}
+  const activeTabs=new WeakMap();
   function keepActiveVisible(){
+    if(!mq.matches)return;
     for(const row of panel.querySelectorAll('.inventory-subtabs,.society-tabs,.er28-branches')){
-      const a=row.querySelector('.active,.selected,[aria-pressed=true],[aria-selected=true]');if(!a||row.scrollWidth<=row.clientWidth)continue;
-      const l=a.offsetLeft-row.offsetLeft,r=l+a.offsetWidth;if(l<row.scrollLeft||r>row.scrollLeft+row.clientWidth)row.scrollLeft=Math.max(0,l-16);
+      const active=row.querySelector('.active,.selected,[aria-pressed=true],[aria-selected=true]');
+      const width=row.clientWidth;
+      const previous=activeTabs.get(row);
+      if(!active||(previous?.active===active&&previous.width===width))continue;
+      activeTabs.set(row,{active,width});
+      if(row.scrollWidth<=width)continue;
+      const rowBox=row.getBoundingClientRect(),tabBox=active.getBoundingClientRect();
+      if(tabBox.left<rowBox.left||tabBox.right>rowBox.right){
+        row.scrollLeft+=tabBox.left-rowBox.left-8;
+      }
     }
   }
   let queued=false;

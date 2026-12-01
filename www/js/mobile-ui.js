@@ -44,7 +44,10 @@
   document.querySelectorAll('.mobile-dock-link,.mobile-menu-item').forEach(b=>b.addEventListener('click',()=>{
     shut();sync();
     // The app restores the previous context after the navigation event.
-    if(!window.AtlasExperience3410&&window.matchMedia('(max-width:700px)').matches)window.scrollTo({top:0,behavior:'instant'});
+    if(!window.AtlasExperience3410&&window.matchMedia('(max-width:700px)').matches){
+      const panel=document.getElementById('panel');
+      if(panel)panel.scrollTop=0;
+    }
   }));
   document.getElementById('panel')?.addEventListener('click',e=>{
     if(e.target.closest('[data-action="select-journal"]') && !document.querySelector('.journal-v311') && window.matchMedia('(max-width:700px)').matches){

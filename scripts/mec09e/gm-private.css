@@ -1,15 +1,12 @@
 #mec09dPreviewBadge { display:none; }
-#gm-toolbar { position:sticky; top:0; z-index:40; flex:none; display:flex; align-items:center;
- justify-content:center; gap:.65rem; padding:2px 8px; background:#f5efd9; color:#592a2d;
- box-shadow:0 1px #b89c8c; font:600 .78rem system-ui; }
-#gm-open { min-height:44px; background:#702f35; color:#fff; border:1px solid #ffdaca; border-radius:7px;
- padding:.35rem .65rem; font:600 .84rem system-ui; cursor:pointer; }
-@media (max-width:700px) {
- .frame-pop,body.fr-pop-guia .ux3410-guide,body.fr-pop-brujula .ux3410-compass {
-  top:calc(152px + env(safe-area-inset-top,0px)); max-height:calc(100dvh - 238px);
- }
+#gm-open {
+ flex:0 0 44px; width:44px; height:44px; align-self:center;
+ background:#702f35; color:#fff; border:1px solid #e1b4a8; border-radius:8px;
+ padding:0; font:700 .84rem system-ui; cursor:pointer;
 }
-#gm-panel { color:#223c33; background:#f5efd9; width:min(41rem,94vw); max-height:85dvh;
+#gm-panel { inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+ color:#223c33; background:#f5efd9; width:min(41rem,94vw); max-width:calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right) - 16px);
+ max-height:85vh; max-height:min(85dvh,calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 16px)); overflow:auto;
  border:2px solid #702f35; border-radius:10px; padding:1rem; font:1rem/1.35 system-ui; }
 #gm-panel::backdrop { background:#122522ad; }
 #gm-panel header { display:flex; justify-content:space-between; align-items:center; gap:.7rem; }

@@ -2418,6 +2418,15 @@ let journalSheetScrollTop=0;
 let autoDiaryBuffer={searches:0,hits:0,knowledge:0};
 let lastAutoDiaryFlush=0;
 const panel=document.getElementById('panel');
+// El marco móvil desplaza el panel; en escritorio se desplaza el documento.
+const mobilePanelMedia=globalThis.matchMedia?.('(max-width:700px)');
+function panelScrollTop(){
+ return mobilePanelMedia?.matches?panel.scrollTop:globalThis.scrollY||0;
+}
+function scrollPanelTo(top){
+ if(mobilePanelMedia?.matches)panel.scrollTop=top;
+ else globalThis.scrollTo?.({top,behavior:'instant'});
+}
 const $=id=>document.getElementById(id);
 
 function load(){
@@ -4509,7 +4518,7 @@ function museumModalModel3270(token){
 }
 function museumSetRoom3270(room,focusToken=null){
  if(!['exhibitions','samples','fossils','relicts','artifacts'].includes(room))return;
- museumUI3270.scrolls[museumRoom3270()]=globalThis.scrollY||0;globalThis.AtlasMuseumUI.close({restore:false});state.museumView=room;museumUI3270.restore=museumUI3270.scrolls[room]||0;museumUI3270.focusRoom=true;renderPanel();persist();
+ museumUI3270.scrolls[museumRoom3270()]=panelScrollTop();globalThis.AtlasMuseumUI.close({restore:false});state.museumView=room;museumUI3270.restore=museumUI3270.scrolls[room]||0;museumUI3270.focusRoom=true;renderPanel();persist();
  if(focusToken)globalThis.requestAnimationFrame?.(()=>panel.querySelector('[data-m27-card="'+focusToken+'"]')?.scrollIntoView({block:'center'}));
 }
 function museumFilter3270(key,value){
@@ -5156,15 +5165,15 @@ function developmentChange3280(key,value){
  else if(key==='filter'&&['all','available','pending','completed'].includes(value))developmentUI3280.filter=value;
  else if(key==='project'&&RESEARCH_NODES.some(n=>n.id===value&&researchBranchOf(n)===(RESEARCH_BRANCHES.find(b=>b.id===state.researchBranch)||RESEARCH_BRANCHES[0]).id))developmentUI3280.projects[(RESEARCH_BRANCHES.find(b=>b.id===state.researchBranch)||RESEARCH_BRANCHES[0]).id]=value;
  else return;
- const top=globalThis.scrollY||0;renderPanel();globalThis.scrollTo?.({top,behavior:'instant'});panel.querySelector('[data-er28-change="'+key+'"]')?.focus({preventScroll:true});
+ renderPanel();panel.querySelector('[data-er28-change="'+key+'"]')?.focus({preventScroll:true});
 }
-function developmentNavigate3280(target){developmentUI3280.scrolls[tab]=globalThis.scrollY||0;tab=target;developmentUI3280.restore=developmentUI3280.scrolls[target]||0;renderPanel();}
+function developmentNavigate3280(target){developmentUI3280.scrolls[tab]=panelScrollTop();tab=target;developmentUI3280.restore=developmentUI3280.scrolls[target]||0;renderPanel();}
 function developmentAction3280(action,id){
- if(action==='er28-research'&&researchIndex3280.has(id)){const n=researchIndex3280.get(id);state.researchBranch=researchBranchOf(n);developmentUI3280.filter='all';developmentUI3280.projects[state.researchBranch]=id;developmentUI3280.scrolls[tab]=globalThis.scrollY||0;tab='research';developmentUI3280.restore=0;developmentUI3280.focus='#er28-project';renderPanel();persist();}
+ if(action==='er28-research'&&researchIndex3280.has(id)){const n=researchIndex3280.get(id);state.researchBranch=researchBranchOf(n);developmentUI3280.filter='all';developmentUI3280.projects[state.researchBranch]=id;developmentUI3280.scrolls[tab]=panelScrollTop();tab='research';developmentUI3280.restore=0;developmentUI3280.focus='#er28-project';renderPanel();persist();}
  if(action==='er28-expeditions')developmentNavigate3280('expeditions');
  if(action==='er28-refresh')renderPanel();
  if(action==='er28-inventory'&&ITEMS[id]){developmentUI3280.item=id;state.inventoryView=['asia_map','africa_map','north_america_map','oceanic_quadrant','fossil_fragment','fossil_skull','fossil_tooth','fossil_amber','fossil_track','fossil_claw','fossil_rib','fossil_horn','hard_bone'].includes(id)?'coleccionables':ITEMS[id].kind==='animal'?'animales':ITEMS[id].kind==='equip'?'equipo':'expedicion';developmentNavigate3280('objects');persist();}
- if(action==='er28-project'&&researchIndex3280.has(id)){const n=researchIndex3280.get(id);if(!researchQuery3280().nodes.includes(n))developmentUI3280.filter='all';state.researchBranch=researchBranchOf(n);developmentUI3280.projects[state.researchBranch]=id;renderPanel();panel.querySelector('#er28-project')?.scrollIntoView({block:'nearest'});}
+ if(action==='er28-project'&&researchIndex3280.has(id)){const n=researchIndex3280.get(id);if(!researchQuery3280().nodes.includes(n))developmentUI3280.filter='all';state.researchBranch=researchBranchOf(n);developmentUI3280.projects[state.researchBranch]=id;renderPanel();const project=panel.querySelector('#er28-project');globalThis.requestAnimationFrame?.(()=>project?.scrollIntoView({block:'nearest'}));}
 }
 function syncDevelopment3280(now=Date.now()){
  if(tab==='expeditions'){const v=VOYAGES.find(v=>v.id===developmentUI3280.route);globalThis.AtlasDevelopmentUI.syncExpeditions(panel,{jobs:state.voyages.map(j=>voyageJob3280(j,now)),route:v?voyageRoute3280(v):null});}
@@ -5305,16 +5314,16 @@ function bestiaryModalAction3260(action,slot){
  const id=bestiaryModalId3260;if(!id||!state.discovered[id])return;
  if(action==='b26-journal'){
   if(!currentRegion().species.includes(id))return;
-  bestiaryReturnScroll3260=globalThis.scrollY||0;globalThis.AtlasBestiaryUI.close({restore:false});state.selectedJournal=id;tab='journal';renderPanel();persist();return;
+  bestiaryReturnScroll3260=panelScrollTop();globalThis.AtlasBestiaryUI.close({restore:false});state.selectedJournal=id;tab='journal';renderPanel();persist();return;
  }
  const index=Number(slot);if(!Number.isInteger(index)||index<0)return;
  const r=REGIONS[index];if(!r||!bestiaryRegions3260().get(id)?.includes(r))return;
  if(action==='b26-travel'){
   if(!regionAccessible(r)){globalThis.AtlasBestiaryUI.show(bestiaryModalModel3260(id),{action:bestiaryModalAction3260,close:()=>{bestiaryModalId3260=null;}});return;}
-  bestiaryReturnScroll3260=globalThis.scrollY||0;globalThis.AtlasBestiaryUI.close({restore:false});travelToRegion(r.id);return;
+  bestiaryReturnScroll3260=panelScrollTop();globalThis.AtlasBestiaryUI.close({restore:false});travelToRegion(r.id);return;
  }
  if(action==='b26-atlas'){
-  bestiaryReturnScroll3260=globalThis.scrollY||0;globalThis.AtlasBestiaryUI.close({restore:false});rememberAtlasViewport();state.atlasView=r.continent;state.atlasSelectedRegion=r.id;tab='atlas';renderPanel();selectAtlasRegion(r.id);
+  bestiaryReturnScroll3260=panelScrollTop();globalThis.AtlasBestiaryUI.close({restore:false});rememberAtlasViewport();state.atlasView=r.continent;state.atlasSelectedRegion=r.id;tab='atlas';renderPanel();selectAtlasRegion(r.id);
   const root=panel.querySelector('.atlas-game');if(root)globalThis.AtlasMap.center(root,r.id);
   const requirements=panel.querySelector('.atlas-requirements');if(requirements&&!regionAccessible(r))requirements.open=true;
   panel.querySelector('.atlas-primary')?.focus({preventScroll:true});
@@ -5365,8 +5374,6 @@ function bindPanel(){
   globalThis.AtlasDevelopmentUI.bind(development,{change:developmentChange3280,fold:(key,open)=>developmentUI3280.folds[key]=open,load:developmentDetail3280});
   if(developmentUI3280.focus){panel.querySelector(developmentUI3280.focus)?.focus({preventScroll:true});developmentUI3280.focus=null;}
  }
- if(developmentUI3280.restore!==null){const top=developmentUI3280.restore;developmentUI3280.restore=null;globalThis.requestAnimationFrame?.(()=>globalThis.scrollTo?.({top,behavior:'instant'}));}
- if(tab==='objects'&&developmentUI3280.item){const name=ITEMS[developmentUI3280.item]?.name;developmentUI3280.item=null;globalThis.requestAnimationFrame?.(()=>{const entry=[...panel.querySelectorAll('.inventory-item strong')].find(el=>el.textContent===name);entry?.closest('.inventory-item')?.scrollIntoView({block:'center'});});}
  // E-3280 END binding
   // M-3270 BEGIN binding
   const museumRoot=tab==='museum'?panel.querySelector('.m27-root'):null;
@@ -5375,12 +5382,11 @@ function bindPanel(){
    const nav=museumRoot.querySelector('.m27-rooms'),selected=nav?.querySelector('.selected');
    if(nav){nav.scrollLeft=museumUI3270.navLeft;if(museumUI3270.lastRoom!==museumRoom3270()&&selected)nav.scrollLeft=Math.max(0,selected.offsetLeft-nav.offsetLeft-(nav.clientWidth-selected.offsetWidth)/2);museumUI3270.navLeft=nav.scrollLeft;nav.addEventListener('scroll',()=>{museumUI3270.navLeft=nav.scrollLeft;},{passive:true});}
    museumUI3270.lastRoom=museumRoom3270();if(museumUI3270.focusRoom){selected?.focus({preventScroll:true});museumUI3270.focusRoom=false;}
-   if(museumUI3270.restore!==null){const top=museumUI3270.restore;museumUI3270.restore=null;globalThis.requestAnimationFrame?.(()=>globalThis.scrollTo?.({top,behavior:'instant'}));}
   }
   // M-3270 END binding
   // B-3260 BEGIN binding
   const bestiaryRoot=tab==='bestiary'?panel.querySelector('.b26-root'):null;
-  if(bestiaryRoot){globalThis.AtlasBestiaryUI.bind(bestiaryRoot,changeBestiaryFilter3260,bestiaryCollection3260);if(bestiaryReturnScroll3260!==null){const top=bestiaryReturnScroll3260;bestiaryReturnScroll3260=null;globalThis.requestAnimationFrame?.(()=>globalThis.scrollTo?.({top,behavior:'instant'}));}}
+  if(bestiaryRoot)globalThis.AtlasBestiaryUI.bind(bestiaryRoot,changeBestiaryFilter3260,bestiaryCollection3260);
   // B-3260 END binding
   if(tab==='atlas'){
    panel.querySelector('.atlas-v32-map-scroll')?.addEventListener('scroll',rememberAtlasViewport,{passive:true});
@@ -5550,7 +5556,7 @@ function handlePanelAction(e){
           status?.focus({preventScroll:true});
         }
       }else renderPanel();
-      window.scrollTo?.({top:0,behavior:'instant'});
+      scrollPanelTo(0);
     }
 // AM-06 END bestiary-navigation
     if(act.startsWith('curate-')){curationAction3380(act,id,el);return;}
@@ -7672,7 +7678,7 @@ function compassAction3410(action,id){
 const uxLabels3410={atlas:'Atlas',field:'Campo',journal:'Cuaderno',research:'Investigación',society:'Sociedad',bestiary:'Bestiario',museum:'Museo',expeditions:'Campamento',objects:'Inventario',crown:'Corona'};
 uxRuntime3410.trail=[];
 function uxViewKey3410(){return [tab,state.inventoryView,state.societyView,state.publicationView,state.museumView,state.researchBranch,navigationTab3300,tradeSection3390].filter(Boolean).join('|');}
-function uxViewSnapshot3410(){return {tab,scroll:globalThis.scrollY||0,fields:Object.fromEntries(['inventoryView','societyView','publicationView','museumView','researchBranch','atlasView','atlasSelectedRegion','selectedJournal'].map(k=>[k,state[k]])),inventory:{...inventoryUI3400},navigation:navigationTab3300,commerce:tradeSection3390,development:{route:developmentUI3280.route,filter:developmentUI3280.filter,projects:{...developmentUI3280.projects}},museum:Object.fromEntries(['filter','sort','samplePage','galleryPage','relictPage'].map(key=>[key,museumUI3270[key]]))};}
+function uxViewSnapshot3410(){return {tab,scroll:panelScrollTop(),fields:Object.fromEntries(['inventoryView','societyView','publicationView','museumView','researchBranch','atlasView','atlasSelectedRegion','selectedJournal'].map(k=>[k,state[k]])),inventory:{...inventoryUI3400},navigation:navigationTab3300,commerce:tradeSection3390,development:{route:developmentUI3280.route,filter:developmentUI3280.filter,projects:{...developmentUI3280.projects}},museum:Object.fromEntries(['filter','sort','samplePage','galleryPage','relictPage'].map(key=>[key,museumUI3270[key]]))};}
 const uxNavigateBeforeTrail3410=uxNavigate3410;
 uxNavigate3410=function(type,id){
  const before=uxViewSnapshot3410(),trail=uxRuntime3410.trail.slice();uxRuntime3410.trail.push(before);if(uxRuntime3410.trail.length>8)uxRuntime3410.trail.shift();
@@ -7680,7 +7686,7 @@ uxNavigate3410=function(type,id){
  if(type==='module'&&Object.hasOwn(uxLabels3410,id)){tab=id;renderPanel();ok=true;}else ok=uxNavigateBeforeTrail3410(type,id);
  if(!ok)uxRuntime3410.trail=trail;return ok;
 };
-function uxBack3410(){const last=uxRuntime3410.trail.pop();if(!last)return false;for(const [key,value]of Object.entries(last.fields))if(value===undefined)delete state[key];else state[key]=value;Object.assign(inventoryUI3400,last.inventory);Object.assign(museumUI3270,last.museum);navigationTab3300=last.navigation;tradeSection3390=last.commerce;Object.assign(developmentUI3280,last.development);tab=last.tab;renderPanel();globalThis.requestAnimationFrame?.(()=>globalThis.scrollTo?.({top:last.scroll,behavior:'instant'}));return true;}
+function uxBack3410(){const last=uxRuntime3410.trail.pop();if(!last)return false;for(const [key,value]of Object.entries(last.fields))if(value===undefined)delete state[key];else state[key]=value;Object.assign(inventoryUI3400,last.inventory);Object.assign(museumUI3270,last.museum);navigationTab3300=last.navigation;tradeSection3390=last.commerce;Object.assign(developmentUI3280,last.development);tab=last.tab;renderPanelAt(last.scroll);return true;}
 function uxLink3410(type,id,label){return '<button type="button" class="ux3410-link" data-action="ux-open" data-id="'+type+'|'+id+'">'+esc(label)+'</button>';}
 const atlasModelBeforeLinks3410=atlasRegionModel;
 atlasRegionModel=function(r){
@@ -7749,18 +7755,45 @@ uxRuntime3410.scrolls=new Map();uxRuntime3410.folds=new Map();uxRuntime3410.view
 uxViewKey3410=function(){const detail=tab==='objects'?state.inventoryView:tab==='society'?state.societyView+(state.societyView==='publications'?':'+state.publicationView:''):tab==='museum'?state.museumView:tab==='research'?state.researchBranch:tab==='expeditions'?navigationTab3300+':'+tradeSection3390:tab==='atlas'?state.atlasView:'';return tab+':'+(detail||'');};
 function uxManagedFolds3410(){return [...panel.querySelectorAll('.inv340-filters,.inv340-chart,.inv340-recipe details,.inv340-detail>details,.ux3410-sources>details,.ux3410-guide,.supply-root details,.atlas-requirements')];}
 function uxFoldKey3410(node,index){const parent=node.closest('[data-supply-contract]');return (node.dataset.supplyContract||node.dataset.curProject||parent?.dataset.supplyContract||'')+':'+node.className+':'+index;}
+function renderPanelAt(top){
+ uxRuntime3410.nextScroll=top;
+ renderPanel();
+}
 const renderBeforeContinuity3410=renderPanel;
 renderPanel=function(){
- const old=uxRuntime3410.viewKey,next=uxViewKey3410(),top=globalThis.scrollY||0,active=document.activeElement;
+ const old=uxRuntime3410.viewKey,next=uxViewKey3410(),active=document.activeElement;
+ const top=uxRuntime3410.pendingScroll??panelScrollTop();
  if(old){uxRuntime3410.scrolls.set(old,top);const folds=uxRuntime3410.folds.get(old)||new Map();uxManagedFolds3410().forEach((el,i)=>folds.set(uxFoldKey3410(el,i),el.open));uxRuntime3410.folds.set(old,folds);}
  const field=active?.dataset?.invFilter,position=field==='query'?{start:active.selectionStart,end:active.selectionEnd}:null;
- const ownRestore=tab==='research'||tab==='expeditions'?developmentUI3280.restore:tab==='museum'?museumUI3270.restore:null;
+ const societyTab=next.startsWith('society:')&&['society-tab','publication-tab'].includes(active?.dataset?.action)
+  ?active.dataset.action:null;
+ const navigationScroll=uxRuntime3410.nextScroll;
+ const moduleScroll=tab==='museum'?museumUI3270.restore:
+  tab==='bestiary'?bestiaryReturnScroll3260:developmentUI3280.restore;
+ const itemToReveal=tab==='objects'?developmentUI3280.item:null;
+ uxRuntime3410.nextScroll=null;
+ developmentUI3280.restore=null;
+ if(tab==='museum')museumUI3270.restore=null;
+ if(tab==='bestiary')bestiaryReturnScroll3260=null;
+ if(itemToReveal)developmentUI3280.item=null;
  renderBeforeContinuity3410();uxRuntime3410.viewKey=next;document.body.classList.add('experience-v3410');document.body.setAttribute?.('data-ux-module',tab);
  const folds=uxRuntime3410.folds.get(next);if(folds)uxManagedFolds3410().forEach((el,i)=>{const value=folds.get(uxFoldKey3410(el,i));if(value!==undefined&&el.open!==value)el.open=value;});
  if(uxRuntime3410.frame)globalThis.cancelAnimationFrame?.(uxRuntime3410.frame);
- uxRuntime3410.frame=globalThis.requestAnimationFrame?.(()=>{
-  uxRuntime3410.frame=null;const restored=ownRestore!==null&&ownRestore!==undefined?ownRestore:old===next?top:uxRuntime3410.scrolls.get(next)||0;globalThis.scrollTo?.({top:restored,behavior:'instant'});
+ const restored=navigationScroll??moduleScroll??(old===next?top:uxRuntime3410.scrolls.get(next)||0);
+ uxRuntime3410.pendingScroll=null;
+ if(typeof globalThis.requestAnimationFrame!=='function')return;
+ uxRuntime3410.pendingScroll=restored;
+ uxRuntime3410.frame=globalThis.requestAnimationFrame(()=>{
+  uxRuntime3410.frame=null;
+  uxRuntime3410.pendingScroll=null;
+  scrollPanelTo(restored);
+  if(itemToReveal){
+   const name=ITEMS[itemToReveal]?.name;
+   const entry=[...panel.querySelectorAll('.inventory-item strong')].find(el=>el.textContent===name);
+   entry?.closest('.inventory-item')?.scrollIntoView({block:'center'});
+  }
   if(field&&old===next){const input=panel.querySelector('[data-inv-filter="'+field+'"]');if(input){input.focus({preventScroll:true});if(position)input.setSelectionRange?.(position.start,position.end);}}
+  else if(societyTab)panel.querySelector('[data-action="'+societyTab+'"].active')?.focus({preventScroll:true});
   else if(old!==next&&!panel.contains(document.activeElement)){const heading=panel.querySelector('h1,h2,h3');heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});}
  });
 };
@@ -7793,7 +7826,7 @@ persist=function(options){
  return ok;
 };
 const restoreBeforeExperience3410=window.AtlasSaveBridge.restoreGame;
-window.AtlasSaveBridge.restoreGame=function(imported){uxRuntime3410.importing=true;try{uxRuntime3410.trail=[];uxRuntime3410.scrolls.clear();uxRuntime3410.folds.clear();uxRuntime3410.viewKey=null;const result=restoreBeforeExperience3410.call(this,imported);try{uxRuntime3410.snapshot=uxSnapshot3410();uxRuntime3410.lastEvents=[];}catch(error){console.error('UX3410 restore presentation:',error);}return result;}finally{uxRuntime3410.importing=false;}};
+window.AtlasSaveBridge.restoreGame=function(imported){uxRuntime3410.importing=true;try{uxRuntime3410.trail=[];uxRuntime3410.scrolls.clear();uxRuntime3410.folds.clear();uxRuntime3410.viewKey=null;uxRuntime3410.nextScroll=0;const result=restoreBeforeExperience3410.call(this,imported);try{uxRuntime3410.snapshot=uxSnapshot3410();uxRuntime3410.lastEvents=[];}catch(error){console.error('UX3410 restore presentation:',error);}return result;}finally{uxRuntime3410.importing=false;}};
 // Use the same transaction-aware persistence entry point as the existing updater.
 window.AtlasSaveBridge.persistBeforeUpdate=persist;
 // UX3410 END continuity and existing notification stream
@@ -7805,13 +7838,21 @@ if(globalThis.AtlasCampProfile3430 && typeof document.createElement==='function'
 const cpUI3430=globalThis.AtlasCampProfile3430;
 const cp3430={mode:'new',active:false,facility:null,pending:null,allowBackup:false,paintKey:'',storageMessage:'',restoreScroll:0};
 const cpOriginalExpeditions3430=renderExpeditions,cpOriginalRender3430=renderPanel;
+const cpOriginalViewKey3430=uxViewKey3410;
+uxViewKey3410=function(){
+ if(cp3430.mode==='new'){
+  if(cp3430.active)return 'camp:'+cp3430.facility+':'+cpOriginalViewKey3430();
+  if(tab==='expeditions')return 'camp';
+ }
+ return cpOriginalViewKey3430();
+};
 function cpJobState3430(jobs,available,empty){const now=Date.now(),ready=jobs.filter(j=>Number.isFinite(j.endAt)&&j.endAt<=now).length;if(ready)return {kind:'ready',label:ready+' trabajo'+(ready===1?' terminado':'s terminados')};if(jobs.length)return{kind:'running',label:jobs.length+' en curso'};return{kind:available?'available':'locked',label:available?'Acción disponible':empty||'Requisitos pendientes'};}
 function cpModels3430(){return {shipyard:cpJobState3430(state.voyages,VOYAGES.some(v=>voyageRoute3280(v).ready),'Rutas no disponibles'),caravan:cpJobState3430(state.commerce.jobs,TRADE_ROUTES.some(tradeCanStart3300),'Rutas no disponibles'),workshop:cpJobState3430([],Object.keys(RECIPES).some(canCraft),'Materiales pendientes'),excavations:cpJobState3430(state.museum.excavations,MUSEUM_DIG_SITES.some(d=>canStartExcavation(d.id)),'Requisitos pendientes'),surveys:cpJobState3430(state.museum.relictSurveys,MUSEUM_RELICTS.some(r=>canStartRelictSurvey(r.id)),'Expedientes pendientes')};}
 function cpSummary3430(){const all=[...state.voyages,...state.commerce.jobs,...state.museum.excavations,...state.museum.relictSurveys],ready=all.filter(j=>j.endAt<=Date.now()).length;return all.length?(all.length+' trabajos registrados · '+ready+' terminado'+(ready===1?'':'s')+'. Consulta cada instalación.'):'Sin trabajos en curso. Tu próxima salida empieza aquí.';}
 function cpTarget3430(type,id){if(type==='voyage')return 'shipyard';if(type==='trade')return 'caravan';if(type==='recipe')return 'workshop';if(type==='museum'&&id==='fossils')return 'excavations';if(type==='museum'&&id==='relicts')return 'surveys';return null;}
 function cpUnderlying3430(id){return ['shipyard','caravan'].includes(id)?'expeditions':id==='workshop'?'objects':'museum';}
-function cpGo3430(id){if(!cpUI3430.facilities.some(f=>f[0]===id))return false;cp3430.active=true;cp3430.facility=id;cp3430.pending=null;tab=cpUnderlying3430(id);if(id==='shipyard')navigationTab3300='expeditions';if(id==='caravan')navigationTab3300='commerce';if(id==='workshop')state.inventoryView='taller';if(id==='excavations'){state.museumView='fossils';museumUI3270.folds['dig-sites']=true;}if(id==='surveys')state.museumView='relicts';renderPanel();globalThis.scrollTo({top:0,behavior:'instant'});return true;}
-function cpHome3430(){cp3430.active=false;cp3430.facility=null;cp3430.pending=null;tab='expeditions';renderPanel();globalThis.scrollTo({top:0,behavior:'instant'});}
+function cpGo3430(id){if(!cpUI3430.facilities.some(f=>f[0]===id))return false;cp3430.active=true;cp3430.facility=id;cp3430.pending=null;tab=cpUnderlying3430(id);if(id==='shipyard')navigationTab3300='expeditions';if(id==='caravan')navigationTab3300='commerce';if(id==='workshop')state.inventoryView='taller';if(id==='excavations'){state.museumView='fossils';museumUI3270.folds['dig-sites']=true;}if(id==='surveys')state.museumView='relicts';renderPanelAt(0);return true;}
+function cpHome3430(){cp3430.active=false;cp3430.facility=null;cp3430.pending=null;tab='expeditions';renderPanelAt(0);}
 renderExpeditions=function(){if(cp3430.mode==='old')return cpOriginalExpeditions3430();if(cp3430.active){return cp3430.facility==='caravan'?renderTrade3300():scientificExpeditions3300();}return cpUI3430.camp(cpModels3430(),cpSummary3430());};
 function cpMuseumPresentation3430(){const root=panel.querySelector('.m27-root'),room=root?.querySelector('#m27-room');if(!root||!room)return;root.querySelectorAll('.m27-heading,.m27-rooms,[data-m27-fold="ledger"],.m27-legendary').forEach(n=>n.remove());room.setAttribute('aria-label',cp3430.facility==='excavations'?'Excavaciones del Campamento':'Prospecciones del Campamento');for(const node of [...room.children]){const keep=node.classList.contains('m27-jobs')||(cp3430.facility==='excavations'?['dig-sites','dig-history'].includes(node.dataset.m27Fold):node.classList.contains('m27-grid')||node.classList.contains('m27-pager')||node.dataset.m27Fold==='relict-history');if(!keep)node.remove();}
  if(cp3430.facility==='surveys'){const grid=room.querySelector('.m27-grid');grid?.querySelectorAll('.m27-piece').forEach(n=>{if(!n.querySelector('[data-action="start-relict-survey"]'))n.remove();});if(grid&&!grid.children.length)grid.innerHTML='<p class="m27-note">No quedan nuevos expedientes de campo en esta selección. Consulta los registros conservados en el Museo.</p>';}

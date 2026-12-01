@@ -268,11 +268,18 @@ function gmDiagnosticExport(){
 }
 
 const gmLauncher=document.createElement('button');
-gmLauncher.id='gm-open';gmLauncher.type='button';gmLauncher.textContent='PARTIDA GM · Game Master';
+gmLauncher.id='gm-open';
+gmLauncher.type='button';
+gmLauncher.textContent='GM';
+gmLauncher.title='Partida Game Master';
+gmLauncher.setAttribute('aria-label','Abrir panel Game Master');
+gmLauncher.setAttribute('aria-haspopup','dialog');
+gmLauncher.setAttribute('aria-controls','gm-panel');
 const gmPanel=document.createElement('dialog');
 gmPanel.id='gm-panel';gmPanel.setAttribute('aria-labelledby','gm-title');
 gmPanel.innerHTML=`
 <header><h2 id="gm-title">Game Master</h2><button type="button" data-gm="close">Cerrar</button></header>
+<p id="gm-build-label"></p>
 <p>Partida de prueba aislada. Sus recompensas, logros y descubrimientos solo existen en Game Master.</p>
 <p role="status" id="gm-status"></p>
 <details open><summary>Diagnóstico</summary><pre id="gm-diagnostics"></pre></details>
@@ -301,14 +308,10 @@ gmPanel.innerHTML=`
 <button type="button" data-gm="checkpoint">Guardar punto de prueba</button><button type="button" data-gm="restore">Restaurar punto de prueba</button>
 <button type="button" data-gm="export">Exportar diagnóstico</button><button type="button" data-gm="inspect">Actualizar diagnóstico</button>
 <details><summary>Registro cronológico</summary><pre id="gm-history"></pre></details></fieldset>`;
-const gmToolbar=document.createElement('div');
-gmToolbar.id='gm-toolbar';
-const gmBuildLabel=document.createElement('span');
-gmBuildLabel.textContent='V'+document.querySelector('meta[name="atlas-version"]').content+' Beta';
-gmToolbar.append(gmLauncher,gmBuildLabel);
-document.body.prepend(gmToolbar);
+document.getElementById('saveManagerOpen').before(gmLauncher);
 document.body.append(gmPanel);
 const gmElement=id=>gmPanel.querySelector('#gm-'+id);
+gmElement('build-label').textContent='Partida GM · V'+document.querySelector('meta[name="atlas-version"]').content+' Beta';
 const gmStatus=gmElement('status'),gmResult=gmElement('result');
 const gmOptions=(select,rows)=>select.replaceChildren(...rows.map(([value,label])=>new Option(label,value)));
 const gmTargets={

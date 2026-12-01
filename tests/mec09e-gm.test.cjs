@@ -44,6 +44,37 @@ async function serve(directory){
  return server;
 }
 
+async function verifyMobileFrame(page){
+ const dock=page.locator('.mobile-dock');
+ const panel=page.locator('#panel');
+ const header=page.locator('.topbar');
+ const frame=async()=>[(await header.boundingBox()).y,(await dock.boundingBox()).y];
+ const initial=await frame();
+ await dock.locator('[data-tab=expeditions]').tap();
+ await page.locator('.cp3430-plan [data-cp-open=workshop]').tap();
+ await page.locator('.cp3430-section h1').waitFor();
+ assert.deepEqual(await frame(),initial,'El Taller conserva la posición del marco');
+ await panel.evaluate(el=>{el.scrollTop=360;});
+ await page.locator('.cp3430-section [data-cp-open=shipyard]').tap();
+ await page.waitForFunction(()=>document.querySelector('#panel').scrollTop===0);
+ assert.deepEqual(await frame(),initial);
+ await dock.locator('[data-tab=society]').tap();
+ await page.locator('.society-tabs [data-id=achievements]').tap();
+ const scroll=await panel.evaluate(el=>{
+  const card=el.querySelector('.society-v3360');
+  el.scrollTop=el.scrollHeight;
+  return {top:el.scrollTop,max:el.scrollHeight-el.clientHeight,
+   cardBottom:card.getBoundingClientRect().bottom,panelBottom:el.getBoundingClientRect().bottom};
+ });
+ assert.ok(scroll.top>0,'Sociedad permite desplazarse');
+ assert.equal(scroll.top,scroll.max);
+ assert.ok(scroll.cardBottom<=scroll.panelBottom,'Se alcanza el final de la tarjeta de Sociedad');
+ assert.deepEqual(await frame(),initial);
+ await dock.locator('[data-tab=field]').tap();
+ await dock.locator('[data-tab=society]').tap();
+ await page.waitForFunction(top=>document.querySelector('#panel').scrollTop===top,scroll.top);
+}
+
 browserTest('MEC-09E GM · búsqueda real, cancelación, perfiles, reloj, cobro, restauración y fallo de escritura',async t=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'atlas-gm-check-'));
  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
@@ -64,13 +95,20 @@ browserTest('MEC-09E GM · búsqueda real, cancelación, perfiles, reloj, cobro,
   await page.goto(ordinary);
   assert.equal(await page.locator('#gm-open').count(),0);
   assert.equal(await page.evaluate(()=>typeof window.gmActions),'undefined');
+  if(width===390)await verifyMobileFrame(page);
   await page.goto(gmUrl);
-  const banner=await page.locator('#gm-toolbar').boundingBox();
   const header=await page.locator('#app .topbar').boundingBox();
   const launcher=await page.locator('#gm-open').boundingBox();
-  assert.ok(banner&&header&&launcher&&banner.y+banner.height<=header.y);
-  assert.ok(launcher.height>=44&&launcher.x>=0&&launcher.x+launcher.width<=width);
+  const profile=await page.locator('#saveManagerOpen').boundingBox();
+  assert.equal(await page.locator('#gm-toolbar').count(),0);
+  assert.equal(await page.locator('.topbar #gm-open + #saveManagerOpen').count(),1);
+  assert.ok(header&&launcher&&profile);
+  assert.ok(launcher.height>=44&&launcher.width>=44);
+  assert.ok(launcher.y>=header.y&&launcher.y+launcher.height<=header.y+header.height);
+  assert.ok(launcher.x>=header.x&&launcher.x+launcher.width<=profile.x);
+  if(width===390)assert.equal(header.height,52);
   assert.equal(await page.locator('#mec09dPreviewBadge').isVisible(),false);
+  if(width===390)await verifyMobileFrame(page);
   const open=()=>page.locator('#gm-open').click();
   const read=()=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key);
   const diagnostics=async()=>JSON.parse(await page.locator('#gm-diagnostics').innerText());
@@ -80,6 +118,7 @@ browserTest('MEC-09E GM · búsqueda real, cancelación, perfiles, reloj, cobro,
   };
   await page.evaluate(()=>localStorage.setItem('gran_atlas_v05','sentinela ordinaria'));
   await open();
+  assert.match(await page.locator('#gm-build-label').innerText(),/Partida GM · V5\.7\.0 Beta/);
   await action('synthetic');
   let save=await read();
   assert.equal(save.gmTest.synthetic,500);
