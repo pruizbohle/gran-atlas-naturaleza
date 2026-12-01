@@ -239,3 +239,9 @@
   .supply-root [data-action="trade-start"],.m27-job button,.ux01b-prospect-start button,
   .m27-sites [data-action="start-excavation"]{min-height:var(--ux-tap)!important}
 }
+@media(max-width:700px){
+  body[data-frame-tab=museum] .m27-rooms{
+    top:calc(-1 * var(--ux-gap-s));margin-top:calc(-1 * var(--ux-gap-s));height:52px;padding-block:4px
+  }
+  body[data-frame-tab=museum] .m27-rooms button{height:var(--ux-tap);min-height:var(--ux-tap)}
+}
