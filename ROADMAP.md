@@ -17,6 +17,20 @@ Estado de partida: **V5.5.1** publicada. **V5.6.1 Beta — MEC-01** aprobada en 
 | BAL-03 | Validación del balance | Tras BAL-02 |
 | RC-01 | Candidata a publicación | Tras BAL-03 |
 
+## Serie UX-01 · experiencia móvil
+
+La revisión parte de V5.7.0 Beta GM. Las acciones principales, el estado de actividades, el tiempo restante y los resultados reclamables tienen prioridad visual. El contenido que exceda el área disponible conserva desplazamiento, y los detalles secundarios podrán consultarse bajo demanda. La serie mantiene la identidad naturalista y los recursos gráficos del juego. [Auditoría UX-01A](docs/ux01a/diagnostico.md) · [Entrega y observaciones](docs/ux01a/README.md)
+
+| Etapa | Alcance | Estado |
+| --- | --- | --- |
+| UX-01A | Estabilidad de Taller y Sociedad, acceso GM, estructura global, viewport y desplazamiento | Implementada para revisión del propietario. Validación Android pendiente |
+| UX-01B | Compactación global, jerarquía de acciones y textos bajo demanda | Pendiente de autorización |
+| UX-01C | Museo, coleccionables, artefactos, muestras paleontológicas e ingredientes | Pendiente |
+| UX-01D | Atlas, encuadre adaptativo y composición de Campo | Pendiente |
+| UX-01E | Campamento, escala y prioridad de actividades, traslado de mejoras a Investigación | Pendiente |
+| UX-01F | Rediseño de Inventario | Pendiente de especificación del propietario |
+| UX-01G | Auditoría visual y funcional integral y nueva APK GM de validación | Pendiente |
+
 ## Completado
 
 | Etapa | Versiones | Resultado |
