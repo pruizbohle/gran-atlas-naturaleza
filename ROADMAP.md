@@ -25,7 +25,7 @@ La revisión parte de V5.7.0 Beta GM. Durante UX-01, la publicación de versione
 | --- | --- | --- |
 | UX-01A | Estabilidad de Taller y Sociedad, acceso GM, estructura global, viewport y desplazamiento | Implementada para revisión del propietario. Validación Android pendiente |
 | UX-01B | Compactación global, jerarquía de acciones y textos bajo demanda | Implementada para revisión del propietario. [Entrega UX-01B](docs/ux01b/README.md) |
-| UX-01C | Museo, coleccionables, artefactos, muestras paleontológicas e ingredientes | Pendiente |
+| UX-01C | Museo, coleccionables, artefactos, muestras paleontológicas e ingredientes | Implementada para revisión del propietario en `ux-01c/museo-movil`. [Entrega UX-01C](docs/ux01c/README.md) |
 | UX-01D | Atlas, encuadre adaptativo y composición de Campo | Pendiente |
 | UX-01E | Campamento, escala y prioridad de actividades, traslado de mejoras a Investigación | Pendiente |
 | UX-01F | Rediseño de Inventario | Pendiente de especificación del propietario |
