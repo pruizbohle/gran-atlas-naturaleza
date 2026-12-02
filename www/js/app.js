@@ -3173,10 +3173,12 @@ function renderPanel(){
   globalThis.AtlasBestiaryUI?.close({restore:false});
   // B-3260 END close-on-navigation
   rememberAtlasViewport();
+  globalThis.AtlasMap?.unobserve?.();
   lastPanelSignature='';diaryDirty=true;
   document.body.classList.toggle?.('field-active',tab==='field');
   document.body.classList.toggle?.('atlas-active',tab==='atlas');
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active', b.dataset.tab===tab));
+  globalThis.AtlasFrame550?.syncTab?.(tab);
   // Renderizar solo el módulo activo: un error en otra pestaña no bloquea todas.
   const renderers={
     atlas: renderAtlas, field: renderField, journal: renderJournal,
@@ -3193,7 +3195,10 @@ function renderPanel(){
   if(tab==='field')lastPanelSignature=fieldEncounterSignature(state.lastEncounter);
   if(tab==='atlas'){
     const root=panel.querySelector('.atlas-game');
-    if(root)globalThis.AtlasMap.restore(root,atlasViewportViews.get(state.atlasView));
+    if(root){
+      globalThis.AtlasMap.restore(root,atlasViewportViews.get(state.atlasView));
+      globalThis.AtlasMap.observe?.(root);
+    }
   }
   if(tab==='journal'){
     const rail=panel.querySelector('#journalSpeciesRail');

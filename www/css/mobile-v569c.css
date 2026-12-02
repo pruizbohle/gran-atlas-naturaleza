@@ -404,3 +404,64 @@
     align-self: center;
   }
 }
+
+/* Atlas UX-01D. The viewport owns map scrolling and keeps both control rails clear. */
+.atlas-sheet-close {
+  display: none;
+}
+
+.atlas-tile-name {
+  font-size: 11px;
+  stroke-width: 1.5px;
+}
+
+.atlas-map-viewport {
+  overflow-anchor: none;
+  background: #cbd8d0;
+}
+
+@media (max-width: 700px) {
+  body[data-frame-tab=atlas] .atlas-game {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  body[data-frame-tab=atlas] .atlas-cartography-head {
+    position: static;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  body[data-frame-tab=atlas] .atlas-cartography-head > div:not(.atlas-continent-picker) {
+    display: block;
+    margin-inline-end: auto;
+    padding-inline-start: 4px;
+  }
+
+  body[data-frame-tab=atlas] .atlas-cartography-head .atlas-kicker {
+    display: none;
+  }
+
+  body[data-frame-tab=atlas] .atlas-cartography-head strong {
+    margin: 0;
+    font: 600 11px/1.25 system-ui, sans-serif;
+  }
+
+  body[data-frame-tab=atlas] .atlas-game-layout {
+    min-height: 0;
+  }
+
+  .atlas-region-panel .atlas-sheet-close {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    justify-self: end;
+    border: 1px solid #cbbb95;
+    border-radius: 50%;
+    background: #faf2df;
+    color: #2d4a3b;
+    font-size: 24px;
+  }
+}

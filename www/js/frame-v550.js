@@ -34,7 +34,7 @@
     const reg=document.querySelector('.frame-region');
     if(reg&&r&&reg.textContent!==r)reg.textContent=r;
   }
-  function title(){const t=currentTab();if(name.textContent!==LABELS[t])name.textContent=LABELS[t]||'';document.body.dataset.frameTab=t;}
+  function title(tab){const t=tab||currentTab();if(name.textContent!==LABELS[t])name.textContent=LABELS[t]||'';document.body.dataset.frameTab=t;}
   function close(){
     if(!open)return;
     document.body.classList.remove('fr-pop-guia','fr-pop-brujula','fr-sheet');
@@ -44,9 +44,10 @@
     // MEC-09C: el foco vuelve al control que abrió la ventana.
     const o=opener;opener=null;if(o&&document.contains(o))try{o.focus({preventScroll:true});}catch{}
   }
-  function show(key,btn){
-    if(open===key){close();return;}
-    close();open=key;opener=btn;
+  function show(key,btn,tile){
+    if(open===key&&!tile){close();return;}
+    if(open===key&&tile){opener=tile;return;}
+    close();open=key;opener=tile||btn;
     btn.setAttribute('aria-expanded','true');
     if(key==='ficha'){document.body.classList.add('fr-sheet');}
     else if(key==='guia'||key==='brujula'){
@@ -72,12 +73,22 @@
   });
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
   // Tocar un hexágono abre la ficha de la región
-  panel.addEventListener('click',e=>{if(mq.matches&&currentTab()==='atlas'&&e.target.closest('.atlas-tile'))requestAnimationFrame(()=>show('ficha',document.querySelector('.frame-tool-info')));});
+  panel.addEventListener('click',e=>{
+    if(!mq.matches||currentTab()!=='atlas')return;
+    if(e.target.closest('[data-atlas-sheet-close]')){close();return;}
+    const tile=e.target.closest('.atlas-tile');
+    if(tile)requestAnimationFrame(()=>{
+      if(!tile.isConnected||currentTab()!=='atlas')return;
+      show('ficha',document.querySelector('.frame-tool-info'),tile);
+      panel.querySelector('[data-atlas-sheet-close]')?.focus({preventScroll:true});
+    });
+  });
   // Aviso: el panel guarda sus controles; cualquier navegación cierra los pops.
   document.querySelectorAll('.mobile-dock-link').forEach(b=>b.addEventListener('click',close));
 
   // Tienda del naturalista (Campamento): pop con el equipo
   window.AtlasFrame550=Object.freeze({
+    syncTab:title,
     shop(trigger){
       let n=0;try{n=typeof state!=='undefined'?Math.floor(state.helpers||0):0;}catch{}
       if(!mq.matches){document.querySelector('.tabs .tab[data-tab="objects"]')?.click();return;}
