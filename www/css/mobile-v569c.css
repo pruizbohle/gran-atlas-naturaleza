@@ -828,3 +828,55 @@
     width: min(94%, calc(43px * var(--cp-ratio)));
   }
 }
+
+.cp3430-plan.cp-e1-plan .cp-e1-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cp-e1-label-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+}
+
+.cp-e1-label-heading small {
+  color: #5c4b29;
+  font: 700 10px/1 system-ui, sans-serif;
+}
+
+.cp3430-plan.cp-e1-plan .cp3430-state {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #454434;
+}
+
+.cp3430-plan.cp-e1-plan .cp3430-state i {
+  display: block;
+}
+
+.cp-e1-plan .state-ready .cp-e1-label {
+  background: #e7efcd;
+  border-color: #355b39;
+}
+
+.cp-e1-plan .state-running .cp-e1-label {
+  background: #fbebc4;
+  border-color: #a6843d;
+}
+
+.cp-e1-plan .state-locked .cp3430-state i {
+  border: 1px solid #7f673f;
+  background: transparent;
+}
+
+.cp3430-plan.cp-e1-plan .cp-e1-building:hover {
+  background: transparent;
+}
+
+.cp-e1-building:hover .cp-e1-label {
+  outline: 1px solid #496347;
+}

@@ -5756,7 +5756,7 @@ function tick(){
  if(deepReturns&&tab==='field'&&deepRegionIndex3330.has(state.currentRegion))renderPanel();
  // GM3330 END tick
  const tradeReturns=settleTrade3300(now);syncTrade3300(now);
- if(tradeReturns&&tab==='expeditions'&&navigationTab3300==='commerce')renderPanel();
+ if(tradeReturns&&tab==='expeditions'&&navigationTab3300==='commerce'&&!campBridgeMEC02?.overview())renderPanel();
  // EC3300 END tick
  if(tab==='museum'&&state.museumView==='relicts'){
   const ready=state.museum.relictSurveys.filter(job=>job.endAt<=now&&!job.readyNotified);
@@ -5777,7 +5777,7 @@ function tick(){
  if(globalThis.AtlasDevelopmentUI)syncDevelopment3280(now);
  // E-3280 END tick-display
  updateFieldOutput();
- if(returns && tab==='expeditions')renderPanel();
+ if(returns&&tab==='expeditions'&&!campBridgeMEC02?.overview())renderPanel();
  if(persist({skipUnchanged:true}))automaticProgressUnwritten=false;
  scheduleAutomaticFrame();
 }
@@ -7890,7 +7890,7 @@ if(state.prestige>=2) state.regionUnlocked[REGIONS[2].id]=true;
 // CP3430 BEGIN approved Campamento and optional naturalist profile
 if(globalThis.AtlasCampProfile3430 && typeof document.createElement==='function'){
 const cpUI3430=globalThis.AtlasCampProfile3430;
-const cp3430={mode:'new',active:false,facility:null,pending:null,allowBackup:false,paintKey:'',storageMessage:'',restoreScroll:0};
+const cp3430={mode:'new',active:false,facility:null,pending:null,allowBackup:false,paintKey:'',storageMessage:'',restoreScroll:0,returnFacility:null};
 const cpOriginalExpeditions3430=renderExpeditions,cpOriginalRender3430=renderPanel;
 const cpOriginalViewKey3430=uxViewKey3410;
 uxViewKey3410=function(){
@@ -7900,14 +7900,36 @@ uxViewKey3410=function(){
  }
  return cpOriginalViewKey3430();
 };
-function cpJobState3430(jobs,available,empty){const now=Date.now(),ready=jobs.filter(j=>Number.isFinite(j.endAt)&&j.endAt<=now).length;if(ready)return {kind:'ready',label:ready+' trabajo'+(ready===1?' terminado':'s terminados')};if(jobs.length)return{kind:'running',label:jobs.length+' en curso'};return{kind:available?'available':'locked',label:available?'Acción disponible':empty||'Requisitos pendientes'};}
-function cpModels3430(){return {shipyard:cpJobState3430(state.voyages,VOYAGES.some(v=>voyageRoute3280(v).ready),'Rutas no disponibles'),caravan:cpJobState3430(state.commerce.jobs,TRADE_ROUTES.some(tradeCanStart3300),'Rutas no disponibles'),workshop:cpJobState3430([],Object.keys(RECIPES).some(canCraft),'Materiales pendientes'),excavations:cpJobState3430(state.museum.excavations,MUSEUM_DIG_SITES.some(d=>canStartExcavation(d.id)),'Requisitos pendientes'),surveys:cpJobState3430(state.museum.relictSurveys,MUSEUM_RELICTS.some(r=>canStartRelictSurvey(r.id)),'Expedientes pendientes')};}
-function cpSummary3430(){const all=[...state.voyages,...state.commerce.jobs,...state.museum.excavations,...state.museum.relictSurveys],ready=all.filter(j=>j.endAt<=Date.now()).length;return all.length?(all.length+' trabajos registrados · '+ready+' terminado'+(ready===1?'':'s')+'. Consulta cada instalación.'):'Sin trabajos en curso. Tu próxima salida empieza aquí.';}
+function cpJobState3430(jobs,available,empty){
+ const now=Date.now(),ready=jobs.filter(j=>Number.isFinite(j.endAt)&&j.endAt<=now).length;
+ if(ready)return {kind:'ready',label:ready+' trabajo'+(ready===1?' terminado':'s terminados'),available};
+ if(jobs.length)return {kind:'running',label:jobs.length+' en curso',available};
+ return {kind:available?'available':'locked',label:available?'Acción disponible':empty||'Requisitos pendientes',available};
+}
+function cpModels3430(){
+ const prospect=globalThis.AtlasMEC03Actions;
+ const surveyReady=MUSEUM_RELICTS.some(r=>canStartRelictSurvey(r.id))||
+  !!prospect&&REGIONS.some(r=>prospect.canProspect('regional',r.id));
+ return {shipyard:cpJobState3430(state.voyages,VOYAGES.some(v=>voyageRoute3280(v).ready),'Rutas no disponibles'),
+  caravan:cpJobState3430(state.commerce.jobs,TRADE_ROUTES.some(tradeCanStart3300),'Rutas no disponibles'),
+  workshop:cpJobState3430([],Object.keys(RECIPES).some(canCraft),'Materiales pendientes'),
+  excavations:cpJobState3430(state.museum.excavations,MUSEUM_DIG_SITES.some(d=>canStartExcavation(d.id)),'Requisitos pendientes'),
+  surveys:cpJobState3430(state.museum.relictSurveys,surveyReady,'Expedientes pendientes')};
+}
+function cpSummary3430(models){
+ const counts=Object.values(models).reduce((sum,m)=>[sum[0]+(m.pending||0),sum[1]+(m.running||0),sum[2]+(m.finished||0)], [0,0,0]);
+ const [ready,running,finished]=counts;
+ return [ready?ready+' por recoger':'',running?running+' en curso':'',finished?finished+' por regresar':''].filter(Boolean).join(' · ')||'Sin trabajos activos';
+}
 function cpTarget3430(type,id){if(type==='voyage')return 'shipyard';if(type==='trade')return 'caravan';if(type==='recipe')return 'workshop';if(type==='museum'&&id==='fossils')return 'excavations';if(type==='museum'&&id==='relicts')return 'surveys';return null;}
 function cpUnderlying3430(id){return ['shipyard','caravan'].includes(id)?'expeditions':id==='workshop'?'objects':'museum';}
-function cpGo3430(id){if(!cpUI3430.facilities.some(f=>f[0]===id))return false;cp3430.active=true;cp3430.facility=id;cp3430.pending=null;tab=cpUnderlying3430(id);if(id==='shipyard')navigationTab3300='expeditions';if(id==='caravan')navigationTab3300='commerce';if(id==='workshop')state.inventoryView='taller';if(id==='excavations'){state.museumView='fossils';museumUI3270.folds['dig-sites']=true;}if(id==='surveys')state.museumView='relicts';renderPanelAt(0);return true;}
-function cpHome3430(){cp3430.active=false;cp3430.facility=null;cp3430.pending=null;tab='expeditions';renderPanelAt(0);}
-renderExpeditions=function(){if(cp3430.mode==='old')return cpOriginalExpeditions3430();if(cp3430.active){return cp3430.facility==='caravan'?renderTrade3300():scientificExpeditions3300();}return cpUI3430.camp(cpModels3430(),cpSummary3430());};
+function cpGo3430(id){if(!cpUI3430.facilities.some(f=>f[0]===id))return false;if(panel.querySelector('.cp-e1-plan')){cp3430.restoreScroll=panelScrollTop();cp3430.returnFacility=id;}cp3430.active=true;cp3430.facility=id;cp3430.pending=null;tab=cpUnderlying3430(id);if(id==='shipyard')navigationTab3300='expeditions';if(id==='caravan')navigationTab3300='commerce';if(id==='workshop')state.inventoryView='taller';if(id==='excavations'){state.museumView='fossils';museumUI3270.folds['dig-sites']=true;}if(id==='surveys')state.museumView='relicts';renderPanelAt(0);return true;}
+function cpHome3430(){
+ const focus=cp3430.returnFacility;
+ cp3430.active=false;cp3430.facility=null;cp3430.pending=null;tab='expeditions';renderPanelAt(cp3430.restoreScroll);
+ if(focus)panel.querySelector('.cp-e1-plan [data-cp-open="'+focus+'"]')?.focus({preventScroll:true});
+}
+renderExpeditions=function(){if(cp3430.mode==='old')return cpOriginalExpeditions3430();if(cp3430.active){return cp3430.facility==='caravan'?renderTrade3300():scientificExpeditions3300();}const models=cpModels3430();return cpUI3430.camp(models,cpSummary3430(models));};
 function cpMuseumPresentation3430(){const root=panel.querySelector('.m27-root'),room=root?.querySelector('#m27-room');if(!root||!room)return;root.querySelectorAll('.m27-heading,.m27-rooms,[data-m27-fold="ledger"],.m27-legendary').forEach(n=>n.remove());room.setAttribute('aria-label',cp3430.facility==='excavations'?'Excavaciones del Campamento':'Prospecciones del Campamento');for(const node of [...room.children]){const keep=node.classList.contains('m27-jobs')||(cp3430.facility==='excavations'?['dig-sites','dig-history'].includes(node.dataset.m27Fold):node.classList.contains('m27-grid')||node.classList.contains('m27-pager')||node.dataset.m27Fold==='relict-history');if(!keep)node.remove();}
  if(cp3430.facility==='surveys'){const grid=room.querySelector('.m27-grid');grid?.querySelectorAll('.m27-piece').forEach(n=>{if(!n.querySelector('[data-action="start-relict-survey"]'))n.remove();});if(grid&&!grid.children.length)grid.innerHTML='<p class="m27-note">No quedan nuevos expedientes de campo en esta selección. Consulta los registros conservados en el Museo.</p>';}
  room.insertAdjacentHTML('beforeend','<p class="cp3430-museum-link"><button type="button" data-cp-museum="'+(cp3430.facility==='excavations'?'fossils':'relicts')+'">'+(cp3430.facility==='excavations'?'Ver reconstrucciones y colecciones en el Museo':'Ver catalogación y relictos en el Museo')+' →</button></p>');}
@@ -7940,7 +7962,29 @@ function cpPaintAvatar3430(){const p=cpUI3430.profile(state),fault=!!storageFaul
  if(key===cp3430.paintKey&&cpAvatarButton3430.querySelector('svg'))return;cp3430.paintKey=key;cpAvatarButton3430.dataset.cpMode='new';cpAvatarButton3430.classList.add('cp3430-avatar-button');cpAvatarButton3430.innerHTML=cpUI3430.portrait(p.avatar)+(fault?'<span class="cp3430-save-fault" aria-hidden="true">!</span>':'');cpAvatarButton3430.setAttribute('aria-haspopup','true');cpAvatarButton3430.setAttribute('aria-controls','cp3430-menu');cpAvatarButton3430.setAttribute('aria-label',fault?'Advertencia de guardado. '+cp3430.storageMessage+' Abrir menú para guardar y restaurar.':'Abrir menú del naturalista');cpAvatarButton3430.title=fault?cp3430.storageMessage:'Perfil, estadísticas y respaldos';cpMenu3430.querySelector('.cp3430-menu-person').innerHTML=cpUI3430.portrait(p.avatar)+'<div><strong>'+cpUI3430.esc(p.name||'Tu naturalista')+'</strong><small>'+cpUI3430.esc(cpTitle3430())+'</small></div>';const identity=cpDialog3430.querySelector('.cp3430-profile-identity');if(identity)identity.innerHTML=cpUI3430.portrait(p.avatar)+'<div><strong>'+cpUI3430.esc(p.name||'Tu naturalista')+'</strong><span>'+cpUI3430.esc(cpTitle3430())+'</span></div>';const warning=cpMenu3430.querySelector('.cp3430-menu-warning');warning.hidden=!fault;warning.textContent=fault?cp3430.storageMessage:'';}
 const cpFault3430=showStorageFault;
 showStorageFault=function(message){cp3430.storageMessage=message;cpFault3430(message);cpPaintAvatar3430();};
-function cpRefresh3430(){if(tab!=='expeditions'||cp3430.active)return;const models=cpModels3430();for(const [id,m]of Object.entries(models)){for(const button of panel.querySelectorAll('[data-cp-open="'+id+'"]')){const status=button.querySelector('.cp3430-state');if(status&&status.textContent!==m.label){status.innerHTML='<i aria-hidden="true"></i>'+cpUI3430.esc(m.label);for(const kind of ['ready','running','available','locked'])button.classList.toggle('state-'+kind,m.kind===kind);}}}const summary=panel.querySelector('.cp3430-summary');if(summary&&summary.textContent!==cpSummary3430())summary.textContent=cpSummary3430();}
+function cpRefresh3430(){
+ if(tab!=='expeditions'||cp3430.active)return;
+ const plan=panel.querySelector('.cp3430-plan');
+ if(!plan)return;
+ const models=cpModels3430();
+ for(const [id,m] of Object.entries(models)){
+  const button=plan.querySelector('[data-cp-open="'+id+'"]');
+  if(!button)continue;
+  const status=button.querySelector('.cp-e1-status');
+  const text=m.shortLabel||m.label;
+  if(status&&status.textContent!==text)status.textContent=text;
+  if(!status){
+   const legacy=button.querySelector('.cp3430-state');
+   if(legacy&&legacy.textContent!==text)legacy.innerHTML='<i aria-hidden="true"></i>'+cpUI3430.esc(text);
+  }
+  const label=(button.dataset.campName||button.querySelector('strong').textContent)+': '+m.label;
+  if(button.getAttribute('aria-label')!==label)button.setAttribute('aria-label',label);
+  for(const kind of ['ready','running','available','locked','finished'])button.classList.toggle('state-'+kind,m.kind===kind);
+ }
+ const summary=panel.querySelector('.cp3430-summary'),text=cpSummary3430(models);
+ if(summary&&summary.textContent!==text)summary.textContent=text;
+}
+
 const cpPersist3430=persist;
 persist=function(options){
  const ok=cpPersist3430(options);
@@ -7948,7 +7992,7 @@ persist=function(options){
  return ok;
 };window.AtlasSaveBridge.persistBeforeUpdate=persist;
 function cpOpenDialog3430(which){cpMenu3430.hidden=true;cpAvatarButton3430.setAttribute('aria-expanded','false');cpDialog3430.hidden=false;const title={profile:'Perfil del naturalista',stats:'Estadísticas de tu expedición',about:'Sobre El Gran Atlas'}[which];document.getElementById('cp3430-dialog-title').textContent=title;document.getElementById('cp3430-dialog-content').innerHTML=which==='profile'?cpUI3430.profileForm(cpUI3430.profile(state),cpTitle3430())+(globalThis.AtlasI18n?.picker('cp-profile-lang')||''):which==='stats'?cpUI3430.stats(cpStats3430()):cpUI3430.about(cpUI3430.version);document.getElementById('cp3430-dialog-title').focus({preventScroll:true});}
-function cpRestore3430(){cp3430.active=false;cp3430.facility=null;cp3430.pending=null;cp3430.paintKey='';cpClose3430(false);}
+function cpRestore3430(){cp3430.active=false;cp3430.facility=null;cp3430.pending=null;cp3430.paintKey='';cp3430.restoreScroll=0;cp3430.returnFacility=null;cpClose3430(false);}
 const cpOriginalRestore3430=window.AtlasSaveBridge.restoreGame;
 window.AtlasSaveBridge.restoreGame=function(data){cpRestore3430();const result=cpOriginalRestore3430.call(this,data);try{cpPaintAvatar3430();}catch(error){console.error('Campamento restore presentation:',error);}return result;};
 document.addEventListener('click',event=>{
@@ -7976,7 +8020,7 @@ document.addEventListener('change',event=>{if(event.target.name!=='naturalistAva
 document.addEventListener('keydown',event=>{const dialog=!cpDialog3430.hidden?cpDialog3430:!cpMenu3430.hidden?cpMenu3430:null;if(!dialog)return;if(event.key==='Escape'){event.preventDefault();cpClose3430();return;}const buttons=[...dialog.querySelectorAll('button,input:not([type="radio"]),input[type="radio"]:checked')].filter(n=>!n.disabled),first=buttons[0],last=buttons.at(-1);if(event.key==='Tab'&&event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}else if(event.key==='Tab'&&!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}if(dialog===cpMenu3430&&['ArrowDown','ArrowUp','Home','End'].includes(event.key)){event.preventDefault();const i=buttons.indexOf(document.activeElement),next=event.key==='Home'?0:event.key==='End'?buttons.length-1:(i+(event.key==='ArrowDown'?1:-1)+buttons.length)%buttons.length;buttons[next]?.focus();}});
 
 // MEC-02 · puente para que el bloque de instalaciones lea el estado del Campamento.
-campBridgeMEC02={facility:()=>cp3430.mode==='new'&&cp3430.active?cp3430.facility:null,models:()=>cpModels3430,setModels(fn){cpModels3430=fn;},refresh:()=>cpRefresh3430()};
+campBridgeMEC02={overview:()=>cp3430.mode==='new'&&!cp3430.active&&tab==='expeditions',facility:()=>cp3430.mode==='new'&&cp3430.active?cp3430.facility:null,models:()=>cpModels3430,setModels(fn){cpModels3430=fn;},refresh:()=>cpRefresh3430()};
 // MEC-09C · // Configuración del naturalista: sección reservada para MEC-09E (idioma, preferencias, guardado, versión
 // y opciones Game Master solo en compilaciones de prueba). No activa ayudas ni el modo Game Master.
 const cpMenuNav9C=cpMenu3430.querySelector('nav');
@@ -8643,12 +8687,13 @@ if(globalThis.AtlasMuseumCuration3380){
     const base=modelsBefore602();
     for(const id of Object.keys(base)){
      if(!C.facility(id))continue;
-     const a=activities602(id),artLevel=C.level(state,id),parts=[C.ROMAN[artLevel]+'/V'];
-     if(a&&a.running)parts.push(a.running+' en curso');
-     if(a&&a.finished)parts.push(a.finished+(a.finished===1?' terminada':' terminadas'));
-     if(!a||(!a.running&&!a.finished))parts.push(base[id].label);
-     if(C.check(state,id).ok)parts.push('↑ mejora');
-     base[id]={...base[id],artLevel,label:parts.join(' · ')};
+     const a=activities602(id),artLevel=C.level(state,id),roman=C.ROMAN[artLevel];
+     const {available,label}=base[id],pending=a?.pending||0,running=a?.running||0,finished=(a?.finished||0)-pending;
+     const kind=pending?'ready':running?'running':finished?'finished':available?'available':'locked';
+     const shortLabel=pending?pending+' por recoger':running?running+' en curso':finished?finished+' por regresar':
+      available?'Disponible':id==='workshop'?'Sin materiales':'Sin acceso';
+     const details=[pending?pending+' por recoger':'',running?running+' en curso':'',finished?finished+' por regresar':'',available?'Acción disponible':!pending&&!running&&!finished?label:''];
+     base[id]={kind,artLevel,roman,shortLabel,pending,running,finished,label:['Nivel '+roman,...new Set(details.filter(Boolean))].join(' · ')};
     }
     return base;
    });

@@ -30,7 +30,7 @@ function illustration(entry, crop=artCrop(entry)){
 }
 
 function campLabel(name, model){
- return `<span class="cp-e1-label"><strong>${esc(name)}</strong><span class="cp3430-state"><i aria-hidden="true"></i>${esc(model.label)}</span></span>`;
+ return `<span class="cp-e1-label"><span class="cp-e1-label-heading"><strong>${esc(name)}</strong>${model.roman?`<small>${esc(model.roman)}</small>`:''}</span><span class="cp3430-state"><i aria-hidden="true"></i><span class="cp-e1-status">${esc(model.shortLabel||model.label)}</span></span></span>`;
 }
 
 function illustratedCamp(models,summary,visual){
@@ -43,7 +43,7 @@ function illustratedCamp(models,summary,visual){
   const pivotX=(pinX-crop.left)/crop.width,pivotY=(pinY-crop.top)/crop.height;
   const groundY=anchor.y===87?84.5:anchor.y;
   const placement=`--cp-zone-x:${anchor.x};--cp-zone-y:${(groundY-72)*1.5};--cp-target:${buildingWidths[zone.id][level-1]};--cp-ratio:${crop.ratio};--cp-pin-x:${pivotX};--cp-pin-y:${pivotY}`;
-  return `<button type="button" class="${shop?'cp3430-shop':'cp3430-facility'} cp-e1-building state-${esc(model.kind)}" ${shop?'data-cp-shop':'data-cp-open="'+esc(zone.id)+'"'} data-camp-building="${esc(entry.id)}" style="${placement}" aria-label="${esc(name)}: ${esc(model.label)}">${illustration(entry,crop)}${campLabel(name,model)}</button>`;
+  return `<button type="button" class="${shop?'cp3430-shop':'cp3430-facility'} cp-e1-building state-${esc(model.kind)}" ${shop?'data-cp-shop':'data-cp-open="'+esc(zone.id)+'"'} data-camp-building="${esc(entry.id)}" style="${placement}" data-camp-name="${esc(name)}" aria-label="${esc(name)}: ${esc(model.label)}">${illustration(entry,crop)}${campLabel(name,model)}</button>`;
  }).join('');
  return `<section class="cp3430-camp cp-e1-camp"><header class="cp3430-title"><h1>Campamento</h1></header>
   <div class="cp3430-plan cp-e1-plan" aria-label="Plano del Campamento" style="background-image:url(&quot;${esc(visual.url(visual.backdrop.file))}&quot;)">${buildings}</div>
