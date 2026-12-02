@@ -8181,7 +8181,7 @@ if(globalThis.AtlasMuseumCuration3380){
     return {name:g,filters:f,capacity:n,used:shownIds.length,full,candidates:candidates.length,matches:matches.length,pages,page:f.page,
      open:ui.open['cab:'+g]??(shownIds.length>0||candidates.length>0),
      collectionNames:[...CAT.collections.values()].filter(c=>c.cabinet===g).map(c=>c.name),rarities:RARITY,
-     shown:shownIds.map(id=>pieceModel(id,{available:undefined})),list:matches.slice(f.page*PAGE,f.page*PAGE+PAGE).map(id=>pieceModel(id))};
+     shown:shownIds.map(id=>pieceModel(id)),list:matches.slice(f.page*PAGE,f.page*PAGE+PAGE).map(id=>pieceModel(id))};
    })});
   };
   const sourcesText=id=>{
