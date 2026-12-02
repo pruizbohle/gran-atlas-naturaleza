@@ -3116,7 +3116,12 @@ function updateFieldOutput(){
   if(autoNoticeEl.textContent!==text)autoNoticeEl.textContent=text;
  }
  const progress=document.getElementById('fieldProgress');
- if(progress)updateFieldSection(progress,globalThis.AtlasFieldUI.progress(fieldProgressModel()));
+ if(progress){
+  const model=fieldProgressModel();
+  updateFieldSection(progress,globalThis.AtlasFieldUI.progress(model));
+  const goal=document.getElementById('fieldProgressGoal');
+  if(goal&&goal.textContent!==model.goal)goal.textContent=model.goal;
+ }
  const cadence=document.getElementById('fieldAutoCadence');
  if(cadence){const next=automatic.detail;if(cadence.textContent!==next)cadence.textContent=next;}
  const autoDetail=document.getElementById('fieldAutoDetail');
@@ -3339,9 +3344,9 @@ function fieldEncounterModel(last){
  const entries=(Array.isArray(last?.entries)?last.entries:[]).filter(e=>SPECIES[e.id]).slice(0,3).map((e,index)=>{
   const individual=(e.category==='Legendario'||e.variant==='Legendario')?legendaryForSpecies(e.id):null;
   const variant=e.id==='asia_esp_0523'&&specialVariantName(e.variant)==='Melánico'?'Melánico (histórico)':e.variant;
-  return {...e,variant,name:(individual?individual.name+' — ':'')+visibleName(e.id),image:animalMarkup(e.id,{variant:e.variant,category:e.category,sex:e.sex,eager:true,surface:'field'}),amount:Number(e.amount)||1,sexLabel:e.sex==='male'?'macho':'hembra',sexNew:!!(index===0&&e.sex&&last?.subtitle?.includes('primera observación'))};
+  return {...e,variant,name:(individual?individual.name+' — ':'')+visibleName(e.id),image:animalMarkup(e.id,{variant:e.variant,category:e.category,sex:e.sex,size:256,eager:true,surface:'field'}),amount:Number(e.amount)||1,sexLabel:e.sex==='male'?'macho':'hembra',sexNew:!!(index===0&&e.sex&&last?.subtitle?.includes('primera observación'))};
  });
- if(!entries.length&&last?.species&&SPECIES[last.species])entries.push({id:last.species,name:visibleName(last.species),image:last.sprite||animalMarkup(last.species,{eager:true}),amount:1});
+ if(!entries.length&&last?.species&&SPECIES[last.species])entries.push({id:last.species,name:visibleName(last.species),image:last.sprite||animalMarkup(last.species,{size:256,eager:true,surface:'field'}),amount:1});
  const knowledge=(last?.subtitle||'').match(/\+\d+ conocimiento/),money=(last?.subtitle||'').match(/\+£\d+/),sample=(last?.subtitle||'').match(/muestra obtenida: ([^,·]+)/);
  const count=entries.reduce((sum,e)=>sum+e.amount,0);
  return {entries,title:last?.title||'Sigue los rastros',failed:!!last&&!last.species,legacyImage:!entries.length?last?.sprite:null,emptyImage:renderItemArt('binoculars'),reward:[count?('+'+count+' '+(count===1?'avistamiento':'avistamientos')):'',knowledge?.[0],money?.[0],sample?'Muestra: '+sample[1].trim():''].filter(Boolean).join(' · ')||'Observa y completa tu cuaderno de viaje.'};
@@ -3354,7 +3359,7 @@ function fieldProgressModel(){
  if(!id)return {name:'Cuaderno de campo',label:regionIdentifiedCount(region.id)+'/'+region.species.length+' identificadas',percent:100*regionIdentifiedCount(region.id)/region.species.length,goal:'Observa para comenzar tu primer registro.'};
  const st=stage(id),req=st<5?stageRequirements(id,st):null;
  let goal=st>=5?(state.published[id]?'Registro completo · sigue explorando.':'Tu monografía está lista para publicar.'):!req.sightOk?'Observa '+Math.max(0,req.needSight-sight(id))+' ejemplares más.':!req.extraOk?(st===3?'Documenta conducta o dimorfismo.':'Busca un espécimen especial.'):!req.moneyOk||!req.knowledgeOk?'Siguiente etapa: £'+req.money+' y '+req.knowledge+' conocimiento.':'Puedes avanzar una etapa en el Cuaderno.';
- return {id,name:visibleName(id),label:st+'/5 etapas',percent:st>=5?100:Math.min(100,100*sight(id)/Math.max(1,req.needSight)),goal};
+ return {id,name:visibleName(id),label:st+'/5 etapas',percent:st*20,goal};
 }
 function fieldAutomaticModel(cap=automaticSearchCapacity()){
  const helpers=state.helpers||0;
