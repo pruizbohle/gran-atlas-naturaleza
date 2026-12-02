@@ -55,9 +55,13 @@ browserTest('UX-01C · fichas del gabinete, costes y persistencia en móvil', as
  await set(original);
  await selectRoom('samples');
  const cabinet = page.locator('[data-mec01-cabinet="Botánica"]');
- const expand = async () => {
-  if (!await cabinet.evaluate(el => el.open)) await cabinet.locator(':scope > summary').click();
- };
+ const expand = () => cabinet.evaluate(el => {
+  if (el.open) return;
+  return new Promise(resolve => {
+   el.addEventListener('toggle', () => resolve(), {once:true});
+   el.querySelector(':scope > summary').click();
+  });
+ });
  const select = cabinet.locator('[data-mec01-cab-col]');
  await expand();
  await select.selectOption(pl.name);

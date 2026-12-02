@@ -26,10 +26,12 @@ La revisión parte de V5.7.0 Beta GM. Durante UX-01, la publicación de versione
 | UX-01A | Estabilidad de Taller y Sociedad, acceso GM, estructura global, viewport y desplazamiento | Implementada para revisión del propietario. Validación Android pendiente |
 | UX-01B | Compactación global, jerarquía de acciones y textos bajo demanda | Implementada para revisión del propietario. [Entrega UX-01B](docs/ux01b/README.md) |
 | UX-01C | Museo, coleccionables, artefactos, muestras paleontológicas e ingredientes | Implementada para revisión del propietario en `ux-01c/museo-movil`. [Entrega UX-01C](docs/ux01c/README.md) |
-| UX-01D | Atlas, encuadre adaptativo y composición de Campo | Pendiente |
+| UX-01D | Atlas, encuadre adaptativo y composición de Campo | Implementada para revisión del propietario en `ux-01d/atlas-campo`. [Entrega UX-01D](docs/ux01d/README.md) |
 | UX-01E | Campamento, escala y prioridad de actividades, traslado de mejoras a Investigación | Pendiente |
 | UX-01F | Rediseño de Inventario | Pendiente de especificación del propietario |
 | UX-01G | Auditoría visual y funcional integral y nueva APK GM privada de validación | Pendiente de integrar UX-01A a UX-01F, incluido Inventario |
+
+UX-01G incluye la revisión de Botánica, la posición de las vitrinas animales, las reconstrucciones a 320 px, los SVG paleontológicos heredados, la altura del marco y la validación de Taller y Sociedad en Android físico. [Pendientes de auditoría](docs/ux01d/README.md#pendientes-de-ux-01g)
 
 ## Completado
 
