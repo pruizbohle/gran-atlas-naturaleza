@@ -1,0 +1,64 @@
+sector,nivel,etapa,recurso,formato,ancho_px,alto_px,alfa_no_nulo_x_y_x2_y2,alfa_32_x_y_x2_y2,proporcion_efectiva,caja_ancho_porcentaje,caja_alto_porcentaje,huella_ancho_porcentaje,huella_alto_porcentaje,ancla_x,ancla_y,uso
+shipyard,1,Embarcadero,www/art-camp-02/arte/shipyard-1-384.webp,WEBP,384,269,96 193 288 264,96 193 288 264,2.704,33.23,15.52,16.62,4.1,42,32,Plano y ficha MEC-02
+shipyard,1,Embarcadero,www/art-camp-02/arte/shipyard-1-768.webp,WEBP,768,538,192 385 575 527,192 385 575 527,2.697,33.23,15.52,16.62,4.1,42,32,Plano y ficha MEC-02
+shipyard,2,Muelle,www/art-camp-02/arte/shipyard-2-384.webp,WEBP,384,269,72 132 312 264,72 132 312 264,1.818,30.69,14.33,19.18,7.03,42,32,Plano y ficha MEC-02
+shipyard,2,Muelle,www/art-camp-02/arte/shipyard-2-768.webp,WEBP,768,538,144 262 623 527,144 262 623 527,1.808,30.69,14.33,19.18,7.03,42,32,Plano y ficha MEC-02
+shipyard,3,Astillero,www/art-camp-02/arte/shipyard-3-384.webp,WEBP,384,269,50 99 334 264,50 99 334 264,1.721,26.25,12.26,19.41,7.52,42,32,Plano y ficha MEC-02
+shipyard,3,Astillero,www/art-camp-02/arte/shipyard-3-768.webp,WEBP,768,538,100 196 668 527,100 196 668 527,1.716,26.25,12.26,19.41,7.52,42,32,Plano y ficha MEC-02
+shipyard,4,Dársena,www/art-camp-02/arte/shipyard-4-384.webp,WEBP,384,269,28 62 356 264,28 62 356 264,1.624,23.84,11.14,20.37,8.36,42,32,Plano y ficha MEC-02
+shipyard,4,Dársena,www/art-camp-02/arte/shipyard-4-768.webp,WEBP,768,538,56 123 712 527,56 123 712 527,1.624,23.84,11.14,20.37,8.36,42,32,Plano y ficha MEC-02
+shipyard,5,Puerto científico,www/art-camp-02/arte/shipyard-5-384.webp,WEBP,384,269,7 96 376 264,7 96 376 264,2.196,28.52,13.32,27.41,8.32,42,32,Plano y ficha MEC-02
+shipyard,5,Puerto científico,www/art-camp-02/arte/shipyard-5-768.webp,WEBP,768,538,15 191 752 527,15 191 752 527,2.193,28.52,13.32,27.41,8.32,42,32,Plano y ficha MEC-02
+caravan,1,Carreta,www/art-camp-02/arte/caravan-1-384.webp,WEBP,384,269,96 149 288 264,96 149 288 264,1.67,13.41,6.26,6.71,2.68,75,32,Plano y ficha MEC-02
+caravan,1,Carreta,www/art-camp-02/arte/caravan-1-768.webp,WEBP,768,538,192 296 575 527,192 296 575 527,1.658,13.41,6.26,6.71,2.68,75,32,Plano y ficha MEC-02
+caravan,2,Caravana equipada,www/art-camp-02/arte/caravan-2-384.webp,WEBP,384,269,77 96 307 264,77 96 307 264,1.369,11.53,5.38,6.91,3.36,75,32,Plano y ficha MEC-02
+caravan,2,Caravana equipada,www/art-camp-02/arte/caravan-2-768.webp,WEBP,768,538,153 191 614 527,153 191 614 527,1.372,11.53,5.38,6.91,3.36,75,32,Plano y ficha MEC-02
+caravan,3,Convoy,www/art-camp-02/arte/caravan-3-384.webp,WEBP,384,269,50 80 334 264,50 80 334 264,1.543,16.28,7.6,12.04,5.2,75,32,Plano y ficha MEC-02
+caravan,3,Convoy,www/art-camp-02/arte/caravan-3-768.webp,WEBP,768,538,100 159 668 527,100 159 668 527,1.543,16.28,7.6,12.04,5.2,75,32,Plano y ficha MEC-02
+caravan,4,Estación comercial,www/art-camp-02/arte/caravan-4-384.webp,WEBP,384,269,28 67 356 264,28 67 356 264,1.665,15.48,7.23,13.22,5.3,75,32,Plano y ficha MEC-02
+caravan,4,Estación comercial,www/art-camp-02/arte/caravan-4-768.webp,WEBP,768,538,56 134 712 527,56 134 712 527,1.669,15.48,7.23,13.22,5.3,75,32,Plano y ficha MEC-02
+caravan,5,Central comercial,www/art-camp-02/arte/caravan-5-384.webp,WEBP,384,269,7 20 376 264,7 20 376 264,1.512,19.23,8.98,18.48,8.15,75,32,Plano y ficha MEC-02
+caravan,5,Central comercial,www/art-camp-02/arte/caravan-5-768.webp,WEBP,768,538,15 39 752 527,15 39 752 527,1.51,19.23,8.98,18.48,8.15,75,32,Plano y ficha MEC-02
+workshop,1,Mesa de trabajo,www/art-camp-02/arte/workshop-1-384.webp,WEBP,384,269,96 145 288 264,96 145 288 264,1.613,8.38,3.91,4.19,1.73,24,59,Plano y ficha MEC-02
+workshop,1,Mesa de trabajo,www/art-camp-02/arte/workshop-1-768.webp,WEBP,768,538,192 288 575 527,192 288 575 527,1.603,8.38,3.91,4.19,1.73,24,59,Plano y ficha MEC-02
+workshop,2,Taller artesanal,www/art-camp-02/arte/workshop-2-384.webp,WEBP,384,269,74 96 309 264,74 96 309 264,1.399,12.66,5.91,7.75,3.69,24,59,Plano y ficha MEC-02
+workshop,2,Taller artesanal,www/art-camp-02/arte/workshop-2-768.webp,WEBP,768,538,148 191 619 527,148 191 619 527,1.402,12.66,5.91,7.75,3.69,24,59,Plano y ficha MEC-02
+workshop,3,Taller científico,www/art-camp-02/arte/workshop-3-384.webp,WEBP,384,269,50 70 334 264,50 70 334 264,1.464,12.96,6.05,9.59,4.37,24,59,Plano y ficha MEC-02
+workshop,3,Taller científico,www/art-camp-02/arte/workshop-3-768.webp,WEBP,768,538,100 138 668 527,100 138 668 527,1.46,12.96,6.05,9.59,4.37,24,59,Plano y ficha MEC-02
+workshop,4,Taller especializado,www/art-camp-02/arte/workshop-4-384.webp,WEBP,384,269,28 66 356 264,28 66 356 264,1.657,11.85,5.53,10.12,4.07,24,59,Plano y ficha MEC-02
+workshop,4,Taller especializado,www/art-camp-02/arte/workshop-4-768.webp,WEBP,768,538,56 131 712 527,56 131 712 527,1.657,11.85,5.53,10.12,4.07,24,59,Plano y ficha MEC-02
+workshop,5,Laboratorio,www/art-camp-02/arte/workshop-5-384.webp,WEBP,384,269,7 18 376 264,7 18 376 264,1.5,20.16,9.41,19.37,8.61,24,59,Plano y ficha MEC-02
+workshop,5,Laboratorio,www/art-camp-02/arte/workshop-5-768.webp,WEBP,768,538,15 35 752 527,15 35 752 527,1.498,20.16,9.41,19.37,8.61,24,59,Plano y ficha MEC-02
+excavations,1,Pozo exploratorio,www/art-camp-02/arte/excavations-1-384.webp,WEBP,384,269,96 172 288 264,96 172 288 261,2.087,12.26,5.72,6.13,1.94,76,59,Plano y ficha MEC-02
+excavations,1,Pozo exploratorio,www/art-camp-02/arte/excavations-1-768.webp,WEBP,768,538,192 343 575 527,192 343 574 521,2.082,12.26,5.72,6.13,1.94,76,59,Plano y ficha MEC-02
+excavations,2,Excavación,www/art-camp-02/arte/excavations-2-384.webp,WEBP,384,269,72 147 312 264,72 147 312 262,2.051,15.7,7.33,9.82,3.19,76,59,Plano y ficha MEC-02
+excavations,2,Excavación,www/art-camp-02/arte/excavations-2-768.webp,WEBP,768,538,144 292 623 527,145 292 622 523,2.038,15.7,7.33,9.82,3.19,76,59,Plano y ficha MEC-02
+excavations,3,Yacimiento,www/art-camp-02/arte/excavations-3-384.webp,WEBP,384,269,50 99 334 264,51 100 333 260,1.721,18.7,8.73,13.83,5.36,76,59,Plano y ficha MEC-02
+excavations,3,Yacimiento,www/art-camp-02/arte/excavations-3-768.webp,WEBP,768,538,100 198 668 527,101 200 666 520,1.726,18.7,8.73,13.83,5.36,76,59,Plano y ficha MEC-02
+excavations,4,Complejo paleontológico,www/art-camp-02/arte/excavations-4-384.webp,WEBP,384,269,28 77 356 264,29 78 355 262,1.754,28.18,13.16,24.07,9.15,76,59,Plano y ficha MEC-02
+excavations,4,Complejo paleontológico,www/art-camp-02/arte/excavations-4-768.webp,WEBP,768,538,56 153 712 527,57 155 710 524,1.754,28.18,13.16,24.07,9.15,76,59,Plano y ficha MEC-02
+excavations,5,Instituto paleontológico,www/art-camp-02/arte/excavations-5-384.webp,WEBP,384,269,7 82 376 264,7 82 376 264,2.027,35.57,16.61,34.18,11.24,76,59,Plano y ficha MEC-02
+excavations,5,Instituto paleontológico,www/art-camp-02/arte/excavations-5-768.webp,WEBP,768,538,15 163 752 527,16 163 752 526,2.025,35.57,16.61,34.18,11.24,76,59,Plano y ficha MEC-02
+surveys,1,Reconocimiento,www/art-camp-02/arte/surveys-1-384.webp,WEBP,384,269,114 130 269 264,114 130 269 264,1.157,9.28,4.34,3.75,2.16,23.5,87,Plano y ficha MEC-02
+surveys,1,Reconocimiento,www/art-camp-02/arte/surveys-1-768.webp,WEBP,768,538,229 258 538 527,229 258 538 527,1.149,9.28,4.34,3.75,2.16,23.5,87,Plano y ficha MEC-02
+surveys,2,Estación de reconocimiento,www/art-camp-02/arte/surveys-2-384.webp,WEBP,384,269,72 96 312 264,72 96 312 264,1.429,9.02,4.21,5.64,2.63,23.5,87,Plano y ficha MEC-02
+surveys,2,Estación de reconocimiento,www/art-camp-02/arte/surveys-2-768.webp,WEBP,768,538,144 191 623 527,144 191 623 527,1.426,9.02,4.21,5.64,2.63,23.5,87,Plano y ficha MEC-02
+surveys,3,Estación topográfica,www/art-camp-02/arte/surveys-3-384.webp,WEBP,384,269,87 65 297 264,87 65 297 264,1.055,6.9,3.22,3.78,2.38,23.5,87,Plano y ficha MEC-02
+surveys,3,Estación topográfica,www/art-camp-02/arte/surveys-3-768.webp,WEBP,768,538,174 129 594 527,174 129 594 527,1.055,6.9,3.22,3.78,2.38,23.5,87,Plano y ficha MEC-02
+surveys,4,Centro de estudios,www/art-camp-02/arte/surveys-4-384.webp,WEBP,384,269,52 34 331 264,52 34 331 264,1.213,7.83,3.66,5.69,3.13,23.5,87,Plano y ficha MEC-02
+surveys,4,Centro de estudios,www/art-camp-02/arte/surveys-4-768.webp,WEBP,768,538,105 67 663 527,105 67 663 527,1.213,7.83,3.66,5.69,3.13,23.5,87,Plano y ficha MEC-02
+surveys,5,Centro de prospección,www/art-camp-02/arte/surveys-5-384.webp,WEBP,384,269,7 98 376 264,7 98 376 264,2.223,19.77,9.23,19.0,5.7,23.5,87,Plano y ficha MEC-02
+surveys,5,Centro de prospección,www/art-camp-02/arte/surveys-5-768.webp,WEBP,768,538,15 195 752 527,15 195 752 527,2.22,19.77,9.23,19.0,5.7,23.5,87,Plano y ficha MEC-02
+central-camp,1,Fogón,www/art-camp-02/arte/central-camp-1-384.webp,WEBP,384,269,96 207 288 264,96 207 288 264,3.368,9.49,4.43,4.74,0.94,75,87,Fogón en producción
+central-camp,1,Fogón,www/art-camp-02/arte/central-camp-1-768.webp,WEBP,768,538,192 414 575 527,192 414 575 527,3.389,9.49,4.43,4.74,0.94,75,87,Fogón en producción
+central-camp,2,Refugio,www/art-camp-02/arte/central-camp-2-384.webp,WEBP,384,269,72 118 312 264,72 118 312 264,1.644,13.26,6.19,8.29,3.36,75,87,Biblioteca y laboratorio
+central-camp,2,Refugio,www/art-camp-02/arte/central-camp-2-768.webp,WEBP,768,538,144 236 623 527,144 236 623 527,1.646,13.26,6.19,8.29,3.36,75,87,Biblioteca y laboratorio
+central-camp,3,Campamento organizado,www/art-camp-02/arte/central-camp-3-384.webp,WEBP,384,269,50 125 334 264,50 125 334 264,2.043,16.94,7.91,12.53,4.09,75,87,Biblioteca y laboratorio
+central-camp,3,Campamento organizado,www/art-camp-02/arte/central-camp-3-768.webp,WEBP,768,538,100 249 668 527,100 249 668 527,2.043,16.94,7.91,12.53,4.09,75,87,Biblioteca y laboratorio
+central-camp,4,Base de expediciones,www/art-camp-02/arte/central-camp-4-384.webp,WEBP,384,269,28 68 356 264,28 68 356 264,1.673,22.04,10.29,18.82,7.5,75,87,Biblioteca y laboratorio
+central-camp,4,Base de expediciones,www/art-camp-02/arte/central-camp-4-768.webp,WEBP,768,538,56 136 712 527,57 136 712 527,1.678,22.04,10.29,18.82,7.5,75,87,Biblioteca y laboratorio
+central-camp,5,Sede de la expedición,www/art-camp-02/arte/central-camp-5-384.webp,WEBP,384,269,7 54 376 264,7 54 376 264,1.757,22.95,10.72,22.06,8.37,75,87,Biblioteca y laboratorio
+central-camp,5,Sede de la expedición,www/art-camp-02/arte/central-camp-5-768.webp,WEBP,768,538,15 107 752 527,15 107 752 527,1.755,22.95,10.72,22.06,8.37,75,87,Biblioteca y laboratorio
+campamento,,Fondo de producción,www/img/campamento-art-camp-03.webp,WEBP,1024,1536,opaco,,,,,,,,,Fondo de producción
+campamento,,Fondo de respaldo,www/img/campamento-fondo.webp,WEBP,900,1350,opaco,,,,,,,,,Fondo de respaldo
+campamento,,Icono global y emblema anterior de Tienda,www/iconoteca/arte/campamento.webp,WEBP,128,128,5 20 122 107,,,,,,,,,Icono global y emblema anterior de Tienda
