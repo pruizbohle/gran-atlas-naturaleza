@@ -34,7 +34,7 @@
     const reg=document.querySelector('.frame-region');
     if(reg&&r&&reg.textContent!==r)reg.textContent=r;
   }
-  function title(tab){const t=tab||currentTab();if(name.textContent!==LABELS[t])name.textContent=LABELS[t]||'';document.body.dataset.frameTab=t;}
+  function title(tab){const t=tab||currentTab();if(document.body.dataset.frameTab&&document.body.dataset.frameTab!==t)close();if(name.textContent!==LABELS[t])name.textContent=LABELS[t]||'';document.body.dataset.frameTab=t;}
   function close(){
     if(!open)return;
     document.body.classList.remove('fr-pop-guia','fr-pop-brujula','fr-sheet');
