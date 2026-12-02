@@ -12,3 +12,14 @@ La comparación parte de `eb24165e`, punta local y remota de UX-01B. El Museo co
 | Diálogos | La ficha de Museo conservaba `window.scrollY`, aunque el contenedor móvil que se desplaza es `#panel`. Varios repintados cerraban la ficha y eliminaban su botón de origen. Inventario ya tiene un diálogo independiente. |
 
 Se midió el canal alfa de los 504 WebP de 128 px del manifiesto con transparencia y contenido. La mediana del lado visible más largo es 89,1 %. Seis piezas HUE ocupan entre 57,8 % y 81,3 % de su caja. Se ajustarán solo esas miniaturas para aprovechar el margen interno. Los archivos, sus proporciones y las láminas de consulta se conservan.
+
+## Recursos paleontológicos
+
+| Piezas | Recurso de partida | Trabajo pendiente de arte |
+| --- | --- | --- |
+| T. rex, Triceratops, Estegosaurio y Espinosaurio | SVG en línea de `museumCardArt`. Sin lámina equivalente en el manifiesto. | Láminas de perfil con esqueleto y rasgos diagnósticos. |
+| Anquilosaurio, Iguanodonte, Paquicefalosaurio y Carnotauro | SVG en línea de `museumCardArt`. Sin lámina equivalente en el manifiesto. | Priorizar la identificación visual de cola, pulgar, cúpula craneana y cuernos. |
+| Fósil catalogado, Registro de huellas antiguas, Archivo de pisadas fósiles y Estudio de estratos antiguos | SVG en línea de `museumCardArt`. Sin lámina equivalente en el manifiesto. | Una placa de fósil, dos estampas de icnitas diferenciadas y una sección de estratos. |
+| Fragmentos, huesos, cráneos y componentes | Iconografía de objetos, con WebP y variantes SVG según el identificador. | Conservar iconos funcionales y revisar legibilidad en la caja de 40 px al sustituirlos. |
+
+UX-01C conserva estos recursos. La caja de reconstrucciones y las cajas de ingredientes aplican tamaños independientes. El Taller convencional ya utiliza miniaturas de 36 px y conserva su presentación.
