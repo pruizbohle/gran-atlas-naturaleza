@@ -496,6 +496,8 @@
 }
 
 .field-game .field-animal-sprite {
+  position: relative;
+  isolation: isolate;
   display: grid;
   place-items: center;
   flex: none;
@@ -503,6 +505,24 @@
   height: auto;
   aspect-ratio: 1;
   max-height: none;
+}
+
+.field-game .field-animal::before {
+  content: none;
+}
+
+.field-game .field-animal-sprite::before {
+  content: '';
+  position: absolute;
+  inset: auto 22% 6%;
+  height: 4%;
+  border-radius: 50%;
+  background: #263c3414;
+  z-index: -1;
+}
+
+.field-game .field-stage:has(.landscape-oceano, .landscape-profundidades, .landscape-arrecife) .field-animal-sprite::before {
+  content: none;
 }
 
 .field-game .field-animal-sprite .atlas-art-frame {
