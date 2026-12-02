@@ -88,6 +88,10 @@ browserTest('UX-01C · fichas del gabinete, costes y persistencia en móvil', as
  assert.ok(await dialog.isVisible());
  assert.match(await dialog.innerText(),/En posesión\s*3\s*Disponibles\s*2/);
  await capture('gabinete-duplicado');
+ await page.evaluate(() => AtlasI18n.selectLanguage('en'));
+ assert.equal(await action('mec01-cab-withdraw').innerText(),'Remove from display');
+ await page.evaluate(() => AtlasI18n.selectLanguage('es'));
+ assert.equal(await action('mec01-cab-withdraw').innerText(),'Retirar de la vitrina');
  assert.equal((await read()).inventory['BOT-01'],3);
  assert.ok((await read()).museum.cabinets['Botánica'].includes('BOT-01'));
  await page.keyboard.press('Escape');
