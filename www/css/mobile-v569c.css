@@ -370,3 +370,30 @@
 .m27-catalog .m27-plate .m27-question {
   font-size: clamp(24px, 8vw, 48px);
 }
+
+@media (min-width: 350px) and (max-width: 700px) {
+  .m27-mounts > .m27-piece {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+  }
+
+  .m27-mounts .m27-plate {
+    grid-row: span 3;
+    align-content: center;
+    align-self: stretch;
+    border-inline-end: 1px solid #d0bc96;
+  }
+
+  .m27-mounts :is(.m27-materials, .m27-notice, .m27-actions) {
+    grid-column: 2;
+  }
+
+  .m27-mounts .m27-materials {
+    gap: 2px;
+  }
+
+  .m27-mounts .owned .m27-actions {
+    align-self: center;
+  }
+}
