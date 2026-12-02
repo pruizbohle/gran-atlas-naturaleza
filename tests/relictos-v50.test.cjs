@@ -201,7 +201,11 @@ test('research, voyages, documentary jobs and Field report distinct clues withou
   game.setRoom();
   game.museumAction3270('catalog-relict', game.museumToken3270('relict', target.id));
   assert.equal(game.state.museum.relicts[target.id], undefined);
-  assert.equal(game.museumModalModel3270(game.museumToken3270('relict', target.id)), null);
+  const dossier = game.museumModalModel3270(game.museumToken3270('relict', target.id));
+  assert.equal(dossier.owned, false);
+  assert.equal(dossier.art, '');
+  assert.equal(dossier.latin, '');
+  assert.equal(dossier.description, '');
   const { currentRegion, habitat, time, season } = game.state;
   const pool = game.eligibleSpecies(currentRegion, habitat, time, season);
   rolls(...(pool.length ? [.99999, .00299] : [.00299]));

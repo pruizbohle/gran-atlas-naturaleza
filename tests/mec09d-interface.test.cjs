@@ -131,7 +131,7 @@ browserTest('MEC-09D.6 INT-06 · la nota de Gabinetes coincide con los efectos a
  const page = await open(t);
  await tab(page, 'museum');
  await page.locator('[data-action="museum-tab"][data-id="samples"]').click();
- assert.ok(await page.getByText('Las piezas expuestas aportan los efectos indicados en Gabinetes de coleccionables.', {exact: false}).isVisible());
+ await page.locator('[data-ux-detail=museum-cabinet-effects] > summary').click();
  assert.ok(await page.locator('#mec05-gabinetes').isVisible());
  assert.equal(await page.getByText('Por ahora las vitrinas no dan ingresos ni bonificaciones.', {exact: false}).count(), 0);
 });

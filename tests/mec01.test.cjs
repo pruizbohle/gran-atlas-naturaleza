@@ -179,16 +179,16 @@ test('MEC-01 · 8. un gabinete muestra todas las piezas disponibles, con paginac
  const cab=()=>h.elements.panel.innerHTML.split('data-mec01-cabinet="Botánica"')[1].split('data-mec01-cabinet=')[0];
  assert.ok(cab().includes('Página 1 de '+P+' · '+N+' piezas'));
  const seen=new Set();
- for(let page=0;page<P;page++){h.A.mec01('mec01-cab-page','Botánica|'+page);for(const m of cab().matchAll(/data-action="mec01-cab-expose" data-id="([^"]+)"/g))seen.add(m[1]);}
+ for(let page=0;page<P;page++){h.A.mec01('mec01-cab-page','Botánica|'+page);for(const m of cab().matchAll(/data-mec01-cab-piece="([^"]+)"/g))seen.add(m[1]);}
  assert.equal(seen.size,N,'todas las piezas son accesibles (antes solo 12)');
  // Búsqueda y filtros.
  const ev=(type,dataset,value)=>{const el={dataset,value};for(const cb of h.elements.panel.listeners[type]||[])cb({target:el});};
  ev('input',{mec01CabQuery:'Botánica'},'loto');
- deq([...cab().matchAll(/data-action="mec01-cab-expose" data-id="([^"]+)"/g)].map(m=>m[1]).sort(),['BOT-08','SEM-08']);
+ deq([...cab().matchAll(/data-mec01-cab-piece="([^"]+)"/g)].map(m=>m[1]).sort(),['BOT-08','SEM-08']);
  ev('input',{mec01CabQuery:'Botánica'},'');ev('change',{mec01CabCol:'Botánica'},'Pigmentos del mundo');
  assert.match(cab(),/12 piezas disponibles para exponer/);
  ev('change',{mec01CabRar:'Botánica'},'3');
- deq([...cab().matchAll(/data-action="mec01-cab-expose" data-id="([^"]+)"/g)].map(m=>m[1]),['PIG-12']);
+ deq([...cab().matchAll(/data-mec01-cab-piece="([^"]+)"/g)].map(m=>m[1]),['PIG-12']);
  // Capacidad: 20 casillas en el nivel 5.
  for(const it of bot)h.A.mec01('mec01-cab-expose',it.id);
  assert.equal(s.museum.cabinets['Botánica'].length,20);

@@ -329,3 +329,44 @@
 .m27-mounts .m27-plate > strong {
   overflow-wrap: break-word;
 }
+
+.m27-notice {
+  margin: 6px 8px;
+  color: #5c513b;
+  font: 12px/1.4 system-ui, sans-serif;
+}
+
+.m27-blocked {
+  border-inline-start: 3px solid #9e6a3f;
+  padding-inline-start: 8px;
+}
+
+.m27-dialog {
+  --museum-inset-top: calc(10px + env(safe-area-inset-top, 0px));
+  --museum-inset-right: calc(10px + env(safe-area-inset-right, 0px));
+  --museum-inset-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  --museum-inset-left: calc(10px + env(safe-area-inset-left, 0px));
+  inset: var(--museum-inset-top) var(--museum-inset-right) var(--museum-inset-bottom) var(--museum-inset-left);
+  width: min(510px, calc(100vw - var(--museum-inset-left) - var(--museum-inset-right)));
+  max-height: calc(100dvh - var(--museum-inset-top) - var(--museum-inset-bottom));
+}
+
+.m27-dialog .m27-requirements {
+  margin-top: 8px;
+}
+
+.m27-dialog .m27-dialog-art > :is(img, svg) {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.m27-plate .silhouette img,
+.m27-dialog-art.silhouette > :is(img, svg) {
+  filter: grayscale(1);
+  opacity: .53;
+}
+
+.m27-catalog .m27-plate .m27-question {
+  font-size: clamp(24px, 8vw, 48px);
+}
