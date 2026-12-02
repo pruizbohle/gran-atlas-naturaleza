@@ -687,3 +687,144 @@
     font-size: 12px;
   }
 }
+
+/* Campamento UX-01E1. The scene uses its own viewport and the original terrain. */
+.cp-e1-camp {
+  width: 100%;
+}
+
+.cp3430-plan.cp-e1-plan {
+  container-type: size;
+  width: min(100%, 55dvh, 520px);
+  height: clamp(360px, 73dvh, 730px);
+  max-height: none;
+  aspect-ratio: auto;
+  background-size: 100% auto;
+  background-position: center 72%;
+}
+
+.cp3430-plan.cp-e1-plan .cp-e1-building {
+  /* Project the terrain's anchor from its 2:3 format into the visible background. */
+  --cp-ground-y: calc(72cqh + var(--cp-zone-y) * 1cqw);
+  --cp-limit-height: min(20cqh, calc(var(--cp-ground-y) - 8px));
+  --cp-building-width: min(calc(var(--cp-target) * 1cqw), calc(var(--cp-limit-height) * var(--cp-ratio)));
+  --cp-building-height: calc(var(--cp-building-width) / var(--cp-ratio));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 2px;
+  left: calc(var(--cp-zone-x) * 1cqw - var(--cp-pin-x) * var(--cp-building-width));
+  top: calc(var(--cp-ground-y) - var(--cp-pin-y) * var(--cp-building-height));
+  right: auto;
+  bottom: auto;
+  width: var(--cp-building-width);
+  height: auto;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.cp-e1-art {
+  position: relative;
+  flex: none;
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--cp-ratio);
+  pointer-events: none;
+}
+
+.cp-e1-building .cp-e1-art {
+  width: var(--cp-building-width);
+}
+
+.cp-e1-art img {
+  position: absolute;
+  top: var(--cp-img-top);
+  left: var(--cp-img-left);
+  display: block;
+  width: var(--cp-img-width);
+  max-width: none;
+  height: auto;
+}
+
+.cp-e1-label {
+  display: grid;
+  justify-items: center;
+  gap: 1px;
+  width: max-content;
+  max-width: 42cqw;
+  padding: 2px 5px;
+  border: 1px solid #9e884f;
+  border-radius: 5px;
+  background: #f9edcf;
+  color: #2b3b2a;
+  text-align: center;
+}
+
+.cp3430-plan.cp-e1-plan .cp3430-state {
+  margin: 0;
+  font: 600 10px/1.15 system-ui, sans-serif;
+}
+
+.cp-e1-camp .cp3430-summary {
+  max-width: 520px;
+  min-height: 22px;
+  margin: 4px auto 0;
+  padding: 3px 6px;
+  font: 600 11px/1.2 system-ui, sans-serif;
+}
+
+.cp-e1-section {
+  position: relative;
+  padding-right: 126px;
+}
+
+.cp-e1-section nav {
+  margin-right: -126px;
+}
+
+.cp-e1-portrait {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: min(122px, 28vw);
+  height: 62px;
+  overflow: clip;
+}
+
+.cp-e1-portrait .cp-e1-art {
+  width: min(94%, calc(52px * var(--cp-ratio)));
+}
+
+@media (max-width: 700px) {
+  .cp3430-plan.cp-e1-plan {
+    width: 100%;
+    height: clamp(326px, calc(var(--frame-vh) - 232px - var(--frame-safe-top) - var(--frame-safe-bottom)), calc(150vw - 24px));
+  }
+
+  .cp3430-section.cp-e1-section {
+    grid-template-columns: 44px minmax(0, 1fr) min(108px, 27vw);
+    padding-right: 0;
+  }
+
+  .cp-e1-section nav {
+    grid-column: 1 / -1;
+    margin-right: 0;
+  }
+
+  .cp-e1-section .cp-e1-portrait {
+    position: static;
+    height: 46px;
+    width: 100%;
+  }
+
+  .cp-e1-portrait .cp-e1-art {
+    width: min(94%, calc(43px * var(--cp-ratio)));
+  }
+}

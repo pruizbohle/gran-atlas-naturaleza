@@ -7920,7 +7920,8 @@ renderPanel=function(){
   if(cp3430.active&&tab==='museum'&&!['fossils','relicts'].includes(state.museumView)){cp3430.active=false;cp3430.facility=null;}
  }
  cpOriginalRender3430();document.body.classList.toggle('cp3430-camp-open',cp3430.mode==='new'&&(cp3430.active||tab==='expeditions'));document.body.classList.toggle('cp3430-workshop',cp3430.mode==='new'&&cp3430.active&&cp3430.facility==='workshop');
- if(cp3430.mode==='new'&&cp3430.active){panel.insertAdjacentHTML('afterbegin',cpUI3430.section(cp3430.facility,globalThis.AtlasCampMEC02?.ROMAN[globalThis.AtlasCampMEC02.level(state,cp3430.facility)]));if(tab==='museum')cpMuseumPresentation3430();if(cp3430.facility==='workshop')panel.insertAdjacentHTML('beforeend','<button class="cp3430-inventory-link" type="button" data-cp-inventory>Consultar existencias y equipo en Inventario →</button>');document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='expeditions'));document.body.dataset.uxModule='expeditions';}
+ if(cp3430.mode==='new'&&cp3430.active){const camp=globalThis.AtlasCampMEC02,level=camp?.level(state,cp3430.facility);
+  panel.insertAdjacentHTML('afterbegin',cpUI3430.section(cp3430.facility,camp?.ROMAN[level],level));if(tab==='museum')cpMuseumPresentation3430();if(cp3430.facility==='workshop')panel.insertAdjacentHTML('beforeend','<button class="cp3430-inventory-link" type="button" data-cp-inventory>Consultar existencias y equipo en Inventario →</button>');document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='expeditions'));document.body.dataset.uxModule='expeditions';}
  cpPaintAvatar3430();
 };
 const cpSnapshot3430=uxViewSnapshot3410;
@@ -8656,7 +8657,7 @@ if(globalThis.AtlasMuseumCuration3380){
     const result=renderPanelBefore602.apply(this,args);
     const id=campBridgeMEC02.facility();
     if(!id||!C.facility(id))return result;
-    panel.insertAdjacentHTML('beforeend',CUI.card(cardModel602(id)));
+    panel.insertAdjacentHTML('beforeend',CUI.card(cardModel602(id),{showArt:!panel.querySelector('[data-camp-portrait]')}));
     const card=panel.querySelector('[data-mec02-facility]');
     if(id==='workshop'){
      const picker=panel.querySelector('.ux01b-workshop'),recipe=panel.querySelector('.inv340-detail .inv340-recipe');
