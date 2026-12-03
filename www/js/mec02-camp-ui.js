@@ -24,10 +24,11 @@ function badge(f){
 function infrastructure(m){
  const {current,stage,next,roman}=m;
  const preview=stage.level===next?.level;
- const selector=m.facilities.map(f=>`<button type="button" data-action="mec02-infra-select" data-id="${esc(f.id)}" aria-pressed="${f.id===current.id}">${building(f.id,f.level)}<strong>${esc(f.name)} ${f.roman}</strong><small data-infra-status="${esc(f.id)}">${badge(f)}</small></button>`).join('');
+ const compactNames={excavations:'Excava&shy;ciones',surveys:'Prospec&shy;ciones'};
+ const selector=m.facilities.map(f=>`<button type="button" data-action="mec02-infra-select" data-id="${esc(f.id)}" aria-pressed="${f.id===current.id}">${building(f.id,f.level)}<strong>${compactNames[f.id]||esc(f.name)} <span>${f.roman}</span></strong><small data-infra-status="${esc(f.id)}">${badge(f)}</small></button>`).join('');
  const steps=roman.slice(1).map((label,i)=>{
   const level=i+1,relation=level<current.level?'Alcanzado':level===current.level?'Actual':level===next?.level?'Próxima mejora':'Bloqueado';
-  return `<button type="button" class="infra-step ${level<=current.level?'reached':level===next?.level?'next':''}" aria-pressed="${stage.level===level}" aria-label="Nivel ${label}, ${relation}" data-action="mec02-infra-stage" data-id="${level}" ${level>current.level+1?'disabled':''}>${label}</button>`;
+  return `<button type="button" class="infra-step ${level<=current.level?'reached':level===next?.level?'next':'locked'}" aria-pressed="${stage.level===level}" aria-label="Nivel ${label}, ${relation}" data-action="mec02-infra-stage" data-id="${level}" ${level>current.level+1?'disabled':''}>${label}</button>`;
  }).join('');
  const requirements=m.requirements.map(r=>`<li data-infra-requirement="${r.id}"><span>${esc(r.label)}</span><small>${r.met?'Cumplido':r.id==='money'||r.id==='knowledge'?'Insuficiente':'Pendiente'}</small>${r.action?`<button type="button" class="ux3410-link" data-action="ux-open" data-id="${esc(r.action.join('|'))}" ${r.met?'hidden':''}>${r.id==='rank'?'Consultar Sociedad':'Consultar proyecto'}</button>`:''}</li>`).join('');
  return `<section class="mec02-infrastructure" aria-label="Infraestructura">

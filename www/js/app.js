@@ -8694,7 +8694,12 @@ if(globalThis.AtlasMuseumCuration3380){
 
   const syncUpgradeLink602=()=>{
    const id=campBridgeMEC02?.facility(),link=id&&panel.querySelector('[data-cp-infra-link]');
-   if(link)link.classList.toggle('can-upgrade',C.check(state,id).ok);
+   if(!link)return;
+   const available=C.check(state,id).ok;
+   link.classList.toggle('can-upgrade',available);
+   if(available){
+    if(!link.hasAttribute('aria-description'))link.setAttribute('aria-description','Mejora disponible');
+   }else if(link.hasAttribute('aria-description'))link.removeAttribute('aria-description');
   };
   const syncBefore602=syncDevelopment3280;
   syncDevelopment3280=function(now){syncBefore602(now);syncUpgradeLink602();};

@@ -933,3 +933,11 @@
   color: #355837;
   font-weight: bold;
 }
+main#panel .mec02-infrastructure .infra-steps button,
+main#panel .mec02-infrastructure .infra-upgrade { min-height: 44px; }
+.infra-steps .locked { background: #eee6d5; color: #766e60; }
+.infra-selector strong { overflow-wrap: normal; }
+.infra-selector strong span { white-space: nowrap; }
+@media (max-width: 700px) {
+  .er28-research:has(.mec02-infrastructure) .er28-heading { display: none; }
+}
