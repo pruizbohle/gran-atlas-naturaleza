@@ -880,3 +880,46 @@
 .cp-e1-building:hover .cp-e1-label {
   outline: 1px solid #496347;
 }
+
+/* UX-01E2 · progreso estructural dentro de Investigación */
+.mec02-infrastructure { margin: 8px auto; max-width: 680px; }
+.infra-selector, .infra-steps { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 4px; }
+.infra-selector button, .infra-steps button {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: 44px;
+  min-width: 0;
+  padding: 3px 2px;
+  border: 1px solid #b5a47c;
+  border-radius: 6px;
+  background: #faf4e3;
+  color: #314937;
+}
+.infra-selector strong { font-size: clamp(11px, 3.2vw, 14px); overflow-wrap: anywhere; }
+.infra-selector small { font-size: 10px; }
+.infra-selector button[aria-pressed="true"], .infra-steps button[aria-pressed="true"] { background: #dce7cf; border-color: #46644c; }
+.infra-steps { margin: 6px 0; }
+.infra-steps .reached { border-color: #657d59; }
+.infra-steps .next { border-color: #9e793c; }
+.infra-art { display: grid; place-items: center; width: 100%; height: 30px; overflow: clip; }
+.infra-art .cp-e1-art { width: min(92%,calc(29px * var(--cp-ratio))); }
+.infra-project { padding: 8px 10px; border: 1px solid #b5a47c; border-radius: 8px; background: #f8efda; }
+.infra-project header { display: grid; grid-template-columns: 1fr minmax(70px, 29%); align-items: center; gap: 8px; }
+.infra-project h2 { margin: 0; font-size: 1.15rem; }
+.infra-project header p, .infra-benefit { margin: 4px 0; }
+.infra-project .infra-art { height: 57px; }
+.infra-project .infra-art .cp-e1-art { width: min(98%,calc(55px * var(--cp-ratio))); }
+.infra-requirements {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 4px;
+  margin: 5px 0;
+  padding: 0;
+  list-style: none;
+}
+.infra-requirements li { display: grid; align-content: start; border-bottom: 1px dotted #b5a47c; font-size: .84rem; }
+.infra-requirements small { color: #4b5140; }
+.infra-requirements button, .infra-project summary, .infra-upgrade, .infra-return { min-height: 44px; }
+.infra-project summary { align-content: center; }
+.infra-upgrade { width: 100%; }
