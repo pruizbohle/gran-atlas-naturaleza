@@ -28,7 +28,7 @@ La revisión parte de V5.7.0 Beta GM. Durante UX-01, la publicación de versione
 | UX-01C | Museo, coleccionables, artefactos, muestras paleontológicas e ingredientes | Implementada para revisión del propietario en `ux-01c/museo-movil`. [Entrega UX-01C](docs/ux01c/README.md) |
 | UX-01D | Atlas, encuadre adaptativo y composición de Campo | Implementada para revisión del propietario en `ux-01d/atlas-campo`. [Entrega UX-01D](docs/ux01d/README.md) |
 | UX-01E1 | Campamento, escala de edificaciones, composición, accesos y estados de actividades | Implementada para revisión del propietario. [Entrega UX-01E1](docs/ux01e1/README.md) |
-| UX-01E2 | Traslado de las mejoras estructurales de Campamento a Investigación | Pendiente de autorización del propietario |
+| UX-01E2 | Traslado de las mejoras estructurales de Campamento a Investigación · Infraestructura | Implementada para revisión del propietario. [Entrega UX-01E2](docs/ux01e2/README.md) |
 | UX-01F | Rediseño de Inventario | Pendiente de especificación del propietario |
 | UX-01G | Auditoría visual y funcional integral y nueva APK GM privada de validación | Pendiente de integrar UX-01A a UX-01F, incluido Inventario |
 
