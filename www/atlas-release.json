@@ -1,6 +1,6 @@
 {
   "version": "5.7.0",
-  "revision": "gran-atlas-v5.7.0-naturalist-633e976217dc",
+  "revision": "gran-atlas-v5.7.0-naturalist-4c1445963c2a",
   "build": "MEC-09E",
   "v570": {"beta":true,"languages":["es","en"],"gmChannel":"private-build","apk":false},
   "int01": {"collectibles":431,"campStages":30,"campWebP":60,"campBackdrop":"img/campamento-art-camp-03.webp"},

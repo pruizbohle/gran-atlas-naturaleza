@@ -695,8 +695,8 @@
 
 .cp3430-plan.cp-e1-plan {
   container-type: size;
-  width: min(100%, 55dvh, 520px);
-  height: clamp(360px, 73dvh, 730px);
+  width: min(100%, max(260px, calc((100dvh - 500px) * .72)), 520px);
+  height: clamp(360px, calc(100dvh - 500px), 730px);
   max-height: none;
   aspect-ratio: auto;
   background-size: 100% auto;

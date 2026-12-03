@@ -5604,6 +5604,19 @@ panel.addEventListener('toggle',event=>{
 
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{ if(uxRuntime3410)uxRuntime3410.trail=[];tab=b.dataset.tab;renderPanel(); }));
 
+function campReadyFirst(jobs){
+ if(!jobs)return;
+ let firstRunning=null;
+ for(const row of [...jobs.children]){
+  if(!row.classList.contains('ready'))firstRunning??=row;
+  else if(firstRunning){
+   const focused=row.contains(document.activeElement)?document.activeElement:null;
+   jobs.insertBefore(row,firstRunning);
+   focused?.focus({preventScroll:true});
+  }
+ }
+}
+
 function syncMuseumTimers(now=Date.now()){
  if(tab!=='museum')return;
  for(const row of panel.querySelectorAll('[data-prospect-end]')){
@@ -5622,6 +5635,7 @@ function syncMuseumTimers(now=Date.now()){
  });
  // M-3270 BEGIN progress
  if(globalThis.AtlasMuseumUI)globalThis.AtlasMuseumUI.sync(panel,museumTimerModels3270(now));
+ if(campBridgeMEC02?.facility())campReadyFirst(panel.querySelector('#m27-room .m27-jobs'));
  // M-3270 END progress
 }
 function normalizeAutomaticProgress(snapshot){
@@ -7907,12 +7921,16 @@ function cpJobState3430(jobs,available,empty){
  return {kind:available?'available':'locked',label:available?'Acción disponible':empty||'Requisitos pendientes',available};
 }
 function cpModels3430(){
- const prospect=globalThis.AtlasMEC03Actions;
+ const collections=globalThis.AtlasMEC03Actions,config=globalThis.AtlasMEC03;
  const surveyReady=MUSEUM_RELICTS.some(r=>canStartRelictSurvey(r.id))||
-  !!prospect&&REGIONS.some(r=>prospect.canProspect('regional',r.id));
+  !!collections&&!!config&&REGIONS.some(r=>state.regionUnlocked?.[r.id]&&
+   Object.keys(config.PROSPECTIONS).some(type=>collections.canProspect(type,r.id)));
+ const workshopReady=Object.keys(RECIPES).some(canCraft)||
+  Object.keys(V316_MATERIAL_STUDIES).some(id=>canProcessMaterials(id))||
+  !!collections&&!!config&&Object.keys(config.PREPARATIONS).some(collections.canPrepare);
  return {shipyard:cpJobState3430(state.voyages,VOYAGES.some(v=>voyageRoute3280(v).ready),'Rutas no disponibles'),
   caravan:cpJobState3430(state.commerce.jobs,TRADE_ROUTES.some(tradeCanStart3300),'Rutas no disponibles'),
-  workshop:cpJobState3430([],Object.keys(RECIPES).some(canCraft),'Materiales pendientes'),
+  workshop:cpJobState3430([],workshopReady,'Materiales pendientes'),
   excavations:cpJobState3430(state.museum.excavations,MUSEUM_DIG_SITES.some(d=>canStartExcavation(d.id)),'Requisitos pendientes'),
   surveys:cpJobState3430(state.museum.relictSurveys,surveyReady,'Expedientes pendientes')};
 }
@@ -8727,7 +8745,7 @@ if(globalThis.AtlasMuseumCuration3380){
       let jobs=room.querySelector('.m27-jobs');
       if(geoJobs&&jobs){jobs.append(...geoJobs.children);geoJobs.remove();}
       else if(geoJobs){room.prepend(geoJobs);jobs=geoJobs;}
-      if(jobs){const ordered=[...jobs.children].sort((a,b)=>Number(b.classList.contains('ready'))-Number(a.classList.contains('ready')));jobs.append(...ordered);}
+      campReadyFirst(jobs);
       const massClaim=card?.querySelector('[data-action="mec02-collect-all"]:enabled')?.closest('.mec02-row');
       if(massClaim)room.prepend(massClaim);
       const sites=room.querySelector('.m27-sites');
