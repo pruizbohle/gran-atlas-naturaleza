@@ -923,3 +923,13 @@
 .infra-requirements button, .infra-project summary, .infra-upgrade, .infra-return { min-height: 44px; }
 .infra-project summary { align-content: center; }
 .infra-upgrade { width: 100%; }
+.infra-requirements [hidden] { display: none; }
+.mec02-operational { padding: 6px 8px; margin: 6px 0 8px; }
+.mec02-operational > .small { margin: 0; }
+.cp3430-section nav .cp-infra-link { border-color: #7e8c62; }
+.cp-infra-link.can-upgrade::after {
+  content: '↑';
+  padding-left: 4px;
+  color: #355837;
+  font-weight: bold;
+}

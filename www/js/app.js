@@ -7963,7 +7963,7 @@ renderPanel=function(){
  }
  cpOriginalRender3430();document.body.classList.toggle('cp3430-camp-open',cp3430.mode==='new'&&(cp3430.active||tab==='expeditions'));document.body.classList.toggle('cp3430-workshop',cp3430.mode==='new'&&cp3430.active&&cp3430.facility==='workshop');
  if(cp3430.mode==='new'&&cp3430.active){const camp=globalThis.AtlasCampMEC02,level=camp?.level(state,cp3430.facility);
-  panel.insertAdjacentHTML('afterbegin',cpUI3430.section(cp3430.facility,camp?.ROMAN[level],level));if(tab==='museum')cpMuseumPresentation3430();if(cp3430.facility==='workshop')panel.insertAdjacentHTML('beforeend','<button class="cp3430-inventory-link" type="button" data-cp-inventory>Consultar existencias y equipo en Inventario →</button>');document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='expeditions'));document.body.dataset.uxModule='expeditions';}
+  panel.insertAdjacentHTML('afterbegin',cpUI3430.section(cp3430.facility,camp?.ROMAN[level],level,!!infrastructureMEC02));if(tab==='museum')cpMuseumPresentation3430();if(cp3430.facility==='workshop')panel.insertAdjacentHTML('beforeend','<button class="cp3430-inventory-link" type="button" data-cp-inventory>Consultar existencias y equipo en Inventario →</button>');document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='expeditions'));document.body.dataset.uxModule='expeditions';}
  cpPaintAvatar3430();
 };
 const cpSnapshot3430=uxViewSnapshot3410;
@@ -7971,7 +7971,7 @@ uxViewSnapshot3410=function(){return {...cpSnapshot3430(),camp3430:{active:cp343
 const cpNavigate3430=uxNavigate3410;
 uxNavigate3410=function(type,id){if(cp3430.mode==='new'){const dest=cpTarget3430(type,id);cp3430.pending=dest||'';}const result=cpNavigate3430(type,id);if(!result)cp3430.pending=null;return result;};
 const cpBack3430=uxBack3410;
-uxBack3410=function(){const view=uxRuntime3410.trail.at(-1);if(view?.camp3430){cp3430.active=view.camp3430.active;cp3430.facility=view.camp3430.facility;cp3430.pending=null;}return cpBack3430();};
+uxBack3410=function(){const view=uxRuntime3410.trail.at(-1),fromInfrastructure=tab==='research'&&!!developmentUI3280.infrastructure;if(view?.camp3430){cp3430.active=view.camp3430.active;cp3430.facility=view.camp3430.facility;cp3430.pending=null;}const result=cpBack3430();if(result&&fromInfrastructure&&view?.camp3430?.active)panel.querySelector('[data-cp-infra-link]')?.focus({preventScroll:true});return result;};
 function cpTitle3430(){const id=state.achievements?.featured,d=globalThis.AtlasAchievements3360.catalog.find(d=>d.id===id);return d?.title&&state.achievements.unlocked[id]?d.title:'Sin reconocimiento destacado';}
 function cpStats3430(){return cpUI3430.statistics(state,{species:SPECIES,regions:REGIONS,accessible:regionAccessible,legendary:LEGENDARY_SPECIMENS,achievements:globalThis.AtlasAchievements3360.catalog,collections:MUSEUM_COLLECTIONS,fossils:MUSEUM_FOSSIL_RECIPES,relicts:MUSEUM_RELICTS,curation:globalThis.AtlasMuseumCuration3380.projects});}
 const cpAvatarButton3430=document.getElementById('saveManagerOpen');
@@ -8692,6 +8692,13 @@ if(globalThis.AtlasMuseumCuration3380){
    };
   }
 
+  const syncUpgradeLink602=()=>{
+   const id=campBridgeMEC02?.facility(),link=id&&panel.querySelector('[data-cp-infra-link]');
+   if(link)link.classList.toggle('can-upgrade',C.check(state,id).ok);
+  };
+  const syncBefore602=syncDevelopment3280;
+  syncDevelopment3280=function(now){syncBefore602(now);syncUpgradeLink602();};
+
   const controls602=id=>{
    const lvl=C.level(state,id),out=[],b=(action,dataId,label,enabled=true)=>'<button type="button" class="btn alt" data-action="'+action+'" data-id="'+CUI.esc(dataId)+'"'+(enabled?'':' disabled')+'>'+CUI.esc(label)+'</button>';
    if(id==='shipyard'&&(fx(id).modalities||[]).includes('ampliada')){
@@ -8720,11 +8727,10 @@ if(globalThis.AtlasMuseumCuration3380){
    return out.join('');
   };
   const cardModel602=id=>{
-   const f=C.facility(id),lvl=C.level(state,id),st=C.stageOf(id,lvl),chk=C.check(state,id),art=C.ART[id+'-'+lvl];
+   const f=C.facility(id),lvl=C.level(state,id),st=C.stageOf(id,lvl),art=C.ART[id+'-'+lvl];
    return {id,name:f.name,stageName:st.name,roman:C.ROMAN[lvl],status:operational602(id),artRef:art.key,
     art:art.file?'<img src="'+art.file+'" alt="">':(globalThis.AtlasIcons530?.image?.(art.placeholder,96)||''),
-    functions:f.levels.slice(0,lvl).flatMap(l=>l.functions),capacity:capacity602(id),activities:activities602(id),controls:controls602(id),
-    next:chk.next?{name:chk.next.name,roman:C.ROMAN[chk.next.level],functions:[...chk.next.functions],cost:chk.next.cost,prestige:chk.next.requires.prestige,reasons:chk.reasons,ok:chk.ok}:null};
+    functions:f.levels.slice(0,lvl).flatMap(l=>l.functions),capacity:capacity602(id),activities:activities602(id),controls:controls602(id)};
   };
   globalThis.AtlasCampMEC02Hooks={excavationExtras:excavationExtrasHooks602,collectAll:collectAllHooks602,controls:[],activities:[],capacity:[],modalityAllowed:modalityAllowed602};
   globalThis.AtlasCampMEC02Actions={upgrade:upgrade602,sail:sailModality602,market:marketLot602,craft:craftBatch602,craftTree:craftTree602,dig:digMode602,collectAll:collectAll602,activities:activities602,capacity:capacity602,card:cardModel602,recipeClass:recipeClass602};
@@ -8744,9 +8750,12 @@ if(globalThis.AtlasMuseumCuration3380){
    }
    if(act==='mec02-infra-return'){
     const last=uxRuntime3410.trail.at(-1);
-    if(last?.camp3430?.facility===a&&uxBack3410()){
-     panel.querySelector('[data-action="mec02-infra-open"]')?.focus({preventScroll:true});
+    if(last?.camp3430?.active){
+     const same=last.camp3430.facility===a;
+     uxBack3410();
+     if(!same)campBridgeMEC02?.open(a);
     }else campBridgeMEC02?.open(a);
+    panel.querySelector('[data-cp-infra-link]')?.focus({preventScroll:true});
     return;
    }
    if(act==='mec02-infra-upgrade'){
@@ -8788,8 +8797,9 @@ if(globalThis.AtlasMuseumCuration3380){
     const result=renderPanelBefore602.apply(this,args);
     const id=campBridgeMEC02.facility();
     if(!id||!C.facility(id))return result;
-    panel.insertAdjacentHTML('beforeend',CUI.card(cardModel602(id),{showArt:!panel.querySelector('[data-camp-portrait]')}));
+    panel.insertAdjacentHTML('beforeend',CUI.card(cardModel602(id),{operational:true}));
     const card=panel.querySelector('[data-mec02-facility]');
+    syncUpgradeLink602();
     if(id==='workshop'){
      const picker=panel.querySelector('.ux01b-workshop'),recipe=panel.querySelector('.inv340-detail .inv340-recipe');
      if(picker&&recipe&&!picker.querySelector('.inv340-recipe'))picker.append(recipe);
