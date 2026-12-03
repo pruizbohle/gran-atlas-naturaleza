@@ -198,6 +198,18 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
   const rectangle=await locator.boundingBox();
   return rectangle&&rectangle.y>=0&&rectangle.y+rectangle.height<=(await dock.boundingBox()).y+1;
  };
+ await page.evaluate(()=>{
+  const save=AtlasSaveBridge.getSaveData();
+  save.inventory={animal_trace:3,river_pebble:2};
+  AtlasSaveBridge.restoreGame(save);
+ });
+ await go('expeditions');
+ const workshop=page.locator('.cp-e1-plan [data-cp-open=workshop]');
+ assert.equal(await workshop.locator('.cp-e1-status').innerText(),'Disponible');
+ await workshop.tap();
+ const archive=page.locator('.inv340-studies details').filter({hasText:'Archivo de rastros'});
+ assert.ok(await archive.locator('[data-action=process-materials][data-id="tracking:1"]').isEnabled());
+
  await openGM();
  await page.locator('#gm-scenario').selectOption('avanzada');
  await page.locator('[data-gm=scenario]').tap();
@@ -227,8 +239,8 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
  assert.ok(lastShip.y<(await page.locator('.er28-route-select').boundingBox()).y);
 
  await visit('surveys');
- await page.locator('[data-action=mec03-prospect][data-id=regional]').tap();
  await page.locator('[data-action=mec03-prospect][data-id=especializada]').tap();
+ await page.locator('[data-action=mec03-prospect][data-id=regional]').tap();
  const jobs=page.locator('[data-prospect-end]');
  assert.equal(await jobs.count(),2);
  assert.equal(await jobs.locator('[data-action=mec03-prospect-collect]:enabled').count(),0);
@@ -238,6 +250,14 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
  await closeGM();
  const ready=jobs.filter({has:page.locator('[data-action=mec03-prospect-collect]:enabled')});
  assert.equal(await ready.count(),1);
+ assert.ok(await jobs.first().locator('[data-action=mec03-prospect-collect]').isEnabled());
+ await page.locator('[data-cp-back]').tap();
+ const surveys=page.locator('.cp-e1-plan [data-cp-open=surveys]');
+ assert.equal(await surveys.locator('.cp-e1-status').innerText(),'1 por recoger');
+ assert.match(await surveys.getAttribute('aria-label'),/1 por recoger.*1 en curso/);
+ assert.equal(await page.locator('.cp3430-summary').innerText(),'2 por recoger · 1 en curso');
+ assert.ok(await surveys.evaluate(el=>el===document.activeElement));
+ await surveys.tap();
  assert.ok(await fits(ready.locator('[data-action=mec03-prospect-collect]')));
  const active=await jobs.last().boundingBox();
  const selection=await page.locator('[data-mec03-region]').boundingBox();
