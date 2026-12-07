@@ -16,6 +16,7 @@ async function open(t, width, height) {
  const browser = await chromium.launch({executablePath, args:['--no-sandbox']});
  t.after(() => browser.close());
  const page = await browser.newPage({viewport:{width,height},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+ await page.clock.install();
  await page.goto('http://127.0.0.1:'+server.address().port+'/index.html');
  return page;
 }
@@ -142,6 +143,7 @@ browserTest('UX-01D · observar mantiene el escenario y la barra refleja las eta
  assert.equal(await progress.locator('span').evaluate(el=>el.style.width),'0%');
  assert.deepEqual(await place(stage),scene);
  assert.deepEqual(await place(action),button);
+ await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 200));
  await sceneState({group:true,level:2,relict:true});
  assert.equal(await page.locator('.field-animal').count(),3);
  assert.match(await page.locator('#fieldResult').innerText(),/Albino/);
@@ -152,6 +154,11 @@ browserTest('UX-01D · observar mantiene el escenario y la barra refleja las eta
  assert.equal(await scroll(),0);
  await page.locator('#fieldRelictNotice summary').click();
  const dismiss = page.locator('[data-action=dismiss-relict-notice]');
+ const originalDismiss = await dismiss.elementHandle();
+ await page.clock.runFor(1100);
+ assert.ok(await originalDismiss.evaluate(button => button.isConnected && button.closest('details').open),
+  'El primer pulso conserva el aviso abierto y su botón');
+ await page.clock.resume();
  await dismiss.scrollIntoViewIfNeeded();
  await dismiss.click();
  assert.equal(await page.locator('#fieldRelictNotice details').count(),0);

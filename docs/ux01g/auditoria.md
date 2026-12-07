@@ -26,3 +26,7 @@ P0 bloquea el juego o compromete la partida. P1 afecta gravemente la navegación
 | Android y guardado | [MEC-09E](../mec09e/ANDROID-GM-TEST.md) documentó paquete, firma y respaldo | SDK y firma de la APK anterior por localizar, físico pendiente del propietario | P1 | Mantener paquete/almacenamiento GM y verificar identidad del certificado | Instalación privada verificable y coexistencia con el paquete normal |
 
 La comparación automática por nombre y multiplicidad de los registros E2 y F se conserva en [suites-e2-f.json](suites-e2-f.json). Un nombre coincidente no certifica que el cuerpo de prueba sea idéntico. El inventario histórico de 221 casos conserva sus revisiones en [MEC-09D](../mec09d/matriz-221.csv).
+
+## Investigación de Campo
+
+El intervalo de un segundo calcula el aviso de Relicto tras dibujar el panel. La primera sincronización comparaba el HTML original con `innerHTML` serializado por Chromium. Si se abría el `details` antes del pulso, se añadía `open` al DOM y la comparación daba una diferencia falsa. El reemplazo cerraba el aviso y desconectaba el botón que Playwright intentaba desplazar. Se reprodujo congelando el intervalo antes de restaurar la partida, abriendo el aviso y avanzando el reloj 1.100 ms. La aserción de identidad y apertura falló en la base. El aviso ahora se actualiza solo al cambiar el ID del hallazgo pendiente.

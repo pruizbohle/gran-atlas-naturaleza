@@ -3106,7 +3106,13 @@ function updateFieldOutput(){
  const result=document.getElementById('fieldResult');
  if(result){const signature=fieldEncounterSignature(last);if(signature!==lastPanelSignature){replaceFieldEncounter(result,encounterCardMarkup(last));result.classList.add('encounter-reveal');lastPanelSignature=signature;}}
  const relicNotice=document.getElementById('fieldRelictNotice');
- if(relicNotice)updateFieldSection(relicNotice,globalThis.AtlasFieldUI.relictNotice(fieldRelictNotice()));
+ if(relicNotice){
+  const id=fieldRelictNoticeId();
+  if(relicNotice.dataset.relictId!==(id||'')){
+   relicNotice.innerHTML=globalThis.AtlasFieldUI.relictNotice(fieldRelictNotice(id));
+   relicNotice.dataset.relictId=id||'';
+  }
+ }
  const buffs=document.getElementById('fieldBuffSummary');
  const capacity=automaticSearchCapacity();
  if(buffs)updateFieldSection(buffs,fieldBuffSummaryMarkup(capacity));
@@ -3375,8 +3381,10 @@ function fieldLogMarkup(){
  const history=state.log.map(line=>'<div class="log">'+esc(line.replace(/(espécimen especial: (?:(?:Albino|Melánico) · )?Legendario, )Filigrana(?=[,.]|$)/g,'$1Nácar'))+'</div>').join('');
  return (art?'<div class="field-log-art" aria-label="Último avistamiento">'+art+'</div>':'')+history;
 }
-function fieldRelictNotice(){
- const id=Object.keys(state.museum.relictDiscoveries||{}).find(key=>state.museum.relictDiscoveries[key].notice===true);
+function fieldRelictNoticeId(){
+ return Object.keys(state.museum.relictDiscoveries||{}).find(key=>relictById.has(key)&&state.museum.relictDiscoveries[key].notice===true);
+}
+function fieldRelictNotice(id=fieldRelictNoticeId()){
  const relict=relictById.get(id);
  return relict?{id,name:relict.name,description:relict.desc,art:relictArtwork(relict,128)}:null;
 }
@@ -7113,7 +7121,7 @@ function renderTrade3300(){
  const sections={routes:'Rutas',contracts:'Contratos',market:'Mercado',barters:'Trueques',register:'Registro'};
  let body='';
  const activeRoutes=tradeSection3390==='routes'?c.jobs.map(j=>`<article class="req supply-active"><strong>En curso · ${TRADE_ROUTES.find(r=>r.id===j.route).name}</strong><p class="small" data-trade-countdown="${j.endAt}">${tradeCountdown3300(j.endAt)}</p><p class="small">${j.manifest?`Manifiesto: ${CARGO_MANIFESTS3390.find(m=>m.id===j.manifest.id)?.name||'Carga registrada'} · adicional £${j.manifest.money} y ${j.manifest.knowledge} conocimiento`:'Sin manifiesto · retorno original'}. Abono automático al regresar.</p></article>`).join(''):'';
- if(tradeSection3390==='routes')body=`<div class="trade-grid">${[...TRADE_ROUTES].sort((a,b)=>Number(tradeCanStart3300(b))-Number(tradeCanStart3300(a))).map(r=>{const m=CARGO_MANIFESTS3390.find(m=>m.route===r.id);return `<article class="req trade-route"><strong>${r.name}</strong><span class="supply-status" data-route-status="${r.id}">${routeStatus3390(r)}</span><p class="small">${r.hours} horas · costo £${r.cost} + ${r.knowledge} conocimiento<br>Acceso: Astillero y ${r.prestige} prestigio.<br>Retorno original: £${r.money}</p>${b('start',r.id+'|'+c.seq,'Enviar sin manifiesto · '+r.hours+' h',tradeCanStart3300(r),`data-trade-route="${r.id}"`)}<details class="ux01b-detail" data-ux-detail="trade-rewards-${r.id}"><summary>Mercancías del retorno</summary><p class="small">${tradeMaterials3300(r.rewards)}</p></details><details class="supply-cargo" data-ux-detail="trade-cargo-${r.id}"><summary>Manifiesto opcional · ${m.name}</summary>${supplyMaterials3390(m.requires)}<p class="small">Retorno adicional exacto: <strong>£${m.money} y ${m.knowledge} conocimiento</strong>. Mismo plazo de ${r.hours} h. Consume solo excedentes sobre la reserva.</p>${b('cargo',r.id+'|'+c.seq+'|'+m.id,'Preparar y confirmar carga',tradeCanStart3300(r)&&supplyStock3390(m.requires),`data-trade-route="${r.id}" data-trade-manifest="${m.id}"`)}</details></article>`;}).join('')}</div><details class="ux01b-detail" data-ux-detail="caravan-routes"><summary>Cómo funcionan las rutas</summary><p class="small">Una plaza independiente. El regreso original se conserva al enviar sin manifiesto. Los plazos siguen transcurriendo con el juego cerrado.</p></details>`;
+ if(tradeSection3390==='routes')body=`<div class="trade-grid">${[...TRADE_ROUTES].sort((a,b)=>Number(tradeCanStart3300(b))-Number(tradeCanStart3300(a))).map(r=>{const m=CARGO_MANIFESTS3390.find(m=>m.route===r.id);return `<article class="req trade-route"><strong>${r.name}</strong><span class="supply-status" data-route-status="${r.id}">${routeStatus3390(r)}</span><p class="small trade-cost">£${r.cost} + ${r.knowledge} conocimiento</p>${b('start',r.id+'|'+c.seq,'Enviar sin manifiesto · '+r.hours+' h',tradeCanStart3300(r),`data-trade-route="${r.id}"`)}<details class="ux01b-detail" data-ux-detail="trade-rewards-${r.id}"><summary>Requisitos y retorno</summary><p class="small">Astillero y ${r.prestige} prestigio. Retorno original: £${r.money} · ${tradeMaterials3300(r.rewards)}</p></details><details class="supply-cargo" data-ux-detail="trade-cargo-${r.id}"><summary>Manifiesto opcional · ${m.name}</summary>${supplyMaterials3390(m.requires)}<p class="small">Retorno adicional exacto: <strong>£${m.money} y ${m.knowledge} conocimiento</strong>. Mismo plazo de ${r.hours} h. Consume solo excedentes sobre la reserva.</p>${b('cargo',r.id+'|'+c.seq+'|'+m.id,'Preparar y confirmar carga',tradeCanStart3300(r)&&supplyStock3390(m.requires),`data-trade-route="${r.id}" data-trade-manifest="${m.id}"`)}</details></article>`;}).join('')}</div><details class="ux01b-detail" data-ux-detail="caravan-routes"><summary>Cómo funcionan las rutas</summary><p class="small">Una plaza independiente. El regreso original se conserva al enviar sin manifiesto. Los plazos siguen transcurriendo con el juego cerrado.</p></details>`;
  if(tradeSection3390==='contracts'){
   const all=SUPPLY_CONTRACTS3390.filter(d=>(contractGroup3390==='all'||d.group===contractGroup3390)&&(contractFilter3390==='all'||contractStatus3390(d)===contractFilter3390));
   const pages=Math.max(1,Math.ceil(all.length/4)),page=Math.min(contractPage3390,pages-1);
@@ -7125,7 +7133,7 @@ function renderTrade3300(){
   const list=[...c.history.map(h=>({...h,kind:'route'})),...(c.deliveries||[]).map(h=>({...h,kind:'contract'}))].sort((a,b)=>b.at-a.at||b.id-a.id).slice(0,12);
   body=`<p class="small">Doce entradas recientes. Recibos permanentes: ${(c.tradeReceipts||[]).length} viajes y ${(c.deliveries||[]).length} entregas. El respaldo conserva los recibos aunque salgan de esta vista.</p>${list.map(h=>`<article class="req"><strong>${h.kind==='route'?TRADE_ROUTES.find(r=>r.id===h.route)?.name:SUPPLY_CONTRACTS3390.find(d=>d.id===h.contract)?.name}</strong><p class="small">${developmentDate3280(h.at)} · £${h.money}${h.kind==='contract'?` y ${h.knowledge} conocimiento · entregado: ${tradeMaterials3300(h.requires)}`:` · ${tradeMaterials3300(h.rewards)}${h.manifest?`<br>Manifiesto: ${CARGO_MANIFESTS3390.find(m=>m.id===h.manifest.id)?.name} · consumido: ${tradeMaterials3300(h.manifest.requires)} · adicional £${h.manifest.money} y ${h.manifest.knowledge} conocimiento`:''}`}</p></article>`).join('')||'<p class="small">Aún no hay operaciones registradas.</p>'}`;
  }
- return `<section class="card trade-root supply-root">${activeRoutes}<h3>${uiIcon530('comercio',itemArtInline('parchment_scrap'))} Mesa de abastecimiento científico</h3><p class="small">${ship?'Astillero construido':'Requiere investigar Astillero básico'} · Año 1842</p><nav class="trade-tabs supply-tabs" aria-label="Secciones de Comercio">${Object.entries(sections).map(([id,name])=>b('section',id,name,true,`aria-pressed="${tradeSection3390===id}"`)).join('')}</nav><h4>${sections[tradeSection3390]}</h4>${body}<details class="supply-links"><summary>Inventario y preparaciones</summary><div class="trade-links">${b('inventory','taller','Materiales y recetas')}${b('inventory','coleccionables','Cuadrante y mapas')}${b('research','astillero','Consultar astillero')}</div></details></section>`;
+ return `<section class="card trade-root supply-root">${activeRoutes}${ship?'':'<p class="small">Requiere investigar Astillero básico</p>'}<nav class="trade-tabs supply-tabs" aria-label="Secciones de Comercio">${Object.entries(sections).map(([id,name])=>b('section',id,name,true,`aria-pressed="${tradeSection3390===id}"`)).join('')}</nav><h4>${sections[tradeSection3390]}</h4>${body}<details class="supply-links"><summary>Inventario y preparaciones</summary><div class="trade-links">${b('inventory','taller','Materiales y recetas')}${b('inventory','coleccionables','Cuadrante y mapas')}${b('research','astillero','Consultar astillero')}</div></details></section>`;
 }
 
 const scientificExpeditions3300=renderExpeditions;
