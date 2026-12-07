@@ -2260,7 +2260,7 @@ function initialState(){
     discovered:{}, sightings:{}, stages:{}, feedObs:{}, dimorphism:{}, sexSeen:{}, specialSeen:{}, specialFound:{}, published:{},
     log:['Bienvenido al Gran Atlas. Tu primera misión es estudiar las Islas Británicas.','Fondo inicial: £420.'],
     upgrades:{prism:0,journal:0,autoTier:0,training:0,shipyard:0,grantBonus:0,noteBonus:0,voyageTime:1,fleet:0,routeTier:0,specimenDrops:0,asiaUnlocked:0,africaUnlocked:0,newWorldUnlocked:0,northAmericaUnlocked:0,fundingTier:1,groupTier:0,censusTier:0,autoGroup:0,autoCensus:0,mammalogy:0,ornithology:0,herpetology:0,ichthyology:0,ethology:0,paleoTier:0,museumIncomeTier:0,excavationTier:0,specimenPrep:0,relictSurveyTier:0,relictFieldTier:0}, purchases:{},
-    regionUnlocked:{[REGIONS[0].id]:true}, museum:{wing:1,exhibits:{},collections:{},relicts:{},displays:{},voyagesCompleted:0,excavations:[],excavationSeq:0,excavationsCompleted:0,curationPoints:0,excavationHistory:[],relictLeads:{},relictSurveys:[],relictSurveySeq:0,relictSurveyHistory:[],relictResearchPoints:0,relictAchievements:{}}, inventoryView:'equipo', atlasView:'Europa', museumView:'exhibitions', societyView:'grants', publicationView:'monographs', bestiarySort:'alpha', bestiaryDescending:false, bestiaryHideMonographs:false, crownCoins:0, lastEncounter:null,
+    regionUnlocked:{[REGIONS[0].id]:true}, museum:{wing:1,exhibits:{},collections:{},relicts:{},displays:{},voyagesCompleted:0,excavations:[],excavationSeq:0,excavationsCompleted:0,curationPoints:0,excavationHistory:[],relictLeads:{},relictSurveys:[],relictSurveySeq:0,relictSurveyHistory:[],relictResearchPoints:0,relictAchievements:{}}, inventoryView:'bolsa', atlasView:'Europa', museumView:'exhibitions', societyView:'grants', publicationView:'monographs', bestiarySort:'alpha', bestiaryDescending:false, bestiaryHideMonographs:false, crownCoins:0, lastEncounter:null,
  // EC3300 BEGIN initial-commerce
     commerce:{seq:0,jobs:[],history:[]},craftedItems:{},
     cartography3400:{version:1,historicalAccess:{}},
@@ -7504,7 +7504,7 @@ normalizeRegional3400(state);
 // INV3400 BEGIN inventory and workshop
 const inventoryIcons530={equipo:'inventario',animales:'huellas',expedicion:'expediciones',coleccionables:'coleccionables',taller:'taller'};
 const INVENTORY_SECTIONS3400=[['equipo','Equipo'],['animales','Animales'],['expedicion','Expedición'],['coleccionables','Coleccionables'],['taller','Taller']];
-const inventoryUI3400={query:'',category:'all',owned:'all',use:'all',craft:'all',sort:'alpha',page:0,selected:null,filtersOpen:false};
+const inventoryUI3400={fCategory:'all',fQuery:'',fSort:'alpha',fLimit:24,fOpen:null,query:'',category:'all',owned:'all',use:'all',craft:'all',sort:'alpha',page:0,selected:null,filtersOpen:false};
 let inventoryActionSeq3400=0;
 function isMap3400(id){return /_map(?:_piece)?$/.test(id)||id==='world_map';}
 function inventoryCategory3400(id){const i=ITEMS[id];return i.beta&&i.kind==='beta'?'beta':isMap3400(id)?'cartography':i.kind==='regional'?'regional':i.slot?'equip':i.kind==='animal'?'animal':i.kind==='fossil'||i.kind==='rare'?'fossil':'materials';}
@@ -7721,7 +7721,11 @@ const atlasBeforeExperience3410=renderAtlas;
 renderAtlas=function(){return uxRenderCompass3410()+atlasBeforeExperience3410();};
 function uxInventoryTarget3410(id,recipe=false){if(!Object.hasOwn(ITEMS,id)||recipe&&!Object.hasOwn(RECIPES,id))return false;state.inventoryView=recipe?'taller':inventoryCategory3400(id)==='animal'?'animales':['cartography','fossil','regional'].includes(inventoryCategory3400(id))?'coleccionables':ITEMS[id].slot?'equipo':'expedicion';Object.assign(inventoryUI3400,{query:'',category:'all',owned:'all',use:'all',craft:'all',page:0,selected:id});tab='objects';return true;}
 function uxNavigate3410(type,id){
- if(type==='recipe'||type==='item'){if(!uxInventoryTarget3410(id,type==='recipe'))return false;}
+ if(type==='item'&&globalThis.AtlasInventoryF){
+  if(!ITEMS[id]&&!globalThis.AtlasMEC06?.ARTIFACTS[id])return false;
+  state.inventoryView=ITEMS[id]?.slot?'equipo':'bolsa';
+  inventoryUI3400.fOpen=id;tab='objects';
+ }else if(type==='recipe'||type==='item'){if(!uxInventoryTarget3410(id,type==='recipe'))return false;}
  else if(type==='research'){if(!researchIndex3280.has(id))return false;developmentAction3280('er28-research',id);return true;}
  else if(type==='atlas'){const r=REGIONS.find(r=>r.id===id);if(!r)return false;state.atlasView=r.continent;state.atlasSelectedRegion=r.id;tab='atlas';}
  else if(type==='field'){tab='field';}
@@ -8338,16 +8342,19 @@ if(globalThis.AtlasMuseumCuration3380){
    return html.includes(mark)?html.replace(mark,collectionsHtml()+mark):html+collectionsHtml();
   };
   const refocus=(selector,value)=>{const input=panel.querySelector(selector);if(input){input.focus({preventScroll:true});try{input.setSelectionRange(value.length,value.length);}catch(_){}}};
-  const action=(act,id)=>{
-   if(act==='mec01-piece'){
-    const m=(globalThis.AtlasBeta560Actions.detailModel||detailModel)(id);if(!m)return;
-    UI.show(UI.detail(m),()=>{
+  const openCabinet=m=>{
      Object.assign(cabUI(m.cabinet),{q:'',col:m.collection,rar:'all',page:0});
      ui.open['cab:'+m.cabinet]=true;
      if(uxNavigate3410('museum-room','samples')){
       const summary=[...panel.querySelectorAll('[data-mec01-cabinet]')].find(n=>n.dataset.mec01Cabinet===m.cabinet)?.querySelector('summary');
       summary?.focus();
      }
+  };
+  const action=(act,id)=>{
+   if(act==='mec01-piece'){
+    const m=(globalThis.AtlasBeta560Actions.detailModel||detailModel)(id);if(!m)return;
+    UI.show(UI.detail(m),()=>{
+     openCabinet(m);
     });return;
    }
    if(act==='mec01-cab-page'){const at=id.lastIndexOf('|'),g=id.slice(0,at);if(CAT.cabinets.includes(g)){cabUI(g).page=Number(id.slice(at+1))||0;renderPanel();}return;}
@@ -8363,7 +8370,7 @@ if(globalThis.AtlasMuseumCuration3380){
   };
   // Compatibilidad con el botón de la beta 5.6.0.
   const toggle=id=>{const it=CAT.items.get(id);if(!it)return;action((state.museum.cabinets?.[it.cabinet]||[]).includes(id)?'mec01-cab-withdraw':'mec01-cab-expose',id);};
-  globalThis.AtlasBeta560Actions=Object.assign(globalThis.AtlasBeta560Actions||{},{toggle,mec01:action,cabinetSlots:slots560,detailModel,museumPiece});
+  globalThis.AtlasBeta560Actions=Object.assign(globalThis.AtlasBeta560Actions||{},{toggle,mec01:action,cabinetSlots:slots560,detailModel,museumPiece,openCabinet});
   panel.addEventListener('toggle',e=>{
    const d=e.target;
    if(d?.dataset?.mec01Group){const key='col:'+d.dataset.mec01Group,was=ui.open[key];ui.open[key]=d.open;if(d.open&&!was&&d.querySelector?.('.mec01-card')===null)renderPanel();}
@@ -10621,6 +10628,179 @@ const inventoryDetailBeforeGuide9C=inventoryDetail3400;
 inventoryDetail3400=function(id){const html=inventoryDetailBeforeGuide9C(id);if(!html)return html;const chain=guideChainHTML9C(id);return chain?html.replace('</section>',chain+'</section>'):html;};
 globalThis.AtlasGuideMEC09C=Object.freeze({chain:id=>JSON.parse(JSON.stringify(guideChain9C(id))),html:guideChainHTML9C,settings:()=>globalThis.AtlasSettingsMEC09C?.html()||'',openSettings:()=>globalThis.AtlasSettingsMEC09C?.open()});
 // MEC09C END
+
+// UX-01F · Bolsa y ficha de consulta.
+if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
+ const F=globalThis.AtlasInventoryF,ui=inventoryUI3400;
+ const escape=F.esc;
+ const artifactConfig=id=>globalThis.AtlasMEC06?.ARTIFACTS[id];
+ const pieceConfig=id=>globalThis.AtlasMEC03Catalog?.pieces[id];
+ const category=id=>F.category(id,ITEMS[id]);
+ const pieceStatus=(id)=>globalThis.AtlasBeta560Actions?.detailModel?.(id);
+ const art=(id,size)=>globalThis.AtlasObjectArt?.image(id,size)||renderItemArt(id);
+ const title=id=>ITEMS[id]?.name||MUSEUM_COLLECTIONS.find(x=>x.id===id)?.name||id;
+ const configIds=()=>Object.keys(globalThis.AtlasMEC06?.ARTIFACTS||{});
+ const artifactLocation=id=>globalThis.AtlasMEC06Actions?.location(id);
+ const itemTile=id=>{
+  const place=artifactConfig(id)?artifactLocation(id):null;
+  return {id,category:category(id),name:title(id),count:artifactConfig(id)?Number(!!place):state.inventory[id]||0,rarityIndex:pieceConfig(id)?.rarity,art:size=>art(id,size)};
+ };
+ const stockRows=()=>[...new Set([...Object.keys(state.inventory),...configIds()])].filter(id=>(ITEMS[id]||artifactConfig(id))&&!ITEMS[id]?.slot).map(itemTile).filter(m=>m.count>0);
+
+ function detailModel(id){
+  const tile=itemTile(id),cfg=artifactConfig(id),piece=pieceStatus(id),links=[],add=(type,key,label)=>{if(!links.some(x=>x[0]===type&&x[1]===key))links.push([type,key,label]);};
+  const uses=ITEMS[id]?inventoryUses3400(id):[],scientific=globalThis.AtlasMEC06Actions?.audit(id);
+  const location=cfg?artifactLocation(id):ITEMS[id]?.slot&&state.equipment[ITEMS[id].slot]===id?'equipo':tile.count?'bolsa':null;
+  const places=globalThis.AtlasMEC06?.PLACES,placeName=key=>places?.[key]?.label||({bolsa:'Bolsa',equipo:'Equipo'})[key];
+  if(cfg)add(location==='taller'?'workshop':location==='campamento'?'facility':'museum-room',location==='taller'?'instruments':location==='campamento'?'shipyard':'artifacts',location==='taller'?'Consultar instrumentos del Taller':location==='campamento'?'Consultar instalación en Campamento':'Consultar artefactos en Museo');
+  if(piece)add('bag-cabinet',id,'Consultar '+piece.collection);
+  if(ITEMS[id]?.kind==='regional')add('trade','barters','Consultar trueques regionales');
+  if(RECIPES[id])add('recipe',id,'Consultar receta de '+title(id));
+  for(const use of uses){
+   if(use.action==='recipe'||use.action==='research')add(use.action,use.id,use.name);
+   else if(use.action==='museum')add('museum-room',use.id,use.id==='artifacts'?'Consultar artefactos':'Consultar reconstrucciones');
+  }
+  if(tile.category==='keys'){
+   const map=CARTOGRAPHY3400.find(x=>x.map===id||x.piece===id);
+   const region=REGIONS.find(r=>r.continent===map?.continent);
+   if(region)add('atlas',region.id,'Consultar '+region.continent+' en el Atlas');
+  }
+  const reserve=cfg?0:supplyReserve3390()[id]||0;
+  const owned=piece?.owned??tile.count,exhibited=piece?.exhibited;
+  return {...tile,count:owned,exhibited,reserved:reserve,
+   available:cfg?undefined:Math.max(0,(piece?.available??owned)-reserve),location:placeName(location),
+   family:cfg?.family,places:cfg&&[...new Set(['almacen',...cfg.places])].map(placeName),
+   rarity:piece?.rarity,origin:piece?.origin||piece?.continent,accredited:tile.category==='keys'&&state.craftedItems[id],
+   description:piece?.description||globalThis.AtlasObjectArtDescriptions?.[id]||ITEMS[id]?.bonus||scientific?.benefit,
+   links,sources:scientific?.sources||(ITEMS[id]?inventorySources3400(id):[]),
+   uses:[...new Set([...uses.map(u=>u.name),...(scientific?.uses||[]).map(u=>u.label)])]};
+ }
+ let observer,gridSignature,dialogCount;
+ const currentView=()=>state.inventoryView==='equipo'?'equipo':'bolsa';
+ const renderOld=renderObjects;
+ renderObjects=function(){
+  if(campBridgeMEC02?.facility()==='workshop')return renderOld();
+  return F.section({...ui,view:currentView()},F.equipment?F.equipment(ITEMS,state,art):'<p>Equipo del naturalista</p>');
+ };
+ function updateGrid(surface,force=false){
+  const grid=surface?.querySelector('.bag-grid');
+  if(!grid)return;
+  const rows=F.selected(stockRows(),ui),visible=rows.slice(0,ui.fLimit),ids=visible.map(x=>x.id);
+  const signature=JSON.stringify(ids);
+  if(force||gridSignature!==signature){
+   const old=[...grid.children].map(x=>x.dataset.id);
+   if(!force&&old.every((id,index)=>id===ids[index]))grid.insertAdjacentHTML('beforeend',visible.slice(old.length).map(F.tile).join(''));
+   else grid.innerHTML=visible.map(F.tile).join('');
+   gridSignature=signature;
+  }
+  const byId=new Map(visible.map(m=>[m.id,m]));
+  for(const node of grid.children){
+   const m=byId.get(node.dataset.id),count=F.quantity(m.count),label=m.name+', '+count;
+   const badge=node.querySelector('[data-bag-count]');
+   if(badge.textContent!=='×'+count)badge.textContent='×'+count;
+   if(node.getAttribute('aria-label')!==label)node.setAttribute('aria-label',label);
+  }
+  surface.querySelector('.bag-empty').hidden=rows.length!==0;
+  surface.querySelector('.bag-more').hidden=visible.length>=rows.length;
+ }
+ function closeDialog(dialog){
+  ui.fOpen=null;ui.fSlot=null;
+  if(dialog?.open)dialog.close();
+ }
+ function showDialog(){
+  const id=ui.fOpen,slot=ui.fSlot;
+  if(!id&&!slot)return;
+  if(tab!=='objects'&&campBridgeMEC02?.facility()!=='workshop')return;
+  if(!ITEMS[id]&&!artifactConfig(id)&&!slot)return;
+  panel.querySelector('.bag-dialog')?.remove();
+  const model=id?detailModel(id):null;
+  const dialog=document.createElement('dialog');
+  dialog.className='bag-dialog';dialog.setAttribute('aria-labelledby','bag-dialog-title');
+  dialog.innerHTML='<button type="button" class="bag-close" aria-label="Cerrar ficha" autofocus>×</button><div class="bag-dialog-content">'+(slot?F.slotDialog(slot,ITEMS,state,art):F.detail(model))+'</div>';
+  const previous=document.activeElement;
+  dialog.querySelector('.bag-close').addEventListener('click',()=>closeDialog(dialog));
+  dialog.addEventListener('cancel',e=>{e.preventDefault();closeDialog(dialog);});
+  dialog.addEventListener('click',e=>{if(e.target===dialog)closeDialog(dialog);});
+  dialog.addEventListener('close',()=>{
+   dialog.remove();
+   if(previous?.isConnected&&panel.contains(previous))previous.focus({preventScroll:true});
+   else panel.querySelector('[data-bag-filter="fQuery"],.bag-root [role="tab"][aria-selected="true"]')?.focus({preventScroll:true});
+  });
+  panel.append(dialog);
+  dialogCount=model?.count;
+  dialog.showModal();
+ }
+ const beforeNavigation=uxNavigate3410;
+ uxNavigate3410=function(type,id){
+  if(type==='bag-cabinet'){
+   const m=pieceStatus(id);
+   if(m?.cabinet)return globalThis.AtlasBeta560Actions.openCabinet(m);
+   return false;
+  }
+  const old=ui.fOpen,slot=ui.fSlot,dialog=panel.querySelector('.bag-dialog');
+  const ok=beforeNavigation(type,id);
+  if(ok&&type!=='item'&&dialog){
+   ui.fOpen=null;ui.fSlot=null;dialog.remove();
+  }else if(ok&&type!=='item'&&tab!=='objects'){ui.fOpen=null;ui.fSlot=null;}
+  else if(!ok){ui.fOpen=old;ui.fSlot=slot;}
+  return ok;
+ };
+ const oldAction=inventoryAction3400;
+ inventoryAction3400=function(action,id){
+  if(action==='inv-f-view'){state.inventoryView=id==='equipo'?'equipo':'bolsa';closeDialog(panel.querySelector('.bag-dialog'));renderPanelAt(0);panel.querySelector('.bag-root [aria-selected="true"]')?.focus();return;}
+  if(action==='inv-f-item'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}
+  if(action==='inv-f-more'){ui.fLimit+=24;updateGrid(panel.querySelector('.bag-root'));return;}
+  if(action==='inv-item'&&campBridgeMEC02?.facility()==='workshop'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}
+  return oldAction(action,id);
+ };
+ function filter(event){
+  const key=event.target.dataset.bagFilter;
+  if(!key)return;
+  ui[key]=event.target.value;
+  ui.fLimit=24;
+  updateGrid(panel.querySelector('.bag-root'),true);
+ }
+ panel.addEventListener('input',event=>{if(event.target.dataset.bagFilter==='fQuery')filter(event);});
+ panel.addEventListener('change',event=>{if(event.target.dataset.bagFilter!=='fQuery')filter(event);});
+ const previousRender=renderPanel;
+ renderPanel=function(){
+  observer?.disconnect();
+  previousRender();
+  const surface=panel.querySelector('.bag-root');
+  if(surface){
+   updateGrid(surface,true);
+   const more=surface.querySelector('.bag-more');
+   if(more&&globalThis.IntersectionObserver){
+    observer=new IntersectionObserver(entries=>{
+     if(entries.some(e=>e.isIntersecting)&&more.isConnected&&!more.hidden){ui.fLimit+=24;updateGrid(surface);}
+    },{root:mobilePanelMedia?.matches?panel:null,rootMargin:'160px'});
+    observer.observe(more);
+   }
+  }
+  if((surface||campBridgeMEC02?.facility()==='workshop')&&(ui.fOpen||ui.fSlot))showDialog();
+ };
+ const beforeTick=tick;
+ tick=function(){
+  beforeTick();
+  const surface=panel.querySelector('.bag-root');
+  if(surface)updateGrid(surface);
+  const dialog=panel.querySelector('.bag-dialog');
+  if(dialog?.open&&ui.fOpen){
+   const model=detailModel(ui.fOpen);
+   if(model.count!==dialogCount){
+    dialogCount=model.count;
+    const content=dialog.querySelector('.bag-dialog-content');
+    const open=[...content.querySelectorAll('details')].map(d=>d.open);
+    content.innerHTML=F.detail(model);
+    content.querySelectorAll('details').forEach((d,i)=>d.open=!!open[i]);
+   }
+  }
+ };
+ document.addEventListener('click',event=>{
+  if(event.target.closest?.('.tab[data-tab]')){ui.fOpen=null;ui.fSlot=null;}
+ },true);
+}
+
 
 render();
 })();
