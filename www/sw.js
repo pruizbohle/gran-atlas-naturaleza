@@ -1,6 +1,6 @@
 importScripts('./js/naturalist-assets-v400.js','./js/art-obj-12-assets.js','./art-camp-02/assets.js');
-const RELEASE={version:'5.7.0',manifestDigest:'77992766b3ffdabedc9d2b7617c99f928ce0f0aca816165268f9bbfdc773aa15'};
-const CACHE='gran-atlas-v5.7.0-naturalist-d09e64219f22';
+const RELEASE={version:'5.7.0',manifestDigest:'6477b528c5a31214c399cf65ac780f68509924276913d27f3ef05e498e81e305'};
+const CACHE='gran-atlas-v5.7.0-naturalist-8e69e4a3acee';
 const CORE=['./img/equipo-ux01f/advanced_expedition_coat.webp','./img/equipo-ux01f/exploration_jacket.webp','./img/equipo-ux01f/naturalist_vest.webp','./img/equipo-ux01f/naturalista.webp',
   './img/collection-paleontology/ankylosaurus_mount.webp',
   './img/collection-paleontology/carnotaurus_mount.webp',
