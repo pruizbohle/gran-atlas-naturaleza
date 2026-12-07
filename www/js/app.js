@@ -2265,7 +2265,7 @@ function initialState(){
     commerce:{seq:0,jobs:[],history:[]},craftedItems:{},
     cartography3400:{version:1,historicalAccess:{}},
  // EC3300 END initial-commerce
-    lastTick:Date.now(), lastGrant:0, autoHourly:{}, autoPending:[], autoRemainder:0, voyages:[], voyageSeq:0, inventory:{},equipment:{instrument:null,hat:null,necklace:null}
+    lastTick:Date.now(), lastGrant:0, autoHourly:{}, autoPending:[], autoRemainder:0, voyages:[], voyageSeq:0, inventory:{},equipment:{instrument:null,hat:null,necklace:null,torso:null}
   };
 }
 
@@ -2361,7 +2361,7 @@ state.museum.excavationHistory=state.museum.excavationHistory.slice(-12);
 state.museum.relictSurveyHistory=state.museum.relictSurveyHistory.slice(-8);
 state.museum.relictSurveys=state.museum.relictSurveys.filter(job=>job&&Number.isFinite(job.endAt));
 state.books=state.books||0;
-state.autoHourly=state.autoHourly||{};state.voyages=state.voyages||[];state.voyageSeq=state.voyageSeq||0;state.inventory=state.inventory||{};state.equipment=state.equipment||{instrument:null,hat:null,necklace:null};state.specialFound=state.specialFound||{};state.upgrades.asiaUnlocked=(state.upgrades.asiaUnlocked||state.purchases.asia_1)?1:0;state.atlasView=state.atlasView||'Europa';state.museumView=state.museumView||'exhibitions';state.societyView=state.societyView||'grants';state.publicationView=state.publicationView||'monographs';state.bestiarySort=state.bestiarySort||'alpha';state.bestiaryDescending=!!state.bestiaryDescending;state.bestiaryHideMonographs=!!state.bestiaryHideMonographs;state.crownCoins=state.crownCoins||0;
+state.autoHourly=state.autoHourly||{};state.voyages=state.voyages||[];state.voyageSeq=state.voyageSeq||0;state.inventory=state.inventory||{};state.equipment={instrument:null,hat:null,necklace:null,torso:null,...(state.equipment||{})};state.specialFound=state.specialFound||{};state.upgrades.asiaUnlocked=(state.upgrades.asiaUnlocked||state.purchases.asia_1)?1:0;state.atlasView=state.atlasView||'Europa';state.museumView=state.museumView||'exhibitions';state.societyView=state.societyView||'grants';state.publicationView=state.publicationView||'monographs';state.bestiarySort=state.bestiarySort||'alpha';state.bestiaryDescending=!!state.bestiaryDescending;state.bestiaryHideMonographs=!!state.bestiaryHideMonographs;state.crownCoins=state.crownCoins||0;
 // Migración v3.14: preservar las regiones africanas ya ganadas antes de esta investigación.
 if(Object.keys(state.regionUnlocked||{}).some(id=>REGIONS.find(r=>r.id===id)?.continent==='África')&&state.inventory.africa_map>0)state.purchases.africa_1=1;
 state.upgrades.africaUnlocked=!!state.purchases.africa_1;
@@ -2439,6 +2439,7 @@ function load(){
     if(!saved||typeof saved!=='object'||Array.isArray(saved))throw new Error('Formato de partida ilegible');
     if(!acceptsSaveChannel(saved))throw new Error('La partida pertenece a otro canal.');
     const merged={...base,...saved,cartography3400:saved.cartography3400};
+    merged.equipment={...base.equipment,...(saved.equipment||{})};
     merged.upgrades={...base.upgrades,...(saved.upgrades||{})};
     merged.purchases={...base.purchases,...(saved.purchases||{})};
     merged.regionUnlocked={...base.regionUnlocked,...(saved.regionUnlocked||{})};
@@ -2551,7 +2552,7 @@ window.AtlasSaveBridge={
            relictSurveyHistory:Array.isArray((imported.museum||{}).relictSurveyHistory)?imported.museum.relictSurveyHistory.slice(-8):[],
            relictLeads:{...((imported.museum||{}).relictLeads||{})},
            relictAchievements:{...((imported.museum||{}).relictAchievements||{})}},
-       equipment:{instrument:null,hat:null,necklace:null,...(imported.equipment||{})},
+       equipment:{instrument:null,hat:null,necklace:null,torso:null,...(imported.equipment||{})},
        sexSeen:{...(imported.sexSeen||{})},
        // Same-partida backup rollback cannot reactivate its already discovered individuals.
        legendaryFound:{...(imported.legendaryFound||{}),...(imported.collectionId&&imported.collectionId===before.collectionId?before.legendaryFound||{}:{})},
@@ -4652,6 +4653,7 @@ const ITEMS={
  fossil_horn:{name:'Cuerno fósil',emoji:'🦴',slot:null,bonus:'Pieza ensamblada de fragmentos y dientes; Triceratops y Carnotauro',kind:'fossil'},
  hard_bone:{name:'Hueso duro',emoji:'🪨',slot:null,bonus:'Material fósil denso; Anquilosaurio y Paquicefalosaurio',kind:'fossil'}
 };
+if(globalThis.AtlasInventoryF)Object.assign(ITEMS,globalThis.AtlasInventoryF.garments);
 const SPECIES_DROPS={
  lobo_gris:'wolf_tooth',
  buho_real:'owl_feather',
@@ -4857,7 +4859,7 @@ function craftItem(id){
    state.inventory[rid]=(state.inventory[rid]||0)-qty;
    // Una herramienta usada en la mejora deja de estar equipada si se agota.
    if(state.inventory[rid]===0){
-    for(const slot of ['instrument','hat','necklace'])
+    for(const slot of ['instrument','hat','necklace','torso'])
      if(state.equipment[slot]===rid)state.equipment[slot]=null;
    }
   });
@@ -7605,7 +7607,7 @@ craftItem=function(id){
   for(const [mat,n]of Object.entries(RECIPES[id].requires)){
    if(id==='world_map')continue;
    state.inventory[mat]-=n;
-   if(state.inventory[mat]===0)for(const slot of ['instrument','hat','necklace'])if(state.equipment[slot]===mat)state.equipment[slot]=null;
+   if(state.inventory[mat]===0)for(const slot of ['instrument','hat','necklace','torso'])if(state.equipment[slot]===mat)state.equipment[slot]=null;
   }
   addInventory(id,1,'fabricación');state.craftedItems[id]=true;pushLog('Fabricado: '+ITEMS[id].name);achievementMark3360('research');return true;
  });
@@ -10637,7 +10639,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  const pieceConfig=id=>globalThis.AtlasMEC03Catalog?.pieces[id];
  const category=id=>F.category(id,ITEMS[id]);
  const pieceStatus=(id)=>globalThis.AtlasBeta560Actions?.detailModel?.(id);
- const art=(id,size)=>globalThis.AtlasObjectArt?.image(id,size)||renderItemArt(id);
+ const art=(id,size)=>F.garments[id]?F.garmentArt(id):globalThis.AtlasObjectArt?.image(id,size)||renderItemArt(id);
  const title=id=>ITEMS[id]?.name||MUSEUM_COLLECTIONS.find(x=>x.id===id)?.name||id;
  const configIds=()=>Object.keys(globalThis.AtlasMEC06?.ARTIFACTS||{});
  const artifactLocation=id=>globalThis.AtlasMEC06Actions?.location(id);
@@ -10723,7 +10725,8 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   dialog.addEventListener('click',e=>{if(e.target===dialog)closeDialog(dialog);});
   dialog.addEventListener('close',()=>{
    dialog.remove();
-   if(previous?.isConnected&&panel.contains(previous))previous.focus({preventScroll:true});
+   if(slot&&panel.querySelector('[data-action=inv-f-slot][data-id='+slot+']'))panel.querySelector('[data-action=inv-f-slot][data-id='+slot+']').focus({preventScroll:true});
+   else if(previous?.isConnected&&panel.contains(previous))previous.focus({preventScroll:true});
    else panel.querySelector('[data-bag-filter="fQuery"],.bag-root [role="tab"][aria-selected="true"]')?.focus({preventScroll:true});
   });
   panel.append(dialog);
@@ -10748,6 +10751,8 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  const oldAction=inventoryAction3400;
  inventoryAction3400=function(action,id){
   if(action==='inv-f-view'){state.inventoryView=id==='equipo'?'equipo':'bolsa';closeDialog(panel.querySelector('.bag-dialog'));renderPanelAt(0);panel.querySelector('.bag-root [aria-selected="true"]')?.focus();return;}
+  if(action==='inv-f-slot'&&Object.hasOwn(F.slots,id)){ui.fSlot=id;ui.fOpen=null;showDialog();return;}
+  if(action==='inv-f-equip'&&ITEMS[id]?.slot===ui.fSlot){equipItem(id);return;}
   if(action==='inv-f-item'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}
   if(action==='inv-f-more'){ui.fLimit+=24;updateGrid(panel.querySelector('.bag-root'));return;}
   if(action==='inv-item'&&campBridgeMEC02?.facility()==='workshop'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}

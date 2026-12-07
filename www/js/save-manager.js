@@ -83,7 +83,7 @@
     }
     if (!base.regionUnlocked[base.currentRegion]) base.regionUnlocked[base.currentRegion]=true;
     if (!base.voyages) base.voyages=[];
-    if (!base.equipment) base.equipment={instrument:null,hat:null,necklace:null};
+    if (!base.equipment) base.equipment={instrument:null,hat:null,necklace:null,torso:null};
     return window.AtlasSaveBridge?.normalizeSpecialDiscoveries?.(base)||base;
   }
   function parseBackup(text) {

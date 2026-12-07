@@ -61,3 +61,28 @@ function detail(m){
 }
 Object.assign(F,{esc,art,tile,section,selected,detail,quantity});
 })(globalThis);
+
+(function(root){
+'use strict';
+const F=root.AtlasInventoryF;
+const slots=Object.freeze({hat:'Cabeza',torso:'Torso',instrument:'Instrumento',necklace:'Colgante'});
+const garments=Object.freeze(Object.fromEntries([
+ ['naturalist_vest','Chaleco de naturalista'],['exploration_jacket','Chaqueta de exploración'],
+ ['waterproof_coat','Abrigo impermeable'],['advanced_expedition_coat','Abrigo de expedición avanzado']
+].map(([id,name])=>[id,Object.freeze({name,kind:'equip',slot:'torso',bonus:'Efectos pendientes de BAL-01.',pendingBalance:true})])));
+const garmentArt=id=>'<img src="img/equipo-ux01f/'+id+'.webp" alt="" decoding="async" loading="lazy">';
+function equipment(items,state,art){
+ const active=Object.entries(slots).filter(([slot])=>items[state.equipment[slot]]);
+ return `<section class="kit-root" aria-label="Equipo del naturalista"><div class="kit-figure">
+ <img class="kit-person" src="img/equipo-ux01f/naturalista.webp" alt="Naturalista con indumentaria de 1842">
+ ${Object.entries(slots).map(([slot,label])=>{const id=state.equipment[slot];return `<button type="button" class="kit-slot kit-${slot}${id?' active':''}" data-action="inv-f-slot" data-id="${slot}" aria-label="${label}: ${F.esc(items[id]?.name||'vacío')}"><span class="kit-art">${id?art(id,64):'<span aria-hidden="true">—</span>'}</span><strong>${label}</strong></button>`;}).join('')}
+ </div><div class="kit-effects"><strong>${active.length}/4 ranuras activas</strong>
+ ${active.some(([,id])=>id!=='torso')?`<ul>${active.map(([slot])=>items[state.equipment[slot]]).filter(i=>!i.pendingBalance).map(i=>`<li>${F.esc(i.bonus)}</li>`).join('')}</ul>`:''}</div></section>`;
+}
+function slotDialog(slot,items,state,art){
+ const choices=Object.entries(items).filter(([id,i])=>i.slot===slot&&state.inventory[id]>0);
+ const active=state.equipment[slot];
+ return `<h2 id="bag-dialog-title">${slots[slot]}</h2>${choices.length?`<div class="kit-choices">${choices.map(([id,i])=>`<article>${art(id,64)}<div><h3>${F.esc(i.name)}${active===id?' · Equipado':''}</h3><p>${F.esc(i.bonus)}</p><button type="button" class="btn alt" data-action="inv-f-equip" data-id="${id}">${active===id?'Desequipar':'Equipar'}</button></div></article>`).join('')}</div>`:`<p>${slot==='torso'?'Las prendas de torso están pendientes de BAL-01.':'Sin piezas compatibles en posesión.'}</p><button class="ux3410-link" type="button" data-action="ux-open" data-id="workshop|fabrication">Consultar Taller</button>`}`;
+}
+Object.assign(F,{slots,garments,garmentArt,equipment,slotDialog});
+})(globalThis);

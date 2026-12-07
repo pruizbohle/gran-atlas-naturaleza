@@ -54,6 +54,7 @@ function build(out) {
  for(const [label,name] of Object.entries({intermedia:'B-intermedia',avanzada:'C-avanzada',final:'D-final-mec09b'})){
   const scenario=JSON.parse(fs.readFileSync(path.join(root,'docs/mec09c/saves',name+'.json'),'utf8'));
   delete scenario.naturalistProfile3430;
+  for(const id of ['naturalist_vest','exploration_jacket','waterproof_coat','advanced_expedition_coat'])scenario.inventory[id]=1;
   fs.writeFileSync(path.join(out,'gm-'+label+'.json'),JSON.stringify(scenario));
  }
  const manifest=path.join(out,'preview-mec09d.json');
