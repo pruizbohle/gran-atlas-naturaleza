@@ -10787,7 +10787,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    const ok=uxNavigate3410('museum-room','artifacts');
    if(ok){
     const token=museumToken3270('collection',id);
-    panel.querySelector('[data-action="m27-open"][data-m27-token="'+token+'"]')?.click();
+    museumAction3270('m27-open',token,null,panel.querySelector('[data-action="m27-open"][data-m27-token="'+token+'"]'));
    }
    return ok;
   }

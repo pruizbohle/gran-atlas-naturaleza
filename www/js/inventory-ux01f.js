@@ -43,6 +43,7 @@ function selected(rows,ui){
   (ui.fSort==='quantity'?b.count-a.count:ui.fSort==='rarity'?(b.rarityIndex??-1)-(a.rarityIndex??-1):ui.fSort==='category'?F.categories[a.category].localeCompare(F.categories[b.category],'es'):0)||a.name.localeCompare(b.name,'es')||a.id.localeCompare(b.id));
 }
 function detail(m){
+ const destinations=links=>links.map(([type,id,label])=>`<button type="button" class="ux3410-link" data-action="ux-open" data-id="${esc(type+'|'+id)}">${esc(label)}</button>`).join('');
  const facts=[['Posesión total',quantity(m.count)]];
  if(m.exhibited!==undefined)facts.push(['Expuestas',quantity(m.exhibited)]);
  if(m.reserved>0)facts.push(['Reservadas para suministros',quantity(m.reserved)]);
@@ -55,7 +56,7 @@ function detail(m){
  return `<header class="bag-sheet-header"><div class="bag-sheet-art">${art(m,128)}</div><div><h2 id="bag-dialog-title">${esc(m.name)}</h2><p>${esc(F.categories[m.category]||'Equipo')}${m.rarity?' · '+esc(m.rarity):''}</p></div></header>
  <dl class="bag-facts">${facts.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
  ${m.description?`<p>${esc(m.description)}</p>`:''}
- ${m.links?.length?`<nav class="bag-links" aria-label="Destinos">${m.links.map(([type,id,label])=>`<button type="button" class="ux3410-link" data-action="ux-open" data-id="${esc(type+'|'+id)}">${esc(label)}</button>`).join('')}</nav>`:''}
+ ${m.links?.length?`<nav class="bag-links" aria-label="Destinos">${destinations(m.links.slice(0,3))}${m.links.length>3?`<details><summary>Otros destinos</summary>${destinations(m.links.slice(3))}</details>`:''}</nav>`:''}
  ${m.sources?.length?`<details><summary>Fuentes de obtención</summary><ul>${m.sources.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:''}
  ${m.uses?.length?`<details><summary>Usos</summary><ul>${m.uses.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:''}`;
 }
