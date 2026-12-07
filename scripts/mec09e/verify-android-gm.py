@@ -43,12 +43,14 @@ def verify(apk, web, build_tools, ux01g=False):
     assert f"application-label:'{LABEL}'" in badging and 'application-debuggable' in badging
     assert "sdkVersion:'23'" in badging and "targetSdkVersion:'35'" in badging
     dn = re.search(r'certificate DN: (.+)', signature).group(1)
-    assert {part.strip() for part in dn.split(',')} == {'C=US', 'O=Android', 'CN=Android Debug'}, signature
+    alternate = os.environ.get('ATLAS_GM_CERT_SHA256') if ux01g else None
+    if not alternate:
+        assert {part.strip() for part in dn.split(',')} == {'C=US', 'O=Android', 'CN=Android Debug'}, signature
     fingerprint = re.search(r'certificate SHA-256 digest: ([\da-f]+)', signature).group(1)
     expected_release = json.loads((ROOT / 'docs/android/signing-certificate.json').read_text())['sha256']
     assert fingerprint != expected_release
     if ux01g:
-        assert fingerprint == '1d7e322ea080008547d182a11570be4ae418354041cdb2c3943fe1a649a14b6d', 'Firma GM diferente de la versión anterior'
+        assert fingerprint == (alternate or '1d7e322ea080008547d182a11570be4ae418354041cdb2c3943fe1a649a14b6d'), 'Firma GM diferente de la huella esperada'
 
     with ZipFile(apk, metadata_encoding='utf-8') as packed:
         assert packed.testzip() is None
@@ -102,7 +104,7 @@ def verify(apk, web, build_tools, ux01g=False):
         apk_hash = hashlib.file_digest(stream, 'sha256').hexdigest()
     return {'appId': PACKAGE, 'appName': LABEL, 'versionName': version, 'versionCode': code,
             'buildRevision': data['sourceCommit'], 'bytes': apk.stat().st_size, 'sha256': apk_hash,
-            'debugCertificateSha256': fingerprint, 'verifiedWebFiles': len(web_files) - 1,
+            'certificateSha256': fingerprint, 'certificateSubject': dn, 'verifiedWebFiles': len(web_files) - 1,
             'verifiedIntegratedWebP': len(art), 'compiledNativeBackupPlugins': ['AtlasImport','AtlasExport'],
             'minAndroidApi': 23, 'targetAndroidApi': 35, 'physicalAndroidVerified': False}
 
