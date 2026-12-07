@@ -986,3 +986,10 @@ main#panel .mec02-infrastructure .infra-upgrade { min-height: 44px !important; }
 .kit-choices img,.kit-choices svg { width:64px; height:64px; object-fit:contain; }
 .kit-choices :is(h3,p) { margin:3px 0; }
 .kit-choices button { min-height:44px; }
+.workshop-f [hidden] { display:none; }
+.workshop-f .ux01b-workshop { position:relative; }
+.workshop-product { display:grid; place-items:center; margin:4px auto; width:62px; height:62px; }
+.workshop-product :is(img,svg) { max-width:100%; max-height:100%; object-fit:contain; }
+.workshop-f select { min-height:44px; width:100%; }
+.workshop-f details > summary { min-height:44px; align-content:center; cursor:pointer; }
+.workshop-f .mec02-row > span > img { width:40px; height:40px; object-fit:contain; vertical-align:middle; }
