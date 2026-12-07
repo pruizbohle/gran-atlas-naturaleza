@@ -30,11 +30,9 @@ La revisión parte de V5.7.0 Beta GM. Durante UX-01, la publicación de versione
 | UX-01E1 | Campamento, escala de edificaciones, composición, accesos y estados de actividades | Implementada para revisión del propietario. [Entrega UX-01E1](docs/ux01e1/README.md) |
 | UX-01E2 | Traslado de las mejoras estructurales de Campamento a Investigación · Infraestructura | Implementada para revisión del propietario. [Entrega UX-01E2](docs/ux01e2/README.md) |
 | UX-01F | Bolsa visual, Equipo de cuatro ranuras y Taller en Campamento | Implementada para revisión del propietario. [Entrega UX-01F](docs/ux01f/README.md) |
-| UX-01G | Auditoría visual y funcional integral y nueva APK GM privada de validación | Pendiente de integrar UX-01A a UX-01F, incluido Inventario |
+| UX-01G | Auditoría visual y funcional integral y nueva APK GM privada de validación | Revisión web integrada. APK GM pendiente del almacén de firma anterior y de revisión en dispositivo. [Estado UX-01G](docs/ux01g/README.md) |
 
-UX-01G incluye la revisión de Botánica, la posición de las vitrinas animales, las reconstrucciones a 320 px, los SVG paleontológicos heredados, la altura del marco y la validación de Taller y Sociedad en Android físico. [Pendientes de auditoría](docs/ux01d/README.md#pendientes-de-ux-01g)
-
-**Propuesta UX-01G, pendiente de aprobación.** Evaluar la pestaña «Legendarios» dentro del Museo y una colección visual de 30 espacios. Mostrar los ejemplares sin descubrir como siluetas o interrogantes que oculten su identidad. Mantener diferenciados Legendarios, relictos y Bestiario, y conservar las mecánicas y condiciones de descubrimiento vigentes.
+UX-01G estabiliza el aviso de Relicto en Campo, adelanta vitrinas y gabinetes, compacta Caravana y añade la colección de 30 espacios de Legendarios. Sustituye doce láminas paleontológicas provisionales. La validación de WebView y Android físico queda pendiente, incluidos Atrás, teclado, insets, Taller y Sociedad.
 
 ## Completado
 

@@ -201,6 +201,7 @@ test('research, voyages, documentary jobs and Field report distinct clues withou
   game.setRoom();
   game.museumAction3270('catalog-relict', game.museumToken3270('relict', target.id));
   assert.equal(game.state.museum.relicts[target.id], undefined);
+  // MEC-09D · Trazabilidad: UX-01C abre un dossier anónimo y conserva el ocultamiento.
   const dossier = game.museumModalModel3270(game.museumToken3270('relict', target.id));
   assert.equal(dossier.owned, false);
   assert.equal(dossier.art, '');

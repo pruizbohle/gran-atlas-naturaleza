@@ -26,7 +26,7 @@ function harness(){
  'window.__beta315={',
  'RESEARCH_NODES,RESEARCH_BRANCHES,RESEARCH_V315_BALANCE,REGIONS,SPECIES,',
  'researchRarityWeight,researchEncounterTargets,researchCensusCount,taxonomyInfo,fieldBuffSummaryMarkup,',
- 'researchBranchOf,encounter,eligibleSpecies,automaticEligibleSpecies,automaticSearchCapacity,renderResearch,resolveVoyageReward,renderObjects,ITEMS,VOYAGES,manualSearchChance,automaticSearchChance,rollLoot,requestGrant,voyageMoneyReward,voyageKnowledgeReward,',
+ 'researchBranchOf,encounter,eligibleSpecies,automaticEligibleSpecies,automaticSearchCapacity,renderResearch,resolveVoyageReward,renderObjects,fieldBuffSummaryMarkup,ITEMS,VOYAGES,manualSearchChance,automaticSearchChance,rollLoot,requestGrant,voyageMoneyReward,voyageKnowledgeReward,',
  'canBuy,buyNode,MAX_AUTOMATIC_SIGHTINGS_PER_SPECIES_PER_HOUR,',
  'get state(){return state},',
  '};',
@@ -175,7 +175,8 @@ test('Equipo activo: probabilidades reales y ranuras, sin bonificaciones de obje
  assert.ok(Math.abs(g.automaticSearchChance()-0.57)<1e-9);
  g.state.equipment.necklace='amulet';
  assert.ok(Math.abs(g.automaticSearchChance()-0.6004)<1e-9);
- const html=g.renderObjects();
+ // UX-01F concentra las probabilidades vigentes en el panel de Campo.
+ const html=g.fieldBuffSummaryMarkup();
  assert.match(html,/60,0 %/);
  assert.match(html,/68,0 %/);
  assert.match(g.ITEMS.rain_hood.bonus,/5 %/);

@@ -11,7 +11,9 @@ test('GM06 preserves Android signing, workflows, Capacitor configuration and nat
  const ordinarySaveManager=require('./helpers/at-revision.cjs').show('1500e42','www/js/save-manager.js').toString()
   .replace('  const FORMAT_VERSION = 1;', "  const FORMAT_VERSION = 1;\n  const acceptsSaveChannel=data=>!Object.hasOwn(data,'gmTest');")
   .replace("    if (!plainObject(data)) throw new Error('El archivo no contiene un objeto de partida.');", "$&\n    if(!acceptsSaveChannel(data)) throw new Error('La partida pertenece a otro canal.');")
-  .replace("gameVersion: '5.6.9'", "gameVersion: '5.7.0'");
+  .replace("gameVersion: '5.6.9'", "gameVersion: '5.7.0'")
+  // UX-01F añade el valor inicial de la única ranura nueva.
+  .replace('{instrument:null,hat:null,necklace:null}', '{instrument:null,hat:null,necklace:null,torso:null}');
  assert.equal(read('www/js/save-manager.js'),ordinarySaveManager);
  assert.equal(require('./helpers/at-revision.cjs').show('52446ca','www/js/save-manager.js').toString().replace("gameVersion: '3.44.0'","gameVersion: '3.43.0'"),base('www/js/save-manager.js'));
 });

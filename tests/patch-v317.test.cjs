@@ -150,8 +150,12 @@ test('Recetas de anquilosaurio e iguanodonte se ensamblan una sola vez',()=>{
  assert.equal(g.state.museum.collections.ankylosaurus_mount,true);
  assert.equal(g.craftMuseumFossil('ankylosaurus_mount'),false);
  assert.equal(g.museumAssemblyReady(ank),false);
- assert.match(g.museumCardArt('','ankylosaurus_mount'),/<svg viewBox="0 0 100 100"/);
- assert.match(g.museumCardArt('','iguanodon_mount'),/<svg viewBox="0 0 100 100"/);
+ // MEC-09D · Trazabilidad: UX-01G sustituye los marcadores SVG por láminas de cada montaje.
+ for (const id of ['ankylosaurus_mount','iguanodon_mount']) {
+  const asset='img/collection-paleontology/'+id+'.webp';
+  assert.ok(g.museumCardArt('',id).includes(asset));
+  assert.equal(fs.readFileSync('www/'+asset).subarray(8,12).toString(),'WEBP');
+ }
 });
 test('Partida antigua sin campos nuevos se recupera y mantiene sus colecciones',()=>{
  const g=game({money:3500,knowledge:600,prestige:4,

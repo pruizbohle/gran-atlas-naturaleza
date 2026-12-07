@@ -98,7 +98,7 @@ test('the six historical save fixtures read and restore identically to the curre
       const result = h.window.AtlasSaveBridge.getSaveData();
       // A missing collection ID is generated on restore for both releases.
       delete result.collectionId;
-      // Verify additive defaults, then compare every historical field.
+      // MEC-09D · Trazabilidad: conservar el guardado histórico y verificar el valor de Torso añadido en UX-01F.
       if (h === current) {
         assert.deepEqual(Array.from(result.autoPending), []);
         assert.equal(result.autoRemainder, 0);

@@ -52,7 +52,9 @@ test('MEC09D-C1 normalizeMEC01 es idempotente y su cadena completa (MEC-01…MEC
   const {now,before}=pair();
   for(const h of [now,before])h.window.AtlasSaveBridge.restoreGame(json(save));
   const strip=s=>{const d=json(s);delete d.log;delete d.lastTick;delete d.lastSave;delete d.savedAt;return d;};
-  const a=strip(now.g.state),b=strip(before.g.state);assert.deepEqual(a,b,f);
+  const a=strip(now.g.state),b=strip(before.g.state);
+  b.equipment={torso:null,...b.equipment}; // UX-01F añade la ranura vacía al esquema anterior.
+  assert.deepEqual(a,b,f);
   // Idempotencia: normalizar de nuevo no cambia nada.
   now.t.normalizeMEC01(now.g.state);const again=strip(now.g.state);assert.deepEqual(again,a,f+' idempotencia');
  }

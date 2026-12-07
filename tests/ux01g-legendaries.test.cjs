@@ -21,6 +21,7 @@ test('UX-01G · los 30 espacios del Museo revelan solo registros descubiertos y 
  await page.locator('.mobile-dock [data-tab=museum]').click();
  const museumTab = id => page.locator('.m27-rooms [data-id='+id+']');
  await museumTab('legendaries').click();
+ assert.ok(await museumTab('legendaries').locator('img').evaluate(async img=>{await img.decode();return img.naturalWidth>0;}));
  const room = page.locator('#m27-room');
  const grid = room.locator('.m27-legendaries');
  assert.match(await room.locator('h2').innerText(),/0\/30/);
@@ -42,7 +43,8 @@ test('UX-01G · los 30 espacios del Museo revelan solo registros descubiertos y 
  assert.equal(await grid.locator('.m27-legendary-unknown').count(),29);
  const nacar=grid.getByRole('button',{name:'Consultar Nácar'});
  assert.equal(await nacar.locator('img').count(),1);
- assert.match(await nacar.locator('img').getAttribute('src'),/legendario/);
+ assert.equal(await grid.locator('article').first().getByRole('button',{name:'Consultar Nácar'}).count(),1);
+ assert.match(await nacar.locator('img').getAttribute('src'),/na_esp_ambystoma_mexicanum--filigrana\.webp$/);
  await nacar.click();
  const dialog=page.locator('.m27-dialog[open]');
  assert.match(await dialog.innerText(),/Nácar/);

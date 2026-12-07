@@ -7,7 +7,7 @@
 // por lo que su aparición se comprueba con las mismas funciones del motor que usa el encuentro.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const {make}=require('./helpers/mec01-game.cjs');
-const FN='rollSpecimen,recordSpecimen,legendaryForSpecies,specimenRates,persist,eligibleSpecies,setRegion,encounter'.split(',');
+const FN='rollSpecimen,recordSpecimen,legendaryForSpecies,specimenRates,persist,eligibleSpecies,setRegion,encounter,museumViewModel3270,specialBadges'.split(',');
 const APP=fs.readFileSync('www/js/app.js','utf8').replace(/\n\}\)\(\);\s*$/,'\nwindow.__l={'+FN.map(n=>n+':(...a)=>'+n+'(...a)').join(',')+'};\n})();');
 const MAPS=['south_america_map','oceania_map','polar_map','world_map'];
 function game(opts={}){let source=null;const h=make({full:true,headless:true,app:APP,rng:()=>source?source():0.5,...opts});const s=h.g.state;for(const m of MAPS)s.craftedItems[m]=true;return {h,g:h.g,s,l:h.window.__l,setRng(f){source=f;}};}
@@ -65,8 +65,16 @@ test('MEC09D-L Bestiario y Sociedad: los legendarios encontrados se cuentan una 
  const {g,s,l}=game();
  for(const leg of LEG.slice(0,5)){const x=legendaryDraw(l,leg.speciesId);const roll=l.rollSpecimen(leg.speciesId,s,(()=>{const q=[0.99,x];return()=>q.length?q.shift():0.99;})());l.recordSpecimen(leg.speciesId,roll,s);s.discovered[leg.speciesId]=true;}
  assert.equal(Object.keys(s.legendaryFound).length,5);
- const src=fs.readFileSync('www/js/app.js','utf8');assert.match(src,/if\(category==='Legendario'\|\|variant==='Legendario'\)return getSpriteMarkup\(id,'legendario'\)/);
- assert.match(src,/const found=LEGENDARY_SPECIMENS\.filter\(l=>state\.legendaryFound\?\.\[l\.id\]\)/);
+ s.museumView='legendaries';
+ const {view}=l.museumViewModel3270();
+ assert.equal(view.owned,5);
+ assert.equal(view.pieces.filter(x=>x===null).length,25);
+ for(const leg of LEG.slice(0,5)){
+  const piece=view.pieces.find(x=>x?.name===leg.name);
+  const plate = 'data-legendary-id="'+leg.id+'"';
+  assert.ok(piece.art.includes(plate),leg.name);
+  assert.ok(l.specialBadges(leg.speciesId,'bestiary').includes(plate),leg.name);
+ }
 });
 
 test('MEC09D-L resumen de vías de aparición',t=>{

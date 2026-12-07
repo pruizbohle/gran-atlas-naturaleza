@@ -33,7 +33,10 @@ test('v3.19.8 preserves all 52 item definitions, recipes, eight studies and muse
  // MEC-09D: los catálogos crecieron en etapas aprobadas (ITEMS 52 → 524, RECIPES 16 → 28, colecciones 9 → 24).
  // Se conserva la garantía original: cada definición de 3.19.8 sigue presente y byte a byte idéntica.
  const x=game();for(const [name,value]of Object.entries(baseline)){const cur=JSON.parse(JSON.stringify(x[name]));for(const [k,v] of Object.entries(value))assert.deepEqual(cur[k],v,name+'.'+k);}
- assert.equal(Object.keys(x.ITEMS).length,524);assert.equal(Object.keys(x.V316_MATERIAL_STUDIES).length,8);
+ assert.equal(Object.keys(x.ITEMS).length,528);
+ for (const id of ['naturalist_vest','exploration_jacket','waterproof_coat','advanced_expedition_coat']) {
+  assert.equal(x.ITEMS[id].slot,'torso');
+ }assert.equal(Object.keys(x.V316_MATERIAL_STUDIES).length,8);
 });
 test('60 original deterministic SVGs work in Node without window or external resources',()=>{
  // MEC-09D: los 60 SVG originales son los de las 52 definiciones de 3.19.8 y sus 8 estudios.
