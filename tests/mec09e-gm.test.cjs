@@ -207,6 +207,7 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
  const workshop=page.locator('.cp-e1-plan [data-cp-open=workshop]');
  assert.equal(await workshop.locator('.cp-e1-status').innerText(),'Disponible');
  await workshop.tap();
+ await page.locator('[data-action=inv-f-workshop][data-id=studies]').tap();
  const archive=page.locator('.inv340-studies details').filter({hasText:'Archivo de rastros'});
  assert.ok(await archive.locator('[data-action=process-materials][data-id="tracking:1"]').isEnabled());
 
@@ -217,9 +218,9 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
  await closeGM();
 
  await visit('workshop');
- const studies=page.locator('.ux01b-workshop-operations .mec06-studies');
- assert.equal(await studies.count(),1);
- assert.ok((await studies.boundingBox()).y<(await page.locator('.inv340-root').boundingBox()).y);
+ await page.locator('[data-action=inv-f-workshop][data-id=studies]').tap();
+ assert.equal(await page.locator('.workshop-f .mec06-studies').count(),1);
+ await page.locator('[data-action=inv-f-workshop][data-id=fabrication]').tap();
  const craft=page.locator('.ux01b-workshop [data-action=inv-craft]:enabled');
  assert.ok(await fits(craft));
  const recipe=(await craft.getAttribute('data-id')).split('|')[0];

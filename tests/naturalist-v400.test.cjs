@@ -98,12 +98,14 @@ test('the six historical save fixtures read and restore identically to the curre
       const result = h.window.AtlasSaveBridge.getSaveData();
       // A missing collection ID is generated on restore for both releases.
       delete result.collectionId;
-      // V5.0.1 adds two default fields only. Assert those defaults and compare every historical field.
+      // Verify additive defaults, then compare every historical field.
       if (h === current) {
         assert.deepEqual(Array.from(result.autoPending), []);
         assert.equal(result.autoRemainder, 0);
         delete result.autoPending;
         delete result.autoRemainder;
+        assert.equal(result.equipment.torso,null);
+        delete result.equipment.torso;
       }
       return JSON.parse(JSON.stringify(result));
     };

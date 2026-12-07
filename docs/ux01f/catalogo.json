@@ -16507,5 +16507,93 @@
     "arte": "artifact-globo-cartografico",
     "destino": "Museo/Taller",
     "compatibilidad": "Mismo ID y registro"
+  },
+  {
+    "id": "naturalist_vest",
+    "nombre": "Chaleco de naturalista",
+    "anterior": null,
+    "categoria": "equipment",
+    "tipo": "equip · torso",
+    "rareza": null,
+    "cantidad": "state.inventory[id] en escenarios GM",
+    "disponible": "Solo posesión de prueba",
+    "posesion": "state.inventory y state.equipment.torso",
+    "ubicacion": "Ranura Torso",
+    "fuente": [
+      "Escenarios GM de UX-01F"
+    ],
+    "receta": null,
+    "usos": [
+      "Equipar sin efecto hasta BAL-01"
+    ],
+    "arte": "img/equipo-ux01f/naturalist_vest.webp",
+    "destino": "Equipo",
+    "compatibilidad": "Ranura vacía al importar partidas anteriores"
+  },
+  {
+    "id": "exploration_jacket",
+    "nombre": "Chaqueta de exploración",
+    "anterior": null,
+    "categoria": "equipment",
+    "tipo": "equip · torso",
+    "rareza": null,
+    "cantidad": "state.inventory[id] en escenarios GM",
+    "disponible": "Solo posesión de prueba",
+    "posesion": "state.inventory y state.equipment.torso",
+    "ubicacion": "Ranura Torso",
+    "fuente": [
+      "Escenarios GM de UX-01F"
+    ],
+    "receta": null,
+    "usos": [
+      "Equipar sin efecto hasta BAL-01"
+    ],
+    "arte": "img/equipo-ux01f/exploration_jacket.webp",
+    "destino": "Equipo",
+    "compatibilidad": "Ranura vacía al importar partidas anteriores"
+  },
+  {
+    "id": "waterproof_coat",
+    "nombre": "Abrigo impermeable",
+    "anterior": null,
+    "categoria": "equipment",
+    "tipo": "equip · torso",
+    "rareza": null,
+    "cantidad": "state.inventory[id] en escenarios GM",
+    "disponible": "Solo posesión de prueba",
+    "posesion": "state.inventory y state.equipment.torso",
+    "ubicacion": "Ranura Torso",
+    "fuente": [
+      "Escenarios GM de UX-01F"
+    ],
+    "receta": null,
+    "usos": [
+      "Equipar sin efecto hasta BAL-01"
+    ],
+    "arte": "img/equipo-ux01f/waterproof_coat.webp",
+    "destino": "Equipo",
+    "compatibilidad": "Ranura vacía al importar partidas anteriores"
+  },
+  {
+    "id": "advanced_expedition_coat",
+    "nombre": "Abrigo de expedición avanzado",
+    "anterior": null,
+    "categoria": "equipment",
+    "tipo": "equip · torso",
+    "rareza": null,
+    "cantidad": "state.inventory[id] en escenarios GM",
+    "disponible": "Solo posesión de prueba",
+    "posesion": "state.inventory y state.equipment.torso",
+    "ubicacion": "Ranura Torso",
+    "fuente": [
+      "Escenarios GM de UX-01F"
+    ],
+    "receta": null,
+    "usos": [
+      "Equipar sin efecto hasta BAL-01"
+    ],
+    "arte": "img/equipo-ux01f/advanced_expedition_coat.webp",
+    "destino": "Equipo",
+    "compatibilidad": "Ranura vacía al importar partidas anteriores"
   }
 ]
