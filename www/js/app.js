@@ -10693,7 +10693,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const recipes=section==='fabrication'?Object.keys(RECIPES).filter(id=>ITEMS[id]).sort((a,b)=>Number(canCraft(b))-Number(canCraft(a))||ITEMS[a].name.localeCompare(ITEMS[b].name,'es')):[];
   const recipe=recipes.includes(ui.selected)?ui.selected:recipes[0];
   const picker=recipe?`<label>Receta<select data-workshop-recipe>${recipes.map(id=>`<option value="${escape(id)}" ${id===recipe?'selected':''}>${escape(title(id))}${canCraft(id)?' · Fabricable':''}</option>`).join('')}</select></label>
-  <div class="workshop-product">${art(recipe,64)}</div>${inventoryRecipe3400(recipe)}<details><summary>Prendas de torso</summary><p>Recetas y efectos pendientes de BAL-01.</p></details>`:'';
+  <div class="workshop-product">${art(recipe,64)}</div>${inventoryRecipe3400(recipe)}${guideChainHTML9C(recipe)}<details><summary>Prendas de torso</summary><p>Recetas y efectos pendientes de BAL-01.</p></details>`:'';
   return `<section class="workshop-f" data-workshop-section="${section}"><div class="inventory-subtabs" role="tablist" aria-label="Operaciones del Taller">${nav}</div>
   <section class="ux01b-workshop" aria-label="Fabricación" ${recipe?'':'hidden'}>${picker}</section>
   <div data-workshop-operations></div>

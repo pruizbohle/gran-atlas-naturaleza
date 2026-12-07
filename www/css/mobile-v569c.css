@@ -993,3 +993,4 @@ main#panel .mec02-infrastructure .infra-upgrade { min-height: 44px !important; }
 .workshop-f select { min-height:44px; width:100%; }
 .workshop-f details > summary { min-height:44px; align-content:center; cursor:pointer; }
 .workshop-f .mec02-row > span > img { width:40px; height:40px; object-fit:contain; vertical-align:middle; }
+.kit-slot strong { font-size:clamp(10px,3.4vw,14px); overflow-wrap:anywhere; }
