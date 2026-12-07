@@ -2720,6 +2720,12 @@ function museumLegendary3270(specimen){
  };
 }
 
+// Colección de respaldo para la presentación del Museo sin el módulo M-3270.
+function renderLegendaryCollection(){
+ const found=LEGENDARY_SPECIMENS.filter(l=>state.legendaryFound?.[l.id]);
+ return `<section class="card legendary-collection"><h3>Individuos legendarios · ${found.length}/${LEGENDARY_SPECIMENS.length}</h3><p class="small">Identidades ficticias del atlas naturalista. Cada individuo aparece una sola vez por partida. Colección visual sin bonificaciones.</p><div class="species-grid">${found.map(l=>`<article class="variant-card"><div class="sprite-wrap">${animalMarkup(l.speciesId,{category:'Legendario',size:256,surface:'museum'})}</div><strong>${l.name} — ${SPECIES[l.speciesId].name}</strong><p>Legendario · descubierto</p><p class="small">${l.description}</p></article>`).join('')||'<p class="small">Los individuos se revelarán después de encontrarlos en Campo.</p>'}</div></section>`;
+}
+
 // Comparación en el Cuaderno: se revela cada sexo solo al observarlo.
 function renderSexComparison(id){
   if(!SEXUAL_DIMORPHISM[id]) return '';
