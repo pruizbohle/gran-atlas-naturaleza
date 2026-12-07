@@ -10639,6 +10639,7 @@ globalThis.AtlasGuideMEC09C=Object.freeze({chain:id=>JSON.parse(JSON.stringify(g
 if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  const F=globalThis.AtlasInventoryF,ui=inventoryUI3400;
  const escape=F.esc;
+ const listValues=(object)=>Object.entries(object||{}).filter(([,n])=>n>0).map(([id,n])=>id+':'+n).join('|');
  const artifactConfig=id=>globalThis.AtlasMEC06?.ARTIFACTS[id];
  const pieceConfig=id=>globalThis.AtlasMEC03Catalog?.pieces[id];
  const category=id=>F.category(id,ITEMS[id]);
@@ -10658,12 +10659,13 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const uses=ITEMS[id]?inventoryUses3400(id):[],scientific=globalThis.AtlasMEC06Actions?.audit(id);
   const location=cfg?artifactLocation(id):ITEMS[id]?.slot&&state.equipment[ITEMS[id].slot]===id?'equipo':tile.count?'bolsa':null;
   const places=globalThis.AtlasMEC06?.PLACES,placeName=key=>places?.[key]?.label||({bolsa:'Bolsa',equipo:'Equipo'})[key];
-  if(cfg)add(location==='taller'?'workshop':location==='campamento'?'facility':'museum-room',location==='taller'?'instruments':location==='campamento'?'shipyard':'artifacts',location==='taller'?'Consultar instrumentos del Taller':location==='campamento'?'Consultar instalación en Campamento':'Consultar artefactos en Museo');
+  if(cfg)add('bag-artifact',id,location==='taller'?'Consultar instrumentos del Taller':location==='campamento'?'Consultar instalación en Campamento':'Consultar artefactos en Museo');
   if(piece)add('bag-cabinet',id,'Consultar '+piece.collection);
   if(ITEMS[id]?.kind==='regional')add('trade','barters','Consultar trueques regionales');
   if(RECIPES[id])add('recipe',id,'Consultar receta de '+title(id));
   for(const use of uses){
    if(use.action==='recipe'||use.action==='research')add(use.action,use.id,use.name);
+   else if(use.action==='studies')add('workshop','studies','Consultar estudios de materiales');
    else if(use.action==='museum')add('museum-room',use.id,use.id==='artifacts'?'Consultar artefactos':'Consultar reconstrucciones');
   }
   if(tile.category==='keys'){
@@ -10681,7 +10683,8 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    links,sources:scientific?.sources||(ITEMS[id]?inventorySources3400(id):[]),
    uses:[...new Set([...uses.map(u=>u.name),...(scientific?.uses||[]).map(u=>u.label)])]};
  }
- let observer,gridSignature,dialogCount;
+ let observer,gridSignature,gridStock,dialogStamp;
+ const detailStamp=id=>[state.inventory[id],artifactLocation(id),Object.values(state.museum.cabinets||{}).some(ids=>ids.includes(id)),supplyReserve3390()[id]||0].join('|');
  const currentView=()=>state.inventoryView==='equipo'?'equipo':'bolsa';
  const workshopSections={fabrication:'Fabricación',instruments:'Instrumentos',studies:'Estudios',preparations:'Preparaciones'};
  function workshopView(){
@@ -10722,6 +10725,9 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  function updateGrid(surface,force=false){
   const grid=surface?.querySelector('.bag-grid');
   if(!grid)return;
+  const stock=listValues(state.inventory)+'#'+Object.keys(state.museum.collections||{}).join('|')+'#'+ui.fLimit;
+  if(!force&&gridStock===stock)return;
+  gridStock=stock;
   const rows=F.selected(stockRows(),ui),visible=rows.slice(0,ui.fLimit),ids=visible.map(x=>x.id);
   const signature=JSON.stringify(ids);
   if(force||gridSignature!==signature){
@@ -10765,11 +10771,26 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    else panel.querySelector('[data-bag-filter="fQuery"],.bag-root [role="tab"][aria-selected="true"]')?.focus({preventScroll:true});
   });
   panel.append(dialog);
-  dialogCount=model?.count;
+  dialogStamp=id?detailStamp(id):null;
   dialog.showModal();
  }
  const beforeNavigation=uxNavigate3410;
  uxNavigate3410=function(type,id){
+  if(type==='bag-artifact'){
+   const place=artifactLocation(id);
+   if(place==='taller'||place==='campamento'){
+    const ok=uxNavigate3410(place==='taller'?'workshop':'facility',place==='taller'?'instruments':'shipyard');
+    const row=panel.querySelector('[data-action="mec06-item"][data-id="'+id+'"]');
+    row?.focus();
+    return ok;
+   }
+   const ok=uxNavigate3410('museum-room','artifacts');
+   if(ok){
+    const token=museumToken3270('collection',id);
+    panel.querySelector('[data-action="m27-open"][data-m27-token="'+token+'"]')?.click();
+   }
+   return ok;
+  }
   if(type==='bag-cabinet'){
    const m=pieceStatus(id);
    if(m?.cabinet)return globalThis.AtlasBeta560Actions.openCabinet(m);
@@ -10800,6 +10821,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   if(action==='inv-f-equip'&&ITEMS[id]?.slot===ui.fSlot){equipItem(id);return;}
   if(action==='inv-f-item'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}
   if(action==='inv-f-more'){ui.fLimit+=24;updateGrid(panel.querySelector('.bag-root'));return;}
+  if(action==='inv-studies')return uxNavigate3410('workshop','studies');
   if(action==='inv-item'&&campBridgeMEC02?.facility()==='workshop'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}
   return oldAction(action,id);
  };
@@ -10837,9 +10859,10 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   if(surface)updateGrid(surface);
   const dialog=panel.querySelector('.bag-dialog');
   if(dialog?.open&&ui.fOpen){
-   const model=detailModel(ui.fOpen);
-   if(model.count!==dialogCount){
-    dialogCount=model.count;
+   const stamp=detailStamp(ui.fOpen);
+   if(stamp!==dialogStamp){
+    dialogStamp=stamp;
+    const model=detailModel(ui.fOpen);
     const content=dialog.querySelector('.bag-dialog-content');
     const open=[...content.querySelectorAll('details')].map(d=>d.open);
     content.innerHTML=F.detail(model);

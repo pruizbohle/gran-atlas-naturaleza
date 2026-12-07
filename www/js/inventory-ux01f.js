@@ -77,7 +77,7 @@ function equipment(items,state,art){
  <img class="kit-person" src="img/equipo-ux01f/naturalista.webp" alt="Naturalista con indumentaria de 1842">
  ${Object.entries(slots).map(([slot,label])=>{const id=state.equipment[slot];return `<button type="button" class="kit-slot kit-${slot}${id?' active':''}" data-action="inv-f-slot" data-id="${slot}" aria-label="${label}: ${F.esc(items[id]?.name||'vacío')}"><span class="kit-art">${id?art(id,64):'<span aria-hidden="true">—</span>'}</span><strong>${label}</strong></button>`;}).join('')}
  </div><div class="kit-effects"><strong>${active.length}/4 ranuras activas</strong>
- ${active.some(([,id])=>id!=='torso')?`<ul>${active.map(([slot])=>items[state.equipment[slot]]).filter(i=>!i.pendingBalance).map(i=>`<li>${F.esc(i.bonus)}</li>`).join('')}</ul>`:''}</div></section>`;
+ ${active.some(([slot])=>slot!=='torso')?`<ul>${active.map(([slot])=>items[state.equipment[slot]]).filter(i=>!i.pendingBalance).map(i=>`<li>${F.esc(i.bonus)}</li>`).join('')}</ul>`:''}</div></section>`;
 }
 function slotDialog(slot,items,state,art){
  const choices=Object.entries(items).filter(([id,i])=>i.slot===slot&&state.inventory[id]>0);
