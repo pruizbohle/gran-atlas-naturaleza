@@ -2704,9 +2704,20 @@ function specialBadges(id,surface='journal'){
   return `<div class="variant-card ${seen?'seen':'unknown'}"><div class="sprite-wrap">${seen?animalMarkup(id,{variant:v,surface}):'<div class="qmark">?</div>'}</div><div class="small">${caption}${seen?(l?' · descubierto (1/1)':count?' · '+count+' encuentros desde v3.19.7':' · registro histórico'):''}</div></div>`;
  }).join('')+'</div>';
 }
-function renderLegendaryCollection(){
- const found=LEGENDARY_SPECIMENS.filter(l=>state.legendaryFound?.[l.id]);
- return `<section class="card legendary-collection"><h3>Individuos legendarios · ${found.length}/${LEGENDARY_SPECIMENS.length}</h3><p class="small">Identidades ficticias del atlas naturalista. Cada individuo aparece una sola vez por partida. Colección visual sin bonificaciones.</p><div class="species-grid">${found.map(l=>`<article class="variant-card"><div class="sprite-wrap">${animalMarkup(l.speciesId,{category:'Legendario',size:256,surface:'museum'})}</div><strong>${l.name} — ${SPECIES[l.speciesId].name}</strong><p>Legendario · descubierto</p><p class="small">${l.description}</p></article>`).join('')||'<p class="small">Los individuos se revelarán después de encontrarlos en Campo.</p>'}</div></section>`;
+function museumLegendary3270(specimen){
+ const discovery=state.legendaryFound?.[specimen.id];
+ if(!discovery)return null;
+ const species=SPECIES[specimen.speciesId];
+ const region=REGIONS.find(region=>region.id===discovery.region);
+ const details=[];
+ if(Number.isFinite(discovery.at)&&discovery.at>0)details.push({label:'Fecha de registro',value:museumDate3270(discovery.at)});
+ if(region)details.push({label:'Región registrada',value:region.name});
+ return {
+  token:museumToken3270('legendary',specimen.id),kind:'Legendario',status:'Descubierto',
+  owned:true,open:true,name:specimen.name,latin:species.latin,
+  art:animalMarkup(specimen.speciesId,{category:'Legendario',size:256,surface:'museum'}),
+  description:specimen.description,detail:'Especie · '+species.name,details,actions:[]
+ };
 }
 
 // Comparación en el Cuaderno: se revela cada sexo solo al observarlo.
@@ -4432,7 +4443,8 @@ function museumResolve3270(token){
  }
  return museumTokens3270.get(token)||null;
 }
-function museumRoom3270(){return ['exhibitions','samples','fossils','relicts','artifacts'].includes(state.museumView)?state.museumView:'exhibitions';}
+const museumRooms3270=['exhibitions','samples','fossils','relicts','artifacts','legendaries'];
+function museumRoom3270(){return museumRooms3270.includes(state.museumView)?state.museumView:'exhibitions';}
 function museumMaterials3270(requirements){return Object.entries(requirements||{}).map(([id,need])=>({name:ITEMS[id]?.name||id,have:state.inventory[id]||0,need,met:(state.inventory[id]||0)>=need,art:renderItemArt(id)}));}
 function museumCanExhibit3270(id){return !!(SPECIES[id]&&stage(id)===5&&state.published[id]&&!state.museum.exhibits[id]&&Object.keys(state.museum.exhibits).length<museumCapacity()&&state.money>=exhibitPrice(id));}
 function museumAnimal3270(id){
@@ -4526,8 +4538,11 @@ function museumViewModel3270(loadFold=null){
    relictLeadCount(b.id)-relictLeadCount(a.id)||
    Number(Boolean(state.regionUnlocked[b.region]))-Number(Boolean(state.regionUnlocked[a.region])));
   view={folds:museumUI3270.folds,operational:campBridgeMEC02?.facility()==='surveys',owned,page,pages,total,jobs:museumJobs3270('survey'),activeJobs:state.museum.relictSurveys.length,maxJobs:maxRelictSurveys(),pieces:ordered.slice(page*pageSize,(page+1)*pageSize).map(museumRelict3270),activeSets:sets.filter(s=>s.complete),pendingSets:sets.filter(s=>!s.complete),milestones:MUSEUM_RELICT_MILESTONES.map(p=>({name:p.name,done:Math.min(owned,p.count),total:p.count,claimed:!!state.museum.relictAchievements[p.id],knowledge:p.knowledge,actions:[{action:'claim-relict-milestone',token:museumToken3270('milestone',p.id),label:state.museum.relictAchievements[p.id]?'Logro obtenido':'Reclamar hito',enabled:canClaimRelictMilestone(p.id),alt:true}]})),research:{points:state.museum.relictResearchPoints||0,bonus:Math.round(relictResearchBonus()*100),achievementBonus:Math.round(relictAchievementBonus()*100),actions:[{action:'research-relict',label:'Analizar registros',enabled:canResearchRelict()}]},history:[...state.museum.relictSurveyHistory].reverse().map(entry=>{const r=MUSEUM_RELICTS.find(p=>p.id===entry.relict);return {name:r?museumRelictName3270(r):'Prospección histórica',date:museumDate3270(entry.at),detail:(Number.isFinite(entry.leads)?entry.leads+' indicio(s) registrados':'Sin cantidad registrada')+(entry.material&&ITEMS[entry.material]?' · '+ITEMS[entry.material].name:'')};})};
+ }else if(room==='legendaries'){
+  const pieces=LEGENDARY_SPECIMENS.map(museumLegendary3270);
+  view={pieces,owned:pieces.filter(Boolean).length};
  }else{const pieces=MUSEUM_COLLECTIONS.filter(p=>p.tab==='artifacts').map(museumCollection3270);view={pieces,owned:pieces.filter(p=>p.owned).length};}
- return {room,view,level:state.museum.wing,wingName:MUSEUM_WINGS.find(w=>w.level===state.museum.wing)?.name||'Galería histórica',used,capacity,rate:museumRate(),collections:Object.values(state.museum.collections).filter(Boolean).length,relicts:relicMuseumCount(),cataloged:Object.values(state.museum.collections).filter(Boolean).length+relicMuseumCount(),otherCount:extra.length,legendaryCount:LEGENDARY_SPECIMENS.filter(l=>state.legendaryFound?.[l.id]).length,expandInfo:next?'Ampliación: '+next.name+' · £'+next.cost+' · '+next.prestige+' prestigio (no se consume).':null,folds:museumUI3270.folds};
+ return {room,view,level:state.museum.wing,wingName:MUSEUM_WINGS.find(w=>w.level===state.museum.wing)?.name||'Galería histórica',used,capacity,rate:museumRate(),collections:Object.values(state.museum.collections).filter(Boolean).length,relicts:relicMuseumCount(),cataloged:Object.values(state.museum.collections).filter(Boolean).length+relicMuseumCount(),otherCount:extra.length,expandInfo:next?'Ampliación: '+next.name+' · £'+next.cost+' · '+next.prestige+' prestigio (no se consume).':null,folds:museumUI3270.folds};
 }
 function museumModalModel3270(token){
  const p=museumResolve3270(token);if(!p)return null;
@@ -4536,6 +4551,10 @@ function museumModalModel3270(token){
  if(p.kind==='recipe'){const recipe=MUSEUM_FOSSIL_RECIPES.find(r=>r.id===p.id);if(recipe)model=museumRecipe3270(recipe);}
  if(p.kind==='collection'){const collection=MUSEUM_COLLECTIONS.find(r=>r.id===p.id);if(collection)model=museumCollection3270(collection);}
  if(p.kind==='relict'){const relict=MUSEUM_RELICTS.find(r=>r.id===p.id);if(relict)model=museumRelict3270(relict);}
+ if(p.kind==='legendary'){
+  const specimen=LEGENDARY_SPECIMENS.find(l=>l.id===p.id);
+  if(specimen)model=museumLegendary3270(specimen);
+ }
  if(p.kind==='cabinet')model=globalThis.AtlasBeta560Actions?.museumPiece(p.id,token);
  if(!model)return null;
  if(p.kind==='collection'||p.kind==='recipe')model.art=globalThis.AtlasObjectArt?.image(p.id,256)||model.art;
@@ -4544,7 +4563,7 @@ function museumModalModel3270(token){
  return model;
 }
 function museumSetRoom3270(room,focusToken=null){
- if(!['exhibitions','samples','fossils','relicts','artifacts'].includes(room))return;
+ if(!museumRooms3270.includes(room))return;
  museumUI3270.scrolls[museumRoom3270()]=panelScrollTop();globalThis.AtlasMuseumUI.close({restore:false});state.museumView=room;museumUI3270.restore=museumUI3270.scrolls[room]||0;museumUI3270.focusRoom=true;renderPanel();persist();
  if(focusToken)globalThis.requestAnimationFrame?.(()=>panel.querySelector('[data-m27-card="'+focusToken+'"]')?.scrollIntoView({block:'center'}));
 }
@@ -5419,7 +5438,7 @@ function bindPanel(){
   // M-3270 BEGIN binding
   const museumRoot=tab==='museum'?panel.querySelector('.m27-root'):null;
   if(museumRoot){
-   globalThis.AtlasMuseumUI.bind(museumRoot,{filter:museumFilter3270,fold:(key,open)=>{museumUI3270.folds[key]=open;},legendary:renderLegendaryCollection,loadFold:key=>museumViewModel3270(key).view});
+   globalThis.AtlasMuseumUI.bind(museumRoot,{filter:museumFilter3270,fold:(key,open)=>{museumUI3270.folds[key]=open;},loadFold:key=>museumViewModel3270(key).view});
    const nav=museumRoot.querySelector('.m27-rooms'),selected=nav?.querySelector('.selected');
    if(nav){nav.scrollLeft=museumUI3270.navLeft;if(museumUI3270.lastRoom!==museumRoom3270()&&selected)nav.scrollLeft=Math.max(0,selected.offsetLeft-nav.offsetLeft-(nav.clientWidth-selected.offsetWidth)/2);museumUI3270.navLeft=nav.scrollLeft;nav.addEventListener('scroll',()=>{museumUI3270.navLeft=nav.scrollLeft;},{passive:true});}
    museumUI3270.lastRoom=museumRoom3270();if(museumUI3270.focusRoom){selected?.focus({preventScroll:true});museumUI3270.focusRoom=false;}
@@ -7745,7 +7764,7 @@ function uxNavigate3410(type,id){
  else if(type==='publication'){if(!SPECIES[id]||stage(id)<5||state.published[id])return false;state.societyView='publications';state.publicationView='monographs';tab='society';}
  else if(type==='mission'){if(!globalThis.AtlasCommissions3370?.models(state,commissionContext3370()).some(m=>m.id===id))return false;state.societyView='missions';tab='society';renderPanel();globalThis.AtlasCommissionsUI3370?.find(id);return true;}
  else if(type==='equipment'){if(id!=='equipo')return false;state.inventoryView=id;tab='objects';}
- else if(type==='museum'||type==='museum-room'){if(!['exhibitions','samples','fossils','relicts','artifacts'].includes(id))return false;tab='museum';museumSetRoom3270(id);return true;}
+ else if(type==='museum'||type==='museum-room'){if(!museumRooms3270.includes(id))return false;tab='museum';museumSetRoom3270(id);return true;}
  else if(type==='trade'){if(!['routes','contracts','barters','market','register'].includes(id))return false;tab='expeditions';navigationTab3300='commerce';tradeSection3390=id;}
  else if(type==='voyage'){if(!VOYAGES.some(v=>v.id===id))return false;tab='expeditions';navigationTab3300='expeditions';developmentUI3280.route=id;}
  else if(type==='society'){if(!['grants','missions','publications','achievements','rank','events'].includes(id))return false;state.societyView=id;tab='society';}
@@ -7968,7 +7987,7 @@ function cpHome3430(){
  if(focus)panel.querySelector('.cp-e1-plan [data-cp-open="'+focus+'"]')?.focus({preventScroll:true});
 }
 renderExpeditions=function(){if(cp3430.mode==='old')return cpOriginalExpeditions3430();if(cp3430.active){return cp3430.facility==='caravan'?renderTrade3300():scientificExpeditions3300();}const models=cpModels3430();return cpUI3430.camp(models,cpSummary3430(models));};
-function cpMuseumPresentation3430(){const root=panel.querySelector('.m27-root'),room=root?.querySelector('#m27-room');if(!root||!room)return;root.querySelectorAll('.m27-heading,.m27-rooms,[data-m27-fold="ledger"],.m27-legendary').forEach(n=>n.remove());room.setAttribute('aria-label',cp3430.facility==='excavations'?'Excavaciones del Campamento':'Prospecciones del Campamento');for(const node of [...room.children]){const keep=node.classList.contains('m27-jobs')||(cp3430.facility==='excavations'?['dig-sites','dig-history'].includes(node.dataset.m27Fold):node.classList.contains('m27-grid')||node.classList.contains('m27-pager')||node.dataset.m27Fold==='relict-history');if(!keep)node.remove();}
+function cpMuseumPresentation3430(){const root=panel.querySelector('.m27-root'),room=root?.querySelector('#m27-room');if(!root||!room)return;root.querySelectorAll('.m27-heading,.m27-rooms,[data-m27-fold="ledger"]').forEach(n=>n.remove());room.setAttribute('aria-label',cp3430.facility==='excavations'?'Excavaciones del Campamento':'Prospecciones del Campamento');for(const node of [...room.children]){const keep=node.classList.contains('m27-jobs')||(cp3430.facility==='excavations'?['dig-sites','dig-history'].includes(node.dataset.m27Fold):node.classList.contains('m27-grid')||node.classList.contains('m27-pager')||node.dataset.m27Fold==='relict-history');if(!keep)node.remove();}
  if(cp3430.facility==='surveys'){const grid=room.querySelector('.m27-grid');grid?.querySelectorAll('.m27-piece').forEach(n=>{if(!n.querySelector('[data-action="start-relict-survey"]'))n.remove();});if(grid&&!grid.children.length)grid.innerHTML='<p class="m27-note">No quedan nuevos expedientes de campo en esta selección. Consulta los registros conservados en el Museo.</p>';}
  room.insertAdjacentHTML('beforeend','<p class="cp3430-museum-link"><button type="button" data-cp-museum="'+(cp3430.facility==='excavations'?'fossils':'relicts')+'">'+(cp3430.facility==='excavations'?'Ver reconstrucciones y colecciones en el Museo':'Ver catalogación y relictos en el Museo')+' →</button></p>');}
 renderPanel=function(){

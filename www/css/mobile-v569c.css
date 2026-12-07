@@ -1006,3 +1006,27 @@ main#panel .mec02-infrastructure .infra-upgrade { min-height: 44px !important; }
   .supply-root > h4 { margin-block: 6px; }
   .supply-root .trade-cost { margin-block: 0 4px; }
 }
+
+.m27-root .m27-legendaries {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.m27-legendaries .m27-plate {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  height: 100%;
+}
+.m27-legendaries .m27-art {
+  display: grid;
+  place-items: center;
+  height: clamp(80px, 23vw, 128px);
+}
+.m27-legendaries .m27-art :is(img, svg) {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+.m27-legendary-unknown .m27-art {
+  color: #6a6553;
+  font-size: 2.25rem;
+}
