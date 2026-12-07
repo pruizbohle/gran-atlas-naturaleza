@@ -2283,12 +2283,12 @@ function curationAction3380(action,id='',source=null){
  const parts=String(id).split('|'),project=api.projects.find(p=>p.id===parts[0]);
  if(action==='curate-clear'){curationSampleProject3380=null;museumUI3270.samplePage=0;renderPanel();return;}
  if(['curate-prev','curate-next','curate-piece-prev','curate-piece-next'].includes(action)){globalThis.AtlasMuseumCurationUI3380?.action(action,id);return;}
- if(action==='curate-related'){tab='museum';state.museumView='exhibitions';renderPanel();globalThis.AtlasMuseumCurationUI3380?.action('curate-find',id==='enc_museum_1'||id==='museo_3'?'british':'reptiles');persist();return;}
+ if(action==='curate-related'){museumUI3270.folds['thematic-projects']=true;tab='museum';state.museumView='exhibitions';renderPanel();globalThis.AtlasMuseumCurationUI3380?.action('curate-find',id==='enc_museum_1'||id==='museo_3'?'british':'reptiles');persist();return;}
  if(!project)return;
  if(action==='curate-feature'){if(!state.museum.curation?.completed?.[project.id])return;const before=JSON.parse(JSON.stringify(state.museum.curation));if(api.feature(state,project.id)&&!persist())state.museum.curation=before;renderPanel();return;}
  if(action==='curate-open'){const animal=parts[1],pool=api.index(curationContext3380()).get(project.id);if(!pool.includes(animal)||!(state.museum.exhibits[animal]||stage(animal)===5&&state.published[animal]))return;museumAction3270('m27-open',museumToken3270('animal',animal),null,source);return;}
  const room=action==='curate-samples'?'samples':parts[1];if(!['samples','fossils','relicts','artifacts','journal','bestiary','research'].includes(room))return;
- if(action==='curate-samples'){curationSampleProject3380=project.id;museumUI3270.filter='all';museumUI3270.samplePage=0;}
+ if(action==='curate-samples'){museumUI3270.folds.zoological=true;curationSampleProject3380=project.id;museumUI3270.filter='all';museumUI3270.samplePage=0;}
  if(['samples','fossils','relicts','artifacts'].includes(room)){tab='museum';museumSetRoom3270(room);}else{tab=room;renderPanel();persist();}
 }
 function curationFlush3380(){if(!curationReady3380||!curationDirty3380)return;globalThis.AtlasMuseumCuration3380.sync(state,curationContext3380());curationDirty3380=false;globalThis.AtlasMuseumCurationUI3380?.refresh(state,curationContext3380());}
@@ -4124,51 +4124,26 @@ function relictArtwork(relict,size){
  const file='./naturalist-art/relicts/'+(size===512?'':size+'/')+relict.id+'.webp';
  return '<img class="relict-plate" src="'+file+'" width="'+size+'" height="'+size+'" alt="'+esc(relict.name)+'" decoding="async">';
 }
+const museumPaleoPlates=new Set([
+ 'ankylosaurus_mount','carnotaurus_mount','iguanodon_mount','pachycephalosaurus_mount',
+ 'spinosaurus_mount','stegosaurus_mount','trex_mount','triceratops_mount',
+ 'fosil_catalogado','huella_paleontologica','huellas_teropodos','sedimentos_estratos'
+]);
+function museumPaleoPlate(id){
+ return museumPaleoPlates.has(id)
+  ?'<img class="m27-paleo-plate" src="./img/collection-paleontology/'+id+'.webp" alt="" loading="lazy" decoding="async">'
+  :'';
+}
 function museumCardArt(kind,id){
+ if(museumPaleoPlates.has(id))return museumPaleoPlate(id);
  const relict=relictById.get(id);
  if(relict)return relictArtwork(relict,256);
 
  const frame=(paths)=>'<svg viewBox="0 0 100 100" aria-hidden="true">'+paths+'</svg>';
- if(id==='ankylosaurus_mount')return frame(
-  '<path d="M20 64Q37 41 65 49Q85 55 80 70L43 75Z" fill="#d9c19a" stroke="#795d41" stroke-width="4"/>'+
-  '<path d="M29 49l7-16 10 17 9-21 10 22 11-11" fill="#bea17a" stroke="#795d41" stroke-width="3"/>'+
-  '<path d="M34 72l-4 15m17-14-1 14m15-15 3 14" stroke="#846647" stroke-width="6" fill="none"/>'+
-  '<path d="M21 63Q10 61 9 74L4 81" stroke="#896a4d" stroke-width="7" fill="none"/>'+
-  '<ellipse cx="9" cy="80" rx="8" ry="6" fill="#cbb28d" stroke="#72573e" stroke-width="3"/>'+
-  '<path d="M75 55l14-5 8 12-10 9-11-4Z" fill="#dfc9a3" stroke="#785c40" stroke-width="3"/>');
- if(id==='iguanodon_mount')return frame(
-  '<path d="M17 53Q40 35 63 49L73 42Q87 36 95 47L85 59L62 62 39 66Z" fill="#d4b994" stroke="#775d42" stroke-width="4"/>'+
-  '<path d="M23 56L6 69M40 64l-8 24 15 0m16-30 8 30 13 0" fill="none" stroke="#85694b" stroke-width="6" stroke-linecap="round"/>'+
-  '<path d="M53 53l5 21 10 3m-10-3 4-9m-23-15 9 11" stroke="#765e44" stroke-width="4" fill="none"/>'+
-  '<path d="M76 39l8-9 13 5-1 13-12 7-9-5Z" fill="#e2cba5" stroke="#765a42" stroke-width="3"/>'+
-  '<circle cx="91" cy="40" r="2" fill="#5b452f"/>');
- if(id==='huellas_teropodos')return frame(
-  '<rect x="14" y="16" width="72" height="70" rx="8" fill="#e1d0ad" stroke="#896d4e" stroke-width="4"/>'+
-  '<path d="M46 56L29 32m17 24-1-34m1 34 19-25m-19 25 3 16" stroke="#946e50" stroke-width="9" stroke-linecap="round"/>'+
-  '<path d="M25 77h50" stroke="#a68e68" stroke-width="3"/>');
- if(id==='sedimentos_estratos')return frame(
-  '<path d="M14 25h72v51H14z" fill="#e4d5b6" stroke="#8c7453" stroke-width="3"/>'+
-  '<path d="M15 35h70m-70 13h70m-70 13h70m-70 13h70" stroke="#a58b66" stroke-width="6"/>'+
-  '<path d="M40 38q11-12 20 0q-8 15-20 0m0 22q10-11 21 0" fill="none" stroke="#665949" stroke-width="4"/>');
- if(id==='pachycephalosaurus_mount')return frame(
-  '<path d="M9 59Q31 45 56 52L69 48 75 60 59 70 32 70Z" fill="none" stroke="#856f50" stroke-width="7"/>'+
-  '<path d="M13 59L3 49m39 22-4 18m17-20 7 20" fill="none" stroke="#997b55" stroke-width="6" stroke-linecap="round"/>'+
-  '<path d="M69 49Q63 26 84 19Q98 19 98 35L94 54L79 61Z" fill="#e4cba3" stroke="#8c6b46" stroke-width="4"/>'+
-  '<path d="M72 32Q84 17 95 29" fill="none" stroke="#fff0ca" stroke-width="4"/>'+
-  '<path d="M61 56l9 11m-27-15 5 12m-20-9 8 11" fill="none" stroke="#d6b88d" stroke-width="4"/>'+
-  '<circle cx="90" cy="40" r="2.5" fill="#473729"/>');
- if(id==='carnotaurus_mount')return frame(
-  '<path d="M9 60Q30 43 57 53L67 43 78 45 91 52 82 61 54 71 27 68Z" fill="none" stroke="#80684c" stroke-width="7"/>'+
-  '<path d="M23 63L6 80m32-11-7 22m26-21 7 20m-20-38 7 15m0-13 8 13" fill="none" stroke="#ac8c63" stroke-width="5"/>'+
-  '<path d="M68 38L83 29L97 35L97 51L81 58L68 49Z" fill="#e0c69e" stroke="#816548" stroke-width="3"/>'+
-  '<path d="M78 32l-4-12 13 10m0 1 9-11-2 15" stroke="#dbc19b" stroke-width="5" fill="none"/>'+
-  '<path d="M77 53L91 53" stroke="#765a40" stroke-width="3"/><circle cx="89" cy="40" r="2" fill="#53402b"/>');
- if(id==='trex_mount')return frame(
-  '<path d="M14 42Q33 16 57 35L73 25 85 31 76 42 60 47 39 52 22 48" fill="none" stroke="#73583d" stroke-width="7" stroke-linecap="round"/>'+
-  '<path d="M31 51L20 86m26-36 2 32m-29 3 16 1m5-3 16 1" fill="none" stroke="#785b3b" stroke-width="6" stroke-linecap="round"/>'+
-  '<path d="M35 44l3 18m4-21 7 18m2-20 6 15m-25-7-23 8" fill="none" stroke="#c7a67b" stroke-width="4"/>'+
-  '<path d="M70 24Q83 12 96 24L89 39 75 38Z" fill="#d8c29d" stroke="#74583d" stroke-width="3"/>'+
-  '<circle cx="88" cy="26" r="3" fill="#654d36"/>');
+
+
+
+
  if(id==='carta_historica')return frame(
   '<path d="M18 20L39 25 62 17 84 22V78L62 72 39 80 18 74Z" fill="#e2cf9e" stroke="#8d764a" stroke-width="4"/>'+
   '<path d="M39 25v54m23-62v55" fill="none" stroke="#b09b6e" stroke-width="2"/>'+
@@ -4179,17 +4154,8 @@ function museumCardArt(kind,id){
   '<circle cx="50" cy="55" r="30" fill="#d8b66e" stroke="#927039" stroke-width="6"/>'+
   '<circle cx="50" cy="55" r="23" fill="#efdb9f" stroke="#9d8249" stroke-width="2"/>'+
   '<path d="M34 64q16-36 32 0m-26 4 10-23 10 23" fill="none" stroke="#6d7b53" stroke-width="4"/>');
- if(id==='huella_paleontologica')return frame(
-  '<path d="M27 57Q20 44 32 37Q45 40 45 59Q41 77 29 74Q24 71 27 57Z" fill="#94745b" stroke="#5a4735" stroke-width="3"/>'+
-  '<circle cx="22" cy="31" r="6" fill="#94745b"/><circle cx="33" cy="25" r="7" fill="#94745b"/><circle cx="44" cy="31" r="6" fill="#94745b"/>'+
-  '<path d="M64 72q-8-24 6-30 16 4 12 29" fill="#b69a76" stroke="#705b44" stroke-width="3"/>'+
-  '<circle cx="60" cy="35" r="5" fill="#b69a76"/><circle cx="72" cy="31" r="6" fill="#b69a76"/><circle cx="84" cy="35" r="5" fill="#b69a76"/>');
- if(id==='fosil_catalogado')return frame(
-  '<path d="M21 36Q10 27 18 20Q28 16 34 25L65 60Q77 54 85 62Q95 75 82 78Q74 88 65 79L34 45Q21 48 21 36Z" fill="#d8bb90" stroke="#796044" stroke-width="4"/>'+
-  '<path d="M39 45L62 67" fill="none" stroke="#fff0cc" stroke-width="3"/>');
- if(id==='triceratops_mount')return frame("<path d=\"M11 59Q28 39 53 48L72 46 81 59 61 72 30 67Z\" fill=\"none\" stroke=\"#73593b\" stroke-width=\"6\"/><path d=\"M22 67l-5 22m21-20v20m20-20 5 20\" stroke=\"#94795a\" stroke-width=\"6\"/><path d=\"M70 40L84 25L94 35L91 58L76 63L66 51Z\" fill=\"#d8bf97\" stroke=\"#6a533c\" stroke-width=\"3\"/><path d=\"M77 38l-6-21m15 20 3-20m3 37 8-8\" stroke=\"#decca9\" stroke-width=\"5\"/><path d=\"M37 47l5 20m10-18 1 18\" stroke=\"#d2b48a\" stroke-width=\"3\"/>");
- if(id==='stegosaurus_mount')return frame("<path d=\"M13 62Q27 43 58 50L80 61L67 70L30 72Z\" fill=\"none\" stroke=\"#785d3f\" stroke-width=\"6\"/><path d=\"M19 52L26 26L38 48L47 17L58 49L70 34L77 60\" fill=\"#c4a477\" stroke=\"#886b49\" stroke-width=\"3\"/><path d=\"M30 69l-5 20m20-19-2 20m22-19 3 18\" stroke=\"#866746\" stroke-width=\"6\"/><path d=\"M18 63L4 48m14 20-15 10\" stroke=\"#9a7651\" stroke-width=\"4\"/><circle cx=\"75\" cy=\"61\" r=\"2\" fill=\"#5e4933\"/>");
- if(id==='spinosaurus_mount')return frame("<path d=\"M8 58Q30 36 56 49L70 40L89 51L95 64L73 62L47 70L24 67Z\" fill=\"none\" stroke=\"#73583f\" stroke-width=\"6\"/><path d=\"M24 44L28 15L39 42L45 9L52 45L60 23L66 46\" fill=\"#ceb28a\" stroke=\"#785c44\" stroke-width=\"3\"/><path d=\"M33 67L29 89m29-22 6 22\" stroke=\"#8a7051\" stroke-width=\"6\"/><path d=\"M75 43L89 32L98 43L95 52L79 50Z\" fill=\"#dac4a4\" stroke=\"#71583e\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"40\" r=\"2\" fill=\"#42372e\"/>");
+
+
  if(id==='astrolabio_laton')return frame("<path d=\"M50 15V6M40 17h20\" stroke=\"#87643d\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"53\" r=\"31\" fill=\"none\" stroke=\"#ad884b\" stroke-width=\"7\"/><circle cx=\"50\" cy=\"53\" r=\"22\" fill=\"#ebd399\" stroke=\"#917042\" stroke-width=\"2\"/><path d=\"M20 53h60M50 23v60m-16-14 32-32m-28-4 26 41\" stroke=\"#7e6949\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"53\" r=\"4\" fill=\"#947543\"/>");
  if(id==='diario_explorador')return frame("<path d=\"M24 15H76L83 23V83H30Q18 83 18 71V25Q18 15 24 15Z\" fill=\"#a57d57\" stroke=\"#624a37\" stroke-width=\"4\"/><path d=\"M31 21h44v56H31Z\" fill=\"#e3d3a9\" stroke=\"#897558\" stroke-width=\"2\"/><path d=\"M42 32h24M42 42h22M42 52h27M42 62h17\" stroke=\"#8a8266\" stroke-width=\"2.5\"/><path d=\"M28 16v64\" stroke=\"#614734\" stroke-width=\"5\"/><path d=\"M65 20v25l-6-6-6 6V20\" fill=\"#678b75\"/>");
  if(id==='globo_cartografico')return frame("<circle cx=\"50\" cy=\"41\" r=\"27\" fill=\"#a3c7bf\" stroke=\"#617a70\" stroke-width=\"3\"/><path d=\"M30 33l12-10 10 8-5 17-12 3m18-21 13-6 9 12-12 13 3 11-14 5\" fill=\"#b2b58a\" stroke=\"#798b67\" stroke-width=\"2\"/><path d=\"M50 14v54M23 41h54M33 19q32 40 33 45\" stroke=\"#568c91\" stroke-width=\"2\" fill=\"none\"/><path d=\"M76 25Q89 66 54 77m-4-8v18m-17 3h35\" stroke=\"#82623e\" stroke-width=\"5\" fill=\"none\"/>");
@@ -4557,7 +4523,7 @@ function museumModalModel3270(token){
  }
  if(p.kind==='cabinet')model=globalThis.AtlasBeta560Actions?.museumPiece(p.id,token);
  if(!model)return null;
- if(p.kind==='collection'||p.kind==='recipe')model.art=globalThis.AtlasObjectArt?.image(p.id,256)||model.art;
+ if(p.kind==='collection'||p.kind==='recipe')model.art=museumPaleoPlate(p.id)||globalThis.AtlasObjectArt?.image(p.id,256)||model.art;
  if(p.kind==='animal'&&museumRoom3270()!=='samples')model.actions.push({action:'m27-candidates',label:'Ver muestras zoológicas',alt:true});
  if(p.kind==='recipe'&&museumRoom3270()!=='fossils')model.actions.push({action:'m27-workshop',token,label:'Consultar reconstrucción',alt:true});
  return model;
@@ -4574,7 +4540,7 @@ function museumFilter3270(key,value){
 function museumAction3270(action,token,quantity,source){
  if(tab!=='museum'||!globalThis.AtlasMuseumUI)return;
  if(action==='museum-tab'){museumSetRoom3270(token);return;}
- if(action==='m27-candidates'){museumUI3270.filter='available';museumUI3270.samplePage=0;museumSetRoom3270('samples');return;}
+ if(action==='m27-candidates'){museumUI3270.folds.zoological=true;museumUI3270.filter='available';museumUI3270.samplePage=0;museumSetRoom3270('samples');return;}
  if(action==='m27-page'||action==='m27-next'){
   const pageKeys={samples:'samplePage',gallery:'galleryPage',relicts:'relictPage'};
   if(!Object.hasOwn(pageKeys,token))return;const key=pageKeys[token];museumUI3270[key]=Math.max(0,museumUI3270[key]+(action==='m27-next'?1:-1));
@@ -8207,7 +8173,7 @@ if(globalThis.AtlasMuseumCuration3380){
  };
  const museumArtBefore560=museumCardArt;
  museumCardArt=function(kind,id){
-  return globalThis.AtlasObjectArt?.image(id,128)||(betaArtifacts560.has(id)?genericArt560(id):museumArtBefore560(kind,id));
+  return museumPaleoPlate(id)||globalThis.AtlasObjectArt?.image(id,128)||(betaArtifacts560.has(id)?genericArt560(id):museumArtBefore560(kind,id));
  };
 
  // MEC-01 · Hitos naturales. Estructura reutilizable para velocidad, tamaño, peso, longevidad,

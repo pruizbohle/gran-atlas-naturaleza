@@ -1030,3 +1030,10 @@ main#panel .mec02-infrastructure .infra-upgrade { min-height: 44px !important; }
   color: #6a6553;
   font-size: 2.25rem;
 }
+
+.m27-root .m27-art .m27-paleo-plate,
+.m27-dialog .m27-dialog-art .m27-paleo-plate {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
