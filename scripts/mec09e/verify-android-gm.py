@@ -60,7 +60,7 @@ def verify(apk, web, build_tools, ux01g=False):
         index = packed.read(PREFIX + 'index.html').decode()
         assert 'gm-private.css' in index and 'mec09e-i18n.js' in index and 'rel="manifest"' not in index
         script = packed.read(PREFIX + 'js/app.js').decode()
-        assert 'gran_atlas_v05_gm_mec09e' in script and 'PARTIDA GM' in script
+        assert "const STORAGE_KEY='gran_atlas_v05_gm_mec09e';" in script and "gmLauncher.id='gm-open'" in script
         assert "const STORAGE_KEY='gran_atlas_v05';" not in script
         assert b'el-gran-atlas-gm-save' in packed.read(PREFIX + 'js/save-manager.js')
         data = json.loads(packed.read(PREFIX + 'preview-mec09d.json'))

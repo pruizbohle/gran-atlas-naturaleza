@@ -1,6 +1,6 @@
 # UX-01G · Consolidación móvil
 
-La revisión web privada incorpora UX-01A a UX-01F y las correcciones de UX-01G. El código de la última revisión visual es `300aa3f5`. La APK queda pendiente de recuperar el almacén de firma de la versión GM anterior. La aprobación final requiere el recorrido del propietario en Android.
+La revisión web privada incorpora UX-01A a UX-01F y las correcciones de UX-01G. El código de la última revisión visual es `300aa3f5`. La APK privada V5.7.1 Beta GM está compilada con la nueva firma dedicada a GM. La aprobación final requiere el recorrido del propietario en Android.
 
 [Game Master privado](https://gran-atlas-ux01g-gm.muddyroadrunner17.chatgpt.site/) · [Galería comparativa privada](https://gran-atlas-ux01g-gm.muddyroadrunner17.chatgpt.site/evidencia/) · [Pauta Android](android-revision.md)
 
@@ -40,6 +40,6 @@ Los 1.169 casos de MEC-09D pertenecen a `fc047aa` y corresponden a 133 archivos,
 
 ## Pendientes
 
-- **P1.** Firma y revisión en Android. El entorno web no verifica WebView real, Atrás nativo, teclado, orientación, insets o reapertura de la APK. La preparación de versión está lista y falta el almacén original.
+- **P1.** Revisión en Android. El entorno web no verifica WebView real, Atrás nativo, teclado, orientación, insets o reapertura de la APK. La nueva firma requiere reinstalar la GM tras exportar su partida.
 - **P2.** Medir consumo real y tiempos de pintado de Atlas, Museo y Taller en un dispositivo. Estudios sigue siendo desplazable en perfiles avanzados.
 - **BAL-01.** Mantener reservadas la obtención, recetas, costes y efectos de las cuatro prendas y las decisiones documentadas de equilibrio. Esta entrega corresponde al canal privado de revisión.

@@ -54,7 +54,7 @@ with sync_playwright() as playwright:
     page.on('pageerror',lambda error: errors.append(str(error)))
     page.on('dialog', lambda dialog: dialog.accept())
     page.goto(origin+'/index.html')
-    expect(page.get_by_text('PARTIDA GM · Game Master', exact=True)).to_be_visible()
+    expect(page.get_by_role('button', name='Abrir panel Game Master')).to_be_visible()
     page.locator('#gm-open').click()
     page.locator('[data-gm="search"]').click()
     expect(page.locator('#gm-status')).to_have_text('Operación completada.', timeout=60000)
@@ -97,6 +97,24 @@ with sync_playwright() as playwright:
     page.locator('#saveImportBtn').click()
     expect(page.locator('#saveManagerStatus')).to_contain_text('Restauración confirmada', timeout=10000)
     assert page.evaluate('(key)=>JSON.parse(localStorage.getItem(key)).sightings',key)==first
+    if '--ux01g' in sys.argv[2:]:
+        page.reload()
+        page.locator('#gm-open').click()
+        expect(page.get_by_text('UX-01G · V5.7.1 Beta GM', exact=True).last).to_be_visible()
+        page.locator('#gm-scenario').select_option('avanzada')
+        page.locator('[data-gm="scenario"]').click()
+        expect(page.locator('#gm-status')).to_have_text('Operación completada.')
+        page.locator('[data-gm="close"]').click()
+        page.locator('.mobile-dock [data-tab="objects"]').click()
+        page.locator('[data-action="inv-f-view"][data-id="equipo"]').click()
+        page.locator('[data-action="inv-f-slot"][data-id="torso"]').click()
+        for garment in ['naturalist_vest','exploration_jacket','waterproof_coat','advanced_expedition_coat']:
+            expect(page.locator(f'[data-action="inv-f-equip"][data-id="{garment}"]')).to_be_visible()
+        page.locator('[data-action="inv-f-equip"][data-id="waterproof_coat"]').click()
+        page.reload()
+        assert page.evaluate('(key)=>JSON.parse(localStorage.getItem(key)).equipment.torso', key)=='waterproof_coat'
+        for route in [name for name in archive.namelist() if name.startswith(prefix+'img/collection-paleontology/') and name.endswith('.webp')]:
+            assert page.evaluate('async target => {const image=new Image(); image.src=target; await image.decode(); return image.naturalWidth;}', route[len(prefix):]) > 0
     assert not errors and not outside,(errors,outside)
     print('APK: activos directos del ZIP, red externa bloqueada, 500 búsquedas, recarga y recursos visuales. Español/English persistente. Puente Capacitor simulado: archivo GM exportado e importado; formato ordinario rechazado.')
     browser.close()
