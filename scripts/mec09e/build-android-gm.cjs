@@ -3,11 +3,17 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
+const {createHash} = require('node:crypto');
 
 const root = path.resolve(__dirname, '../..');
 const appId = 'com.elgranatlas.naturaleza.gmtest';
 const appName = 'El Gran Atlas — GM Test';
-const buildArgument = process.argv[2];
+const [buildArgument, revisionFlag] = process.argv.slice(2);
+assert.ok(!revisionFlag || revisionFlag === '--ux01g', 'Opción de revisión desconocida');
+const ux01g = revisionFlag === '--ux01g';
+const versionName = '5.7.1';
+const versionCode = 50701;
+const expectedCertificate = '1d7e322ea080008547d182a11570be4ae418354041cdb2c3943fe1a649a14b6d';
 assert.ok(buildArgument, 'Indica un directorio de compilación fuera del repositorio');
 const buildDir = path.resolve(buildArgument);
 const relativeDir = path.relative(root, buildDir);
@@ -18,6 +24,18 @@ assert.ok(fs.existsSync(path.join(sdk, 'build-tools/35.0.0/apksigner')), 'Falta 
 assert.ok(!fs.existsSync(path.join(buildDir, 'android')), 'Usa un directorio de compilación sin un proyecto Android previo');
 const javac = process.env.JAVA_HOME ? path.join(process.env.JAVA_HOME, 'bin/javac') : 'javac';
 assert.match(execFileSync(javac,['-version'],{encoding:'utf8'}), /^javac 21[.\s]/, 'Activa un JDK 21 completo');
+if(ux01g){
+ const signingHome = process.env.ANDROID_USER_HOME;
+ assert.ok(signingHome, 'UX-01G requiere ANDROID_USER_HOME con el almacén GM original');
+ const keystore = path.resolve(signingHome, 'debug.keystore');
+ assert.ok(fs.existsSync(keystore), 'Falta el almacén de firma original de la APK GM');
+ const keytool = process.env.JAVA_HOME ? path.join(process.env.JAVA_HOME, 'bin/keytool') : 'keytool';
+ const certificate = execFileSync(keytool, [
+  '-exportcert','-keystore',keystore,'-alias','androiddebugkey','-storepass','android'
+ ], {stdio:['ignore','pipe','pipe']});
+ assert.equal(createHash('sha256').update(certificate).digest('hex'), expectedCertificate,
+  'La firma no coincide con la APK GM anterior');
+}
 fs.mkdirSync(buildDir, {recursive:true});
 
 function run(command, args) {
@@ -33,6 +51,22 @@ fs.writeFileSync(path.join(buildDir,'capacitor.config.json'),JSON.stringify({
 },null,2)+'\n');
 run('npm',['ci','--no-audit','--no-fund']);
 run(process.execPath,[path.join(__dirname,'build-gm.cjs'),path.join(buildDir,'gm-web')]);
+if(ux01g){
+ const web = path.join(buildDir,'gm-web');
+ const label = 'UX-01G · V5.7.1 Beta GM';
+ const index = path.join(web,'index.html');
+ fs.writeFileSync(index,fs.readFileSync(index,'utf8').replaceAll('MEC-09E · Preview GM', label));
+ const script = path.join(web,'js','app.js');
+ const source = fs.readFileSync(script,'utf8');
+ const oldLabel = "gmElement('build-label').textContent='Partida GM · V'+document.querySelector('meta[name=\"atlas-version\"]').content+' Beta';";
+ assert.ok(source.includes(oldLabel), 'Falta la etiqueta visible de revisión GM');
+ fs.writeFileSync(script,source.replace(oldLabel,"gmElement('build-label').textContent="+JSON.stringify(label)+";"));
+ const meta = path.join(web,'preview-mec09d.json');
+ const metadata = JSON.parse(fs.readFileSync(meta,'utf8'));
+ Object.assign(metadata,{label,androidVersionName:versionName,androidVersionCode:versionCode});
+ fs.writeFileSync(meta,JSON.stringify(metadata,null,2)+'\n');
+}
+
 run('npx',['--no-install','cap','add','android']);
 run('python3',[path.join(root,'scripts/install-atlas-export.py')]);
 run('python3',[path.join(root,'scripts/configure-android-version.py')]);
@@ -42,6 +76,11 @@ const gradleSource = fs.readFileSync(appGradle,'utf8');
 assert.match(gradleSource,/compileSdk rootProject\.ext\.compileSdkVersion/);
 fs.writeFileSync(appGradle,gradleSource.replace('compileSdk rootProject.ext.compileSdkVersion',
  'compileSdk rootProject.ext.compileSdkVersion\n    buildToolsVersion "35.0.0"'));
+if(ux01g){
+ const source = fs.readFileSync(appGradle,'utf8');
+ fs.writeFileSync(appGradle,source.replace(/\bversionCode \d+/, 'versionCode '+versionCode)
+  .replace(/\bversionName "[^"]+"/, 'versionName "'+versionName+'"'));
+}
 const androidManifest = path.join(buildDir,'android/app/src/main/AndroidManifest.xml');
 const manifestSource = fs.readFileSync(androidManifest,'utf8');
 assert.match(manifestSource,/android:allowBackup="true"/);
@@ -49,4 +88,11 @@ fs.writeFileSync(androidManifest,manifestSource.replace('android:allowBackup="tr
 
 const gradle = process.env.ATLAS_GM_GRADLE || path.join(buildDir,'android/gradlew');
 run(gradle,['--project-dir',path.join(buildDir,'android'),':app:assembleDebug','--no-daemon','--console=plain','--max-workers=2']);
-console.log(path.join(buildDir,'android/app/build/outputs/apk/debug/app-debug.apk'));
+const apk = path.join(buildDir,'android/app/build/outputs/apk/debug/app-debug.apk');
+if(ux01g){
+ const signer = path.join(sdk,'build-tools/35.0.0/apksigner');
+ const signature = execFileSync(signer,['verify','--print-certs',apk],{encoding:'utf8'});
+ assert.ok(signature.includes('certificate SHA-256 digest: '+expectedCertificate),
+  'El artefacto generado no tiene la firma GM esperada');
+}
+console.log(apk);

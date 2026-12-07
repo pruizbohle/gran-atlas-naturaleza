@@ -25,7 +25,7 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def verify(apk, web, build_tools):
+def verify(apk, web, build_tools, ux01g=False):
     badging = run(build_tools / 'aapt', 'dump', 'badging', apk)
     signature = run(build_tools / 'apksigner', 'verify', '--verbose', '--print-certs', apk)
     manifest = run(build_tools / 'aapt', 'dump', 'xmltree', apk, 'AndroidManifest.xml')
@@ -34,6 +34,9 @@ def verify(apk, web, build_tools):
     assert authorities and all(authority.startswith(PACKAGE + '.') for authority in authorities)
     run(build_tools / 'zipalign', '-c', '-P', '16', '4', apk)
     version = json.loads((ROOT / 'package.json').read_text())['version']
+    web_version = version
+    if ux01g:
+        version = '5.7.1'
     major, minor, patch = map(int, version.split('.'))
     code = major * 10000 + minor * 100 + patch
     assert f"package: name='{PACKAGE}' versionCode='{code}' versionName='{version}'" in badging
@@ -44,6 +47,8 @@ def verify(apk, web, build_tools):
     fingerprint = re.search(r'certificate SHA-256 digest: ([\da-f]+)', signature).group(1)
     expected_release = json.loads((ROOT / 'docs/android/signing-certificate.json').read_text())['sha256']
     assert fingerprint != expected_release
+    if ux01g:
+        assert fingerprint == '1d7e322ea080008547d182a11570be4ae418354041cdb2c3943fe1a649a14b6d', 'Firma GM diferente de la versión anterior'
 
     with ZipFile(apk, metadata_encoding='utf-8') as packed:
         assert packed.testzip() is None
@@ -57,7 +62,10 @@ def verify(apk, web, build_tools):
         assert "const STORAGE_KEY='gran_atlas_v05';" not in script
         assert b'el-gran-atlas-gm-save' in packed.read(PREFIX + 'js/save-manager.js')
         data = json.loads(packed.read(PREFIX + 'preview-mec09d.json'))
-        assert data['mode'] == 'gm' and data['version'] == version
+        assert data['mode'] == 'gm' and data['version'] == web_version
+        if ux01g:
+            assert data['androidVersionName'] == version and data['androidVersionCode'] == code
+            assert 'UX-01G · V5.7.1 Beta GM' in script and 'UX-01G · V5.7.1 Beta GM' in index
         names = set(packed.namelist())
         web_files = {name.relative_to(web).as_posix(): name for name in web.rglob('*') if name.is_file()}
         embedded = {n[len(PREFIX):] for n in names if n.startswith(PREFIX)}
@@ -101,5 +109,8 @@ def verify(apk, web, build_tools):
 
 if __name__ == '__main__':
     sdk = Path(os.environ.get('ANDROID_HOME') or os.environ['ANDROID_SDK_ROOT'])
-    apk_file, web_dir = map(Path, sys.argv[1:])
-    print(json.dumps(verify(apk_file, web_dir, sdk / 'build-tools/35.0.0'), ensure_ascii=False, indent=2))
+    apk_file, web_dir = map(Path, sys.argv[1:3])
+    flags = sys.argv[3:]
+    assert flags in ([], ['--ux01g']), 'Opción de revisión desconocida'
+    report = verify(apk_file, web_dir, sdk / 'build-tools/35.0.0', bool(flags))
+    print(json.dumps(report, ensure_ascii=False, indent=2))
