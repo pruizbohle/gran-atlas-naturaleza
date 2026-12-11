@@ -5259,9 +5259,16 @@ const voyageSettings02=Object.freeze({
 function voyageRoute3280(v){
  const conditions=voyageConditions3280(v),missing=conditions.find(r=>!r.met),full=state.voyages.length>=maxVoyages(),money=state.money>=v.cost,knowledge=state.knowledge>=v.knowledge;
  const [destination,biome]=voyageSettings02[v.id]||[v.name,'oceano'];
- const extended=globalThis.AtlasCampMEC02?.effects(state,'shipyard').modalities?.includes('ampliada');
- return {id:v.id,name:v.name,destination,biome,capacity:maxVoyages()-state.voyages.length,
-  ...(extended?{extended:{cost:v.cost*2,knowledge:v.knowledge*2,ready:!missing&&!full&&state.money>=v.cost*2&&state.knowledge>=v.knowledge*2}}:{}),seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
+ const voyageOptions=[
+  ...Object.entries(globalThis.AtlasCampMEC02?.VOYAGE_MODALITIES||{}).filter(([id])=>id!=='normal'),
+  ...Object.entries(globalThis.AtlasMEC03?.VOYAGE_MODALITIES||{})
+ ].filter(([id])=>globalThis.AtlasCampMEC02Hooks?.modalityAllowed(v,id)).map(([id,mode])=>{
+  const cost=v.cost+Math.round(v.cost*(mode.costFactor-1));
+  const notes=v.knowledge+Math.round(v.knowledge*(mode.costFactor-1));
+  return {id,label:mode.label,cost,knowledge:notes,seconds:Math.round(voyageDuration(v.seconds)*mode.durationFactor),
+   ready:!missing&&!full&&state.money>=cost&&state.knowledge>=notes};
+ });
+ return {id:v.id,name:v.name,destination,biome,capacity:maxVoyages()-state.voyages.length,voyageOptions,seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
 }
 function voyageJob3280(job,now=Date.now()){
  const v=VOYAGES.find(v=>v.id===job?.type),valid=Number.isFinite(job?.endAt),start=job?.startedAt,hasStart=valid&&Number.isFinite(start)&&start>0&&start<job.endAt;
@@ -9309,7 +9316,7 @@ if(globalThis.AtlasMuseumCuration3380){
     out.push(findsHtml('coleccionables según destino y modalidad (botánica, oceanográfica, arqueológica, reconocimiento naturalista, extraordinaria)',['expediciones']));
     const mods=Object.entries(X.VOYAGE_MODALITIES);
     const routes=VOYAGES.filter(v=>voyageConditions3280(v).every(c=>c.met));
-    out.push('<details class="mec02-controls"><summary>Modalidades especializadas</summary>'+(routes.map(v=>'<div class="mec02-row"><span>'+U.esc(v.name)+'</span>'+mods.filter(([k])=>HK.modalityAllowed(v,k)).map(([k,m])=>b('mec03-voyage',v.id+'|'+k,m.label+' · £'+Math.round(v.cost*m.costFactor),voyageRoute3280(v).ready&&state.money>=v.cost*m.costFactor)).join(' ')+'</div>').join('')||'<p class="small">No hay rutas habilitadas.</p>')+'<p class="small">Botánica y reconocimiento desde el nivel II, oceanográfica desde el III, arqueológica desde el IV y extraordinaria en el V. Cada modalidad respeta los requisitos de la ruta.</p></details>');
+    out.push('<details class="mec02-controls" data-legacy-voyage-controls><summary>Modalidades especializadas</summary>'+(routes.map(v=>'<div class="mec02-row"><span>'+U.esc(v.name)+'</span>'+mods.filter(([k])=>HK.modalityAllowed(v,k)).map(([k,m])=>b('mec03-voyage',v.id+'|'+k,m.label+' · £'+Math.round(v.cost*m.costFactor),voyageRoute3280(v).ready&&state.money>=v.cost*m.costFactor)).join(' ')+'</div>').join('')||'<p class="small">No hay rutas habilitadas.</p>')+'<p class="small">Botánica y reconocimiento desde el nivel II, oceanográfica desde el III, arqueológica desde el IV y extraordinaria en el V. Cada modalidad respeta los requisitos de la ruta.</p></details>');
    }
    if(id==='excavations')out.push(findsHtml('numismática, objetos de civilizaciones, fósiles menores, armería, máscaras, ámbar, rocas y, en la modalidad especial, las siete maravillas',['excavaciones']));
    if(id==='workshop'){
@@ -10902,8 +10909,8 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    <label>Cantidad <select data-ux02-craft-quantity>${amounts.map(value=>`<option value="${value}" ${value===qty?'selected':''}>×${value}</option>`).join('')}</select></label>
    <h3>Ingredientes</h3>${inventoryMaterials3400(ingredients)}
    ${recipeRisk3400(id)?'<p class="inv340-warning">Utiliza materiales reservados. Se pedirá confirmación.</p>':''}
-   <button type="button" class="btn" data-action="${qty===1?'inv-craft':'mec02-craft'}" data-id="${id}|${qty===1?sequence:qty}" ${canBatch?'':'disabled'} data-ux02-close>Fabricar ×${qty}</button>
-   ${chained?`<button type="button" class="btn alt" data-action="mec02-craft-tree" data-id="${id}" data-ux02-close>Fabricar con subcomponentes</button>`:''}
+   <button type="button" class="btn" data-action="${qty===1?'inv-craft':'mec02-craft'}" data-id="${id}|${qty===1?sequence:qty}" ${canBatch?'':'disabled'}>Fabricar ×${qty}</button>
+   ${chained?`<button type="button" class="btn alt" data-action="mec02-craft-tree" data-id="${id}">Fabricar con subcomponentes</button>`:''}
    <details><summary>Materiales faltantes y subcomponentes</summary>${Object.keys(plan.components).length?`<p>Subcomponentes: ${tradeMaterials3300(plan.components)}</p>`:''}<p>${Object.keys(plan.missing).length?'Faltan materiales de base: '+tradeMaterials3300(plan.missing):'Todos los materiales de base están disponibles.'}</p></details>
    ${guideChainHTML9C(id)}</section>`;
  }

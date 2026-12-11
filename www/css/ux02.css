@@ -123,3 +123,5 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
  .er28-research .er28-branches {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:4px}
  .er28-research .er28-branches button {min-width:0;padding-inline:3px}
 }
+.ux02-voyage-options {display:grid;gap:6px;margin-top:5px}
+.ux02-voyage-options > div {display:flex;justify-content:space-between;align-items:center;gap:6px}
