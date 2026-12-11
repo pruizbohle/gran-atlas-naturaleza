@@ -120,8 +120,8 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
 .ux02-tree-children.linked-by-label {grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));padding-top:8px}
 .ux02-tree-children.linked-by-label::before,.ux02-tree-children.linked-by-label > .ux02-research-path::before,.ux02-tree-children.linked-by-label > .ux02-research-path::after {display:none}
 @media (max-width:700px) {
- .er28-research .er28-branches {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:4px}
- .er28-research .er28-branches button {min-width:0;padding-inline:3px}
+ .er28-research .er28-branches {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;overflow:visible!important;gap:4px}
+ .er28-research .er28-branches button {display:grid!important;justify-items:center;gap:1px!important;width:100%!important;min-width:0!important;padding-inline:3px;white-space:normal!important}
 }
 .ux02-voyage-options {display:grid;gap:6px;margin-top:5px}
 .ux02-voyage-options > div {display:flex;justify-content:space-between;align-items:center;gap:6px}
