@@ -40,6 +40,12 @@ function environmentIcon(kind,id,size=20){
  if(!icons)return '';
  return icons.image(kind==='biome'?(icons.biomes[id]||'bosque'):'env-'+id,size);
 }
+function environmentFact(kind,ids,format){
+ return ids.map(id=>`<span class="ux02-fact">${environmentIcon(kind,id,16)}${esc(format(id).replace(/^[^\p{L}\p{N}]+/u,''))}</span>`).join(' · ');
+}
+function filters(contents,active){
+ return popup('filters','Filtros y orden',contents).replace('data-ux02-dialog="filters"','data-ux02-dialog="filters" data-filters-active="'+!!active+'"');
+}
 function environmentOptions(group){
  const choices=group.options.map(option=>`<button type="button" class="choice ${option.id===group.current?'active':''}" aria-pressed="${option.id===group.current}" data-action="${esc(group.action)}" data-id="${esc(option.id)}" data-ux02-close>${environmentIcon(group.key,option.id)}${esc(option.label)}</button>`).join('');
  return popup(group.key,group.label,`<div class="ux02-environment-options">${choices}</div>`);
@@ -68,5 +74,5 @@ function render(model){
     <p id="fieldProgressGoal" class="field-goal">${esc(model.progress.goal)}</p><p id="fieldAutoDetail">${esc(model.auto.notice||'Aquí quedan tus últimos hallazgos.')}</p><div id="fieldLog">${model.logHTML}</div>`)}
  </section>`;
 }
-const api=Object.freeze({render,encounter,progress,relictNotice,popup,environmentIcon});root.AtlasFieldUI=api;if(typeof module==='object'&&module.exports)module.exports=api;
+const api=Object.freeze({render,encounter,progress,relictNotice,popup,filters,environmentIcon,environmentFact});root.AtlasFieldUI=api;if(typeof module==='object'&&module.exports)module.exports=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

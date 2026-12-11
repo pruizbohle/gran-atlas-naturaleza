@@ -31,9 +31,12 @@ const art=(model,size=64)=>model.art(size);
 function tile(m){
  return `<button class="bag-tile ${m.rarityIndex==null?'':'bag-rarity-'+m.rarityIndex}" type="button" data-action="inv-f-item" data-id="${esc(m.id)}" aria-label="${esc(m.name)}, ${quantity(m.count)}"><span class="bag-art">${art(m)}</span><span class="bag-count" data-bag-count>×${quantity(m.count)}</span></button>`;
 }
+function filtersActive(ui){return !!(ui.fQuery.trim()||ui.fCategory!=='all'||ui.fSort!=='alpha');}
 function section(ui,equipment){
+ const controls=`<div class="bag-tools"><label><span>Categoría</span><select data-bag-filter="fCategory">${options(F.categories,ui.fCategory)}</select></label><label><span>Buscar</span><input type="search" data-bag-filter="fQuery" maxlength="80" value="${esc(ui.fQuery)}" placeholder="Nombre del objeto"></label><label><span>Orden</span><select data-bag-filter="fSort">${options({alpha:'Nombre',quantity:'Cantidad',rarity:'Rareza',category:'Categoría'},ui.fSort)}</select></label></div>`;
+ const filters=root.AtlasFieldUI?.filters(controls,filtersActive(ui))||controls;
  return `<section class="bag-root" aria-label="Inventario"><div class="inventory-subtabs" role="tablist" aria-label="Inventario">${[['bolsa','Bolsa'],['equipo','Equipo']].map(([id,label])=>`<button type="button" class="inventory-subtab ${id===ui.view?'active':''}" role="tab" aria-selected="${id===ui.view}" data-action="inv-f-view" data-id="${id}">${label}</button>`).join('')}</div>
- ${ui.view==='equipo'?equipment:`<div class="bag-tools"><label><span>Categoría</span><select data-bag-filter="fCategory">${options(F.categories,ui.fCategory)}</select></label><label><span>Buscar</span><input type="search" data-bag-filter="fQuery" maxlength="80" value="${esc(ui.fQuery)}" placeholder="Nombre del objeto"></label><label><span>Orden</span><select data-bag-filter="fSort">${options({alpha:'Nombre',quantity:'Cantidad',rarity:'Rareza',category:'Categoría'},ui.fSort)}</select></label></div>
+ ${ui.view==='equipo'?equipment:`${filters}
  <div class="bag-grid"></div><p class="bag-empty" hidden>Sin objetos en esta vista.</p><button type="button" class="bag-more btn alt" data-action="inv-f-more">Ver más objetos</button>`}
  </section>`;
 }
@@ -60,7 +63,7 @@ function detail(m){
  ${m.sources?.length?`<details><summary>Fuentes de obtención</summary><ul>${m.sources.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:''}
  ${m.uses?.length?`<details><summary>Usos</summary><ul>${m.uses.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:''}`;
 }
-Object.assign(F,{esc,art,tile,section,selected,detail,quantity});
+Object.assign(F,{esc,art,tile,section,selected,detail,quantity,filtersActive});
 })(globalThis);
 
 (function(root){
@@ -72,18 +75,39 @@ const garments=Object.freeze(Object.fromEntries([
  ['waterproof_coat','Abrigo impermeable'],['advanced_expedition_coat','Abrigo de expedición avanzado']
 ].map(([id,name])=>[id,Object.freeze({name,kind:'equip',slot:'torso',bonus:'Efectos pendientes de BAL-01.',pendingBalance:true})])));
 const garmentArt=id=>'<img src="img/equipo-ux01f/'+id+'.webp" alt="" decoding="async" loading="lazy">';
+function kitChoices(slot,items,state,art){
+ return Object.entries(items).filter(([id,item])=>item.slot===slot&&state.inventory[id]>0).map(([id,item])=>{
+  const active=state.equipment[slot]===id;
+  return `<button type="button" class="kit-piece ${active?'active':''}" data-action="inv-f-piece" data-id="${F.esc(id)}" aria-haspopup="dialog" aria-label="${F.esc(item.name)}${active?', equipado':''}">${art(id,64)}<span>${F.esc(item.name)}</span></button>`;
+ }).join('');
+}
 function equipment(items,state,art){
  const active=Object.entries(slots).filter(([slot])=>items[state.equipment[slot]]);
- return `<section class="kit-root" aria-label="Equipo del naturalista"><div class="kit-figure">
- <img class="kit-person" src="img/equipo-ux01f/naturalista.webp" alt="Naturalista con indumentaria de 1842">
- ${Object.entries(slots).map(([slot,label])=>{const id=state.equipment[slot];return `<button type="button" class="kit-slot kit-${slot}${id?' active':''}" data-action="inv-f-slot" data-id="${slot}" aria-label="${label}: ${F.esc(items[id]?.name||'vacío')}"><span class="kit-art">${id?art(id,64):'<span aria-hidden="true">—</span>'}</span><strong>${label}</strong></button>`;}).join('')}
- </div><div class="kit-effects"><strong>${active.length}/4 ranuras activas</strong>
- ${active.some(([slot])=>slot!=='torso')?`<ul>${active.map(([slot])=>items[state.equipment[slot]]).filter(i=>!i.pendingBalance).map(i=>`<li>${F.esc(i.bonus)}</li>`).join('')}</ul>`:''}</div></section>`;
+ const summaries=active.map(([slot])=>items[state.equipment[slot]]);
+ const effects=summaries.length?`<ul>${summaries.map(item=>`<li><strong>${F.esc(item.name)}</strong> · ${F.esc(item.bonus)}</li>`).join('')}</ul>`:'<p>Sin piezas equipadas.</p>';
+ return `<section class="kit-root" aria-label="Equipo del naturalista">
+ <div class="ux02-kit-slots">${Object.entries(slots).map(([slot,label])=>{
+  const id=state.equipment[slot];
+  return `<button type="button" class="kit-slot ${id?'active':''}" data-action="${id?'inv-f-piece':'inv-f-slot'}" data-id="${F.esc(id||slot)}" aria-haspopup="dialog" aria-label="${label}: ${F.esc(items[id]?.name||'vacío')}"><span class="kit-art">${id?art(id,64):'<span aria-hidden="true">—</span>'}</span><strong>${label}</strong></button>`;
+ }).join('')}</div>
+ <button type="button" class="btn alt ux02-kit-effects" data-ux02-open="kit-bonuses" aria-haspopup="dialog">Bonificaciones · ${active.length}/4</button>
+ ${root.AtlasFieldUI?.popup('kit-bonuses','Bonificaciones activas',effects)||effects}
+ <div class="ux02-kit-library">${Object.entries(slots).map(([slot,label])=>{
+  const choices=kitChoices(slot,items,state,art);
+  return choices?`<section><h3>${label}</h3><div class="ux02-kit-items">${choices}</div></section>`:'';
+ }).join('')||'<p class="small">Sin piezas de equipo en posesión.</p>'}</div>
+ </section>`;
 }
 function slotDialog(slot,items,state,art){
- const choices=Object.entries(items).filter(([id,i])=>i.slot===slot&&state.inventory[id]>0);
- const active=state.equipment[slot];
- return `<h2 id="bag-dialog-title">${slots[slot]}</h2>${choices.length?`<div class="kit-choices">${choices.map(([id,i])=>`<article>${art(id,64)}<div><h3>${F.esc(i.name)}${active===id?' · Equipado':''}</h3><p>${F.esc(i.bonus)}</p><button type="button" class="btn alt" data-action="inv-f-equip" data-id="${id}">${active===id?'Desequipar':'Equipar'}</button></div></article>`).join('')}</div>`:`<p>${slot==='torso'?'Las prendas de torso están pendientes de BAL-01.':'Sin piezas compatibles en posesión.'}</p><button class="ux3410-link" type="button" data-action="ux-open" data-id="workshop|fabrication">Consultar Taller</button>`}`;
+ const choices=kitChoices(slot,items,state,art);
+ return `<h2 id="bag-dialog-title">${slots[slot]}</h2>${choices?`<div class="ux02-kit-items">${choices}</div>`:`<p>${slot==='torso'?'Las prendas de torso están pendientes de BAL-01.':'Sin piezas compatibles en posesión.'}</p><button class="ux3410-link" type="button" data-action="ux-open" data-id="workshop|fabrication">Consultar Taller</button>`}`;
 }
-Object.assign(F,{slots,garments,garmentArt,equipment,slotDialog});
+function pieceDialog(id,items,state,art){
+ const item=items[id],active=state.equipment[item.slot],isEquipped=active===id;
+ const comparison=isEquipped?'Esta pieza ocupa la ranura.':active?items[active].name+' · '+items[active].bonus:'Ranura vacía';
+ return `<header class="bag-sheet-header"><div class="bag-sheet-art">${art(id,128)}</div><div><h2 id="bag-dialog-title">${F.esc(item.name)}</h2><p>${slots[item.slot]} · ${isEquipped?'Equipado':'En posesión'}</p></div></header>
+ <p><strong>Bonificación</strong><br>${F.esc(item.bonus)}</p><p><strong>Comparación con el equipo activo</strong><br>${F.esc(comparison)}</p>
+ <button type="button" class="btn" data-action="inv-f-equip" data-id="${F.esc(id)}">${isEquipped?'Desequipar':'Equipar'}</button>`;
+}
+Object.assign(F,{slots,garments,garmentArt,equipment,slotDialog,pieceDialog});
 })(globalThis);

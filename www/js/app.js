@@ -2410,7 +2410,7 @@ let lastPanelSignature='';
 let currentAutoNotice='';
 // Estado visual del catálogo, no forma parte de la partida.
 let journalRailQuery='';
-let journalSortMode='catalog';
+let journalSortMode='sightings';
 let journalRailScrollTop=0;
 const atlasViewportViews=new Map();
 let journalSheetScrollTop=0;
@@ -3195,6 +3195,7 @@ function filterJournalRail(){
   if(counter)counter.textContent=count===0?'Sin resultados':count+' especies';
 }
 function renderPanel(){
+  if(tab!=='journal')journalContext02=null;
   // M-3270 BEGIN close-on-render
   if(!museumUI3270.refreshing)globalThis.AtlasMuseumUI?.close({restore:false});
   // M-3270 END close-on-render
@@ -3418,7 +3419,22 @@ function fieldViewModel(){
  return {regionName:region.name,regionCode:region.code,biome:state.habitat,time:state.time,habitatLabel:habitatLabel(state.habitat).replace(/[^\p{L}\p{N}\s]/gu,'').trim(),timeLabel:timeLabel(state.time).replace(/[^\p{L}\s]/gu,'').trim(),seasonLabel:seasonLabel(state.season).replace(/[^\p{L}\s]/gu,'').trim(),backgroundSVG:globalThis.AtlasNaturalistArt?.landscape(state.habitat,region.id,true)||fieldBackdropMarkup(state.habitat),encounter:fieldEncounterModel(state.lastEncounter),relictNotice:fieldRelictNotice(),progress:fieldProgressModel(),auto:fieldAutomaticModel(capacity),filtersOpen:!!state.fieldFiltersOpen,buffHTML:fieldBuffSummaryMarkup(capacity),logHTML:fieldLogMarkup(),toolsHTML:'',environment};
 }
 function renderField(){return globalThis.AtlasFieldUI.render(fieldViewModel());}
+let journalContext02=null;
+function knownEnvironment02(species,level){
+ const fact=globalThis.AtlasFieldUI?.environmentFact;
+ if(!fact)return {};
+ return {
+  habitats:level>=1?fact('biome',species.habitats,habitatLabel):'',
+  times:level>=3?fact('time',species.times,timeLabel):'',
+  seasons:level>=4?fact('season',species.seasons,seasonLabel):''
+ };
+}
 function renderJournal(){
+  if(journalContext02&&globalThis.AtlasJournalUI){
+    const {region,id}=journalContext02;
+    const model=journalViewModel3250(true,region,id);
+    return '<p class="ux02-regional-context">'+esc(region.name)+' · Ficha de consulta</p>'+globalThis.AtlasJournalUI.sheet(model);
+  }
   const ids=currentRegion().species;
   if(!ids.includes(state.selectedJournal)) state.selectedJournal=ids.find(sid=>stage(sid)>=1)||ids[0];
   // J-3250 BEGIN render
@@ -3485,16 +3501,16 @@ function renderJournal(){
 }
 
 // J-3250 BEGIN model
-function journalViewModel3250(detailOnly=false){
- const region=currentRegion(),ids=region.species,id=state.selectedJournal||ids[0],sp=SPECIES[id],st=stage(id),next=st<5?stageRequirements(id,st):null;
+function journalViewModel3250(detailOnly=false,region=currentRegion(),selection=state.selectedJournal){
+ const ids=region.species,id=selection||ids[0],sp=SPECIES[id],st=stage(id),next=st<5?stageRequirements(id,st):null;
  const items=detailOnly?[]:ids.map((sid,slot)=>({
-  slot,name:visibleName(sid),stage:stage(sid),sightings:sight(sid),discovered:!!state.discovered[sid],
+  slot,name:visibleName(sid),stage:stage(sid),sightings:sight(sid),monograph:stage(sid)>=5||!!state.published[sid],discovered:!!state.discovered[sid],
   get sprite(){return animalMarkup(sid,{size:64});}
  }));
  if(journalSortMode==='sightings')items.sort((a,b)=>b.sightings-a.sightings||a.slot-b.slot);
  const foundVariants=specialBadges(id).replace(/<div class="variant-card unknown">[\s\S]*?<\/div><\/div><div class="small">[\s\S]*?<\/div><\/div>/g,'');
  const observedVariants=foundVariants.includes('variant-card seen')?foundVariants.replaceAll(sp.name,visibleName(id)):'';
- return {region:region.name,identified:detailOnly?0:items.filter(item=>item.stage>=1).length,query:journalRailQuery,sort:journalSortMode,items,money:fmt(state.money),knowledge:fmt(state.knowledge),selected:{slot:ids.indexOf(id),stage:st,sightings:sight(id),discovered:!!state.discovered[id],sprite:state.discovered[id]?animalMarkup(id,{size:256,surface:'journal'}):'',name:visibleName(id),latin:visibleLatin(id),rarity:sp.rare,next,published:!!state.published[id],food:feed(id),specials:specials(id),sexProgress:sp.dimorphism?dimorphismProgress(id)+'/2':'—',extraLabel:st===3?(sp.dimorphism?'Alimentación o sexos':'Alimentación'):'Espécimen especial',extraProgress:st===3?(sp.dimorphism?feed(id)+'/10 · '+dimorphismProgress(id)+'/2 sexos':feed(id)+'/10'):specials(id)+'/1',taxonomy:taxonomyText(id),habitats:st>=1?sp.habitats.map(habitatLabel).join(', '):'desconocidos',times:st>=3?sp.times.map(timeLabel).join(', '):'por estudiar',seasons:st>=4?sp.seasons.map(seasonLabel).join(', '):'pendientes de estudio',variants:observedVariants,sexes:SEXUAL_DIMORPHISM[id]?renderSexComparison(id):''}};
+ return {region:region.name,readOnly:region.id!==state.currentRegion,identified:detailOnly?0:items.filter(item=>item.stage>=1).length,query:journalRailQuery,sort:journalSortMode,items,money:fmt(state.money),knowledge:fmt(state.knowledge),selected:{slot:ids.indexOf(id),stage:st,sightings:sight(id),discovered:!!state.discovered[id],sprite:state.discovered[id]?animalMarkup(id,{size:256,surface:'journal'}):'',name:visibleName(id),latin:visibleLatin(id),rarity:sp.rare,next,published:!!state.published[id],food:feed(id),specials:specials(id),sexProgress:sp.dimorphism?dimorphismProgress(id)+'/2':'—',extraLabel:st===3?(sp.dimorphism?'Alimentación o sexos':'Alimentación'):'Espécimen especial',extraProgress:st===3?(sp.dimorphism?feed(id)+'/10 · '+dimorphismProgress(id)+'/2 sexos':feed(id)+'/10'):specials(id)+'/1',taxonomy:taxonomyText(id),conditions:knownEnvironment02(sp,st),habitats:st>=1?sp.habitats.map(habitatLabel).join(', '):'desconocidos',times:st>=3?sp.times.map(timeLabel).join(', '):'por estudiar',seasons:st>=4?sp.seasons.map(seasonLabel).join(', '):'pendientes de estudio',variants:observedVariants,sexes:SEXUAL_DIMORPHISM[id]?renderSexComparison(id):''}};
 }
 let journalRailScrollLeft3250=0,journalRailRegion3250='',journalRailSelection3250='';
 let journalRailCache3250=null,journalRailModel3250=null;
@@ -5343,7 +5359,7 @@ function bestiaryModalModel3260(id){
  if(!SPECIES[id]||!state.discovered[id])return null;
  const sp=SPECIES[id],st=stage(id),t=taxonomyInfo(id),sex=state.sexSeen[id]||{};
  const monograph=publishedMonographA04(id);
- return {name:visibleName(id),latin:visibleLatin(id),stage:st,sightings:sight(id),sprite:animalMarkup(id,{size:512,surface:'bestiary'}),rarity:sp.rare,group:st>=2?bestiaryTypeBucket(id):null,taxonomy:taxonomyText(id),food:feed(id),published:!!state.published[id],variants:bestiaryObservedVariants3260(id),sexes:SEXUAL_DIMORPHISM[id]&&(sex.male||sex.female)?[sex.male?'Macho observado':null,sex.female?'Hembra observada':null].filter(Boolean).join(' · '):'Sin registros de dimorfismo.',habitats:st>=1?sp.habitats.map(habitatLabel).join(', '):'desconocidos',times:st>=3?sp.times.map(timeLabel).join(', '):'por estudiar',seasons:st>=4?sp.seasons.map(seasonLabel).join(', '):'pendientes de estudio',regions:bestiaryDistribution3260(id),journalAvailable:currentRegion().species.includes(id),...(monograph?{monograph}:{})};
+ return {name:visibleName(id),latin:visibleLatin(id),stage:st,sightings:sight(id),sprite:animalMarkup(id,{size:512,surface:'bestiary'}),rarity:sp.rare,group:st>=2?bestiaryTypeBucket(id):null,taxonomy:taxonomyText(id),food:feed(id),published:!!state.published[id],variants:bestiaryObservedVariants3260(id),conditions:knownEnvironment02(sp,st),sexes:SEXUAL_DIMORPHISM[id]&&(sex.male||sex.female)?[sex.male?'Macho observado':null,sex.female?'Hembra observada':null].filter(Boolean).join(' · '):'Sin registros de dimorfismo.',habitats:st>=1?sp.habitats.map(habitatLabel).join(', '):'desconocidos',times:st>=3?sp.times.map(timeLabel).join(', '):'por estudiar',seasons:st>=4?sp.seasons.map(seasonLabel).join(', '):'pendientes de estudio',regions:bestiaryDistribution3260(id),journalAvailable:currentRegion().species.includes(id),...(monograph?{monograph}:{})};
 }
 function openBestiaryModal3260(slot,source){
  if(!Number.isInteger(slot)||slot<0)return;
@@ -5352,9 +5368,19 @@ function openBestiaryModal3260(slot,source){
 }
 function bestiaryModalAction3260(action,slot){
  const id=bestiaryModalId3260;if(!id||!state.discovered[id])return;
- if(action==='b26-journal'){
-  if(!currentRegion().species.includes(id))return;
-  bestiaryReturnScroll3260=panelScrollTop();globalThis.AtlasBestiaryUI.close({restore:false});state.selectedJournal=id;tab='journal';renderPanel();persist();return;
+ if(action==='b26-field'||action==='b26-journal'){
+  const region=currentRegion().species.includes(id)?currentRegion():bestiaryRegions3260().get(id)?.find(regionAccessible);
+  bestiaryReturnScroll3260=panelScrollTop();
+  globalThis.AtlasBestiaryUI.close({restore:false});
+  if(action==='b26-field')return uxNavigate3410('field');
+  if(region?.id===state.currentRegion)return uxNavigate3410('journal',id);
+  if(region)return uxNavigate3410('journal-context',id);
+  const destination=bestiaryRegions3260().get(id)?.find(regionRequirementsMet)||bestiaryRegions3260().get(id)?.[0];
+  if(destination){
+   uxNavigate3410('atlas',destination.id);
+   panel.querySelector('.atlas-requirements')?.setAttribute('open','');
+  }
+  return;
  }
  const index=Number(slot);if(!Number.isInteger(index)||index<0)return;
  const r=REGIONS[index];if(!r||!bestiaryRegions3260().get(id)?.includes(r))return;
@@ -5471,11 +5497,19 @@ function bindPanel(){
     journalRailScrollTop=0;
     if(rail)rail.scrollTop=0;
     filterJournalRail();
+    const dialog=e.target.closest('dialog');
+    if(dialog)dialog.dataset.filtersActive=String(!!journalRailQuery.trim()||journalSortMode!=='sightings');
   });
   panel.querySelector('#journalRailSort')?.addEventListener('change',e=>{
-    journalSortMode=e.target.value==='sightings'?'sightings':'catalog';
+    journalSortMode=e.target.value==='catalog'?'catalog':'sightings';
     journalRailScrollTop=0;
-    renderPanel();
+    if(!journal||!journalRailCache3250){renderPanel();return;}
+    const next=journalViewModel3250();
+    globalThis.AtlasJournalUI.updateRail(rail,next,journalRailCache3250.items);
+    journalRailCache3250.items=new Map(next.items.map(item=>[item.slot,item]));
+    rail.scrollTop=0;rail.scrollLeft=0;
+    const dialog=e.target.closest('dialog');
+    if(dialog)dialog.dataset.filtersActive=String(!!journalRailQuery.trim()||journalSortMode!=='sightings');
   });
   if(!journal)filterJournalRail();
 }
@@ -7740,7 +7774,12 @@ function uxNavigate3410(type,id){
  else if(type==='atlas'){const r=REGIONS.find(r=>r.id===id);if(!r)return false;state.atlasView=r.continent;state.atlasSelectedRegion=r.id;tab='atlas';}
  else if(type==='field'){tab='field';}
  else if(type==='travel'){if(!REGIONS.some(r=>r.id===id&&regionAccessible(r)))return false;travelToRegion(id);return true;}
- else if(type==='journal'){if(!SPECIES[id]||!currentRegion().species.includes(id)||!state.discovered[id])return false;state.selectedJournal=id;tab='journal';}
+ else if(type==='journal'){if(!SPECIES[id]||!currentRegion().species.includes(id)||!state.discovered[id])return false;journalContext02=null;state.selectedJournal=id;tab='journal';}
+ else if(type==='journal-context'){
+  const region=bestiaryRegions3260().get(id)?.find(regionAccessible);
+  if(!region||!state.discovered[id])return false;
+  journalContext02={region,id};tab='journal';
+ }
  else if(type==='publication'){if(!SPECIES[id]||stage(id)<5||state.published[id])return false;state.societyView='publications';state.publicationView='monographs';tab='society';}
  else if(type==='mission'){if(!globalThis.AtlasCommissions3370?.models(state,commissionContext3370()).some(m=>m.id===id))return false;state.societyView='missions';tab='society';renderPanel();globalThis.AtlasCommissionsUI3370?.find(id);return true;}
  else if(type==='equipment'){if(id!=='equipo')return false;state.inventoryView=id;tab='objects';}
@@ -7761,7 +7800,7 @@ function compassAction3410(action,id){
 const uxLabels3410={atlas:'Atlas',field:'Campo',journal:'Cuaderno',research:'Investigación',society:'Sociedad',bestiary:'Bestiario',museum:'Museo',expeditions:'Campamento',objects:'Inventario',crown:'Corona'};
 uxRuntime3410.trail=[];
 function uxViewKey3410(){return [tab,state.inventoryView,state.societyView,state.publicationView,state.museumView,state.researchBranch,navigationTab3300,tradeSection3390].filter(Boolean).join('|');}
-function uxViewSnapshot3410(){return {tab,scroll:panelScrollTop(),fields:Object.fromEntries(['inventoryView','societyView','publicationView','museumView','researchBranch','atlasView','atlasSelectedRegion','selectedJournal'].map(k=>[k,state[k]])),inventory:{...inventoryUI3400},navigation:navigationTab3300,commerce:tradeSection3390,development:{infrastructure:developmentUI3280.infrastructure,route:developmentUI3280.route,filter:developmentUI3280.filter,projects:{...developmentUI3280.projects}},museum:Object.fromEntries(['filter','sort','samplePage','galleryPage','relictPage'].map(key=>[key,museumUI3270[key]]))};}
+function uxViewSnapshot3410(){return {tab,journalContext:journalContext02,scroll:panelScrollTop(),fields:Object.fromEntries(['inventoryView','societyView','publicationView','museumView','researchBranch','atlasView','atlasSelectedRegion','selectedJournal'].map(k=>[k,state[k]])),inventory:{...inventoryUI3400},navigation:navigationTab3300,commerce:tradeSection3390,development:{infrastructure:developmentUI3280.infrastructure,route:developmentUI3280.route,filter:developmentUI3280.filter,projects:{...developmentUI3280.projects}},museum:Object.fromEntries(['filter','sort','samplePage','galleryPage','relictPage'].map(key=>[key,museumUI3270[key]]))};}
 const uxNavigateBeforeTrail3410=uxNavigate3410;
 uxNavigate3410=function(type,id){
  const before=uxViewSnapshot3410(),trail=uxRuntime3410.trail.slice();uxRuntime3410.trail.push(before);if(uxRuntime3410.trail.length>8)uxRuntime3410.trail.shift();
@@ -7773,7 +7812,7 @@ uxNavigate3410=function(type,id){
  else if(type==='module'&&Object.hasOwn(uxLabels3410,id)){tab=id;renderPanel();ok=true;}else ok=uxNavigateBeforeTrail3410(type,id);
  if(!ok)uxRuntime3410.trail=trail;return ok;
 };
-function uxBack3410(){const last=uxRuntime3410.trail.pop();if(!last)return false;for(const [key,value]of Object.entries(last.fields))if(value===undefined)delete state[key];else state[key]=value;Object.assign(inventoryUI3400,last.inventory);Object.assign(museumUI3270,last.museum);navigationTab3300=last.navigation;tradeSection3390=last.commerce;Object.assign(developmentUI3280,last.development);tab=last.tab;renderPanelAt(last.scroll);return true;}
+function uxBack3410(){const last=uxRuntime3410.trail.pop();if(!last)return false;journalContext02=last.journalContext||null;for(const [key,value]of Object.entries(last.fields))if(value===undefined)delete state[key];else state[key]=value;Object.assign(inventoryUI3400,last.inventory);Object.assign(museumUI3270,last.museum);navigationTab3300=last.navigation;tradeSection3390=last.commerce;Object.assign(developmentUI3280,last.development);tab=last.tab;renderPanelAt(last.scroll);return true;}
 function uxLink3410(type,id,label){return '<button type="button" class="ux3410-link" data-action="ux-open" data-id="'+type+'|'+id+'">'+esc(label)+'</button>';}
 const atlasModelBeforeLinks3410=atlasRegionModel;
 atlasRegionModel=function(r){
@@ -10754,19 +10793,19 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   surface.querySelector('.bag-more').hidden=visible.length>=rows.length;
  }
  function closeDialog(dialog){
-  ui.fOpen=null;ui.fSlot=null;
+  ui.fOpen=null;ui.fSlot=null;ui.fPiece=null;
   if(dialog?.open)dialog.close();
  }
  function showDialog(){
-  const id=ui.fOpen,slot=ui.fSlot;
-  if(!id&&!slot)return;
+  const id=ui.fOpen,slot=ui.fSlot,piece=ui.fPiece;
+  if(!id&&!slot&&!piece)return;
   if(tab!=='objects'&&campBridgeMEC02?.facility()!=='workshop')return;
-  if(!ITEMS[id]&&!artifactConfig(id)&&!slot)return;
+  if(!ITEMS[id]&&!artifactConfig(id)&&!slot&&!ITEMS[piece])return;
   panel.querySelector('.bag-dialog')?.remove();
   const model=id?detailModel(id):null;
   const dialog=document.createElement('dialog');
   dialog.className='bag-dialog';dialog.setAttribute('aria-labelledby','bag-dialog-title');
-  dialog.innerHTML='<button type="button" class="bag-close" aria-label="Cerrar ficha" autofocus>×</button><div class="bag-dialog-content">'+(slot?F.slotDialog(slot,ITEMS,state,art):F.detail(model))+'</div>';
+  dialog.innerHTML='<button type="button" class="bag-close" aria-label="Cerrar ficha" autofocus>×</button><div class="bag-dialog-content">'+(piece?F.pieceDialog(piece,ITEMS,state,art):slot?F.slotDialog(slot,ITEMS,state,art):F.detail(model))+'</div>';
   const previous=document.activeElement;
   dialog.querySelector('.bag-close').addEventListener('click',()=>closeDialog(dialog));
   dialog.addEventListener('cancel',e=>{e.preventDefault();closeDialog(dialog);});
@@ -10824,9 +10863,10 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    return;
   }
   if(action==='inv-f-view'){state.inventoryView=id==='equipo'?'equipo':'bolsa';closeDialog(panel.querySelector('.bag-dialog'));renderPanelAt(0);panel.querySelector('.bag-root [aria-selected="true"]')?.focus();return;}
-  if(action==='inv-f-slot'&&Object.hasOwn(F.slots,id)){ui.fSlot=id;ui.fOpen=null;showDialog();return;}
-  if(action==='inv-f-equip'&&ITEMS[id]?.slot===ui.fSlot){equipItem(id);return;}
-  if(action==='inv-f-item'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}
+  if(action==='inv-f-slot'&&Object.hasOwn(F.slots,id)){ui.fSlot=id;ui.fOpen=null;ui.fPiece=null;showDialog();return;}
+  if(action==='inv-f-piece'&&ITEMS[id]?.slot&&state.inventory[id]>0){ui.fPiece=id;ui.fOpen=null;ui.fSlot=null;showDialog();return;}
+  if(action==='inv-f-equip'&&id===ui.fPiece&&ITEMS[id]?.slot){equipItem(id);return;}
+  if(action==='inv-f-item'){ui.fOpen=id;ui.fSlot=null;ui.fPiece=null;showDialog();return;}
   if(action==='inv-f-more'){ui.fLimit+=24;updateGrid(panel.querySelector('.bag-root'));return;}
   if(action==='inv-studies')return uxNavigate3410('workshop','studies');
   if(action==='inv-item'&&campBridgeMEC02?.facility()==='workshop'){ui.fOpen=id;ui.fSlot=null;showDialog();return;}
@@ -10837,6 +10877,8 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   if(!key)return;
   ui[key]=event.target.value;
   ui.fLimit=24;
+  const dialog=event.target.closest('dialog');
+  if(dialog)dialog.dataset.filtersActive=String(F.filtersActive(ui));
   updateGrid(panel.querySelector('.bag-root'),true);
  }
  panel.addEventListener('input',event=>{if(event.target.dataset.bagFilter==='fQuery')filter(event);});
@@ -10857,7 +10899,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
     observer.observe(more);
    }
   }
-  if((surface||campBridgeMEC02?.facility()==='workshop')&&(ui.fOpen||ui.fSlot))showDialog();
+  if((surface||campBridgeMEC02?.facility()==='workshop')&&(ui.fOpen||ui.fSlot||ui.fPiece))showDialog();
  };
  const beforeTick=tick;
  tick=function(){
@@ -10878,7 +10920,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   }
  };
  document.addEventListener('click',event=>{
-  if(event.target.closest?.('.tab[data-tab]')){ui.fOpen=null;ui.fSlot=null;}
+  if(event.target.closest?.('.tab[data-tab]')){ui.fOpen=null;ui.fSlot=null;ui.fPiece=null;}
  },true);
 }
 
