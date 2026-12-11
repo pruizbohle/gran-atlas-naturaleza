@@ -5176,9 +5176,23 @@ function voyageConditions3280(v){return [
  ...(v.reqResearch?[{label:researchIndex3280.get(v.reqResearch)?.name||'Investigación requerida',met:!!state.purchases[v.reqResearch],research:v.reqResearch}]:[]),
  ...(v.mapItem?[{label:ITEMS[v.mapItem].name+' · se conserva',met:(state.inventory[v.mapItem]||0)>0,item:v.mapItem}]:[])
  ];}
+const voyageSettings02=Object.freeze({
+ coast:['Costa','costa'],north:['Mar del Norte','oceano'],alps:['Alpes','montana'],
+ carpathians:['Cárpatos','bosque'],balkans:['Balcanes','mediterraneo'],
+ ethiopia_survey:['Tierras altas de Etiopía','montana'],namib_survey:['Desierto del Namib','desierto'],
+ atlantic_survey:['Atlántico','oceano'],mesoamerica_survey:['Mesoamérica','selva'],
+ asia_survey:['Anatolia y Cáucaso','estepa'],andes_survey:['Andes','montana'],
+ pacific_survey:['Pacífico austral','oceano'],polar_survey:['Mares polares','polar'],
+ himalaya_survey:['Himalaya y Tíbet','montana'],malay_survey:['Archipiélago malayo','arrecife'],
+ amazon_survey:['Amazonas','selva'],nz_survey:['Nueva Zelanda y Tasmania','bosque'],
+ antarctic_survey:['Costas antárticas','polar'],indian_ocean_survey:['Océano Índico','oceano']
+});
 function voyageRoute3280(v){
  const conditions=voyageConditions3280(v),missing=conditions.find(r=>!r.met),full=state.voyages.length>=maxVoyages(),money=state.money>=v.cost,knowledge=state.knowledge>=v.knowledge;
- return {id:v.id,name:v.name,seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
+ const [destination,biome]=voyageSettings02[v.id]||[v.name,'oceano'];
+ const extended=globalThis.AtlasCampMEC02?.effects(state,'shipyard').modalities?.includes('ampliada');
+ return {id:v.id,name:v.name,destination,biome,capacity:maxVoyages()-state.voyages.length,
+  ...(extended?{extended:{cost:v.cost*2,knowledge:v.knowledge*2,ready:!missing&&!full&&state.money>=v.cost*2&&state.knowledge>=v.knowledge*2}}:{}),seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
 }
 function voyageJob3280(job,now=Date.now()){
  const v=VOYAGES.find(v=>v.id===job?.type),valid=Number.isFinite(job?.endAt),start=job?.startedAt,hasStart=valid&&Number.isFinite(start)&&start>0&&start<job.endAt;
@@ -5205,7 +5219,7 @@ function expeditionsView3280(){
  const active=(state.voyages||[]).map(j=>voyageJob3280(j)).sort((a,b)=>(a.valid?a.endAt:Infinity)-(b.valid?b.endAt:Infinity));
  const route=voyageRoute3280(selected),history=voyageHistory3280();
  const liveReceipts=new Set(history.map((h,i)=>voyageReceipt3280(i).key));for(const key of Object.keys(developmentUI3280.folds))if(key.startsWith('receipt:')&&!liveReceipts.has(key))delete developmentUI3280.folds[key];
- return {route,routes:VOYAGES.map(v=>({id:v.id,name:v.name})),shipyard:!!state.upgrades.shipyard,used:state.voyages.length,capacity:maxVoyages(),available:VOYAGES.filter(v=>voyageConditions3280(v).every(r=>r.met)).length,next:active.find(j=>j.valid)?.remaining||'Sin viajes',active,history:history.map((h,i)=>{const r=voyageReceipt3280(i);return developmentUI3280.folds[r.key]?voyageReceipt3280(i,true):r;}).reverse(),folds:developmentUI3280.folds,possibilities:developmentUI3280.folds['voyage-possibilities']?voyagePossibilities3280(selected.id):null};
+ return {route,routes:VOYAGES.map(v=>({id:v.id,name:v.name})),library:VOYAGES.map(voyageRoute3280),shipyard:!!state.upgrades.shipyard,used:state.voyages.length,capacity:maxVoyages(),available:VOYAGES.filter(v=>voyageConditions3280(v).every(r=>r.met)).length,next:active.find(j=>j.valid)?.remaining||'Sin viajes',active,history:history.map((h,i)=>{const r=voyageReceipt3280(i);return developmentUI3280.folds[r.key]?voyageReceipt3280(i,true):r;}).reverse(),folds:developmentUI3280.folds,possibilities:developmentUI3280.folds['voyage-possibilities']?voyagePossibilities3280(selected.id):null};
 }
 function researchComplete3280(node){return node.once?!!state.purchases[node.id]:node.max?(state.purchases[node.id]||0)>=node.max:!!state.purchases[node.id];}
 function researchNode3280(node,illustrated=true){
@@ -5230,7 +5244,7 @@ function researchBuffs3280(){
  const specialties=[['mammalogy','Mamíferos'],['ornithology','Aves'],['herpetology','Reptiles y anfibios'],['ichthyology','Peces']].map(([key,label])=>({label,level:u[key]||0,weights:['Poco común','Raro','Muy rara'].map(r=>{const id=specialtyExamples3280[key]?.[r];return r+': ×'+(id?(researchRarityWeight(id)/rarityWeight(SPECIES[id].rare)).toFixed(2):'—');}).join(' · ')}));
  return {manual:pctBuff(manualSearchChance()),automatic:state.helpers?pctBuff(automaticSearchChance()):'Inactivo: sin naturalistas',helpers:state.helpers||0,interval:autoInterval(),knowledge:'×'+knowledgeBonus().toFixed(2),manualCensus:researchCensusCount('manual'),autoCensus:researchCensusCount('auto'),manualGroup:tier?`${pctBuff(RESEARCH_V315_BALANCE.manualDouble[tier])} de dos · ${pctBuff(RESEARCH_V315_BALANCE.manualTriple[tier])} de tres`:'Una especie',autoGroup:tier&&u.autoGroup?`${pctBuff(RESEARCH_V315_BALANCE.autoDouble)} de dos · ${pctBuff(tier===3?RESEARCH_V315_BALANCE.autoTriple:0)} de tres`:'Una especie',specialties,museum:'£'+museumRate().toFixed(2)+'/s · conservación '+Math.round(museumCurationBonus()*100)+' % · conjuntos fósiles '+(museumFossilSetBonus()*100).toFixed(1)+' % · conjuntos de relictos '+(museumRelictSetBonus()*100).toFixed(1)+' %',paleo:u.paleoTier||0,ethology:u.ethology||0,museumIncome:u.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus*100:0,excavations:maxExcavations(),surveys:maxRelictSurveys()};
 }
-function developmentDetail3280(key){if(key==='voyage-possibilities')return voyagePossibilities3280(developmentUI3280.route);if(key==='research-buffs')return researchBuffs3280();if(key.startsWith('receipt:')){const i=voyageHistory3280().findIndex((h,i)=>voyageReceipt3280(i).key===key);return i<0?null:voyageReceipt3280(i,true);}return null;}
+function developmentDetail3280(key){if(key.startsWith('voyage-possibilities:'))return voyagePossibilities3280(key.split(':')[1]);if(key==='voyage-possibilities')return voyagePossibilities3280(developmentUI3280.route);if(key==='research-buffs')return researchBuffs3280();if(key.startsWith('receipt:')){const i=voyageHistory3280().findIndex((h,i)=>voyageReceipt3280(i).key===key);return i<0?null:voyageReceipt3280(i,true);}return null;}
 function developmentChange3280(key,value){
  if(key==='route'&&VOYAGES.some(v=>v.id===value))developmentUI3280.route=value;
  else if(key==='filter'&&['all','available','pending','completed'].includes(value))developmentUI3280.filter=value;
@@ -5247,7 +5261,7 @@ function developmentAction3280(action,id){
  if(action==='er28-project'&&researchIndex3280.has(id)){const n=researchIndex3280.get(id);if(!researchQuery3280().nodes.includes(n))developmentUI3280.filter='all';state.researchBranch=researchBranchOf(n);developmentUI3280.projects[state.researchBranch]=id;renderPanel();const project=panel.querySelector('#er28-project');globalThis.requestAnimationFrame?.(()=>project?.scrollIntoView({block:'nearest'}));}
 }
 function syncDevelopment3280(now=Date.now()){
- if(tab==='expeditions'){const v=VOYAGES.find(v=>v.id===developmentUI3280.route);globalThis.AtlasDevelopmentUI.syncExpeditions(panel,{jobs:state.voyages.map(j=>voyageJob3280(j,now)),route:v?voyageRoute3280(v):null});}
+ if(tab==='expeditions'){const v=VOYAGES.find(v=>v.id===developmentUI3280.route);globalThis.AtlasDevelopmentUI.syncExpeditions(panel,{jobs:state.voyages.map(j=>voyageJob3280(j,now)),route:v?voyageRoute3280(v):null,routes:VOYAGES.map(voyageRoute3280)});}
  if(tab==='research'&&developmentUI3280.infrastructure){infrastructureMEC02?.sync();return;}
  if(tab==='research'){const branch=(RESEARCH_BRANCHES.find(b=>b.id===state.researchBranch)||RESEARCH_BRANCHES[0]).id,node=researchIndex3280.get(developmentUI3280.projects[branch]);if(node)globalThis.AtlasDevelopmentUI.syncResearch(panel,researchNode3280(node,false));}
 }
@@ -8783,7 +8797,7 @@ if(globalThis.AtlasMuseumCuration3380){
    const lvl=C.level(state,id),out=[],b=(action,dataId,label,enabled=true)=>'<button type="button" class="btn alt" data-action="'+action+'" data-id="'+CUI.esc(dataId)+'"'+(enabled?'':' disabled')+'>'+CUI.esc(label)+'</button>';
    if(id==='shipyard'&&(fx(id).modalities||[]).includes('ampliada')){
     const routes=VOYAGES.filter(v=>voyageConditions3280(v).every(c=>c.met));
-    out.push('<details class="mec02-controls"><summary>Expedición ampliada</summary>'+(routes.map(v=>'<div class="mec02-row"><span>'+CUI.esc(v.name)+' · £'+v.cost*2+'</span>'+b('mec02-voyage',v.id+'|ampliada','Zarpar ampliada',voyageRoute3280(v).ready&&state.money>=v.cost*2&&state.knowledge>=v.knowledge*2)+'</div>').join('')||'<p class="small">No hay rutas habilitadas.</p>')+'</details>');
+    out.push('<details class="mec02-controls" data-legacy-voyage-controls><summary>Expedición ampliada</summary>'+(routes.map(v=>'<div class="mec02-row"><span>'+CUI.esc(v.name)+' · £'+v.cost*2+'</span>'+b('mec02-voyage',v.id+'|ampliada','Zarpar ampliada',voyageRoute3280(v).ready&&state.money>=v.cost*2&&state.knowledge>=v.knowledge*2)+'</div>').join('')||'<p class="small">No hay rutas habilitadas.</p>')+'</details>');
    }
    if(id==='caravan'&&(fx(id).marketLot||1)>1){
     const lot=fx(id).marketLot;
@@ -10753,14 +10767,59 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const section=Object.hasOwn(workshopSections,ui.fWorkshop)?ui.fWorkshop:'fabrication';
   const nav=Object.entries(workshopSections).map(([id,label])=>`<button type="button" role="tab" aria-selected="${id===section}" class="inventory-subtab ${id===section?'active':''}" data-action="inv-f-workshop" data-id="${id}">${label}</button>`).join('');
   const recipes=section==='fabrication'?Object.keys(RECIPES).filter(id=>ITEMS[id]).sort((a,b)=>Number(canCraft(b))-Number(canCraft(a))||ITEMS[a].name.localeCompare(ITEMS[b].name,'es')):[];
-  const recipe=recipes.includes(ui.selected)?ui.selected:recipes[0];
-  const picker=recipe?`<label>Receta<select data-workshop-recipe>${recipes.map(id=>`<option value="${escape(id)}" ${id===recipe?'selected':''}>${escape(title(id))}${canCraft(id)?' · Fabricable':''}</option>`).join('')}</select></label>
-  <div class="workshop-product">${art(recipe,64)}</div>${inventoryRecipe3400(recipe)}${guideChainHTML9C(recipe)}<details><summary>Prendas de torso</summary><p>Recetas y efectos pendientes de BAL-01.</p></details>`:'';
+  const library=recipes.map(id=>{
+   const info=workshopRecipeState02(id);
+   return `<button class="ux02-library-card" type="button" data-action="inv-f-recipe" data-id="${escape(id)}" aria-haspopup="dialog"><span class="ux02-library-art">${art(id,64)}</span><strong>${escape(title(id))}</strong><small class="ux02-status ${info.style}">${info.label}</small></button>`;
+  }).join('');
   return `<section class="workshop-f" data-workshop-section="${section}"><div class="inventory-subtabs" role="tablist" aria-label="Operaciones del Taller">${nav}</div>
-  <section class="ux01b-workshop" aria-label="Fabricación" ${recipe?'':'hidden'}>${picker}</section>
+  ${library?`<section class="ux01b-workshop" aria-label="Fabricación"><div class="ux02-library">${library}</div><p class="small">Prendas de torso · recetas y efectos pendientes de BAL-01.</p></section>`:''}
   <div data-workshop-operations></div>
   ${section==='studies'?inventoryStudies3400():''}
   ${section==='instruments'?'<button type="button" class="ux3410-link" data-action="ux-open" data-id="museum-room|artifacts">Consultar artefactos en el Museo</button><button type="button" class="ux3410-link" data-action="inv-f-demos">Consultar demostraciones en el Museo</button>':''}</section>`;
+ }
+ function workshopRecipeState02(id){
+  const level=globalThis.AtlasCampMEC02?.level(state,'workshop')||1;
+  const required=Math.max(1,Number(RECIPES[id].minWorkshop)||1);
+  const done=id==='world_map'&&state.craftedItems[id];
+  const ready=canCraft(id);
+  return {required,ready,label:ready?'Fabricable':done?'Ensamblado':level<required?'Requisitos pendientes':'Faltan materiales',
+   style:ready?'ready':done?'done':level<required?'locked':'materials'};
+ }
+ function workshopRecipeDetail02(id,quantity){
+  const recipe=RECIPES[id],info=workshopRecipeState02(id),camp=globalThis.AtlasCampMEC02;
+  const effects=camp?.effects(state,'workshop')||{};
+  const amounts=id==='world_map'?[1]:[1,...(effects.craftBatches||[]).filter(value=>value>1)];
+  const qty=amounts.includes(quantity)?quantity:1;
+  const ingredients=Object.fromEntries(Object.entries(recipe.requires).map(([item,count])=>[item,count*qty]));
+  const canBatch=info.ready&&Object.entries(ingredients).every(([item,count])=>(state.inventory[item]||0)>=count);
+  const plan=recipePlan3400(id);
+  const chained=effects.componentCrafting&&!info.ready&&info.style==='materials'&&Object.keys(plan.components).length&&!Object.keys(plan.missing).length&&
+   Object.keys(plan.components).every(item=>workshopRecipeState02(item).required<=(camp?.level(state,'workshop')||1));
+  const sequence=inventoryActionSeq3400;
+  const cost=recipe.preserveInputs?'Se conservan los documentos.':'Se consumen los ingredientes indicados.';
+  return `<section class="inv340-recipe"><div class="ux02-recipe-hero">${art(id,96)}<div><strong class="ux02-status ${info.style}">${info.label}</strong><p>Taller nivel ${info.required} · Sin coste de libras o conocimiento.</p><p>${cost}</p></div></div>
+   <label>Cantidad <select data-ux02-craft-quantity>${amounts.map(value=>`<option value="${value}" ${value===qty?'selected':''}>×${value}</option>`).join('')}</select></label>
+   <h3>Ingredientes</h3>${inventoryMaterials3400(ingredients)}
+   ${recipeRisk3400(id)?'<p class="inv340-warning">Utiliza materiales reservados. Se pedirá confirmación.</p>':''}
+   <button type="button" class="btn" data-action="${qty===1?'inv-craft':'mec02-craft'}" data-id="${id}|${qty===1?sequence:qty}" ${canBatch?'':'disabled'} data-ux02-close>Fabricar ×${qty}</button>
+   ${chained?`<button type="button" class="btn alt" data-action="mec02-craft-tree" data-id="${id}" data-ux02-close>Fabricar con subcomponentes</button>`:''}
+   <details><summary>Materiales faltantes y subcomponentes</summary>${Object.keys(plan.components).length?`<p>Subcomponentes: ${tradeMaterials3300(plan.components)}</p>`:''}<p>${Object.keys(plan.missing).length?'Faltan materiales de base: '+tradeMaterials3300(plan.missing):'Todos los materiales de base están disponibles.'}</p></details>
+   ${guideChainHTML9C(id)}</section>`;
+ }
+ function showWorkshopRecipe02(id){
+  const shell=panel.querySelector('.workshop-f[data-workshop-section="fabrication"]');
+  if(!shell||!Object.hasOwn(RECIPES,id))return;
+  shell.querySelector('[data-ux02-dialog="craft-recipe"]')?.remove();
+  shell.insertAdjacentHTML('beforeend',globalThis.AtlasFieldUI.popup('craft-recipe',title(id),workshopRecipeDetail02(id,1)));
+  const dialog=shell.querySelector('[data-ux02-dialog="craft-recipe"]');
+  dialog.addEventListener('change',event=>{
+   if(!event.target.matches('[data-ux02-craft-quantity]'))return;
+   dialog.querySelector('.ux02-popup-content').innerHTML=workshopRecipeDetail02(id,Number(event.target.value));
+   dialog.querySelector('[data-ux02-craft-quantity]')?.focus({preventScroll:true});
+  });
+  const trigger=shell.querySelector('[data-action="inv-f-recipe"][data-id="'+id+'"]');
+  globalThis.AtlasFrame550?.openDialog('craft-recipe',trigger);
+  dialog.addEventListener('close',()=>dialog.remove(),{once:true});
  }
  function arrangeWorkshop(){
   const shell=panel.querySelector('.workshop-f');
@@ -10768,7 +10827,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const target=shell.querySelector('[data-workshop-operations]');
   const section=shell.dataset.workshopSection;
   for(const element of panel.querySelectorAll('[data-f-section]')){
-   if(element.dataset.fSection!==section){element.remove();continue;}
+   if(element.dataset.fSection!==section||section==='fabrication'){element.remove();continue;}
    if(section==='studies'||section==='preparations'){
     const enabled=row=>!!row.querySelector('button:enabled');
     const rows=[...element.querySelectorAll(':scope > .mec02-row,:scope > details')];
@@ -10864,10 +10923,12 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    ui.fOpen=null;ui.fSlot=null;panel.querySelector('.bag-dialog')?.remove();dialog.remove();
   }else if(ok&&type!=='item'&&tab!=='objects'){ui.fOpen=null;ui.fSlot=null;}
   else if(!ok){ui.fOpen=old;ui.fSlot=slot;}
+  if(ok&&type==='recipe')showWorkshopRecipe02(id);
   return ok;
  };
  const oldAction=inventoryAction3400;
  inventoryAction3400=function(action,id){
+  if(action==='inv-f-recipe'){showWorkshopRecipe02(id);return;}
   if(action==='inv-f-workshop'&&campBridgeMEC02?.facility()==='workshop'&&Object.hasOwn(workshopSections,id)){
    ui.fWorkshop=id;renderPanelAt(0);panel.querySelector('.workshop-f [aria-selected="true"]')?.focus({preventScroll:true});return;
   }

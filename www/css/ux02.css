@@ -60,3 +60,23 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
  .society-v3360 .society-tabs {display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:5px}
  .society-v3360 .society-tabs .subtab {flex:0 0 auto;padding-inline:8px;white-space:nowrap}
 }
+
+.ux02-library {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.ux02-library-card {display:grid;align-content:start;justify-items:center;gap:4px;min-width:0;padding:6px 4px;border:1px solid #cabe9f;border-radius:9px;background:#fff9eb;color:#28432f;font:13px/1.18 system-ui;text-align:center;cursor:pointer}
+.ux02-library-card strong {overflow-wrap:anywhere}
+.ux02-library-art {display:grid;place-items:center;width:100%;height:58px}
+.ux02-library-art img,.ux02-library-art svg {max-width:100%;height:100%;object-fit:contain}
+.ux02-status {display:inline-block;color:#594c30;font-weight:600;font-size:11px}
+.ux02-status.ready {color:#326143}
+.ux02-status.done {color:#315d69}
+.ux02-status.locked {color:#74442d}
+.ux02-status.materials {color:#74581b}
+.ux02-recipe-hero {display:flex;gap:8px;align-items:center}
+.ux02-recipe-hero img,.ux02-recipe-hero svg {width:82px;height:82px;flex:none;object-fit:contain}
+.ux02-recipe-hero p {margin:4px 0}
+.ux02-voyages ~ .mec02-operational [data-legacy-voyage-controls] {display:none!important}
+.ux02-popup .er28-card-heading[hidden] {display:none}
+.ux02-popup .er28-route {padding:0;border:0;background:none;box-shadow:none}
+@media (min-width:701px) {
+ .ux02-library {grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}
+}

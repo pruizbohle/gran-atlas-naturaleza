@@ -38,7 +38,7 @@ function popup(key,title,contents){
 function environmentIcon(kind,id,size=20){
  const icons=root.AtlasIcons530;
  if(!icons)return '';
- return icons.image(kind==='biome'?(icons.biomes[id]||'bosque'):'env-'+id,size);
+ return icons.image(kind==='biome'?('biome-'+(icons.biomes[id]||'bosque')):'env-'+id,size);
 }
 function environmentFact(kind,ids,format){
  return ids.map(id=>`<span class="ux02-fact">${environmentIcon(kind,id,16)}${esc(format(id).replace(/^[^\p{L}\p{N}]+/u,''))}</span>`).join(' · ');

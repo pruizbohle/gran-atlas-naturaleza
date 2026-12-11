@@ -73,19 +73,21 @@
   });
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
   // Las ventanas conservan sus controles dentro del panel y sus eventos delegados.
-  document.addEventListener('click',event=>{
-    const closeDialog=event.target.closest('[data-ux02-close]');
-    if(closeDialog)closeDialog.closest('dialog')?.close();
-    const trigger=event.target.closest('[data-ux02-open]');
-    if(!trigger)return;
-    const dialog=[...panel.querySelectorAll('dialog[data-ux02-dialog]')].find(d=>d.dataset.ux02Dialog===trigger.dataset.ux02Open);
+  function openDialog(key,trigger=document.activeElement){
+    const dialog=[...panel.querySelectorAll('dialog[data-ux02-dialog]')].find(d=>d.dataset.ux02Dialog===key);
     if(!dialog||dialog.open)return;
     close();
     dialog.showModal();
     dialog.addEventListener('close',()=>{
-      if(trigger.isConnected)trigger.focus({preventScroll:true});
-      else document.querySelector('[data-ux02-open="'+trigger.dataset.ux02Open+'"]')?.focus({preventScroll:true});
+      if(trigger?.isConnected)trigger.focus({preventScroll:true});
+      else document.querySelector('[data-ux02-open="'+key+'"]')?.focus({preventScroll:true});
     },{once:true});
+  }
+  document.addEventListener('click',event=>{
+    const closeDialog=event.target.closest('[data-ux02-close]');
+    if(closeDialog)closeDialog.closest('dialog')?.close();
+    const trigger=event.target.closest('[data-ux02-open]');
+    if(trigger)openDialog(trigger.dataset.ux02Open,trigger);
   },true);
   panel.addEventListener('click',event=>{
     if(event.target.matches('dialog.ux02-popup'))event.target.close();
@@ -107,6 +109,7 @@
   // Tienda del naturalista (Campamento): pop con el equipo
   window.AtlasFrame550=Object.freeze({
     syncTab:title,
+    openDialog,
     shop(trigger){
       let n=0;try{n=typeof state!=='undefined'?Math.floor(state.helpers||0):0;}catch{}
       if(!mq.matches){document.querySelector('.tabs .tab[data-tab="objects"]')?.click();return;}
