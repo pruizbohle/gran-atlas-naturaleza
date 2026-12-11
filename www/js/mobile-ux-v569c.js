@@ -1,5 +1,5 @@
 /* V5.6.9 Beta · MEC-09C · Capa de experiencia móvil. Solo presentación: no cambia reglas ni datos.
-   - Bestiario: búsqueda siempre visible; grupo, avistamientos y orden plegados en «Filtros» (con recuento).
+   - Bestiario histórico: plegado de filtros en vistas sin la ventana UX-02.
    - Navegación inferior: aria-current en la pestaña activa.
    - Subpestañas: la seleccionada se mantiene visible dentro de su fila desplazable.
    Idempotente: se reaplica tras cada renderizado del panel (MutationObserver agrupado por fotograma). */
@@ -9,7 +9,7 @@
   const mq=window.matchMedia('(max-width:700px)');
   const ui={filtersOpen:false};
   function bestiary(){
-    const c=panel.querySelector('.b26-controls');if(!c||!mq.matches)return;
+    const c=panel.querySelector('.b26-controls');if(!c||!mq.matches||c.closest('[data-ux02-dialog]'))return;
     const selects=[...c.querySelectorAll('.b26-filter-row select,.b26-sort-row select')];
     const active=selects.filter(s=>s.selectedIndex>0).length+([...c.querySelectorAll('.b26-advanced select,.b26-advanced input:checked')].filter(e=>e.tagName==='INPUT'||e.selectedIndex>0).length);
     let bar=c.querySelector('.ux9c-filterbar');

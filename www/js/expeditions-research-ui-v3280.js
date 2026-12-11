@@ -53,14 +53,15 @@
    if(!families.has(key))families.set(key,[]);
    families.get(key).push(node);
   }
-  function renderNode(node){
-   const related=node.requirements.filter(req=>req.id!==parents.get(node.id));
+  function renderNode(node,depth=0,stub=false){
+   const related=node.requirements.filter(req=>stub||req.id!==parents.get(node.id));
    const children=families.get(node.id)||[];
+   const linkedByLabel=children.length>2||(depth>0&&children.length>1);
    const icon=root.AtlasIcons530?.image(branchIcon[node.branch],24)||symbol(node.branch);
    return `<div class="ux02-research-path"><div class="ux02-research-node ${matchesTreeFilter(node,m.filter)?'':'muted'}" data-er28-project="${esc(node.id)}" data-state="${treeState(node)}"${node.id===m.selected?.id?' id="er28-project" tabindex="-1"':''}>
     <button type="button" class="ux02-node-button" data-action="er28-project" data-id="${esc(node.id)}" aria-haspopup="dialog">${icon}<strong>${esc(node.name)}</strong><small class="ux02-status" data-tree-status>${treeStatus(node)}${node.repeat?' · '+node.count+'/'+(node.max||'∞'):''}</small></button>
     ${related.length?`<div class="ux02-edge-links">${related.map(req=>`<button type="button" data-action="er28-project" data-id="${esc(req.id)}" aria-label="Requisito de ${esc(node.name)}: ${esc(req.name)}">Requiere ${esc(req.name)}</button>`).join('')}</div>`:''}</div>
-    ${children.length?`<div class="ux02-tree-children">${children.map(renderNode).join('')}</div>`:''}</div>`;
+    ${children.length?`<div class="ux02-tree-children${linkedByLabel?' linked-by-label':''}">${children.map(child=>renderNode(child,depth+1,linkedByLabel)).join('')}</div>`:''}</div>`;
   }
   const roots=families.get(null)||[];
   const filter=`<label for="ux02-research-filter">Destacar</label><select id="ux02-research-filter" data-er28-change="filter">${[['all','Todas'],['available','Disponibles'],['pending','Pendientes'],['completed','Completadas']].map(([id,label])=>`<option value="${id}" ${m.filter===id?'selected':''}>${label}</option>`).join('')}</select>`;

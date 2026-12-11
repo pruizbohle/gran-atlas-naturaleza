@@ -1881,6 +1881,188 @@ globalThis.AtlasIconLibrary530 = {
       "status": "corregido",
       "size": 32,
       "detail": "Objeto jugable con el mismo identificador. WebP 128 px del inventario experimental."
+    },
+    {
+      "id": "env-amanecer",
+      "name": "Amanecer",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Amanecer"
+      },
+      "icon": "env-amanecer",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "env-dia",
+      "name": "Día",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Día"
+      },
+      "icon": "env-dia",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "env-atardecer",
+      "name": "Tarde",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Tarde"
+      },
+      "icon": "env-atardecer",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "env-noche",
+      "name": "Noche",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Noche"
+      },
+      "icon": "env-noche",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "env-primavera",
+      "name": "Primavera",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Primavera"
+      },
+      "icon": "env-primavera",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "env-verano",
+      "name": "Verano",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Verano"
+      },
+      "icon": "env-verano",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "env-otono",
+      "name": "Otoño",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Otoño"
+      },
+      "icon": "env-otono",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "env-invierno",
+      "name": "Invierno",
+      "category": "Actividades principales",
+      "old": {
+        "text": "Invierno"
+      },
+      "icon": "env-invierno",
+      "source": "ICON-ENV-01",
+      "place": "Campo, Cuaderno y Bestiario",
+      "status": "corregido",
+      "size": 24,
+      "detail": "Icono ambiental original de 128 px con transparencia."
+    },
+    {
+      "id": "obj-fossil_vertebra",
+      "name": "Vértebra fósil",
+      "category": "Inventario y materiales",
+      "old": {
+        "object": "fossil_vertebra"
+      },
+      "icon": "fossil_rib",
+      "source": "PALEO-01 · iconoteca existente",
+      "place": "Bolsa → Fósiles y taller paleontológico",
+      "status": "corregido",
+      "size": 32,
+      "detail": "Componente fósil representado mediante iconografía existente."
+    },
+    {
+      "id": "obj-fossil_hollow_bone",
+      "name": "Hueso hueco",
+      "category": "Inventario y materiales",
+      "old": {
+        "object": "fossil_hollow_bone"
+      },
+      "icon": "bone_short",
+      "source": "PALEO-01 · iconoteca existente",
+      "place": "Bolsa → Fósiles y taller paleontológico",
+      "status": "corregido",
+      "size": 32,
+      "detail": "Componente fósil representado mediante iconografía existente."
+    },
+    {
+      "id": "obj-fossil_bony_fin",
+      "name": "Aleta ósea fósil",
+      "category": "Inventario y materiales",
+      "old": {
+        "object": "fossil_bony_fin"
+      },
+      "icon": "fossil_plate",
+      "source": "PALEO-01 · iconoteca existente",
+      "place": "Bolsa → Fósiles y taller paleontológico",
+      "status": "corregido",
+      "size": 32,
+      "detail": "Componente fósil representado mediante iconografía existente."
+    },
+    {
+      "id": "obj-fossil_feather_impression",
+      "name": "Impresión de pluma fósil",
+      "category": "Inventario y materiales",
+      "old": {
+        "object": "fossil_feather_impression"
+      },
+      "icon": "fossil_track",
+      "source": "PALEO-01 · iconoteca existente",
+      "place": "Bolsa → Fósiles y taller paleontológico",
+      "status": "corregido",
+      "size": 32,
+      "detail": "Componente fósil representado mediante iconografía existente."
+    },
+    {
+      "id": "obj-fossil_cranial_crest",
+      "name": "Cresta craneal fósil",
+      "category": "Inventario y materiales",
+      "old": {
+        "object": "fossil_cranial_crest"
+      },
+      "icon": "fossil_horn",
+      "source": "PALEO-01 · iconoteca existente",
+      "place": "Bolsa → Fósiles y taller paleontológico",
+      "status": "corregido",
+      "size": 32,
+      "detail": "Componente fósil representado mediante iconografía existente."
     }
   ]
 };

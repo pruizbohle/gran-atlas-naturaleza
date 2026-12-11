@@ -27,8 +27,7 @@
    </div><footer class="j25-colophon">EL GRAN ATLAS · SOCIEDAD DE HISTORIA NATURAL</footer>
   </article>`;
  }
- const monographMark='<span class="ux02-monograph" aria-hidden="true">✓</span>';
- function railButton(p,selected,q){return `<button type="button" class="j25-animal ${p.slot===selected?'selected':''}" data-action="select-journal" data-journal-slot="${p.slot}" ${p.slot===selected?'aria-current="true"':''} ${!q||normalize(p.name).includes(q)?'':'hidden'} aria-label="${escape(railLabel(p))}"><span class="j25-avatar">${p.discovered?illustration(p.sprite):unknown}</span><span class="j25-animal-name">${escape(p.name)}${p.monograph?monographMark:''}</span><span class="j25-animal-progress">${p.stage}/5 · ${p.sightings}</span></button>`;}
+ function railButton(p,selected,q){return `<button type="button" class="j25-animal ${p.slot===selected?'selected':''}${p.monograph?' monograph-complete':''}" data-action="select-journal" data-journal-slot="${p.slot}" ${p.slot===selected?'aria-current="true"':''} ${!q||normalize(p.name).includes(q)?'':'hidden'} aria-label="${escape(railLabel(p))}"><span class="j25-avatar">${p.discovered?illustration(p.sprite):unknown}</span><span class="j25-animal-name">${escape(p.name)}</span><span class="j25-animal-progress">${p.stage}/5 · ${p.sightings}</span></button>`;}
  function updateRail(rail,m,previous){
   const q=normalize(m.query);
   const buttons=Array.from(rail.children),bySlot=new Map(buttons.map(button=>[Number(button.dataset.journalSlot),button]));
@@ -43,7 +42,8 @@
     button.classList.toggle('selected',selected);
     if(selected)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current');
    }
-   if(old.name!==item.name||old.monograph!==item.monograph)button.querySelector('.j25-animal-name').innerHTML=escape(item.name)+(item.monograph?monographMark:'');
+   if(old.name!==item.name)button.querySelector('.j25-animal-name').textContent=item.name;
+   if(old.monograph!==item.monograph)button.classList.toggle('monograph-complete',!!item.monograph);
    if(old.sightings!==item.sightings||old.stage!==item.stage)button.querySelector('.j25-animal-progress').textContent=item.stage+'/5 · '+item.sightings;
    if(old.name!==item.name||old.sightings!==item.sightings||old.stage!==item.stage||old.monograph!==item.monograph)button.setAttribute('aria-label',railLabel(item));
    if(old.discovered!==item.discovered)button.querySelector('.j25-avatar').innerHTML=item.discovered?illustration(item.sprite):unknown;

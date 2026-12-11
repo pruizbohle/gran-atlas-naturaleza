@@ -14,10 +14,7 @@ body[data-frame-tab="field"] .ux02-field-tool {display:inline-flex}
 .ux02-environment-options .choice {display:flex;align-items:center;gap:5px;min-height:44px;min-width:0;text-align:left}
 .ux02-environment-options .atlas-icon {flex:none}
 @media (min-width:701px) {
- body[data-frame-tab="field"] .frame-title {display:flex;align-items:center;justify-content:flex-end}
- body[data-frame-tab="field"] .frame-title h1, .frame-title .frame-tool[data-pop] {display:none}
- .frame-tools {display:flex;gap:8px}
- .frame-tools .ux02-tool {align-items:center;justify-content:center;width:38px;height:38px;border:1px solid #c8b98f;border-radius:9px;background:#fff9e9;color:#293d2c;cursor:pointer}
+ nav.tabs:not(.mobile-dock) .ux02-tool {flex:0 0 auto;align-self:center;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid #c8b98f;border-radius:9px;background:#fff9e9;color:#293d2c;cursor:pointer}
 }
 
 body:has([data-ux02-dialog="filters"]) .ux02-filter-tool {display:inline-flex;position:relative}
@@ -26,7 +23,7 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
 .ux02-popup .bag-tools {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .ux02-popup .bag-tools label:has(input) {grid-column:1/-1;grid-row:1}
 .j25-heading {padding:4px 0;background:none;border:0}
-.j25-animal-name .ux02-monograph {display:inline-block;margin-inline-start:4px;color:#276246;font-size:14px;font-weight:800}
+.j25-animal.monograph-complete .j25-animal-name::after {content:"✓";display:inline-block;margin-inline-start:4px;color:#276246;font-size:14px;font-weight:800}
 .ux02-fact {display:inline-flex;align-items:center;gap:3px;vertical-align:middle}
 .ux02-fact .atlas-icon {width:16px;height:16px}
 .b26-root .b26-heading {padding:4px 0;min-height:0;background:none;border:0;box-shadow:none}
@@ -46,10 +43,6 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
 .kit-piece img,.kit-piece svg {width:56px;height:46px;max-width:100%;object-fit:contain}
 @media (max-width:298px) {
  .ux02-kit-slots,.ux02-kit-items {grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media (min-width:701px) {
- body:has([data-ux02-dialog="filters"]) .frame-title {display:flex;justify-content:flex-end}
- body:has([data-ux02-dialog="filters"]) .frame-title h1 {display:none}
 }
 
 .society-content .society-header {border:1px solid #aabd9c;border-radius:10px;background:linear-gradient(130deg,#dce9d5,#eff1dd);margin-bottom:10px}
@@ -118,4 +111,15 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
 .ux02-paleo-group .m27-plate strong {font-size:13px;text-wrap:balance}
 @media (max-width:430px) {
  .ux02-paleo-group .m27-mounts {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.ux02-library .ux02-library-art {grid-template-rows:minmax(0,1fr);overflow:hidden}
+.ux02-library .ux02-library-art img,.ux02-library .ux02-library-art svg {width:58px;height:58px;max-height:58px;object-fit:contain}
+.ux02-paleo-group .m27-piece .m27-plate {width:100%}
+.ux02-tree-children {grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-columns:none}
+.ux02-tree-children.linked-by-label {grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));padding-top:8px}
+.ux02-tree-children.linked-by-label::before,.ux02-tree-children.linked-by-label > .ux02-research-path::before,.ux02-tree-children.linked-by-label > .ux02-research-path::after {display:none}
+@media (max-width:700px) {
+ .er28-research .er28-branches {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:4px}
+ .er28-research .er28-branches button {min-width:0;padding-inline:3px}
 }

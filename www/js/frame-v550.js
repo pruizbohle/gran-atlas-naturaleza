@@ -130,6 +130,13 @@
   document.querySelectorAll('.tab').forEach(b=>obs.observe(b,{attributes:true,attributeFilter:['class']}));
   obs.observe(panel,{childList:true});
   setInterval(chips,1500);
-  chips();title();
-  mq.addEventListener?.('change',()=>{close();chips();title();});
+  const mobileTools=$('frameTitle')?.querySelector('.frame-tools');
+  const desktopNav=document.querySelector('nav.tabs:not(.mobile-dock)');
+  const extraTools=[...document.querySelectorAll('.ux02-tool')];
+  function placeTools(){
+    const host=mq.matches?mobileTools:desktopNav;
+    if(host&&extraTools[0]?.parentElement!==host)host.append(...extraTools);
+  }
+  chips();title();placeTools();
+  mq.addEventListener?.('change',()=>{close();chips();title();placeTools();});
 })();

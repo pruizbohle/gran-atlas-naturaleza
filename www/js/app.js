@@ -5495,7 +5495,7 @@ function bestiaryModalModel3260(id){
  if(!SPECIES[id]||!state.discovered[id])return null;
  const sp=SPECIES[id],st=stage(id),t=taxonomyInfo(id),sex=state.sexSeen[id]||{};
  const monograph=publishedMonographA04(id);
- return {name:visibleName(id),latin:visibleLatin(id),stage:st,sightings:sight(id),sprite:animalMarkup(id,{size:512,surface:'bestiary'}),rarity:sp.rare,group:st>=2?bestiaryTypeBucket(id):null,taxonomy:taxonomyText(id),food:feed(id),published:!!state.published[id],variants:bestiaryObservedVariants3260(id),conditions:knownEnvironment02(sp,st),sexes:SEXUAL_DIMORPHISM[id]&&(sex.male||sex.female)?[sex.male?'Macho observado':null,sex.female?'Hembra observada':null].filter(Boolean).join(' · '):'Sin registros de dimorfismo.',habitats:st>=1?sp.habitats.map(habitatLabel).join(', '):'desconocidos',times:st>=3?sp.times.map(timeLabel).join(', '):'por estudiar',seasons:st>=4?sp.seasons.map(seasonLabel).join(', '):'pendientes de estudio',regions:bestiaryDistribution3260(id),journalAvailable:currentRegion().species.includes(id),...(monograph?{monograph}:{})};
+ return {name:visibleName(id),latin:visibleLatin(id),stage:st,sightings:sight(id),sprite:animalMarkup(id,{size:512,surface:'bestiary'}),rarity:sp.rare,group:st>=2?bestiaryTypeBucket(id):null,taxonomy:taxonomyText(id),food:feed(id),published:!!state.published[id],variants:bestiaryObservedVariants3260(id),conditions:knownEnvironment02(sp,st),sexes:SEXUAL_DIMORPHISM[id]&&(sex.male||sex.female)?[sex.male?'Macho observado':null,sex.female?'Hembra observada':null].filter(Boolean).join(' · '):'Sin registros de dimorfismo.',habitats:st>=1?sp.habitats.map(habitatLabel).join(', '):'desconocidos',times:st>=3?sp.times.map(timeLabel).join(', '):'por estudiar',seasons:st>=4?sp.seasons.map(seasonLabel).join(', '):'pendientes de estudio',regions:bestiaryDistribution3260(id),journalAvailable:currentRegion().species.includes(id),journalReachable:bestiaryRegions3260().get(id)?.some(regionAccessible)||false,...(monograph?{monograph}:{})};
 }
 function openBestiaryModal3260(slot,source){
  if(!Number.isInteger(slot)||slot<0)return;
@@ -5511,11 +5511,6 @@ function bestiaryModalAction3260(action,slot){
   if(action==='b26-field')return uxNavigate3410('field');
   if(region?.id===state.currentRegion)return uxNavigate3410('journal',id);
   if(region)return uxNavigate3410('journal-context',id);
-  const destination=bestiaryRegions3260().get(id)?.find(regionRequirementsMet)||bestiaryRegions3260().get(id)?.[0];
-  if(destination){
-   uxNavigate3410('atlas',destination.id);
-   panel.querySelector('.atlas-requirements')?.setAttribute('open','');
-  }
   return;
  }
  const index=Number(slot);if(!Number.isInteger(index)||index<0)return;
