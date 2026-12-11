@@ -2260,7 +2260,7 @@ function initialState(){
     discovered:{}, sightings:{}, stages:{}, feedObs:{}, dimorphism:{}, sexSeen:{}, specialSeen:{}, specialFound:{}, published:{},
     log:['Bienvenido al Gran Atlas. Tu primera misión es estudiar las Islas Británicas.','Fondo inicial: £420.'],
     upgrades:{prism:0,journal:0,autoTier:0,training:0,shipyard:0,grantBonus:0,noteBonus:0,voyageTime:1,fleet:0,routeTier:0,specimenDrops:0,asiaUnlocked:0,africaUnlocked:0,newWorldUnlocked:0,northAmericaUnlocked:0,fundingTier:1,groupTier:0,censusTier:0,autoGroup:0,autoCensus:0,mammalogy:0,ornithology:0,herpetology:0,ichthyology:0,ethology:0,paleoTier:0,museumIncomeTier:0,excavationTier:0,specimenPrep:0,relictSurveyTier:0,relictFieldTier:0}, purchases:{},
-    regionUnlocked:{[REGIONS[0].id]:true}, museum:{wing:1,exhibits:{},collections:{},relicts:{},displays:{},voyagesCompleted:0,excavations:[],excavationSeq:0,excavationsCompleted:0,curationPoints:0,excavationHistory:[],relictLeads:{},relictSurveys:[],relictSurveySeq:0,relictSurveyHistory:[],relictResearchPoints:0,relictAchievements:{}}, inventoryView:'bolsa', atlasView:'Europa', museumView:'exhibitions', societyView:'grants', publicationView:'monographs', bestiarySort:'alpha', bestiaryDescending:false, bestiaryHideMonographs:false, crownCoins:0, lastEncounter:null,
+    regionUnlocked:{[REGIONS[0].id]:true}, museum:{wing:1,exhibits:{},collections:{},relicts:{},displays:{},voyagesCompleted:0,excavations:[],excavationSeq:0,excavationsCompleted:0,curationPoints:0,excavationHistory:[],relictLeads:{},relictSurveys:[],relictSurveySeq:0,relictSurveyHistory:[],relictResearchPoints:0,relictAchievements:{}}, inventoryView:'bolsa', atlasView:'Europa', museumView:'exhibitions', societyView:'home', publicationView:'monographs', bestiarySort:'alpha', bestiaryDescending:false, bestiaryHideMonographs:false, crownCoins:0, lastEncounter:null,
  // EC3300 BEGIN initial-commerce
     commerce:{seq:0,jobs:[],history:[]},craftedItems:{},
     cartography3400:{version:1,historicalAccess:{}},
@@ -2361,7 +2361,7 @@ state.museum.excavationHistory=state.museum.excavationHistory.slice(-12);
 state.museum.relictSurveyHistory=state.museum.relictSurveyHistory.slice(-8);
 state.museum.relictSurveys=state.museum.relictSurveys.filter(job=>job&&Number.isFinite(job.endAt));
 state.books=state.books||0;
-state.autoHourly=state.autoHourly||{};state.voyages=state.voyages||[];state.voyageSeq=state.voyageSeq||0;state.inventory=state.inventory||{};state.equipment={instrument:null,hat:null,necklace:null,torso:null,...(state.equipment||{})};state.specialFound=state.specialFound||{};state.upgrades.asiaUnlocked=(state.upgrades.asiaUnlocked||state.purchases.asia_1)?1:0;state.atlasView=state.atlasView||'Europa';state.museumView=state.museumView||'exhibitions';state.societyView=state.societyView||'grants';state.publicationView=state.publicationView||'monographs';state.bestiarySort=state.bestiarySort||'alpha';state.bestiaryDescending=!!state.bestiaryDescending;state.bestiaryHideMonographs=!!state.bestiaryHideMonographs;state.crownCoins=state.crownCoins||0;
+state.autoHourly=state.autoHourly||{};state.voyages=state.voyages||[];state.voyageSeq=state.voyageSeq||0;state.inventory=state.inventory||{};state.equipment={instrument:null,hat:null,necklace:null,torso:null,...(state.equipment||{})};state.specialFound=state.specialFound||{};state.upgrades.asiaUnlocked=(state.upgrades.asiaUnlocked||state.purchases.asia_1)?1:0;state.atlasView=state.atlasView||'Europa';state.museumView=state.museumView||'exhibitions';state.societyView=state.societyView||'home';state.publicationView=state.publicationView||'monographs';state.bestiarySort=state.bestiarySort||'alpha';state.bestiaryDescending=!!state.bestiaryDescending;state.bestiaryHideMonographs=!!state.bestiaryHideMonographs;state.crownCoins=state.crownCoins||0;
 // Migración v3.14: preservar las regiones africanas ya ganadas antes de esta investigación.
 if(Object.keys(state.regionUnlocked||{}).some(id=>REGIONS.find(r=>r.id===id)?.continent==='África')&&state.inventory.africa_map>0)state.purchases.africa_1=1;
 state.upgrades.africaUnlocked=!!state.purchases.africa_1;
@@ -3634,6 +3634,22 @@ function renderScientificMissions(){
   }).join('')+'</div>';
 }
 
+function societyHome02(publishable,identified){
+ const actions=globalThis.AtlasMEC04Actions,rank=actions?.eligibility();
+ const funding=actions?Object.keys(globalThis.AtlasMEC04.FUNDING).filter(key=>actions.funding(key).ok).length:0;
+ const grantReady=identified>0&&Date.now()-state.lastGrant>=60000;
+ const missions=(globalThis.AtlasCommissions3370?.catalog||[]).filter(d=>state.commissions?.ready?.[d.id]&&!state.commissions?.claimed?.[d.id]).length;
+ const contracts=(state.mec08?.contracts||[]).filter(c=>c.status==='completado');
+ const stats=[
+  ['Rango',rank?rank.current.name+' · '+rank.current.level+'/20':'Corresponsal','rank'],
+  ['Próximo ascenso',rank?.next?rank.next.name+(rank.ok?' · disponible':''):rank?'Rango máximo':'Consultar requisitos','rank'],
+  ['Monografías listas',publishable,'publications'],
+  ['Subvenciones disponibles',funding+Number(grantReady),'grants'],
+  ['Encargos reclamables',missions+contracts.filter(c=>c.kind!=='evento').length,'missions'],
+  ['Resultados de eventos',contracts.filter(c=>c.kind==='evento').length,'events']
+ ];
+ return '<div class="ux02-society-overview">'+stats.map(([label,value,tab])=>'<button type="button" data-action="society-tab" data-id="'+tab+'"><span>'+esc(label)+'</span><strong>'+esc(value)+'</strong></button>').join('')+'</div>';
+}
 function renderSociety(){
   const publishable=Object.keys(state.discovered).filter(id=>stage(id)>=5 && !state.published[id]);
   const identified=Object.keys(state.discovered).length;
@@ -3664,7 +3680,7 @@ function renderSociety(){
   }
   const publicationsPane=`<div class="subtabs compact">${[['monographs','Monografías','monografias','📜'],['codex','Códex','tomos','📚'],['atlas','Atlas total','atlas-total','🌐']].map(([id,label,icon,fallback])=>`<button class="subtab ${state.publicationView===id?'active':''}" data-action="publication-tab" data-id="${id}">${uiIcon530(icon,fallback)} ${label}</button>`).join('')}</div>${pubContent}`;
   const missions=renderScientificMissions();
-  if(globalThis.AtlasSociety3360){const content=state.societyView==='achievements'?globalThis.AtlasSociety3360.render(state,achievementContext3360()):state.societyView==='grants'?grants:state.societyView==='publications'?publicationsPane:missions;return globalThis.AtlasSociety3360.layout(state,achievementContext3360(),content);}
+  if(globalThis.AtlasSociety3360){const content=state.societyView==='home'?societyHome02(publishable.length,identified):state.societyView==='achievements'?globalThis.AtlasSociety3360.render(state,achievementContext3360()):state.societyView==='grants'?grants:state.societyView==='publications'?publicationsPane:missions;return globalThis.AtlasSociety3360.layout(state,achievementContext3360(),content);}
   return `<div class="grid-2">
     <section class="card stack">
       <h3 class="section">Real Sociedad de Historia Natural</h3>
@@ -7786,7 +7802,7 @@ function uxNavigate3410(type,id){
  else if(type==='museum'||type==='museum-room'){if(!museumRooms3270.includes(id))return false;tab='museum';museumSetRoom3270(id);return true;}
  else if(type==='trade'){if(!['routes','contracts','barters','market','register'].includes(id))return false;tab='expeditions';navigationTab3300='commerce';tradeSection3390=id;}
  else if(type==='voyage'){if(!VOYAGES.some(v=>v.id===id))return false;tab='expeditions';navigationTab3300='expeditions';developmentUI3280.route=id;}
- else if(type==='society'){if(!['grants','missions','publications','achievements','rank','events'].includes(id))return false;state.societyView=id;tab='society';}
+ else if(type==='society'){if(!['home','grants','missions','publications','achievements','rank','events'].includes(id))return false;state.societyView=id;tab='society';}
  else return false;
  renderPanel();return true;
 }

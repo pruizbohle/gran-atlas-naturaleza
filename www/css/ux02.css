@@ -51,3 +51,12 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
  body:has([data-ux02-dialog="filters"]) .frame-title {display:flex;justify-content:flex-end}
  body:has([data-ux02-dialog="filters"]) .frame-title h1 {display:none}
 }
+
+.society-content .society-header {border:1px solid #aabd9c;border-radius:10px;background:linear-gradient(130deg,#dce9d5,#eff1dd);margin-bottom:10px}
+.ux02-society-overview {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ux02-society-overview button {display:grid;gap:3px;align-content:start;text-align:left;min-height:64px;padding:8px;border:1px solid #caba94;border-radius:8px;background:#fffbef;color:#294a35;cursor:pointer;font:13px system-ui,sans-serif;overflow-wrap:anywhere}
+.ux02-society-overview button strong {font-size:15px}
+@media (max-width:700px) {
+ .society-v3360 .society-tabs {display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:5px}
+ .society-v3360 .society-tabs .subtab {flex:0 0 auto;padding-inline:8px;white-space:nowrap}
+}
