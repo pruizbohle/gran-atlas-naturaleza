@@ -77,6 +77,9 @@
     const dialog=[...panel.querySelectorAll('dialog[data-ux02-dialog]')].find(d=>d.dataset.ux02Dialog===key);
     if(!dialog||dialog.open)return;
     close();
+    dialog.onkeydown=event=>{
+      if(event.key==='Escape'){event.preventDefault();dialog.close();}
+    };
     dialog.showModal();
     dialog.addEventListener('close',()=>{
       if(trigger?.isConnected)trigger.focus({preventScroll:true});
