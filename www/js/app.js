@@ -2325,7 +2325,7 @@ function commissionAction3370(action,id){
 let achievementReady3360=false;
 const achievementDirty3360=new Set();
 let achievementNotices3360=[];
-function achievementContext3360(){return {species:SPECIES,regions:REGIONS,research:RESEARCH_NODES,recipes:RECIPES,collections:MUSEUM_COLLECTIONS,fossilRecipes:MUSEUM_FOSSIL_RECIPES,relicts:MUSEUM_RELICTS,voyages:VOYAGES,taxonomy:catalogueTaxonomy,specials:configuredSpecials};}
+function achievementContext3360(){return {species:SPECIES,regions:REGIONS,research:RESEARCH_NODES,recipes:RECIPES,collections:MUSEUM_COLLECTIONS,fossilRecipes:HISTORICAL_FOSSIL_RECIPES,relicts:MUSEUM_RELICTS,voyages:VOYAGES,taxonomy:catalogueTaxonomy,specials:configuredSpecials};}
 function achievementMark3360(...groups){for(const g of groups)achievementDirty3360.add(g);commissionDirty3370=true;if(groups.some(g=>['museum','research','zoology'].includes(g)))curationDirty3380=true;}
 function achievementIncrement3360(key){globalThis.AtlasAchievements3360?.increment(state,key);achievementMark3360('navigation');}
 function achievementRecord3360(type,data){globalThis.AtlasAchievements3360?.record(state,type,data);achievementMark3360('navigation','exploration');}
@@ -3711,7 +3711,7 @@ const MUSEUM_COLLECTIONS=[
  {id:"diario_explorador",tab:"artifacts",name:"Diario de explorador",icon:"📖",description:"Cuaderno ilustrado y encuadernado con tinta y mapas antiguos.",requires:{old_ink:1,parchment_scrap:3,map_fragment:2},knowledge:350},
  {id:"globo_cartografico",tab:"artifacts",name:"Globo cartográfico antiguo",icon:"🌐",description:"Esfera cartográfica montada sobre madera tallada y metal.",requires:{brass_shard:2,carved_wood:2,map_fragment:4},knowledge:500}
 ];
-const MUSEUM_FOSSIL_RECIPES=[
+const HISTORICAL_FOSSIL_RECIPES=[
  {id:'bone_short',name:'Hueso corto',icon:'🦴',requires:{fossil_fragment:2}},
  {id:'bone_long',name:'Hueso largo',icon:'🦴',requires:{fossil_fragment:4}},
  {id:'carnivore_skull',name:'Cráneo carnívoro',icon:'💀',requires:{fossil_skull:1,fossil_tooth:10}},
@@ -3730,6 +3730,71 @@ const MUSEUM_FOSSIL_RECIPES=[
  {id:"pachycephalosaurus_mount",name:"Reconstrucción de Paquicefalosaurio",icon:"🦖",requires:{bone_long:7,bone_short:13,herbivore_skull:1,hard_bone:6,fossil_rib:3},unique:true},
  {id:"carnotaurus_mount",name:"Reconstrucción de Carnotauro",icon:"🦖",requires:{bone_long:9,bone_short:15,carnivore_skull:1,fossil_horn:2,fossil_claw:3},unique:true}
 ];
+// PALEO-01. Conversiones y cantidades provisionales para BAL-01.
+const PALEO01_COMPONENTS=[
+ {"id":"fossil_vertebra","name":"Vértebra fósil","requires":{"fossil_fragment":3}},
+ {"id":"fossil_hollow_bone","name":"Hueso hueco","requires":{"fossil_fragment":2}},
+ {"id":"fossil_bony_fin","name":"Aleta ósea fósil","requires":{"fossil_fragment":4}},
+ {"id":"fossil_feather_impression","name":"Impresión de pluma fósil","requires":{"fossil_track":1,"fossil_fragment":2}},
+ {"id":"fossil_cranial_crest","name":"Cresta craneal fósil","requires":{"fossil_fragment":4,"fossil_tooth":1}}
+];
+const PALEO01_MOUNTS=[
+ {"id":"velociraptor_mount","genus":"Velociraptor","group":"dinosaur","requires":{"bone_short":5,"fossil_hollow_bone":3,"fossil_feather_impression":1},"name":"Reconstrucción de Velociraptor","unique":true},
+ {"id":"brachiosaurus_mount","genus":"Brachiosaurus","group":"dinosaur","requires":{"bone_long":12,"fossil_vertebra":6,"fossil_rib":3},"name":"Reconstrucción de Brachiosaurus","unique":true},
+ {"id":"diplodocus_mount","genus":"Diplodocus","group":"dinosaur","requires":{"bone_long":10,"fossil_vertebra":8,"bone_short":6},"name":"Reconstrucción de Diplodocus","unique":true},
+ {"id":"apatosaurus_mount","genus":"Apatosaurus","group":"dinosaur","requires":{"bone_long":10,"fossil_vertebra":5,"fossil_rib":5},"name":"Reconstrucción de Apatosaurus","unique":true},
+ {"id":"allosaurus_mount","genus":"Allosaurus","group":"dinosaur","requires":{"bone_long":8,"fossil_vertebra":3,"fossil_tooth":4},"name":"Reconstrucción de Allosaurus","unique":true},
+ {"id":"parasaurolophus_mount","genus":"Parasaurolophus","group":"dinosaur","requires":{"bone_long":7,"fossil_rib":3,"fossil_cranial_crest":3},"name":"Reconstrucción de Parasaurolophus","unique":true},
+ {"id":"gallimimus_mount","genus":"Gallimimus","group":"dinosaur","requires":{"bone_long":5,"fossil_hollow_bone":5,"fossil_feather_impression":1},"name":"Reconstrucción de Gallimimus","unique":true},
+ {"id":"compsognathus_mount","genus":"Compsognathus","group":"dinosaur","requires":{"bone_short":6,"fossil_hollow_bone":2,"fossil_tooth":1},"name":"Reconstrucción de Compsognathus","unique":true},
+ {"id":"archaeopteryx_mount","genus":"Archaeopteryx","group":"dinosaur","requires":{"bone_short":5,"fossil_hollow_bone":2,"fossil_feather_impression":3},"name":"Reconstrucción de Archaeopteryx","unique":true},
+ {"id":"baryonyx_mount","genus":"Baryonyx","group":"dinosaur","requires":{"bone_long":7,"fossil_vertebra":3,"fossil_claw":1},"name":"Reconstrucción de Baryonyx","unique":true},
+ {"id":"utahraptor_mount","genus":"Utahraptor","group":"dinosaur","requires":{"bone_long":5,"fossil_hollow_bone":4,"fossil_claw":1},"name":"Reconstrucción de Utahraptor","unique":true},
+ {"id":"deinonychus_mount","genus":"Deinonychus","group":"dinosaur","requires":{"bone_short":8,"fossil_hollow_bone":3,"fossil_feather_impression":2},"name":"Reconstrucción de Deinonychus","unique":true},
+ {"id":"oviraptor_mount","genus":"Oviraptor","group":"dinosaur","requires":{"bone_short":6,"fossil_cranial_crest":1,"fossil_feather_impression":2},"name":"Reconstrucción de Oviraptor","unique":true},
+ {"id":"therizinosaurus_mount","genus":"Therizinosaurus","group":"dinosaur","requires":{"bone_long":7,"fossil_hollow_bone":4,"fossil_claw":2},"name":"Reconstrucción de Therizinosaurus","unique":true},
+ {"id":"styracosaurus_mount","genus":"Styracosaurus","group":"dinosaur","requires":{"bone_long":7,"fossil_rib":4,"fossil_horn":3},"name":"Reconstrucción de Styracosaurus","unique":true},
+ {"id":"pteranodon_mount","genus":"Pteranodon","group":"pterosaur","requires":{"bone_long":4,"fossil_hollow_bone":6,"fossil_cranial_crest":2},"name":"Reconstrucción de Pteranodon","unique":true},
+ {"id":"quetzalcoatlus_mount","genus":"Quetzalcoatlus","group":"pterosaur","requires":{"bone_long":8,"fossil_hollow_bone":8,"fossil_cranial_crest":1},"name":"Reconstrucción de Quetzalcoatlus","unique":true},
+ {"id":"pterodactylus_mount","genus":"Pterodactylus","group":"pterosaur","requires":{"bone_short":5,"fossil_hollow_bone":4,"fossil_tooth":1},"name":"Reconstrucción de Pterodactylus","unique":true},
+ {"id":"mosasaurus_mount","genus":"Mosasaurus","group":"marine","requires":{"fossil_vertebra":8,"fossil_bony_fin":4,"fossil_tooth":4},"name":"Reconstrucción de Mosasaurus","unique":true},
+ {"id":"plesiosaurus_mount","genus":"Plesiosaurus","group":"marine","requires":{"fossil_vertebra":6,"fossil_bony_fin":4,"fossil_rib":4},"name":"Reconstrucción de Plesiosaurus","unique":true},
+ {"id":"elasmosaurus_mount","genus":"Elasmosaurus","group":"marine","requires":{"fossil_vertebra":10,"fossil_bony_fin":4,"fossil_rib":3},"name":"Reconstrucción de Elasmosaurus","unique":true},
+ {"id":"ichthyosaurus_mount","genus":"Ichthyosaurus","group":"marine","requires":{"fossil_vertebra":4,"fossil_bony_fin":5,"fossil_tooth":2},"name":"Reconstrucción de Ichthyosaurus","unique":true}
+];
+const MUSEUM_FOSSIL_RECIPES=[...HISTORICAL_FOSSIL_RECIPES,...PALEO01_COMPONENTS,...PALEO01_MOUNTS];
+const PALEO01_CATALOG=new Map([
+ ["trex_mount",{"genus":"Tyrannosaurus","group":"dinosaur"}],
+ ["velociraptor_mount",{"genus":"Velociraptor","group":"dinosaur"}],
+ ["triceratops_mount",{"genus":"Triceratops","group":"dinosaur"}],
+ ["stegosaurus_mount",{"genus":"Stegosaurus","group":"dinosaur"}],
+ ["brachiosaurus_mount",{"genus":"Brachiosaurus","group":"dinosaur"}],
+ ["diplodocus_mount",{"genus":"Diplodocus","group":"dinosaur"}],
+ ["apatosaurus_mount",{"genus":"Apatosaurus","group":"dinosaur"}],
+ ["spinosaurus_mount",{"genus":"Spinosaurus","group":"dinosaur"}],
+ ["allosaurus_mount",{"genus":"Allosaurus","group":"dinosaur"}],
+ ["ankylosaurus_mount",{"genus":"Ankylosaurus","group":"dinosaur"}],
+ ["iguanodon_mount",{"genus":"Iguanodon","group":"dinosaur"}],
+ ["parasaurolophus_mount",{"genus":"Parasaurolophus","group":"dinosaur"}],
+ ["pachycephalosaurus_mount",{"genus":"Pachycephalosaurus","group":"dinosaur"}],
+ ["gallimimus_mount",{"genus":"Gallimimus","group":"dinosaur"}],
+ ["carnotaurus_mount",{"genus":"Carnotaurus","group":"dinosaur"}],
+ ["compsognathus_mount",{"genus":"Compsognathus","group":"dinosaur"}],
+ ["archaeopteryx_mount",{"genus":"Archaeopteryx","group":"dinosaur"}],
+ ["baryonyx_mount",{"genus":"Baryonyx","group":"dinosaur"}],
+ ["utahraptor_mount",{"genus":"Utahraptor","group":"dinosaur"}],
+ ["deinonychus_mount",{"genus":"Deinonychus","group":"dinosaur"}],
+ ["oviraptor_mount",{"genus":"Oviraptor","group":"dinosaur"}],
+ ["therizinosaurus_mount",{"genus":"Therizinosaurus","group":"dinosaur"}],
+ ["styracosaurus_mount",{"genus":"Styracosaurus","group":"dinosaur"}],
+ ["pteranodon_mount",{"genus":"Pteranodon","group":"pterosaur"}],
+ ["quetzalcoatlus_mount",{"genus":"Quetzalcoatlus","group":"pterosaur"}],
+ ["pterodactylus_mount",{"genus":"Pterodactylus","group":"pterosaur"}],
+ ["mosasaurus_mount",{"genus":"Mosasaurus","group":"marine"}],
+ ["plesiosaurus_mount",{"genus":"Plesiosaurus","group":"marine"}],
+ ["elasmosaurus_mount",{"genus":"Elasmosaurus","group":"marine"}],
+ ["ichthyosaurus_mount",{"genus":"Ichthyosaurus","group":"marine"}]
+]);
 const MUSEUM_RELICTS=[
  {id:'coelacanth_indic',name:'Celacanto del Índico',latin:'Latimeria chalumnae',icon:'🐟',region:'HX-10-12',habitats:['costa'],times:['atardecer','noche'],desc:'Pez de aletas lobuladas que aún vive en el Índico occidental. Su primer registro por la ciencia moderna data de 1938.',shape:'fish',locality:'Aguas del cabo Oriental',habitatDetail:'Fondos rocosos de la plataforma, representados con el entorno de costa.',beforeSvg:true},
  {id:'atlas_lion',name:'León del Atlas',latin:'Panthera leo leo',icon:'🦁',region:'HX-06-08',habitats:['montana','estepa'],times:['amanecer','atardecer','noche'],desc:'Población histórica norteafricana, desaparecida de la naturaleza en la actualidad.',shape:'lion',speciesId:'af_leon',locality:'Montañas del Atlas, norte de África',habitatDetail:'Montes y estepas norteafricanas.',beforeSvg:true},
@@ -3824,7 +3889,9 @@ function normalizeMuseumJobs(museum){
  }
 }
 normalizeMuseumJobs(state.museum);
-function museumFossilMountCount(){return MUSEUM_FOSSIL_RECIPES.filter(p=>p.unique&&state.museum?.collections?.[p.id]).length;}
+function museumFossilMountCount(recipes=MUSEUM_FOSSIL_RECIPES){
+ return recipes.filter(p=>p.unique&&state.museum?.collections?.[p.id]).length;
+}
 function museumFossilSetBonus(){
  return MUSEUM_FOSSIL_SETS.reduce((sum,set)=>
   sum+(set.requires.every(id=>!!state.museum?.collections?.[id])?set.bonus:0),0);
@@ -3882,7 +3949,7 @@ function collectExcavation(jobId,now=Date.now(),random=Math.random){
 }
 function canCurateMuseum(id){
  const project=MUSEUM_CURATORIAL_PROJECTS.find(x=>x.id===id);
- return !!(project&&museumFossilMountCount()>=1
+ return !!(project&&museumFossilMountCount(HISTORICAL_FOSSIL_RECIPES)>=1
   &&Object.entries(project.requires).every(([item,qty])=>(state.inventory?.[item]||0)>=qty));
 }
 function curateMuseum(id){
@@ -3934,7 +4001,7 @@ function renderExcavations(){
   '</div></section>';
 }
 function renderMuseumCuration(){
- const count=museumFossilMountCount(),points=state.museum?.curationPoints||0;
+ const count=museumFossilMountCount(HISTORICAL_FOSSIL_RECIPES),points=state.museum?.curationPoints||0;
  const sets=MUSEUM_FOSSIL_SETS.map(set=>{
   const done=set.requires.filter(id=>state.museum?.collections?.[id]).length;
   return '<div class="museum-v317-dig"><strong>'+iconArt530(set.id,set.icon)+' '+set.name+'</strong>'+
@@ -4171,6 +4238,7 @@ function relictArtwork(relict,size){
  return '<img class="relict-plate" src="'+file+'" width="'+size+'" height="'+size+'" alt="'+esc(relict.name)+'" decoding="async">';
 }
 const museumPaleoPlates=new Set([
+ ...PALEO01_MOUNTS.map(mount=>mount.id),
  'ankylosaurus_mount','carnotaurus_mount','iguanodon_mount','pachycephalosaurus_mount',
  'spinosaurus_mount','stegosaurus_mount','trex_mount','triceratops_mount',
  'fosil_catalogado','huella_paleontologica','huellas_teropodos','sedimentos_estratos'
@@ -4466,7 +4534,7 @@ function museumAnimal3270(id){
 function museumRecipe3270(p){
  const owned=p.unique?!!state.museum.collections[p.id]:(state.inventory[p.id]||0)>0,displayed=!!(p.unique&&owned&&museumIsDisplayed('collection',p.id)),token=museumToken3270('recipe',p.id),ready=museumAssemblyReady(p);
  const req=museumMaterials3270(p.requires);
- return {token,kind:p.unique?'Reconstrucción paleontológica':'Componente fósil',name:p.name,art:p.unique?museumCardArt('',p.id):renderItemArt(p.id),owned,open:true,silhouette:!!(p.unique&&!owned),status:p.unique?(owned?displayed?'En exposición':'Reconstruido':ready?'Materiales reunidos':'Pendiente'):'Existencias: '+(state.inventory[p.id]||0),notice:owned&&p.unique?'':p.unique?'Montar consume los materiales indicados.':'Cantidades por unidad. Fabricar ×5 o ×10 multiplica el consumo por ese lote.',reason:ready||p.unique&&owned?'':'Faltan materiales.',detail:p.unique?'Pieza paleontológica · sin renta individual':'Fabricación en lotes · receta original',materials:owned&&p.unique?[]:req,referenceMaterials:req,description:'La exposición científica es independiente de las vitrinas animales. Sus conjuntos conservan las bonificaciones originales.',actions:p.unique?(owned?[{action:'museum-display',token,label:displayed?'Retirar de la vitrina':'Exponer',alt:true}]:[{action:'craft-museum',token,qty:1,label:'Montar pieza',enabled:ready}]):[1,5,10].map(qty=>({action:'craft-museum',token,qty,label:'Fabricar ×'+qty,enabled:museumAssemblyReady(p,qty),alt:true}))};
+ return {token,...PALEO01_CATALOG.get(p.id),kind:p.unique?'Reconstrucción paleontológica':'Componente fósil',name:p.name,art:p.unique?museumCardArt('',p.id):renderItemArt(p.id),owned,open:true,silhouette:false,status:p.unique?(owned?displayed?'En exposición':'Reconstruido':ready?'Materiales reunidos':'Pendiente'):'Existencias: '+(state.inventory[p.id]||0),notice:owned&&p.unique?'':p.unique?'Montar consume los materiales indicados.':'Cantidades por unidad. Fabricar ×5 o ×10 multiplica el consumo por ese lote.',reason:ready||p.unique&&owned?'':'Faltan materiales.',detail:p.unique?'Pieza paleontológica · sin renta individual':'Fabricación en lotes',materials:owned&&p.unique?[]:req,referenceMaterials:req,description:'La exposición científica es independiente de las vitrinas animales. Sus conjuntos conservan las bonificaciones originales.',actions:p.unique?(owned?[{action:'museum-display',token,label:displayed?'Retirar de la vitrina':'Exponer',alt:true}]:[{action:'craft-museum',token,qty:1,label:'Montar pieza',enabled:ready}]):[1,5,10].map(qty=>({action:'craft-museum',token,qty,label:'Fabricar ×'+qty,enabled:museumAssemblyReady(p,qty),alt:true}))};
 }
 function museumCollection3270(p){
  const owned=!!state.museum.collections[p.id],displayed=owned&&museumIsDisplayed('collection',p.id),ready=museumCollectionReady(p),token=museumToken3270('collection',p.id),req=museumMaterials3270(p.requires);
@@ -4541,7 +4609,7 @@ function museumViewModel3270(loadFold=null){
   view={animals:ids.map(museumAnimal3270),emptySlots:Math.max(0,capacity-used),expand:next?{action:'expand-museum',label:'Ampliar · £'+next.cost+' / '+next.prestige+' prestigio',enabled:state.money>=next.cost&&state.prestige>=next.prestige}:null,extra:{page:museumUI3270.galleryPage,pages,total:extra.length,pieces}};
  }else if(room==='fossils'){
   const sets=museumSetModels3270(MUSEUM_FOSSIL_SETS);
-  view={folds:museumUI3270.folds,jobs:museumJobs3270('dig'),activeJobs:state.museum.excavations.length,maxJobs:maxExcavations(),sites:MUSEUM_DIG_SITES.map(p=>({name:p.name,region:REGIONS.find(r=>r.id===p.region)?.name||'Región no registrada',minutes:p.seconds/60,money:p.money,knowledge:p.knowledge,reward:`Fragmentos ${p.fragments[0]}–${p.fragments[1]}; opción de dientes, huellas, garras y cráneos.`,actions:[{action:'start-excavation',token:museumToken3270('site',p.id),label:canStartExcavation(p.id)?'Iniciar excavación':'Requisitos pendientes',enabled:canStartExcavation(p.id)}]})),mountCount:museumFossilMountCount(),mounts:loadFold?[]:MUSEUM_FOSSIL_RECIPES.filter(p=>p.unique).map(museumRecipe3270),components:load('components')?MUSEUM_FOSSIL_RECIPES.filter(p=>!p.unique).map(museumRecipe3270):[],records:load('fossil-records')?MUSEUM_COLLECTIONS.filter(p=>p.tab==='fossils').map(museumCollection3270):[],curation:{points:Math.min(20,Math.max(0,Number(state.museum.curationPoints)||0)),bonus:Math.round(museumCurationBonus()*100),active:sets.filter(s=>s.complete),pending:sets.filter(s=>!s.complete),projects:!load('curation')?[]:MUSEUM_CURATORIAL_PROJECTS.map(p=>({name:p.name,materials:museumMaterials3270(p.requires),reward:p.knowledge,points:p.points,actions:[{action:'curate-museum',token:museumToken3270('project',p.id),label:'Investigar conservación',enabled:canCurateMuseum(p.id)}]}))},completedJobs:state.museum.excavationsCompleted||0,history:[...state.museum.excavationHistory].reverse().map(entry=>({name:MUSEUM_DIG_SITES.find(s=>s.id===entry.site)?.name||'Yacimiento histórico',date:museumDate3270(entry.at),detail:Object.entries(entry.rewards||{}).filter(([id,n])=>ITEMS[id]&&n>0).map(([id,n])=>ITEMS[id].name+' ×'+n).join(' · ')||'Sin recompensas registradas'}))};
+  view={folds:museumUI3270.folds,jobs:museumJobs3270('dig'),activeJobs:state.museum.excavations.length,maxJobs:maxExcavations(),sites:MUSEUM_DIG_SITES.map(p=>({name:p.name,region:REGIONS.find(r=>r.id===p.region)?.name||'Región no registrada',minutes:p.seconds/60,money:p.money,knowledge:p.knowledge,reward:`Fragmentos ${p.fragments[0]}–${p.fragments[1]}; opción de dientes, huellas, garras y cráneos.`,actions:[{action:'start-excavation',token:museumToken3270('site',p.id),label:canStartExcavation(p.id)?'Iniciar excavación':'Requisitos pendientes',enabled:canStartExcavation(p.id)}]})),mountCount:museumFossilMountCount(),mountTotal:PALEO01_CATALOG.size,mounts:loadFold?[]:Array.from(PALEO01_CATALOG.keys(),id=>museumRecipe3270(MUSEUM_FOSSIL_RECIPES.find(recipe=>recipe.id===id))),components:load('components')?MUSEUM_FOSSIL_RECIPES.filter(p=>!p.unique).map(museumRecipe3270):[],records:load('fossil-records')?MUSEUM_COLLECTIONS.filter(p=>p.tab==='fossils').map(museumCollection3270):[],curation:{points:Math.min(20,Math.max(0,Number(state.museum.curationPoints)||0)),bonus:Math.round(museumCurationBonus()*100),active:sets.filter(s=>s.complete),pending:sets.filter(s=>!s.complete),projects:!load('curation')?[]:MUSEUM_CURATORIAL_PROJECTS.map(p=>({name:p.name,materials:museumMaterials3270(p.requires),reward:p.knowledge,points:p.points,actions:[{action:'curate-museum',token:museumToken3270('project',p.id),label:'Investigar conservación',enabled:canCurateMuseum(p.id)}]}))},completedJobs:state.museum.excavationsCompleted||0,history:[...state.museum.excavationHistory].reverse().map(entry=>({name:MUSEUM_DIG_SITES.find(s=>s.id===entry.site)?.name||'Yacimiento histórico',date:museumDate3270(entry.at),detail:Object.entries(entry.rewards||{}).filter(([id,n])=>ITEMS[id]&&n>0).map(([id,n])=>ITEMS[id].name+' ×'+n).join(' · ')||'Sin recompensas registradas'}))};
  }else if(room==='relicts'){
   const sets=museumSetModels3270(MUSEUM_RELICT_SETS,true),owned=relicMuseumCount();
   const pageSize=8,total=MUSEUM_RELICTS.length,pages=Math.ceil(total/pageSize);
@@ -4639,6 +4707,7 @@ for(const v of globalThis.AtlasMEC04Content?.voyages||[])if(!VOYAGES.some(x=>x.i
 // MEC-09B · Destinos de la ampliación geográfica funcional (www/js/mec09b-geography.js).
 for(const v of globalThis.AtlasMEC09BContent?.voyages||[])if(!VOYAGES.some(x=>x.id===v.id))VOYAGES.push({...v});
 const ITEMS={
+ ...Object.fromEntries(PALEO01_COMPONENTS.map(item=>[item.id,{name:item.name,slot:null,bonus:'Componente del taller paleontológico',kind:'fossil'}])),
  binoculars:{name:'Prismáticos de viaje',emoji:'🔭',slot:'instrument',bonus:'+12 % relativo de probabilidad de encuentro manual',kind:'equip'},
  brass_compass:{name:'Brújula de latón',emoji:'🧭',slot:'instrument',bonus:'+4 % de conocimiento de expediciones (redondeado)',kind:'equip'},
  sturdy_pack:{name:'Morral reforzado',emoji:'🎒',slot:'instrument',bonus:'+3 puntos porcentuales de probabilidad de botín de expedición',kind:'equip'},
