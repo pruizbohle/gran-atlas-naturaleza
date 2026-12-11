@@ -29,32 +29,44 @@ function progress(model){
   <span class="field-progress-track" role="progressbar" aria-label="Avance del registro" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}"><span style="width:${percent}%"></span></span>
  </button>`;
 }
+function popup(key,title,contents){
+ return `<dialog class="ux02-popup" data-ux02-dialog="${esc(key)}" aria-labelledby="ux02-title-${esc(key)}">
+  <header><h2 id="ux02-title-${esc(key)}">${esc(title)}</h2><button type="button" data-ux02-close aria-label="Cerrar" autofocus>×</button></header>
+  <div class="ux02-popup-content">${contents}</div>
+ </dialog>`;
+}
+function environmentIcon(kind,id,size=20){
+ const icons=root.AtlasIcons530;
+ if(!icons)return '';
+ return icons.image(kind==='biome'?(icons.biomes[id]||'bosque'):'env-'+id,size);
+}
+function environmentOptions(group){
+ const choices=group.options.map(option=>`<button type="button" class="choice ${option.id===group.current?'active':''}" aria-pressed="${option.id===group.current}" data-action="${esc(group.action)}" data-id="${esc(option.id)}" data-ux02-close>${environmentIcon(group.key,option.id)}${esc(option.label)}</button>`).join('');
+ return popup(group.key,group.label,`<div class="ux02-environment-options">${choices}</div>`);
+}
 function render(model){
- const expanded=!!model.filtersOpen;
+ const groups=model.environment||[];
+ const chips=groups.map(group=>{
+  const label=group.options.find(option=>option.id===group.current)?.label||group.label;
+  return `<button type="button" data-ux02-open="${esc(group.key)}" aria-haspopup="dialog" aria-label="${esc(group.label)}: ${esc(label)}">${environmentIcon(group.key,group.current)}<span>${esc(label)}</span></button>`;
+ }).join('');
  return `<section class="field-game" aria-label="Expedición de campo">
   <header class="field-expedition-head"><div><span class="field-kicker">EXPEDICIÓN · ${esc(model.regionCode)}</span><h2>${esc(model.regionName)}</h2></div><span class="field-date">1842<span aria-hidden="true">✦</span></span></header>
-  <button class="field-explore" data-action="search-manual" type="button"><span class="field-explore-glyph" aria-hidden="true">⌕</span><span>Observar fauna</span><span aria-hidden="true">→</span></button>
   <div class="field-stage" id="fieldScene" data-biome="${esc(model.biome)}" data-light="${esc(model.time)}" role="group" aria-label="Paisaje de ${esc(model.habitatLabel)}">
    <div class="field-environment">${model.backgroundSVG}</div>
-   <div class="field-location-chips"><span>${esc(model.habitatLabel)}</span><span>${esc(model.timeLabel)} · ${esc(model.seasonLabel)}</span></div>
+   <div class="field-location-chips">${chips}</div>
    <div id="fieldResult" class="field-encounter" aria-live="polite" aria-atomic="true">${encounter(model.encounter)}</div>
    <div id="fieldRelictNotice" data-relict-id="${esc(model.relictNotice?.id)}" aria-live="polite">${relictNotice(model.relictNotice)}</div>
   </div>
+  <button class="field-explore" data-action="search-manual" type="button"><span class="field-explore-glyph" aria-hidden="true">⌕</span><span>Observar fauna</span><span aria-hidden="true">→</span></button>
   <div id="fieldProgress">${progress(model.progress)}</div>
-  <div class="field-secondary">
-   <button class="field-secondary-toggle" data-action="toggle-field-filters" type="button" aria-expanded="${expanded}" aria-controls="fieldConditions">Entorno <span aria-hidden="true">${expanded?'−':'+'}</span></button>
-   <details class="field-tools" data-ux-detail="field-tools"><summary>Equipo <span aria-hidden="true">+</span></summary>
-    <div class="field-secondary-content">
-     <button class="field-auto" data-action="field-research" type="button"><span class="field-auto-symbol" aria-hidden="true">${model.auto.helpers?'✦':'＋'}</span><span><strong id="autoNotice">${esc(model.auto.summary)}</strong><small id="fieldAutoCadence">${esc(model.auto.detail)}</small></span><span aria-hidden="true">›</span></button>
-     <h3>Apoyo a la exploración</h3><div id="fieldBuffSummary">${model.buffHTML}</div>${model.toolsHTML}
-    </div>
-   </details>
-   <details class="field-history" data-ux-detail="field-history"><summary>Diario <span aria-hidden="true">+</span></summary>
-    <div class="field-secondary-content"><p id="fieldProgressGoal" class="field-goal">${esc(model.progress.goal)}</p><p id="fieldAutoDetail">${esc(model.auto.notice||'Aquí quedan tus últimos hallazgos.')}</p><div id="fieldLog">${model.logHTML}</div></div>
-   </details>
-  </div>
-  <section id="fieldConditions" class="field-conditions" aria-label="Condiciones de exploración"${expanded?'':' hidden'}>${expanded?model.filtersHTML:''}</section>
+  ${groups.map(environmentOptions).join('')}
+  ${popup('field-bonuses','Bonificaciones',`
+    <button class="field-auto" data-action="field-research" type="button" data-ux02-close><span><strong id="autoNotice">${esc(model.auto.summary)}</strong><small id="fieldAutoCadence">${esc(model.auto.detail)}</small></span><span aria-hidden="true">›</span></button>
+    <h3>Apoyo a la exploración</h3><div id="fieldBuffSummary">${model.buffHTML}</div>${model.toolsHTML}`)}
+  ${popup('field-log','Registro de campo',`
+    <p id="fieldProgressGoal" class="field-goal">${esc(model.progress.goal)}</p><p id="fieldAutoDetail">${esc(model.auto.notice||'Aquí quedan tus últimos hallazgos.')}</p><div id="fieldLog">${model.logHTML}</div>`)}
  </section>`;
 }
-const api=Object.freeze({render,encounter,progress,relictNotice});root.AtlasFieldUI=api;if(typeof module==='object'&&module.exports)module.exports=api;
+const api=Object.freeze({render,encounter,progress,relictNotice,popup,environmentIcon});root.AtlasFieldUI=api;if(typeof module==='object'&&module.exports)module.exports=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

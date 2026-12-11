@@ -1,7 +1,7 @@
 importScripts('./js/naturalist-assets-v400.js','./js/art-obj-12-assets.js','./art-camp-02/assets.js');
 const RELEASE={version:'5.7.0',manifestDigest:'6477b528c5a31214c399cf65ac780f68509924276913d27f3ef05e498e81e305'};
 const CACHE='gran-atlas-v5.7.0-naturalist-8e69e4a3acee';
-const CORE=['./img/equipo-ux01f/advanced_expedition_coat.webp','./img/equipo-ux01f/exploration_jacket.webp','./img/equipo-ux01f/naturalist_vest.webp','./img/equipo-ux01f/naturalista.webp',
+const CORE=['./iconoteca/arte/env-amanecer.webp','./iconoteca/arte/env-atardecer.webp','./iconoteca/arte/env-dia.webp','./iconoteca/arte/env-invierno.webp','./iconoteca/arte/env-noche.webp','./iconoteca/arte/env-otono.webp','./iconoteca/arte/env-primavera.webp','./iconoteca/arte/env-verano.webp',,'./css/ux02.css','./img/equipo-ux01f/advanced_expedition_coat.webp','./img/equipo-ux01f/exploration_jacket.webp','./img/equipo-ux01f/naturalist_vest.webp','./img/equipo-ux01f/naturalista.webp',
   './img/collection-paleontology/ankylosaurus_mount.webp',
   './img/collection-paleontology/carnotaurus_mount.webp',
   './img/collection-paleontology/fosil_catalogado.webp',

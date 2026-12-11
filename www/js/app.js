@@ -3407,7 +3407,15 @@ function fieldRelictNotice(id=fieldRelictNoticeId()){
 }
 function fieldViewModel(){
  const region=currentRegion(),capacity=automaticSearchCapacity();
- return {regionName:region.name,regionCode:region.code,biome:state.habitat,time:state.time,habitatLabel:habitatLabel(state.habitat).replace(/[^\p{L}\p{N}\s]/gu,'').trim(),timeLabel:timeLabel(state.time).replace(/[^\p{L}\s]/gu,'').trim(),seasonLabel:seasonLabel(state.season).replace(/[^\p{L}\s]/gu,'').trim(),backgroundSVG:globalThis.AtlasNaturalistArt?.landscape(state.habitat,region.id,true)||fieldBackdropMarkup(state.habitat),encounter:fieldEncounterModel(state.lastEncounter),relictNotice:fieldRelictNotice(),progress:fieldProgressModel(),auto:fieldAutomaticModel(capacity),filtersOpen:!!state.fieldFiltersOpen,buffHTML:fieldBuffSummaryMarkup(capacity),logHTML:fieldLogMarkup(),toolsHTML:'',filtersHTML:[['Hábitat',region.habitats,state.habitat,'set-habitat',habitatLabel],['Horario',['amanecer','dia','atardecer','noche'],state.time,'set-time',timeLabel],['Estación',['primavera','verano','otono','invierno'],state.season,'set-season',seasonLabel]].map(([name,values,current,action,label])=>'<div><h3>'+name+'</h3><div class="choice-row">'+values.map(id=>'<button class="choice '+(id===current?'active':'')+'" data-action="'+action+'" data-id="'+id+'">'+label(id)+'</button>').join('')+'</div></div>').join('')};
+ const environment=[
+  ['biome','Hábitat',region.habitats,state.habitat,'set-habitat',habitatLabel],
+  ['time','Horario',['amanecer','dia','atardecer','noche'],state.time,'set-time',timeLabel],
+  ['season','Estación',['primavera','verano','otono','invierno'],state.season,'set-season',seasonLabel]
+ ].map(([key,label,values,current,action,format])=>({
+  key,label,current,action,
+  options:values.map(id=>({id,label:format(id).replace(/^[^\p{L}\p{N}]+/u,'')}))
+ }));
+ return {regionName:region.name,regionCode:region.code,biome:state.habitat,time:state.time,habitatLabel:habitatLabel(state.habitat).replace(/[^\p{L}\p{N}\s]/gu,'').trim(),timeLabel:timeLabel(state.time).replace(/[^\p{L}\s]/gu,'').trim(),seasonLabel:seasonLabel(state.season).replace(/[^\p{L}\s]/gu,'').trim(),backgroundSVG:globalThis.AtlasNaturalistArt?.landscape(state.habitat,region.id,true)||fieldBackdropMarkup(state.habitat),encounter:fieldEncounterModel(state.lastEncounter),relictNotice:fieldRelictNotice(),progress:fieldProgressModel(),auto:fieldAutomaticModel(capacity),filtersOpen:!!state.fieldFiltersOpen,buffHTML:fieldBuffSummaryMarkup(capacity),logHTML:fieldLogMarkup(),toolsHTML:'',environment};
 }
 function renderField(){return globalThis.AtlasFieldUI.render(fieldViewModel());}
 function renderJournal(){

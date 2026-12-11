@@ -72,6 +72,24 @@
     if(go){close();document.querySelector('.tabs .tab[data-tab="'+go.dataset.go+'"]')?.click();}
   });
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+  // Las ventanas conservan sus controles dentro del panel y sus eventos delegados.
+  document.addEventListener('click',event=>{
+    const closeDialog=event.target.closest('[data-ux02-close]');
+    if(closeDialog)closeDialog.closest('dialog')?.close();
+    const trigger=event.target.closest('[data-ux02-open]');
+    if(!trigger)return;
+    const dialog=[...panel.querySelectorAll('dialog[data-ux02-dialog]')].find(d=>d.dataset.ux02Dialog===trigger.dataset.ux02Open);
+    if(!dialog||dialog.open)return;
+    close();
+    dialog.showModal();
+    dialog.addEventListener('close',()=>{
+      if(trigger.isConnected)trigger.focus({preventScroll:true});
+      else document.querySelector('[data-ux02-open="'+trigger.dataset.ux02Open+'"]')?.focus({preventScroll:true});
+    },{once:true});
+  },true);
+  panel.addEventListener('click',event=>{
+    if(event.target.matches('dialog.ux02-popup'))event.target.close();
+  });
   // Tocar un hexágono abre la ficha de la región
   panel.addEventListener('click',e=>{
     if(!mq.matches||currentTab()!=='atlas')return;
