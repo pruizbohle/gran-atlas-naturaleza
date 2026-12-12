@@ -1,4 +1,5 @@
 'use strict';
+// Trazabilidad MEC-09D · UX-02 y PALEO-01 mantienen las comprobaciones históricas.
 // MEC-09B · Matrices de accesibilidad sobre el catálogo completo (sección 33, puntos 5-25 y 28).
 // Cada prueba ejecuta la auditoría con el motor real (scripts/audit-mec09b.cjs). Niveles de evidencia:
 // A configuración · B fuente · C ejecutable por el motor · D cadena desde partida nueva (controlador).
