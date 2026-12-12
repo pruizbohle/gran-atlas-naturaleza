@@ -35,7 +35,7 @@ test('El Atlas mantiene las 487 especies y 57 zonas; nuevas recetas y coleccione
  assert.equal(Object.keys(g.SPECIES).length,1000);
  assert.equal(g.REGIONS.length,125);
  assert.equal(g.MUSEUM_DIG_SITES.length,4+3+3);
- assert.equal(g.MUSEUM_FOSSIL_RECIPES.filter(p=>p.unique).length,8);
+ assert.equal(g.MUSEUM_FOSSIL_RECIPES.filter(p=>p.unique&&!p.group).length,8);assert.equal(g.MUSEUM_FOSSIL_RECIPES.filter(p=>p.unique).length,30);
  assert.equal(g.MUSEUM_FOSSIL_SETS.length,3);
  for(const list of [g.MUSEUM_FOSSIL_RECIPES,g.MUSEUM_COLLECTIONS,g.MUSEUM_CURATORIAL_PROJECTS]){
   for(const p of list){

@@ -221,7 +221,8 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
  await page.locator('[data-action=inv-f-workshop][data-id=studies]').tap();
  assert.equal(await page.locator('.workshop-f .mec06-studies').count(),1);
  await page.locator('[data-action=inv-f-workshop][data-id=fabrication]').tap();
- const craft=page.locator('.ux01b-workshop [data-action=inv-craft]:enabled');
+ await page.locator('.ux01b-workshop [data-action=inv-f-recipe]').filter({hasText:'Fabricable'}).first().tap();
+ const craft=page.locator('[data-ux02-dialog="craft-recipe"][open] [data-action=inv-craft]:enabled');
  assert.ok(await fits(craft));
  const recipe=(await craft.getAttribute('data-id')).split('|')[0];
  const quantity=(await read()).inventory[recipe]||0;
@@ -230,14 +231,17 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
  assert.equal(await page.locator('.topbar').evaluate(el=>el.getBoundingClientRect().top),0);
 
  await visit('shipyard');
- const sail=page.locator('[data-action=sail]:enabled');
+ const chooseVoyage=()=>page.locator('.ux02-voyages .ux02-library-card').filter({hasText:'Ruta disponible'}).first().tap();
+ const sail=page.locator('[data-ux02-dialog^="voyage-"][open] [data-action=sail]:enabled');
+ await chooseVoyage();
  assert.ok(await fits(sail));
  await sail.tap();
+ await chooseVoyage();
  await sail.tap();
  const fleet=page.locator('.er28-jobs .er28-job');
  assert.equal(await fleet.count(),2);
  const lastShip=await fleet.last().boundingBox();
- assert.ok(lastShip.y<(await page.locator('.er28-route-select').boundingBox()).y);
+ assert.ok(lastShip.y<(await page.locator('.ux02-voyages .ux02-library').boundingBox()).y);
 
  await visit('surveys');
  await page.locator('[data-action=mec03-prospect][data-id=especializada]').tap();

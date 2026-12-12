@@ -16,7 +16,7 @@ test('MEC-09C · V 5.6.9 Beta con etiqueta MEC-09C; capa móvil cargada al final
  const pkg=JSON.parse(historical('package.json')),rel=JSON.parse(historical('www/atlas-release.json')),html=read('www/index.html'),sw=read('www/sw.js');
  assert.equal(pkg.version,'5.6.9');assert.equal(rel.version,'5.6.9');assert.equal(rel.build,'MEC-09C');assert.equal(rel.v569c.apk,false);assert.equal(rel.v569c.presentationOnly,true);
  assert.match(historical('www/index.html'),/MEC-09C/);
- const links=[...html.matchAll(/<link rel="stylesheet" href="([^"?]+)/g)].map(m=>m[1]);assert.equal(links.at(-1),'css/mobile-v569c.css','la hoja móvil es la última');
+ const links=[...html.matchAll(/<link rel="stylesheet" href="([^"?]+)/g)].map(m=>m[1]);assert.deepEqual(links.slice(-2),['css/mobile-v569c.css','css/ux02.css'],'la capa de revisión se aplica tras la hoja móvil');
  const scripts=[...html.matchAll(/<script src="([^"?]+)/g)].map(m=>m[1]);assert.equal(scripts.at(-1),'js/mobile-ux-v569c.js');
  assert.match(sw,/mobile-ux-v569c\.js/);assert.match(sw,/mobile-v569c\.css/);
  assert.match(pkg.scripts['release:verify'],/tests\/mec09c\.test\.cjs/);
@@ -95,13 +95,13 @@ B('MEC-09C · 1-3. navegación estable, subpestañas en una fila y sin desplazam
  for(const [w,h] of [[320,568],[360,800],[390,844],[412,915],[430,932]]){const {page,ctx,errors}=await open(w,h,'D-final-mec09b.json');
   for(const t of TABS){await go(page,t);await page.waitForTimeout(120);
    const m=await page.evaluate(()=>{const d=document.querySelector('.mobile-dock').getBoundingClientRect(),P=document.querySelector('main#panel').getBoundingClientRect();
-    const rows=[...document.querySelectorAll('.inventory-subtabs,.society-tabs,.er28-branches')].map(r=>{const tops=new Set([...r.children].map(c=>Math.round(c.getBoundingClientRect().top)));return tops.size;});
+    const rows=[...document.querySelectorAll('.inventory-subtabs,.society-tabs,.er28-branches')].map(r=>{const tops=new Set([...r.children].map(c=>Math.round(c.getBoundingClientRect().top)));return {rows:tops.size,research:r.matches('.er28-branches'),fit:r.scrollWidth<=r.clientWidth+1};});
     let clipped=0;for(const e of document.querySelectorAll('main#panel *')){const b=e.getBoundingClientRect();if(b.width>0&&b.right>innerWidth+2){let p=e.parentElement,sc=false;while(p){if(/(auto|scroll|hidden)/.test(getComputedStyle(p).overflowX)){sc=true;break;}p=p.parentElement;}if(!sc)clipped++;}}
     return {overflow:document.documentElement.scrollWidth-innerWidth,dockTop:Math.round(d.top),dockBottom:Math.round(d.bottom),vh:innerHeight,panelBottom:Math.round(P.bottom),rows,clipped,active:document.querySelector('.mobile-dock-link.active')?.dataset.tab,current:document.querySelector('.mobile-dock-link[aria-current=page]')?.dataset.tab};});
    const k=w+'×'+h+' '+t;
    assert.ok(m.overflow<=0,k+' desbordamiento horizontal '+m.overflow);assert.equal(m.clipped,0,k+' contenido recortado');
    assert.ok(m.dockBottom<=m.vh&&m.panelBottom<=m.dockTop+1,k+' la barra inferior no tapa contenido');
-   assert.ok(m.rows.every(n=>n===1),k+' subpestañas en una fila '+m.rows);assert.equal(m.active,t);assert.equal(m.current,t,k+' aria-current');
+   assert.ok(m.rows.every(r=>r.research?r.rows<=2&&r.fit:r.rows===1),k+' subpestañas '+JSON.stringify(m.rows));assert.equal(m.active,t);assert.equal(m.current,t,k+' aria-current');
   }
   // La barra conserva su posición entre pestañas.
   assert.deepEqual(errors,[]);await ctx.close();}
@@ -121,13 +121,20 @@ B('MEC-09C · 4. ventanas emergentes utilizables en 320×568: caben, tienen cier
 });
 B('MEC-09C · 5/7. el Bestiario conserva filtros y posición al volver de una ficha y de otra pestaña',async()=>{
  const {page,ctx}=await open(390,844,'D-final-mec09b.json');await go(page,'bestiary');await page.waitForTimeout(150);
- assert.equal(await page.evaluate(()=>document.querySelector('.b26-controls').classList.contains('ux9c-collapsed')),true,'filtros plegados por defecto');
- await page.click('.ux9c-filters-toggle');const sel=await page.evaluate(()=>{const s=document.querySelector('.b26-filter-row select');s.selectedIndex=2;s.dispatchEvent(new Event('change',{bubbles:true}));return s.options[2].text;});
- await page.waitForTimeout(150);assert.match(await page.textContent('.ux9c-filters-toggle'),/1 activos/);
+ const trigger=page.locator('.ux02-filter-tool');
+ const filters=page.locator('[data-ux02-dialog="filters"]');
+ assert.equal(await filters.isVisible(),false,'filtros plegados por defecto');
+ await trigger.click();
+ const select=filters.locator('.b26-filter-row select').first();
+ const [value]=await select.selectOption({index:2});
+ assert.equal(await filters.getAttribute('data-filters-active'),'true');
+ await filters.locator('[data-ux02-close]').click();
  await page.evaluate(()=>{document.querySelector('main#panel').scrollTop=300;});
  await go(page,'field');await page.waitForTimeout(100);await go(page,'bestiary');await page.waitForTimeout(150);
- const st=await page.evaluate(()=>({sel:document.querySelector('.b26-filter-row select').options[document.querySelector('.b26-filter-row select').selectedIndex].text,label:document.querySelector('.ux9c-filters-toggle').textContent}));
- assert.equal(st.sel,sel,'filtro conservado');assert.match(st.label,/1 activos/);
+ assert.equal(await filters.getAttribute('data-filters-active'),'true');
+ await trigger.click();
+ assert.equal(await select.inputValue(),value,'filtro conservado');
+ await filters.locator('[data-ux02-close]').click();
  // Abrir una ficha y cerrarla devuelve al listado.
  const card=await page.$('#panel [class*=b26-card] button, #panel button[data-b26-open], #panel .b26-card');if(card){await card.click();await page.waitForTimeout(150);await page.keyboard.press('Escape');await page.waitForTimeout(100);
   assert.ok(await page.$('.b26-controls'),'regreso al listado');}

@@ -1,0 +1,775 @@
+{
+  "stats": {
+    "nodeCount": 57,
+    "edgeCount": 55,
+    "missing": [],
+    "roots": [
+      "prismaticos_1",
+      "cuaderno_1",
+      "metodo_1",
+      "novato",
+      "capacitacion_1",
+      "fondos_x1"
+    ],
+    "branchCounts": [
+      [
+        "exploracion",
+        16
+      ],
+      [
+        "naturalismo",
+        11
+      ],
+      [
+        "expediciones",
+        15
+      ],
+      [
+        "museologia",
+        9
+      ],
+      [
+        "sociedad",
+        6
+      ]
+    ],
+    "cross": [
+      [
+        "capacitacion_1",
+        "astillero"
+      ],
+      [
+        "cuaderno_1",
+        "sociedad_1"
+      ],
+      [
+        "sociedad_1",
+        "gabinete_1"
+      ],
+      [
+        "cuaderno_1",
+        "censo_campo_1"
+      ],
+      [
+        "astillero",
+        "paleontologia_1"
+      ],
+      [
+        "etologia_1",
+        "relictos_2"
+      ]
+    ],
+    "multiParents": [
+      {
+        "id": "grupos_auto_1",
+        "name": "Patrullas de observación",
+        "branch": "exploracion",
+        "prerequisites": [
+          "grupos_3",
+          "metodo_2"
+        ],
+        "item": null,
+        "contin": null
+      },
+      {
+        "id": "censo_auto_1",
+        "name": "Censo automatizado",
+        "branch": "exploracion",
+        "prerequisites": [
+          "censo_campo_2",
+          "metodo_3"
+        ],
+        "item": null,
+        "contin": null
+      },
+      {
+        "id": "preparacion_fosiles_1",
+        "name": "Laboratorio de fósiles",
+        "branch": "museologia",
+        "prerequisites": [
+          "excavaciones_1",
+          "paleontologia_2"
+        ],
+        "item": null,
+        "contin": null
+      },
+      {
+        "id": "relictos_2",
+        "name": "Rastreo de poblaciones singulares",
+        "branch": "museologia",
+        "prerequisites": [
+          "relictos_1",
+          "etologia_1"
+        ],
+        "item": null,
+        "contin": null
+      }
+    ],
+    "external": [
+      {
+        "id": "asia_1",
+        "item": "asia_map",
+        "crafted": [],
+        "cartography": null
+      },
+      {
+        "id": "africa_1",
+        "item": "africa_map",
+        "crafted": [
+          "brass_compass"
+        ],
+        "cartography": null
+      },
+      {
+        "id": "nuevo_mundo_1",
+        "item": "oceanic_quadrant",
+        "crafted": [],
+        "cartography": null
+      },
+      {
+        "id": "norteamerica_1",
+        "item": "north_america_map",
+        "crafted": [
+          "brass_compass",
+          "oceanic_quadrant"
+        ],
+        "cartography": null
+      },
+      {
+        "id": "sudamerica_1",
+        "item": null,
+        "crafted": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope"
+        ],
+        "cartography": "south_america_map"
+      },
+      {
+        "id": "oceania_1",
+        "item": null,
+        "crafted": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat"
+        ],
+        "cartography": "oceania_map"
+      },
+      {
+        "id": "polos_1",
+        "item": null,
+        "crafted": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat"
+        ],
+        "cartography": "polar_map"
+      },
+      {
+        "id": "mares_superficiales_1",
+        "item": null,
+        "crafted": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat"
+        ],
+        "cartography": "world_map"
+      },
+      {
+        "id": "exploracion_profunda_1",
+        "item": null,
+        "crafted": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat",
+          "sounding_kit"
+        ],
+        "cartography": "world_map"
+      },
+      {
+        "id": "exploracion_abisal_1",
+        "item": null,
+        "crafted": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat",
+          "sounding_kit"
+        ],
+        "cartography": "world_map"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "prismaticos_1",
+      "name": "Prismáticos de latón",
+      "branch": "exploracion",
+      "prerequisites": [],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "prismaticos_2",
+      "name": "Lentes calibrados",
+      "branch": "exploracion",
+      "prerequisites": [
+        "prismaticos_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "cuaderno_1",
+      "name": "Cuaderno ilustrado",
+      "branch": "naturalismo",
+      "prerequisites": [],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "metodo_1",
+      "name": "Método de rastreo I",
+      "branch": "exploracion",
+      "prerequisites": [],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "metodo_2",
+      "name": "Método de rastreo II",
+      "branch": "exploracion",
+      "prerequisites": [
+        "metodo_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "metodo_3",
+      "name": "Método de rastreo III",
+      "branch": "exploracion",
+      "prerequisites": [
+        "metodo_2"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "metodo_4",
+      "name": "Método de rastreo IV",
+      "branch": "exploracion",
+      "prerequisites": [
+        "metodo_3"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "novato",
+      "name": "Contratar ayudante novato",
+      "branch": "exploracion",
+      "prerequisites": [],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "capacitacion_1",
+      "name": "Capacitación profesional I",
+      "branch": "exploracion",
+      "prerequisites": [],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "capacitacion_2",
+      "name": "Capacitación profesional II",
+      "branch": "exploracion",
+      "prerequisites": [
+        "capacitacion_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "astillero",
+      "name": "Astillero básico",
+      "branch": "expediciones",
+      "prerequisites": [
+        "capacitacion_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "sociedad_1",
+      "name": "Gestión de subvenciones",
+      "branch": "sociedad",
+      "prerequisites": [
+        "cuaderno_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "sociedad_2",
+      "name": "Catálogo de notas",
+      "branch": "sociedad",
+      "prerequisites": [
+        "sociedad_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "rutas_1",
+      "name": "Cartografía naval I",
+      "branch": "expediciones",
+      "prerequisites": [
+        "astillero"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "rutas_2",
+      "name": "Cartografía naval II",
+      "branch": "expediciones",
+      "prerequisites": [
+        "rutas_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "casco_1",
+      "name": "Casco aligerado",
+      "branch": "expediciones",
+      "prerequisites": [
+        "astillero"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "flota_1",
+      "name": "Segundo destacamento",
+      "branch": "expediciones",
+      "prerequisites": [
+        "rutas_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "gabinete_1",
+      "name": "Gabinete de especímenes",
+      "branch": "museologia",
+      "prerequisites": [
+        "sociedad_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "asia_1",
+      "name": "Cartografía de Asia",
+      "branch": "expediciones",
+      "prerequisites": [
+        "rutas_2"
+      ],
+      "item": "asia_map",
+      "contin": "Asia"
+    },
+    {
+      "id": "fondos_x1",
+      "name": "Fondos científicos I · ×1",
+      "branch": "sociedad",
+      "prerequisites": [],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "fondos_x10",
+      "name": "Fondos científicos II · ×10",
+      "branch": "sociedad",
+      "prerequisites": [
+        "fondos_x1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "fondos_x100",
+      "name": "Fondos científicos III · ×100",
+      "branch": "sociedad",
+      "prerequisites": [
+        "fondos_x10"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "fondos_x1000",
+      "name": "Fondos científicos IV · ×1000",
+      "branch": "sociedad",
+      "prerequisites": [
+        "fondos_x100"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "africa_1",
+      "name": "Estudios cartográficos de África",
+      "branch": "expediciones",
+      "prerequisites": [
+        "asia_1"
+      ],
+      "item": "africa_map",
+      "contin": "África"
+    },
+    {
+      "id": "nuevo_mundo_1",
+      "name": "Navegación al Nuevo Mundo",
+      "branch": "expediciones",
+      "prerequisites": [
+        "africa_1"
+      ],
+      "item": "oceanic_quadrant",
+      "contin": null
+    },
+    {
+      "id": "norteamerica_1",
+      "name": "Cartografía de Norteamérica",
+      "branch": "expediciones",
+      "prerequisites": [
+        "nuevo_mundo_1"
+      ],
+      "item": "north_america_map",
+      "contin": "Norteamérica"
+    },
+    {
+      "id": "sudamerica_1",
+      "name": "Cartografía de Sudamérica",
+      "branch": "expediciones",
+      "prerequisites": [
+        "norteamerica_1"
+      ],
+      "item": null,
+      "contin": "Sudamérica"
+    },
+    {
+      "id": "oceania_1",
+      "name": "Cartografía de Oceanía",
+      "branch": "expediciones",
+      "prerequisites": [
+        "sudamerica_1"
+      ],
+      "item": null,
+      "contin": "Oceanía"
+    },
+    {
+      "id": "grupos_1",
+      "name": "Observación en grupo I",
+      "branch": "exploracion",
+      "prerequisites": [
+        "prismaticos_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "grupos_2",
+      "name": "Observación en grupo II",
+      "branch": "exploracion",
+      "prerequisites": [
+        "grupos_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "grupos_3",
+      "name": "Observación en grupo III",
+      "branch": "exploracion",
+      "prerequisites": [
+        "grupos_2"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "censo_campo_1",
+      "name": "Censo poblacional I",
+      "branch": "exploracion",
+      "prerequisites": [
+        "cuaderno_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "censo_campo_2",
+      "name": "Censo poblacional II",
+      "branch": "exploracion",
+      "prerequisites": [
+        "censo_campo_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "grupos_auto_1",
+      "name": "Patrullas de observación",
+      "branch": "exploracion",
+      "prerequisites": [
+        "grupos_3",
+        "metodo_2"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "censo_auto_1",
+      "name": "Censo automatizado",
+      "branch": "exploracion",
+      "prerequisites": [
+        "censo_campo_2",
+        "metodo_3"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "masto_1",
+      "name": "Mastozoología básica",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "cuaderno_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "masto_2",
+      "name": "Mastozoología media",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "masto_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "ornito_1",
+      "name": "Ornitología básica",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "cuaderno_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "ornito_2",
+      "name": "Ornitología media",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "ornito_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "herpeto_1",
+      "name": "Herpetología básica",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "cuaderno_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "herpeto_2",
+      "name": "Herpetología media",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "herpeto_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "ictio_1",
+      "name": "Ictiología básica",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "cuaderno_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "ictio_2",
+      "name": "Ictiología media",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "ictio_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "etologia_1",
+      "name": "Etología básica",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "cuaderno_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "etologia_2",
+      "name": "Etología media",
+      "branch": "naturalismo",
+      "prerequisites": [
+        "etologia_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "paleontologia_1",
+      "name": "Paleontología básica",
+      "branch": "museologia",
+      "prerequisites": [
+        "astillero"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "paleontologia_2",
+      "name": "Paleontología media",
+      "branch": "museologia",
+      "prerequisites": [
+        "paleontologia_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "paleontologia_3",
+      "name": "Paleontología avanzada",
+      "branch": "museologia",
+      "prerequisites": [
+        "paleontologia_2"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "economia_museo_1",
+      "name": "Economía científica del Museo",
+      "branch": "museologia",
+      "prerequisites": [
+        "gabinete_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "excavaciones_1",
+      "name": "Excavaciones coordinadas",
+      "branch": "museologia",
+      "prerequisites": [
+        "paleontologia_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "preparacion_fosiles_1",
+      "name": "Laboratorio de fósiles",
+      "branch": "museologia",
+      "prerequisites": [
+        "excavaciones_1",
+        "paleontologia_2"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "relictos_1",
+      "name": "Archivos de historia natural",
+      "branch": "museologia",
+      "prerequisites": [
+        "gabinete_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "relictos_2",
+      "name": "Rastreo de poblaciones singulares",
+      "branch": "museologia",
+      "prerequisites": [
+        "relictos_1",
+        "etologia_1"
+      ],
+      "item": null,
+      "contin": null
+    },
+    {
+      "id": "polos_1",
+      "name": "Exploración de las regiones polares",
+      "branch": "expediciones",
+      "prerequisites": [
+        "oceania_1"
+      ],
+      "item": null,
+      "contin": "Polos"
+    },
+    {
+      "id": "mares_superficiales_1",
+      "name": "Navegación de mares superficiales",
+      "branch": "expediciones",
+      "prerequisites": [
+        "polos_1"
+      ],
+      "item": null,
+      "contin": "Océanos"
+    },
+    {
+      "id": "exploracion_profunda_1",
+      "name": "Sondeo y muestreo de océanos profundos",
+      "branch": "expediciones",
+      "prerequisites": [
+        "mares_superficiales_1"
+      ],
+      "item": null,
+      "contin": "Océanos profundos"
+    },
+    {
+      "id": "exploracion_abisal_1",
+      "name": "Sondeo extraordinario de fosas",
+      "branch": "expediciones",
+      "prerequisites": [
+        "exploracion_profunda_1"
+      ],
+      "item": null,
+      "contin": "Fosas abisales"
+    }
+  ]
+}

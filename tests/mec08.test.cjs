@@ -229,7 +229,7 @@ test('MEC-08 · 24. Sociedad: pestañas, franja, eventos y correspondencia; nave
  s.societyView='events';const ev=g.renderSociety();assert.match(ev,/Eventos especiales/);assert.match(ev,/Navidad del Naturalista/);assert.match(ev,/Próximos eventos/);
  s.societyView='missions';assert.match(g.renderSociety(),/Correspondencia y proyectos/);
  assert.match(h.x.AtlasMEC08Strip(s),/Navidad del Naturalista · quedan/);
- const src=fs.readFileSync('www/js/app.js','utf8');assert.ok(src.includes("['grants','missions','publications','achievements','rank','events']"));
+ const src=fs.readFileSync('www/js/app.js','utf8');assert.ok(src.includes("['home','grants','missions','publications','achievements','rank','events']"));
  const ui=fs.readFileSync('www/js/society-achievements-ui-v3360.js','utf8');for(const t of ['Subvenciones','Publicaciones','Encargos','Logros','Rango','Eventos'])assert.ok(ui.includes("'"+t+"'"),t);
 });
 

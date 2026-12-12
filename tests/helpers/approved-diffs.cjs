@@ -41,4 +41,6 @@ function earnMoneyIsExact(assert,appSource){assert.match(appSource,EARN,'earnMon
 function moduleCatalog(assert,file,currentSource,oldSource){const name=/achievements/.test(file)?'AtlasAchievements3360':'AtlasCommissions3370';const load=src=>{const c={};c.globalThis=c;require('node:vm').runInNewContext(src,c);return c[name].catalog;};const cur=json(load(currentSource)),old=json(load(oldSource));assert.equal(cur.length,old.length,file);assert.deepEqual(cur,old,file);}
 // 7. MUSEUM_RELICTS se rediseñó en 03bf329: veinte relictos de descubrimiento solo en Campo.
 function relictShape(assert,relicts){assert.equal(relicts.length,20);assert.equal(new Set(relicts.map(r=>r.id)).size,20);for(const r of relicts)assert.ok(r.name&&r.latin&&r.region&&r.habitats.length&&r.times.length&&r.locality&&r.habitatDetail,r.id);}
-module.exports={json,species,speciesCatalog,research,researchPrefix,keyed,same,rates,ledger,earnMoneyIsExact,moduleCatalog,relictShape,BEAR};
+// PALEO-01 incorpora cinco componentes del Museo y conserva las entradas históricas.
+const PALEO01_COMPONENTS=Object.freeze(['fossil_vertebra','fossil_hollow_bone','fossil_bony_fin','fossil_feather_impression','fossil_cranial_crest']);
+module.exports={json,species,speciesCatalog,research,researchPrefix,keyed,same,rates,ledger,earnMoneyIsExact,moduleCatalog,relictShape,BEAR,PALEO01_COMPONENTS};

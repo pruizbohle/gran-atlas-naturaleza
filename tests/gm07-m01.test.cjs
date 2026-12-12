@@ -29,7 +29,13 @@ test('M01 old variants,monographs,regions,inventory,museum,jobs and profile surv
 test('M01 encounters,all study requirements and72h offline return equal3.44; Field,Journal,Bestiary,Museum use the new art',()=>{
  const results=[];for(const candidate of [false,true]){let seed=77;const rng=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296;},h=make({candidate,rng}),g=h.g,s=mature(h),id='oc_esp_petauroides_volans',r=g.REGIONS.find(r=>r.species.includes(id));s.currentRegion=r.id;s.habitat=r.habitats[0];for(let i=0;i<30;i++)g.encounter(i%2?'manual':'auto',h.now+i*1000);s.discovered[id]=true;s.sightings[id]=640;s.feedObs[id]=12;s.stages[id]=5;s.published[id]=true;s.selectedJournal=id;s.museum.exhibits[id]=true;
  if(candidate){const marker='M43 61Q28 61 27 72';assert.ok(g.encounterCardMarkup({species:id,entries:[{id,amount:1}]}).includes(marker));assert.ok(g.renderJournal().includes(marker));g.changeBestiaryFilter3260('query',g.SPECIES[id].latin);assert.ok(g.renderBestiary().includes(marker));assert.ok(g.renderMuseum().includes(marker));}
- const requirements=rows.map(r=>Array.from({length:5},(_,i)=>g.stageRequirements(r.id,i)));g.sail('coast');g.startTrade3300('coastal_trade');g.persist();const ret=make({candidate,rng,store:{...h.store},now:h.now+72*3600000});ret.tick();const v=ret.g.state;results.push(copy({requirements,money:v.money,knowledge:v.knowledge,inventory:v.inventory,sightings:v.sightings,published:v.published,specialFound:v.specialFound,sexSeen:v.sexSeen,voyages:v.voyages,commerce:v.commerce}));}assert.deepEqual(results[1],results[0]);
+ const requirements=rows.map(r=>Array.from({length:5},(_,i)=>g.stageRequirements(r.id,i)));g.sail('coast');g.startTrade3300('coastal_trade');g.persist();const ret=make({candidate,rng,store:{...h.store},now:h.now+72*3600000});ret.tick();const v=ret.g.state;results.push(copy({requirements,money:v.money,knowledge:v.knowledge,inventory:v.inventory,sightings:v.sightings,published:v.published,specialFound:v.specialFound,sexSeen:v.sexSeen,voyages:v.voyages,commerce:v.commerce}));}
+ for(const id of require('./helpers/approved-diffs.cjs').PALEO01_COMPONENTS){
+  assert.equal(results[1].inventory[id],120,id+' conserva el stock inicial');
+  assert.equal(results[0].inventory[id],undefined);
+  delete results[1].inventory[id];
+ }
+ assert.deepEqual(results[1],results[0]);
 });
 test('M01 comparison provenance retains the previous worldwide candidate and exact art revision',()=>{
  const summary=json(dir+'summary.json'),previous=json(dir+'previous-provenance.json'),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');assert.equal(summary.artSha256,sha('www/js/gm07-m01/art.js'));assert.equal(summary.appSha256,sha('www/js/app.js'));assert.equal(summary.previousSha256,sha(dir+'previous-gm07-routes.json'));assert.equal(previous.routesSha256,summary.previousSha256);assert.equal(previous.artSha256,sha('docs/gm07-m01/reference/previous-world-art.js'));

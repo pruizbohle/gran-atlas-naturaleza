@@ -38,7 +38,14 @@ const go=(page,id)=>page.locator('.mobile-dock [data-tab='+id+']').tap();
 const action=(page,action,id)=>page.locator('[data-action="'+action+'"]'+(id?'[data-id="'+id+'"]':''));
 const read=page=>page.evaluate(()=>AtlasSaveBridge.getSaveData());
 const close=page=>page.locator('.bag-close').tap();
-const select=(page,category)=>page.locator('[data-bag-filter=fCategory]').selectOption(category);
+const filterDialog=page=>page.locator('[data-ux02-dialog="filters"]');
+const openFilters=page=>page.locator('.ux02-filter-tool').tap();
+const closeFilters=page=>filterDialog(page).locator('[data-ux02-close]').tap();
+const select=async(page,category)=>{
+ await openFilters(page);
+ await filterDialog(page).locator('[data-bag-filter=fCategory]').selectOption(category);
+ await closeFilters(page);
+};
 
 browserTest('UX-01F · Bolsa mantiene posesión, reserva, rareza, contexto y carga progresiva',async t=>{
  const page=await open(t);
@@ -68,20 +75,28 @@ browserTest('UX-01F · Bolsa mantiene posesión, reserva, rareza, contexto y car
  await select(page,'animals');
  assert.match(await action(page,'inv-f-item','animal_trace').innerText(),/123.456/);
  await select(page,'collectibles');
+ await openFilters(page);
  await page.locator('[data-bag-filter=fQuery]').fill('rosa silvestre');
+ await closeFilters(page);
  await action(page,'inv-f-item','BOT-01').tap();
  const facts=page.locator('.bag-facts');
  assert.match(await facts.innerText(),/Posesión total\s+15\s+Expuestas\s+1\s+Disponibles\s+14/);
  assert.match(await page.locator('.bag-dialog').innerText(),/Común/);
  assert.equal(await page.locator('.bag-dialog [data-action="mec01-cab-expose"]').count(),0);
  await close(page);
+ await openFilters(page);
  assert.equal(await page.locator('[data-bag-filter=fQuery]').inputValue(),'rosa silvestre');
  await page.locator('[data-bag-filter=fQuery]').fill('');
+ await closeFilters(page);
  await select(page,'keys');
  const query=page.locator('[data-bag-filter=fQuery]');
+ await openFilters(page);
  await query.fill('abrigo de expedicion polar');
+ await closeFilters(page);
  await action(page,'inv-f-item','polar_coat').waitFor({timeout:4000});
+ await openFilters(page);
  await query.fill('');
+ await closeFilters(page);
  await select(page,'artifacts');
  for(const [id,location] of [
   ['camara_daguerrotipos',/Campamento/i],['microscopio_compuesto',/Taller/i],
@@ -108,16 +123,22 @@ browserTest('UX-01F · dieciséis piezas de equipo, cuatro ranuras y persistenci
  await action(page,'inv-f-view','equipo').tap();
  for(const slot of ['hat','instrument','necklace','torso']){
   await action(page,'inv-f-slot',slot).tap();
-  const choices=action(page,'inv-f-equip'),owned=await choices.evaluateAll(els=>els.map(el=>el.dataset.id));
+  const choices=page.locator('.bag-dialog [data-action="inv-f-piece"]');
+  const owned=await choices.evaluateAll(els=>els.map(el=>el.dataset.id));
   assert.equal(owned.length,4);
   assert.ok(!owned.includes('polar_coat'));
+  await close(page);
+  const openPiece=id=>page.locator('.ux02-kit-library [data-action="inv-f-piece"][data-id="'+id+'"]').tap();
   for(const id of owned){
    const before=(await read(page)).equipment;
+   await openPiece(id);
    await action(page,'inv-f-equip',id).tap();
    assert.deepEqual((await read(page)).equipment,{...before,[slot]:id});
    await action(page,'inv-f-equip',id).tap();
    assert.deepEqual((await read(page)).equipment,{...before,[slot]:null});
+   await close(page);
   }
+  await openPiece(owned[0]);
   await action(page,'inv-f-equip',owned[0]).tap();
   if(slot==='torso')assert.match(await page.locator('.bag-dialog').innerText(),/pendientes de BAL-01/);
   await close(page);
@@ -141,7 +162,7 @@ browserTest('UX-01F · Taller conserva fabricación, operaciones y regreso desde
  await page.locator('.cp-e1-plan [data-cp-open=workshop]').tap();
  assert.equal(await page.locator('.bag-root').count(),0);
  assert.equal(await page.locator('[data-cp-infra-link]').count(),1);
- await page.locator('[data-workshop-recipe]').selectOption('binoculars');
+ await action(page,'inv-f-recipe','binoculars').tap();
  await page.locator('.inv340-materials [data-id=polished_lens]').tap();
  assert.match(await page.locator('#bag-dialog-title').innerText(),/Lente pulida/);
  await close(page);

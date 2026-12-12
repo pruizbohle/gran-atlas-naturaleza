@@ -79,7 +79,7 @@ test('Fondos científicos IV exige III y desbloquea canje x1000 por £100000',()
  const purchased=JSON.parse(h.store[KEY]);
  assert.equal(purchased.purchases.fondos_x1000,1);
  assert.equal(purchased.upgrades.fundingTier,1000);
- assert.match(h.evalInGame('renderSociety()'),/×1000/);
+ assert.match(h.evalInGame('state.societyView="grants"; renderSociety()'),/×1000/);
  h.evalInGame('spendMoneyForKnowledge(1000)');
  const after=JSON.parse(h.store[KEY]);
  assert.equal(after.money,purchased.money-100000);

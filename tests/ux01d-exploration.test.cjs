@@ -164,9 +164,9 @@ browserTest('UX-01D · observar mantiene el escenario y la barra refleja las eta
  assert.equal(await page.locator('#fieldRelictNotice details').count(),0);
  assert.deepEqual(await place(stage),scene);
 
- await page.locator('.field-history summary').click();
+ await page.locator('[data-ux02-open=field-log]').click();
  assert.ok(await page.locator('#fieldProgressGoal').isVisible());
- await page.locator('.field-history summary').click();
- await page.locator('.field-tools summary').click();
+ await page.locator('[data-ux02-dialog=field-log] [data-ux02-close]').click();
+ await page.locator('[data-ux02-open=field-bonuses]').click();
  assert.ok(await page.locator('.field-auto').isVisible());
 });

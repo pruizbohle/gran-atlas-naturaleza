@@ -43,14 +43,20 @@ async function records(page) {
  if (!await details.evaluate(el => el.open)) await details.locator(':scope > summary').click();
  return details;
 }
+async function editBagFilters(page,category,query){
+ await page.locator('.ux02-filter-tool').click();
+ const filters=page.locator('[data-ux02-dialog="filters"]');
+ await filters.locator('[data-bag-filter="fCategory"]').selectOption(category);
+ await filters.locator('[data-bag-filter="fQuery"]').fill(query);
+ await filters.locator('[data-ux02-close]').click();
+}
 async function piece(page) {
  await page.evaluate(()=>{
   const save=AtlasSaveBridge.getSaveData();save.inventory['BOT-01']=15;AtlasSaveBridge.restoreGame(save);
  });
  await tab(page, 'objects');
  await page.locator('[data-action="inv-f-view"][data-id="bolsa"]').click();
- await page.locator('[data-bag-filter="fCategory"]').selectOption('collectibles');
- await page.locator('[data-bag-filter="fQuery"]').fill('Rosa silvestre');
+ await editBagFilters(page,'collectibles','Rosa silvestre');
  await page.locator('[data-action="inv-f-item"][data-id="BOT-01"]').click();
  return page.locator('.bag-dialog');
 }
@@ -63,9 +69,8 @@ browserTest('MEC-09D.6 INT-01 · elegir una tarjeta de Inventario conserva búsq
  await tab(page, 'objects');
  await page.locator('[data-action="inv-f-view"][data-id="bolsa"]').click();
  const category = page.locator('[data-bag-filter="fCategory"]');
- await category.selectOption('animals');
  const query = page.locator('[data-bag-filter="fQuery"]');
- await query.fill('pluma');
+ await editBagFilters(page,'animals','pluma');
  const card = page.locator('.bag-tile').first();
  const id = await card.getAttribute('data-id');
  await card.click();
