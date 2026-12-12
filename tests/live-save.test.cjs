@@ -1,3 +1,4 @@
+// Trazabilidad MEC-09D · UX-02 consulta el canje dentro de la pestaña Subvenciones.
 const {execFileSync}=require('node:child_process');
 // Prueba de integración del motor real + gestor JSON con el tick automático.
 const test=require('node:test');

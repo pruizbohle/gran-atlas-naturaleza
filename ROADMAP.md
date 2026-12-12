@@ -4,6 +4,12 @@
 
 Estado de partida: **V5.5.1** publicada. **V5.6.1 Beta — MEC-01** aprobada en auditoría externa. **V5.6.2 Beta — MEC-02** aprobada. **V5.6.3 Beta — MEC-03** auditada; sus observaciones se corrigen en MEC-04. **V5.6.4 Beta — MEC-04** aprobada. **V5.6.5 Beta — MEC-05** aprobada. **V5.6.6 Beta — MEC-06** aprobada. **V5.6.7 Beta — MEC-07** entregada en la rama `mec-07/v5.6.7-beta`; sus observaciones se corrigen en MEC-08. **V5.6.8 Beta — MEC-08** auditada externamente; sus hallazgos se corrigen en MEC-09A. **V5.6.9 Beta — MEC-09A** (revisión técnica) entregada en la rama `mec-09a/technical-audit`. **V5.6.9 Beta — MEC-09B** aprobada para continuar (observaciones para MEC-09D). **V5.6.9 Beta — MEC-09C** (interfaz móvil, navegación y rendimiento) en revisión en la rama `mec-09c/mobile-ux`, sin fusionar a producción; no se avanza a MEC-09D sin auditoría. **MEC-09D** en curso en la rama `mec-09d/consolidation`: 221/221 pruebas históricas resueltas, Preview web 01 publicada (rama `preview-mec09d-01`), MEC-09D.2 (§7 parcial, §8, §9, §15) y MEC-09D.3 (§4, §10, §14, §16, §17) y MEC-09D.4 (§11–§13, §18; registro BAL) hechos, suite 1333/1333 ([docs/mec09d](docs/mec09d/README.md)); sin APK y sin avanzar a MEC-09E.
 
+## Revisión física de Android · UX-02
+
+La rama privada de revisión visual parte de la APK V5.7.1 Beta GM y el código `a91a7379`. Integra UX-02A–E, la iconografía ambiental ICON-ENV-01 y las 30 reconstrucciones de PALEO-01. La revisión web y las comparativas se concentran en la preview privada. El recorrido físico del propietario continúa pendiente. [Matriz, mediciones y grafo](docs/ux02/README.md)
+
+BAL-01 conserva las cantidades provisionales de las nuevas reconstrucciones y las decisiones sobre las cuatro prendas de torso. La publicación pública y una futura APK requieren su propio cierre.
+
 ## Etapas acordadas tras MEC-09B
 
 | Etapa | Contenido | Condición |
