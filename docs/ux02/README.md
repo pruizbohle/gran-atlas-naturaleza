@@ -2,6 +2,17 @@
 
 Rama de intervención `ux-02/revision-android` desde `a91a7379904b85425f3901be2f7870728032871d` en `ux-01g/consolidacion-movil-gm`. La referencia física sigue siendo la APK privada V5.7.1 Beta GM. Se revisaron el checkout, stashes, historial, ramas remotas, pull requests y archivos de trabajo. La rama base ya contenía ocho ilustraciones de montajes y cuatro de registros fósiles. No apareció una ampliación PALEO-01 ni un lote ICON-ENV-01 independiente.
 
+## Evidencias de la revisión privada
+
+- [Preview UX-02 con Game Master](https://gran-atlas-ux02.muddyroadrunner17.chatgpt.site/)
+- [Galería comparativa antes/después](https://gran-atlas-ux02.muddyroadrunner17.chatgpt.site/evidencia/#comparativas)
+- [Biblioteca de las 30 reconstrucciones](https://gran-atlas-ux02.muddyroadrunner17.chatgpt.site/evidencia/#catalogo)
+- [Biblioteca de componentes fósiles](https://gran-atlas-ux02.muddyroadrunner17.chatgpt.site/evidencia/#componentes)
+- [Biblioteca de los ocho iconos ambientales](https://gran-atlas-ux02.muddyroadrunner17.chatgpt.site/evidencia/#iconos)
+- [Árbol de investigaciones a 390 × 844](https://gran-atlas-ux02.muddyroadrunner17.chatgpt.site/evidencia/after/research-390x844.webp) y [grafo de dependencias](https://gran-atlas-ux02.muddyroadrunner17.chatgpt.site/evidencia/grafo-investigacion.json)
+
+La revisión de partida corresponde a `a7018716`. Las cinco imágenes de componentes en esta revisión son referencias reutilizadas del Atlas. La auditoría de cierre documentará sus ilustraciones definitivas.
+
 ## Matriz de observaciones y correcciones
 
 | Sección del encargo | Corrección | Evidencia de revisión |
