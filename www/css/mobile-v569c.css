@@ -623,22 +623,10 @@
 }
 
 .field-game #fieldRelictNotice {
-  position: absolute;
-  z-index: 3;
-  inset: 36px auto auto 8px;
-  width: min(21rem, calc(100% - 16px));
-  max-height: calc(100% - 44px);
-  overflow: auto;
-  overscroll-behavior: contain;
-  pointer-events: none;
-}
-
-.field-game #fieldRelictNotice:has(details[open]) {
-  pointer-events: auto;
+  width: min(21rem, 100%);
 }
 
 .field-relict-disclosure {
-  pointer-events: auto;
   width: fit-content;
   max-width: 100%;
   color: #29493e;
@@ -945,7 +933,7 @@ main#panel .mec02-infrastructure .infra-upgrade { min-height: 44px !important; }
 .bag-tools { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1.4fr) minmax(0,.85fr); gap:5px; margin:4px 0 10px; }
 .bag-tools label { min-width:0; display:grid; gap:2px; color:#3c503e; font: 600 12px system-ui,sans-serif; }
 .bag-tools :is(input,select) { width:100%; min-width:0; min-height:44px; border:1px solid #b9a77f; border-radius:6px; background:#fcf6e8; color:#2e4737; padding:4px; }
-.bag-grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:6px; }
+.bag-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; }
 .bag-tile { position:relative; aspect-ratio:1; min-width:0; min-height:44px; display:grid; place-items:center; border:2px solid #bbad8c; border-radius:8px; background:#faf3df; color:#263c2c; padding:3px; cursor:pointer; overflow:hidden; }
 .bag-tile.bag-rarity-0 { border-color:#87966c; }
 .bag-tile.bag-rarity-1 { border-color:#488374; }
@@ -968,7 +956,6 @@ main#panel .mec02-infrastructure .infra-upgrade { min-height: 44px !important; }
 .bag-facts dd { margin:0; }
 .bag-dialog summary { min-height:44px; align-content:center; cursor:pointer; }
 .bag-links button { min-height:44px; }
-@media(max-width:700px){.bag-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }}
 .kit-root { max-width:490px; margin:0 auto; }
 .kit-figure { position:relative; height:clamp(235px,42dvh,360px); background:radial-gradient(ellipse,#f9efda,#e5d7b94d 66%,transparent 78%); }
 .kit-person { position:absolute; inset:0; margin:auto; width:50%; height:100%; object-fit:contain; }

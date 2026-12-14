@@ -130,3 +130,9 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
 .m27-scientific dt {font-weight:700}
 .m27-scientific dd {margin:0}
 .m27-scientific a {overflow-wrap:anywhere}
+
+.ux02-tree-tools button,.ux02-available-projects button {min-height:42px;padding:5px 9px;border:1px solid #a5a787;border-radius:7px;background:#f8f1df;color:#29493e;font:600 13px system-ui;cursor:pointer}
+.ux02-available-projects {display:grid;gap:5px}
+@media (max-width:700px) {
+ .ux02-tree-children.ux02-tree-stack {grid-template-columns:minmax(0,1fr)}
+}

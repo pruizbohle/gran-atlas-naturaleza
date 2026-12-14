@@ -5319,7 +5319,7 @@ function researchTreeNode02(node){
  return {...model,branch};
 }
 function researchView3280(){
- const q=researchQuery3280();return {branch:q.branch,tree:q.all.map(researchTreeNode02),filter:q.filter,total:q.all.length,done:q.all.filter(researchComplete3280).length,branches:RESEARCH_BRANCHES.map(b=>{const nodes=RESEARCH_NODES.filter(n=>researchBranchOf(n)===b.id);return {id:b.id,name:b.name,total:nodes.length,done:nodes.filter(researchComplete3280).length};}),projects:q.nodes.map(n=>({id:n.id,name:n.name,complete:researchComplete3280(n),status:researchComplete3280(n)?'Investigada':canBuy(n)?n.repeat?'Repetible':'Disponible':'Pendiente'})),selected:q.selected?researchNode3280(q.selected):null,folds:developmentUI3280.folds,buffs:developmentUI3280.folds['research-buffs']?researchBuffs3280():null};
+ const q=researchQuery3280();return {branch:q.branch,tree:q.all.map(researchTreeNode02),readyCount:RESEARCH_NODES.filter(canBuy).length,filter:q.filter,total:q.all.length,done:q.all.filter(researchComplete3280).length,branches:RESEARCH_BRANCHES.map(b=>{const nodes=RESEARCH_NODES.filter(n=>researchBranchOf(n)===b.id);return {id:b.id,name:b.name,total:nodes.length,done:nodes.filter(researchComplete3280).length};}),projects:q.nodes.map(n=>({id:n.id,name:n.name,complete:researchComplete3280(n),status:researchComplete3280(n)?'Investigada':canBuy(n)?n.repeat?'Repetible':'Disponible':'Pendiente'})),selected:q.selected?researchNode3280(q.selected):null,folds:developmentUI3280.folds,buffs:developmentUI3280.folds['research-buffs']?researchBuffs3280():null};
 }
 function researchBuffs3280(){
  const u=state.upgrades,tier=Math.min(3,Math.max(0,u.groupTier||0));
@@ -5336,7 +5336,7 @@ function developmentChange3280(key,value){
  renderPanel();panel.querySelector('[data-er28-change="'+key+'"]')?.focus({preventScroll:true});
 }
 function developmentNavigate3280(target){developmentUI3280.scrolls[tab]=panelScrollTop();tab=target;developmentUI3280.restore=developmentUI3280.scrolls[target]||0;renderPanel();}
-function openResearchProject02(node){
+function openResearchProject02(node,opener){
  const tree=panel.querySelector('.ux02-research-tree');
  if(!tree)return false;
  const id=node.id,model=researchNode3280(node);
@@ -5346,24 +5346,37 @@ function openResearchProject02(node){
  })):[];
  tree.querySelector('[data-ux02-dialog="research-project"]')?.remove();
  tree.insertAdjacentHTML('beforeend',globalThis.AtlasFieldUI.popup('research-project',model.name,globalThis.AtlasDevelopmentUI.projectDetail(model)));
- const trigger=tree.querySelector('[data-er28-project="'+id+'"] button');
+ const trigger=opener||tree.querySelector('[data-er28-project="'+id+'"] button');
  globalThis.AtlasFrame550?.openDialog('research-project',trigger);
  return true;
 }
-function developmentAction3280(action,id){
+function developmentAction3280(action,id,opener){
+ if(action==='er28-ready'){
+  const ready=RESEARCH_NODES.filter(canBuy);
+  const branches=RESEARCH_BRANCHES.map(branch=>({...branch,projects:ready.filter(node=>researchBranchOf(node)===branch.id)})).filter(branch=>branch.projects.length);
+  panel.querySelector('[data-ux02-dialog="research-ready"]')?.remove();
+  panel.insertAdjacentHTML('beforeend',globalThis.AtlasFieldUI.popup('research-ready','Investigaciones disponibles',globalThis.AtlasDevelopmentUI.availableProjects(branches)));
+  globalThis.AtlasFrame550?.openDialog('research-ready',opener);
+ }
  if(action==='er28-research'&&researchIndex3280.has(id)){developmentUI3280.infrastructure=null;const n=researchIndex3280.get(id);state.researchBranch=researchBranchOf(n);developmentUI3280.filter='all';developmentUI3280.projects[state.researchBranch]=id;developmentUI3280.scrolls[tab]=panelScrollTop();tab='research';developmentUI3280.restore=0;developmentUI3280.focus='#er28-project';renderPanel();persist();}
  if(action==='er28-expeditions')developmentNavigate3280('expeditions');
  if(action==='er28-refresh')renderPanel();
  if(action==='er28-inventory'&&ITEMS[id]){developmentUI3280.item=id;state.inventoryView=['asia_map','africa_map','north_america_map','oceanic_quadrant','fossil_fragment','fossil_skull','fossil_tooth','fossil_amber','fossil_track','fossil_claw','fossil_rib','fossil_horn','hard_bone'].includes(id)?'coleccionables':ITEMS[id].kind==='animal'?'animales':ITEMS[id].kind==='equip'?'equipo':'expedicion';developmentNavigate3280('objects');persist();}
- if(action==='er28-project'&&researchIndex3280.has(id)){
+ if(['er28-project','er28-ready-project'].includes(action)&&researchIndex3280.has(id)){
   const node=researchIndex3280.get(id),branch=researchBranchOf(node);
   developmentUI3280.projects[branch]=id;
-  if(state.researchBranch===branch&&openResearchProject02(node))return;
-  developmentUI3280.infrastructure=null;developmentUI3280.filter='all';state.researchBranch=branch;
-  renderPanel();
-  if(openResearchProject02(node))return;
-  const project=panel.querySelector('#er28-project');
-  globalThis.requestAnimationFrame?.(()=>project?.scrollIntoView({block:'nearest'}));
+  const sameTree=state.researchBranch===branch&&panel.querySelector('.ux02-research-tree');
+  if(sameTree&&action==='er28-project'&&openResearchProject02(node,opener))return;
+  if(!sameTree){
+   developmentUI3280.infrastructure=null;state.researchBranch=branch;
+   renderPanel();
+   persist();
+  }
+  globalThis.requestAnimationFrame?.(()=>{
+   const project=panel.querySelector('[data-er28-project="'+id+'"]')||panel.querySelector('#er28-project');
+   project?.scrollIntoView({block:'nearest'});
+   openResearchProject02(node);
+  });
  }
 }
 function syncDevelopment3280(now=Date.now()){
@@ -5373,7 +5386,7 @@ function syncDevelopment3280(now=Date.now()){
   const branch=(RESEARCH_BRANCHES.find(b=>b.id===state.researchBranch)||RESEARCH_BRANCHES[0]).id;
   if(panel.querySelector('.ux02-research-tree')){
    const models=RESEARCH_NODES.filter(node=>researchBranchOf(node)===branch).map(researchTreeNode02);
-   globalThis.AtlasDevelopmentUI.syncTree(panel,models,developmentUI3280.filter);
+   globalThis.AtlasDevelopmentUI.syncTree(panel,models,developmentUI3280.filter,RESEARCH_NODES.filter(canBuy).length);
   }
   const node=researchIndex3280.get(developmentUI3280.projects[branch]);
   if(node)globalThis.AtlasDevelopmentUI.syncResearch(panel,researchNode3280(node,false));
@@ -5672,7 +5685,7 @@ function handlePanelAction(e){
     if(act.startsWith('trade-')){tradeAction3300(act,id);return;}
  // EC3300 END actions
  // E-3280 BEGIN actions
-    if(act.startsWith('er28-')){developmentAction3280(act,id);return;}
+    if(act.startsWith('er28-')){developmentAction3280(act,id,el);return;}
  // E-3280 END actions
     // M-3270 BEGIN actions
     if(globalThis.AtlasMuseumUI&&tab==='museum'){
@@ -5723,7 +5736,7 @@ function handlePanelAction(e){
     if(act==='search-manual') { encounter('manual'); persist(); }
     if(act==='select-journal'){ if(!currentRegion().species.includes(id))return; state.selectedJournal=id; journalSheetScrollTop=0; renderPanel(); persist(); }
     if(act==='advance-species'){ advanceSpecies(id); }
-    if(act==='research-branch' && RESEARCH_BRANCHES.some(b=>b.id===id)){developmentUI3280.infrastructure=null;state.researchBranch=id;renderPanel();persist();}
+    if(act==='research-branch' && RESEARCH_BRANCHES.some(b=>b.id===id)){developmentUI3280.infrastructure=null;state.researchBranch=id;renderPanel();panel.querySelector('[data-action="research-branch"][aria-pressed="true"]')?.focus({preventScroll:true});persist();}
     if(act==='buy-node'){ buyNode(id); }
     if(act==='publish'){ publishMonograph(id); }
     if(act==='society-tab'){state.societyView=id; renderPanel(); persist();}

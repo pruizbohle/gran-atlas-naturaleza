@@ -62,9 +62,9 @@ function render(model){
    <div class="field-environment">${model.backgroundSVG}</div>
    <div class="field-location-chips">${chips}</div>
    <div id="fieldResult" class="field-encounter" aria-live="polite" aria-atomic="true">${encounter(model.encounter)}</div>
-   <div id="fieldRelictNotice" data-relict-id="${esc(model.relictNotice?.id)}" aria-live="polite">${relictNotice(model.relictNotice)}</div>
   </div>
   <button class="field-explore" data-action="search-manual" type="button"><span class="field-explore-glyph" aria-hidden="true">⌕</span><span>Observar fauna</span><span aria-hidden="true">→</span></button>
+  <div id="fieldRelictNotice" data-relict-id="${esc(model.relictNotice?.id)}" aria-live="polite">${relictNotice(model.relictNotice)}</div>
   <div id="fieldProgress">${progress(model.progress)}</div>
   ${groups.map(environmentOptions).join('')}
   ${popup('field-bonuses','Bonificaciones',`
