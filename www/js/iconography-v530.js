@@ -23,11 +23,11 @@
     llanura_abisal_periferica: 'hadal', hadal_marianas: 'hadal', hadal_kermadec: 'hadal'
   });
   const objects = Object.freeze({
-    fossil_vertebra: 'fossil_rib',
-    fossil_hollow_bone: 'bone_short',
-    fossil_bony_fin: 'fossil_plate',
-    fossil_feather_impression: 'fossil_track',
-    fossil_cranial_crest: 'fossil_horn',
+    fossil_vertebra: 'fossil_vertebra',
+    fossil_hollow_bone: 'fossil_hollow_bone',
+    fossil_bony_fin: 'fossil_bony_fin',
+    fossil_feather_impression: 'fossil_feather_impression',
+    fossil_cranial_crest: 'fossil_cranial_crest',
 
     fossil_fragment: 'fossil_fragment', pressed_flower: 'pressed_flower',
     river_pebble: 'river_pebble', sounding_kit: 'sounding_kit',

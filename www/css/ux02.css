@@ -125,3 +125,8 @@ body:has([data-ux02-dialog="filters"][data-filters-active="true"]) .ux02-filter-
 }
 .ux02-voyage-options {display:grid;gap:6px;margin-top:5px}
 .ux02-voyage-options > div {display:flex;justify-content:space-between;align-items:center;gap:6px}
+
+.m27-scientific dl {display:grid;grid-template-columns:minmax(90px,1fr) minmax(0,2fr);gap:5px 9px}
+.m27-scientific dt {font-weight:700}
+.m27-scientific dd {margin:0}
+.m27-scientific a {overflow-wrap:anywhere}

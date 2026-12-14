@@ -2001,12 +2001,12 @@ globalThis.AtlasIconLibrary530 = {
       "old": {
         "object": "fossil_vertebra"
       },
-      "icon": "fossil_rib",
-      "source": "PALEO-01 · iconoteca existente",
+      "icon": "fossil_vertebra",
+      "source": "PALEO-01 · cierre UX-02F",
       "place": "Bolsa → Fósiles y taller paleontológico",
       "status": "corregido",
       "size": 32,
-      "detail": "Componente fósil representado mediante iconografía existente."
+      "detail": "Lámina individual en acuarela y tinta, WebP de 128 px con transparencia."
     },
     {
       "id": "obj-fossil_hollow_bone",
@@ -2015,12 +2015,12 @@ globalThis.AtlasIconLibrary530 = {
       "old": {
         "object": "fossil_hollow_bone"
       },
-      "icon": "bone_short",
-      "source": "PALEO-01 · iconoteca existente",
+      "icon": "fossil_hollow_bone",
+      "source": "PALEO-01 · cierre UX-02F",
       "place": "Bolsa → Fósiles y taller paleontológico",
       "status": "corregido",
       "size": 32,
-      "detail": "Componente fósil representado mediante iconografía existente."
+      "detail": "Lámina individual en acuarela y tinta, WebP de 128 px con transparencia."
     },
     {
       "id": "obj-fossil_bony_fin",
@@ -2029,12 +2029,12 @@ globalThis.AtlasIconLibrary530 = {
       "old": {
         "object": "fossil_bony_fin"
       },
-      "icon": "fossil_plate",
-      "source": "PALEO-01 · iconoteca existente",
+      "icon": "fossil_bony_fin",
+      "source": "PALEO-01 · cierre UX-02F",
       "place": "Bolsa → Fósiles y taller paleontológico",
       "status": "corregido",
       "size": 32,
-      "detail": "Componente fósil representado mediante iconografía existente."
+      "detail": "Lámina individual en acuarela y tinta, WebP de 128 px con transparencia."
     },
     {
       "id": "obj-fossil_feather_impression",
@@ -2043,12 +2043,12 @@ globalThis.AtlasIconLibrary530 = {
       "old": {
         "object": "fossil_feather_impression"
       },
-      "icon": "fossil_track",
-      "source": "PALEO-01 · iconoteca existente",
+      "icon": "fossil_feather_impression",
+      "source": "PALEO-01 · cierre UX-02F",
       "place": "Bolsa → Fósiles y taller paleontológico",
       "status": "corregido",
       "size": 32,
-      "detail": "Componente fósil representado mediante iconografía existente."
+      "detail": "Lámina individual en acuarela y tinta, WebP de 128 px con transparencia."
     },
     {
       "id": "obj-fossil_cranial_crest",
@@ -2057,12 +2057,12 @@ globalThis.AtlasIconLibrary530 = {
       "old": {
         "object": "fossil_cranial_crest"
       },
-      "icon": "fossil_horn",
-      "source": "PALEO-01 · iconoteca existente",
+      "icon": "fossil_cranial_crest",
+      "source": "PALEO-01 · cierre UX-02F",
       "place": "Bolsa → Fósiles y taller paleontológico",
       "status": "corregido",
       "size": 32,
-      "detail": "Componente fósil representado mediante iconografía existente."
+      "detail": "Lámina individual en acuarela y tinta, WebP de 128 px con transparencia."
     }
   ]
 };

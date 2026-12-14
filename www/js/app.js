@@ -4637,6 +4637,7 @@ function museumModalModel3270(token){
  }
  if(p.kind==='cabinet')model=globalThis.AtlasBeta560Actions?.museumPiece(p.id,token);
  if(!model)return null;
+ if(p.kind==='recipe')model.science=globalThis.AtlasPaleoScienceUX02F?.[p.id];
  if(p.kind==='collection'||p.kind==='recipe')model.art=museumPaleoPlate(p.id)||globalThis.AtlasObjectArt?.image(p.id,256)||model.art;
  if(p.kind==='animal'&&museumRoom3270()!=='samples')model.actions.push({action:'m27-candidates',label:'Ver muestras zoológicas',alt:true});
  if(p.kind==='recipe'&&museumRoom3270()!=='fossils')model.actions.push({action:'m27-workshop',token,label:'Consultar reconstrucción',alt:true});
