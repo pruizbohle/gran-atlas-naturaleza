@@ -1,0 +1,32 @@
+{
+  "commit": "f999f6940f81a8542f16db43f3864d4bf54d383e",
+  "chromiumOffline": {
+    "manifestFiles": 9168,
+    "filesVerifiedOffline": 45,
+    "reloadedOffline": true,
+    "regionPreserved": true
+  },
+  "android": "pendiente",
+  "release": {
+    "tests": 302,
+    "pass": 302,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "seconds": 646.025,
+    "wall": "10m52.076s",
+    "failures": []
+  },
+  "complement": {
+    "tests": 1106,
+    "pass": 1106,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "seconds": 485.448,
+    "wall": "8m5.548s",
+    "failures": []
+  }
+}

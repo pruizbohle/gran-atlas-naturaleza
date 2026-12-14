@@ -27,3 +27,16 @@ Se capturaron 60 vistas en 320 × 568, 360 × 780, 390 × 844, 412 × 915 y 1366
 La instalación PWA verificó un manifiesto de 9.168 archivos. Tras pasar Chromium a modo sin conexión, se recargó la partida y se verificaron 45 recursos por tamaño, incluidas las 30 láminas, los cinco componentes, los ocho iconos, la ficha científica y la hoja de estilos. La región guardada se conservó. [Mediciones y resultados por resolución](mediciones-ux02f.json)
 
 Las 30 fichas incluyen referencias a catálogos de museos, bases paleontológicas y publicaciones. Se pudieron contrastar registros taxonómicos en GBIF. El proxy bloqueó la comprobación directa de algunos enlaces del Natural History Museum, Paleobiology Database y DOI. Los enlaces permanecen en las fichas para su consulta.
+
+## Validación integral
+
+Ambas suites se ejecutaron una vez sobre `f999f6940f81a8542f16db43f3864d4bf54d383e`. Se aprobaron las 1.408 pruebas, sin fallos, cancelaciones, omisiones ni regresiones detectadas. Los tiempos de pared incluyen el inicio de cada comando.
+
+| Suite | Aprobadas | Fallidas | Omitidas | Tiempo |
+| --- | ---: | ---: | ---: | --- |
+| `npm run release:verify` | 302 | 0 | 0 | 10 min 52 s |
+| Complementaria completa | 1.106 | 0 | 0 | 8 min 6 s |
+
+[Resultados por caso de release](pruebas-ux02f-release.txt) · [Resultados por caso de la complementaria](pruebas-ux02f-complement.txt) · [Resumen estructurado](pruebas-ux02f.json)
+
+En Chromium se comprobó también el orden de Astillero, el cobro de una salida ampliada y la fabricación por lote de cinco prismáticos tras cancelar un intento previo. Cuaderno y Bestiario conservaron el revelado ambiental por etapas. Se verificaron las cuatro columnas de Bolsa, las cuatro ranuras de Equipo y el retorno al desplazamiento anterior al cerrar el filtro.
