@@ -60,3 +60,7 @@ El árbol completo y la biblioteca de Astillero crecen en altura al representar 
 Las cantidades paleontológicas nuevas y los efectos, recetas y obtención de las cuatro prendas de torso quedan reservados para BAL-01. La intervención termina en la preview y la galería privadas, con registro de pruebas y commits recuperables.
 
 [Registro de pruebas](pruebas.md)
+
+## Cierre UX-02F
+
+[Correcciones, APK y revisión física](ux02f.md) · [Auditoría de las 30 láminas](auditoria-laminas.md) · [Pendientes BAL-01](pendientes-bal-01.md)

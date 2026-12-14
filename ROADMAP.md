@@ -40,6 +40,10 @@ La revisión parte de V5.7.0 Beta GM. Durante UX-01, la publicación de versione
 
 UX-01G estabiliza el aviso de Relicto en Campo, adelanta vitrinas y gabinetes, compacta Caravana y añade la colección de 30 espacios de Legendarios. Sustituye doce láminas paleontológicas provisionales. La validación de WebView y Android físico queda pendiente, incluidos Atrás, teclado, insets, Taller y Sociedad.
 
+## UX-02F · Revisión acumulativa GM
+
+UX-02F integra Campo, la iconografía ambiental, la localización de proyectos disponibles y la auditoría de las 30 reconstrucciones. La preview web se entrega para revisión del propietario. La APK privada V5.7.2 GM y su validación en Android quedan pendientes de recuperar la firma GM permanente. BAL-01 conserva sus observaciones como trabajo futuro. [Registro de cierre](docs/ux02/ux02f.md) · [Pendientes BAL-01](docs/ux02/pendientes-bal-01.md)
+
 ## Completado
 
 | Etapa | Versiones | Resultado |

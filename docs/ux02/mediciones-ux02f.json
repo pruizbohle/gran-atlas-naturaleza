@@ -1,0 +1,380 @@
+{
+  "commit": "f999f6940f81a8542f16db43f3864d4bf54d383e",
+  "campo": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "relictoAntesCerrado": 2132.5,
+      "relictoAntesAbierto": 4666,
+      "relictoDespuesCerrado": 0,
+      "relictoDespuesAbierto": 0,
+      "controles": [
+        {
+          "key": "biome",
+          "label": "Hábitat: Pradera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "time",
+          "label": "Horario: Amanecer",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 15.7,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "season",
+          "label": "Estación: Primavera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        }
+      ]
+    },
+    {
+      "viewport": [
+        360,
+        780
+      ],
+      "relictoAntesCerrado": 0,
+      "relictoAntesAbierto": 24690.2,
+      "relictoDespuesCerrado": 0,
+      "relictoDespuesAbierto": 0,
+      "controles": [
+        {
+          "key": "biome",
+          "label": "Hábitat: Pradera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "time",
+          "label": "Horario: Amanecer",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "season",
+          "label": "Estación: Primavera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "relictoAntesCerrado": 0,
+      "relictoAntesAbierto": 22113.1,
+      "relictoDespuesCerrado": 0,
+      "relictoDespuesAbierto": 0,
+      "controles": [
+        {
+          "key": "biome",
+          "label": "Hábitat: Pradera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "time",
+          "label": "Horario: Amanecer",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "season",
+          "label": "Estación: Primavera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        }
+      ]
+    },
+    {
+      "viewport": [
+        412,
+        915
+      ],
+      "relictoAntesCerrado": 0,
+      "relictoAntesAbierto": 18672.5,
+      "relictoDespuesCerrado": 0,
+      "relictoDespuesAbierto": 0,
+      "controles": [
+        {
+          "key": "biome",
+          "label": "Hábitat: Pradera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "time",
+          "label": "Horario: Amanecer",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "season",
+          "label": "Estación: Primavera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1366,
+        900
+      ],
+      "relictoAntesCerrado": 0,
+      "relictoAntesAbierto": 677.1,
+      "relictoDespuesCerrado": 0,
+      "relictoDespuesAbierto": 0,
+      "controles": [
+        {
+          "key": "biome",
+          "label": "Hábitat: Pradera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "time",
+          "label": "Horario: Amanecer",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        },
+        {
+          "key": "season",
+          "label": "Estación: Primavera",
+          "icon": true,
+          "within": true,
+          "hits": [
+            "chip",
+            "chip",
+            "chip",
+            "chip"
+          ],
+          "overlapsInk": 0,
+          "overlapsNotice": 0
+        }
+      ]
+    }
+  ],
+  "investigacion": [
+    {
+      "width": 320,
+      "height": 568,
+      "startedInExploration": true,
+      "foundInSociedad": true,
+      "visibleFocus": true,
+      "tree": {
+        "height": 1031,
+        "minWidth": 145
+      },
+      "heapUsed": 15093097,
+      "heapTotal": 20559229
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "startedInExploration": true,
+      "foundInSociedad": true,
+      "visibleFocus": true,
+      "tree": {
+        "height": 1016,
+        "minWidth": 145
+      },
+      "heapUsed": 15106397,
+      "heapTotal": 20297085
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "startedInExploration": true,
+      "foundInSociedad": true,
+      "visibleFocus": true,
+      "tree": {
+        "height": 1016,
+        "minWidth": 145
+      },
+      "heapUsed": 15107009,
+      "heapTotal": 20297085
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "startedInExploration": true,
+      "foundInSociedad": true,
+      "visibleFocus": true,
+      "tree": {
+        "height": 1016,
+        "minWidth": 145
+      },
+      "heapUsed": 15134653,
+      "heapTotal": 20297085
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "startedInExploration": true,
+      "foundInSociedad": true,
+      "visibleFocus": true,
+      "tree": {
+        "height": 1326,
+        "minWidth": 102
+      },
+      "heapUsed": 15072478,
+      "heapTotal": 20558970
+    }
+  ],
+  "grafo": [
+    {
+      "width": 320,
+      "height": 568,
+      "branches": 57,
+      "dependencies": 55,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "branches": 57,
+      "dependencies": 55,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "branches": 57,
+      "dependencies": 55,
+      "errors": []
+    }
+  ],
+  "offline": [
+    {
+      "manifestFiles": 9168,
+      "filesVerifiedOffline": 45,
+      "reloadedOffline": true,
+      "regionPreserved": true
+    }
+  ],
+  "capturas": {
+    "cantidad": 60,
+    "errores": 0,
+    "desbordamientos": 0,
+    "arranqueMsMin": 1781,
+    "arranqueMsMax": 3088
+  }
+}
