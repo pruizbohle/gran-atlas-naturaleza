@@ -7,7 +7,7 @@ const childProcess = require('node:child_process');
 const {harness} = require('./helpers/live-game.cjs');
 
 const base = 'a91a7379904b85425f3901be2f7870728032871d';
-test('PALEO-01 preserva las recetas y láminas históricas e incluye 30 láminas offline',()=>{
+test('PALEO-01 preserva las recetas y seis láminas históricas e incluye 30 láminas offline',()=>{
  const baseline = childProcess.execFileSync('git',['show',base+':www/js/app.js'],{encoding:'utf8',maxBuffer:4e6});
  const current = fs.readFileSync('www/js/app.js','utf8');
  const recipes = (source,name)=>source.split('const '+name+'=[')[1].split('\n];')[0];
@@ -24,7 +24,13 @@ test('PALEO-01 preserva las recetas y láminas históricas e incluye 30 láminas
   assert.deepEqual(integrity[route],[bytes.length,hash]);
   hashes.add(hash);
   if(/^(trex|triceratops|stegosaurus|spinosaurus|ankylosaurus|iguanodon|pachycephalosaurus|carnotaurus)_/.test(file)){
-   assert.deepEqual(bytes,childProcess.execFileSync('git',['show',base+':www/'+route]));
+   const historical=childProcess.execFileSync('git',['show',base+':www/'+route]);
+   // Las dos excepciones anatómicas están documentadas en la auditoría UX-02F.
+   if(['triceratops_mount.webp','spinosaurus_mount.webp'].includes(file)){
+    assert.notDeepEqual(bytes,historical);
+   }else{
+    assert.deepEqual(bytes,historical);
+   }
   }
  }
  assert.equal(hashes.size,30);

@@ -1,0 +1,90 @@
+{
+  "triceratops": {
+    "before": {
+      "box": [
+        17,
+        61,
+        544,
+        311
+      ],
+      "bytes": 59352,
+      "sha256": "4b466b58840da7764fa833314fd258ca3b969171c140ac994edce7c0559a990b"
+    },
+    "after": {
+      "box": [
+        16,
+        59,
+        545,
+        309
+      ],
+      "bytes": 45678,
+      "sha256": "1b45e9785d708bf64747ffd15e66e2fff547fd098f225a0669207c6173e10867"
+    }
+  },
+  "styracosaurus": {
+    "before": {
+      "box": [
+        28,
+        19,
+        532,
+        353
+      ],
+      "bytes": 58682,
+      "sha256": "9648558f97ecf60891ddf8a69bdce329dcfe4f4dcd883d4e0c43e2a93e28320b"
+    },
+    "after": {
+      "box": [
+        25,
+        16,
+        535,
+        352
+      ],
+      "bytes": 49404,
+      "sha256": "2fe6c7b701e155c0e33e364b82e3fa04d1a0d38cbf65b3ff1944a510236adc40"
+    }
+  },
+  "archaeopteryx": {
+    "before": {
+      "box": [
+        35,
+        19,
+        523,
+        352
+      ],
+      "bytes": 55398,
+      "sha256": "5e1fbfa29da6f50f0603c6dcff302eb6c21711ea25d064c11e70f3150ecfdc81"
+    },
+    "after": {
+      "box": [
+        35,
+        18,
+        523,
+        352
+      ],
+      "bytes": 39986,
+      "sha256": "083731169e93131d5ab1b945462f3082f87b1a30fe30d3e20d8a68e1fb7706dd"
+    }
+  },
+  "spinosaurus": {
+    "before": {
+      "box": [
+        16,
+        42,
+        543,
+        328
+      ],
+      "bytes": 54796,
+      "sha256": "d26e81ce1892aec0a94e207562af0d69b4f74b42f98e04d9da2e83bf9c695c0b"
+    },
+    "after": {
+      "box": [
+        17,
+        42,
+        550,
+        328
+      ],
+      "bytes": 48958,
+      "sha256": "82021ec25edb9045bfc1ae665c2bb54720a5fc9ba89298eedc47fca26f8f6e11"
+    }
+  }
+}

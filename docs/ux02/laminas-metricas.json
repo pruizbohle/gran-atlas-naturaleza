@@ -1,0 +1,872 @@
+{
+  "brachiosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      80,
+      16,
+      479,
+      356
+    ],
+    "bbox_a_ge_24": [
+      82,
+      18,
+      477,
+      354
+    ],
+    "margins_ltrb": [
+      82,
+      18,
+      83,
+      18
+    ],
+    "visible_width_frac": 0.705,
+    "visible_height_frac": 0.903,
+    "alpha_histogram_cut_pct": 80.3,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 34352,
+    "format": "WEBP"
+  },
+  "diplodocus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      116,
+      542,
+      256
+    ],
+    "bbox_a_ge_24": [
+      19,
+      119,
+      541,
+      254
+    ],
+    "margins_ltrb": [
+      19,
+      119,
+      19,
+      118
+    ],
+    "visible_width_frac": 0.932,
+    "visible_height_frac": 0.363,
+    "alpha_histogram_cut_pct": 87.6,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 23192,
+    "format": "WEBP"
+  },
+  "apatosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      63,
+      542,
+      309
+    ],
+    "bbox_a_ge_24": [
+      18,
+      66,
+      541,
+      306
+    ],
+    "margins_ltrb": [
+      18,
+      66,
+      19,
+      66
+    ],
+    "visible_width_frac": 0.934,
+    "visible_height_frac": 0.645,
+    "alpha_histogram_cut_pct": 74.6,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 40226,
+    "format": "WEBP"
+  },
+  "velociraptor": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      62,
+      544,
+      309
+    ],
+    "bbox_a_ge_24": [
+      19,
+      64,
+      542,
+      307
+    ],
+    "margins_ltrb": [
+      19,
+      64,
+      18,
+      65
+    ],
+    "visible_width_frac": 0.934,
+    "visible_height_frac": 0.653,
+    "alpha_histogram_cut_pct": 79.7,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 36914,
+    "format": "WEBP"
+  },
+  "utahraptor": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      37,
+      544,
+      335
+    ],
+    "bbox_a_ge_24": [
+      18,
+      40,
+      542,
+      332
+    ],
+    "margins_ltrb": [
+      18,
+      40,
+      18,
+      40
+    ],
+    "visible_width_frac": 0.936,
+    "visible_height_frac": 0.785,
+    "alpha_histogram_cut_pct": 63.6,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 52824,
+    "format": "WEBP"
+  },
+  "deinonychus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      51,
+      544,
+      321
+    ],
+    "bbox_a_ge_24": [
+      18,
+      53,
+      541,
+      319
+    ],
+    "margins_ltrb": [
+      18,
+      53,
+      19,
+      53
+    ],
+    "visible_width_frac": 0.934,
+    "visible_height_frac": 0.715,
+    "alpha_histogram_cut_pct": 75.2,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 39746,
+    "format": "WEBP"
+  },
+  "plesiosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      17,
+      59,
+      544,
+      313
+    ],
+    "bbox_a_ge_24": [
+      19,
+      61,
+      542,
+      311
+    ],
+    "margins_ltrb": [
+      19,
+      61,
+      18,
+      61
+    ],
+    "visible_width_frac": 0.934,
+    "visible_height_frac": 0.672,
+    "alpha_histogram_cut_pct": 77.3,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 39238,
+    "format": "WEBP"
+  },
+  "elasmosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      70,
+      16,
+      489,
+      356
+    ],
+    "bbox_a_ge_24": [
+      70,
+      17,
+      489,
+      355
+    ],
+    "margins_ltrb": [
+      70,
+      17,
+      71,
+      17
+    ],
+    "visible_width_frac": 0.748,
+    "visible_height_frac": 0.909,
+    "alpha_histogram_cut_pct": 86.3,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 33322,
+    "format": "WEBP"
+  },
+  "mosasaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      95,
+      544,
+      277
+    ],
+    "bbox_a_ge_24": [
+      18,
+      97,
+      542,
+      275
+    ],
+    "margins_ltrb": [
+      18,
+      97,
+      18,
+      97
+    ],
+    "visible_width_frac": 0.936,
+    "visible_height_frac": 0.478,
+    "alpha_histogram_cut_pct": 78.2,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 37190,
+    "format": "WEBP"
+  },
+  "ichthyosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      82,
+      544,
+      289
+    ],
+    "bbox_a_ge_24": [
+      17,
+      84,
+      542,
+      287
+    ],
+    "margins_ltrb": [
+      17,
+      84,
+      18,
+      85
+    ],
+    "visible_width_frac": 0.938,
+    "visible_height_frac": 0.546,
+    "alpha_histogram_cut_pct": 79.8,
+    "max_alpha": 255,
+    "mode": "RGBA",
+    "bytes": 41758,
+    "format": "WEBP"
+  },
+  "pteranodon": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      57,
+      544,
+      315
+    ],
+    "bbox_a_ge_24": [
+      18,
+      59,
+      541,
+      313
+    ],
+    "margins_ltrb": [
+      18,
+      59,
+      19,
+      59
+    ],
+    "visible_width_frac": 0.934,
+    "visible_height_frac": 0.683,
+    "alpha_histogram_cut_pct": 84.1,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 30620,
+    "format": "WEBP"
+  },
+  "pterodactylus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      20,
+      23,
+      528,
+      333
+    ],
+    "bbox_a_ge_24": [
+      37,
+      69,
+      526,
+      299
+    ],
+    "margins_ltrb": [
+      37,
+      69,
+      34,
+      73
+    ],
+    "visible_width_frac": 0.873,
+    "visible_height_frac": 0.618,
+    "alpha_histogram_cut_pct": 91.9,
+    "max_alpha": 255,
+    "mode": "RGBA",
+    "bytes": 24308,
+    "format": "WEBP"
+  },
+  "quetzalcoatlus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      71,
+      16,
+      487,
+      356
+    ],
+    "bbox_a_ge_24": [
+      74,
+      18,
+      485,
+      354
+    ],
+    "margins_ltrb": [
+      74,
+      18,
+      75,
+      18
+    ],
+    "visible_width_frac": 0.734,
+    "visible_height_frac": 0.903,
+    "alpha_histogram_cut_pct": 83.9,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 33786,
+    "format": "WEBP"
+  },
+  "allosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      40,
+      544,
+      332
+    ],
+    "bbox_a_ge_24": [
+      19,
+      42,
+      541,
+      329
+    ],
+    "margins_ltrb": [
+      19,
+      42,
+      19,
+      43
+    ],
+    "visible_width_frac": 0.932,
+    "visible_height_frac": 0.772,
+    "alpha_histogram_cut_pct": 37.1,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 50484,
+    "format": "WEBP"
+  },
+  "trex": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      62,
+      544,
+      309
+    ],
+    "bbox_a_ge_24": [
+      17,
+      62,
+      544,
+      309
+    ],
+    "margins_ltrb": [
+      17,
+      62,
+      16,
+      63
+    ],
+    "visible_width_frac": 0.941,
+    "visible_height_frac": 0.664,
+    "alpha_histogram_cut_pct": 72.9,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 48900,
+    "format": "WEBP"
+  },
+  "carnotaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      48,
+      544,
+      324
+    ],
+    "bbox_a_ge_24": [
+      17,
+      48,
+      544,
+      324
+    ],
+    "margins_ltrb": [
+      17,
+      48,
+      16,
+      48
+    ],
+    "visible_width_frac": 0.941,
+    "visible_height_frac": 0.742,
+    "alpha_histogram_cut_pct": 71.7,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 47882,
+    "format": "WEBP"
+  },
+  "spinosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      42,
+      544,
+      329
+    ],
+    "bbox_a_ge_24": [
+      16,
+      42,
+      544,
+      329
+    ],
+    "margins_ltrb": [
+      16,
+      42,
+      16,
+      43
+    ],
+    "visible_width_frac": 0.943,
+    "visible_height_frac": 0.772,
+    "alpha_histogram_cut_pct": 70.6,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 54796,
+    "format": "WEBP"
+  },
+  "baryonyx": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      78,
+      543,
+      294
+    ],
+    "bbox_a_ge_24": [
+      18,
+      80,
+      542,
+      292
+    ],
+    "margins_ltrb": [
+      18,
+      80,
+      18,
+      80
+    ],
+    "visible_width_frac": 0.936,
+    "visible_height_frac": 0.57,
+    "alpha_histogram_cut_pct": 75.1,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 40246,
+    "format": "WEBP"
+  },
+  "iguanodon": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      63,
+      544,
+      309
+    ],
+    "bbox_a_ge_24": [
+      16,
+      63,
+      544,
+      309
+    ],
+    "margins_ltrb": [
+      16,
+      63,
+      16,
+      63
+    ],
+    "visible_width_frac": 0.943,
+    "visible_height_frac": 0.661,
+    "alpha_histogram_cut_pct": 64.8,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 58546,
+    "format": "WEBP"
+  },
+  "triceratops": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      60,
+      544,
+      311
+    ],
+    "bbox_a_ge_24": [
+      16,
+      60,
+      544,
+      311
+    ],
+    "margins_ltrb": [
+      16,
+      60,
+      16,
+      61
+    ],
+    "visible_width_frac": 0.943,
+    "visible_height_frac": 0.675,
+    "alpha_histogram_cut_pct": 64.6,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 59352,
+    "format": "WEBP"
+  },
+  "styracosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      25,
+      16,
+      535,
+      356
+    ],
+    "bbox_a_ge_24": [
+      27,
+      18,
+      532,
+      353
+    ],
+    "margins_ltrb": [
+      27,
+      18,
+      28,
+      19
+    ],
+    "visible_width_frac": 0.902,
+    "visible_height_frac": 0.901,
+    "alpha_histogram_cut_pct": 60.0,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 58682,
+    "format": "WEBP"
+  },
+  "stegosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      47,
+      544,
+      324
+    ],
+    "bbox_a_ge_24": [
+      16,
+      47,
+      544,
+      324
+    ],
+    "margins_ltrb": [
+      16,
+      47,
+      16,
+      48
+    ],
+    "visible_width_frac": 0.943,
+    "visible_height_frac": 0.745,
+    "alpha_histogram_cut_pct": 64.8,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 60324,
+    "format": "WEBP"
+  },
+  "ankylosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      84,
+      544,
+      287
+    ],
+    "bbox_a_ge_24": [
+      16,
+      84,
+      544,
+      287
+    ],
+    "margins_ltrb": [
+      16,
+      84,
+      16,
+      85
+    ],
+    "visible_width_frac": 0.943,
+    "visible_height_frac": 0.546,
+    "alpha_histogram_cut_pct": 65.6,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 49226,
+    "format": "WEBP"
+  },
+  "parasaurolophus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      33,
+      544,
+      339
+    ],
+    "bbox_a_ge_24": [
+      18,
+      35,
+      542,
+      337
+    ],
+    "margins_ltrb": [
+      18,
+      35,
+      18,
+      35
+    ],
+    "visible_width_frac": 0.936,
+    "visible_height_frac": 0.812,
+    "alpha_histogram_cut_pct": 33.5,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 51532,
+    "format": "WEBP"
+  },
+  "pachycephalosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      35,
+      544,
+      336
+    ],
+    "bbox_a_ge_24": [
+      16,
+      35,
+      544,
+      336
+    ],
+    "margins_ltrb": [
+      16,
+      35,
+      16,
+      36
+    ],
+    "visible_width_frac": 0.943,
+    "visible_height_frac": 0.809,
+    "alpha_histogram_cut_pct": 66.2,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 53700,
+    "format": "WEBP"
+  },
+  "gallimimus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      39,
+      16,
+      520,
+      356
+    ],
+    "bbox_a_ge_24": [
+      41,
+      18,
+      518,
+      354
+    ],
+    "margins_ltrb": [
+      41,
+      18,
+      42,
+      18
+    ],
+    "visible_width_frac": 0.852,
+    "visible_height_frac": 0.903,
+    "alpha_histogram_cut_pct": 49.7,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 42356,
+    "format": "WEBP"
+  },
+  "compsognathus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      16,
+      50,
+      544,
+      321
+    ],
+    "bbox_a_ge_24": [
+      18,
+      52,
+      542,
+      319
+    ],
+    "margins_ltrb": [
+      18,
+      52,
+      18,
+      53
+    ],
+    "visible_width_frac": 0.936,
+    "visible_height_frac": 0.718,
+    "alpha_histogram_cut_pct": 56.7,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 36354,
+    "format": "WEBP"
+  },
+  "archaeopteryx": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      32,
+      16,
+      527,
+      356
+    ],
+    "bbox_a_ge_24": [
+      35,
+      19,
+      524,
+      353
+    ],
+    "margins_ltrb": [
+      35,
+      19,
+      36,
+      19
+    ],
+    "visible_width_frac": 0.873,
+    "visible_height_frac": 0.898,
+    "alpha_histogram_cut_pct": 60.5,
+    "max_alpha": 253,
+    "mode": "RGBA",
+    "bytes": 55398,
+    "format": "WEBP"
+  },
+  "oviraptor": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      44,
+      16,
+      516,
+      356
+    ],
+    "bbox_a_ge_24": [
+      47,
+      19,
+      513,
+      353
+    ],
+    "margins_ltrb": [
+      47,
+      19,
+      47,
+      19
+    ],
+    "visible_width_frac": 0.832,
+    "visible_height_frac": 0.898,
+    "alpha_histogram_cut_pct": 71.6,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 44684,
+    "format": "WEBP"
+  },
+  "therizinosaurus": {
+    "width": 560,
+    "height": 372,
+    "bbox_a_gt_0": [
+      56,
+      16,
+      504,
+      356
+    ],
+    "bbox_a_ge_24": [
+      58,
+      18,
+      501,
+      354
+    ],
+    "margins_ltrb": [
+      58,
+      18,
+      59,
+      18
+    ],
+    "visible_width_frac": 0.791,
+    "visible_height_frac": 0.903,
+    "alpha_histogram_cut_pct": 72.5,
+    "max_alpha": 254,
+    "mode": "RGBA",
+    "bytes": 47740,
+    "format": "WEBP"
+  }
+}
