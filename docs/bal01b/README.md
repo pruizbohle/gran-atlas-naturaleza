@@ -1,5 +1,6 @@
 # BAL-01B · Simulación de sesiones del motor actual
 
+- [Informe ejecutivo y entregables](informe.md)
 - [Diagnóstico BAL-01A](diagnostico-a.md)
 - [Configuración de los seis perfiles](perfiles.json)
 - [Reproducción PALEO-01](paleo-reproduccion.json)

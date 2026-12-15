@@ -69921,6 +69921,160 @@
       },
       {
         "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "activeSeconds",
+        "value": 13620
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "offlineEligibleSeconds",
+        "value": 464340
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "offlineDiscardedSeconds",
+        "value": 89460
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "idleDigSlotSeconds",
+        "value": 553800
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "readyButUnclaimedDigSlotSeconds",
+        "value": 394380
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "discovered",
+        "value": 33
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "identified",
+        "value": 1
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "sightings",
+        "value": 135067
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "monographs",
+        "value": 0
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "regions",
+        "value": 1
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "visited",
+        "value": 1
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "research",
+        "value": 32
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "rank",
+        "value": 1
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "prestige",
+        "value": 0
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "money",
+        "value": 65
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "knowledge",
+        "value": 786904
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "pieces",
+        "value": 37
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "mounts",
+        "value": 0
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "legendary",
+        "value": 1
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "relicts",
+        "value": 0
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "digs",
+        "value": 1
+      },
+      {
+        "profile": "regular",
+        "seed": 29,
+        "horizon": "day7",
+        "metric": "voyages",
+        "value": 0
+      },
+      {
+        "profile": "regular",
         "seed": 30,
         "horizon": "5min",
         "metric": "activeSeconds",
@@ -89261,6 +89415,336 @@
       },
       {
         "profile": "regular",
+        "horizon": "day7",
+        "metric": "activeSeconds",
+        "n": 1,
+        "mean": 13620,
+        "median": 13620,
+        "p05": 13620.0,
+        "p25": 13620.0,
+        "p75": 13620.0,
+        "p95": 13620.0,
+        "min": 13620,
+        "max": 13620,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "digs",
+        "n": 1,
+        "mean": 1,
+        "median": 1,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 1,
+        "max": 1,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "discovered",
+        "n": 1,
+        "mean": 33,
+        "median": 33,
+        "p05": 33.0,
+        "p25": 33.0,
+        "p75": 33.0,
+        "p95": 33.0,
+        "min": 33,
+        "max": 33,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "identified",
+        "n": 1,
+        "mean": 1,
+        "median": 1,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 1,
+        "max": 1,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "idleDigSlotSeconds",
+        "n": 1,
+        "mean": 553800,
+        "median": 553800,
+        "p05": 553800.0,
+        "p25": 553800.0,
+        "p75": 553800.0,
+        "p95": 553800.0,
+        "min": 553800,
+        "max": 553800,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "knowledge",
+        "n": 1,
+        "mean": 786904,
+        "median": 786904,
+        "p05": 786904.0,
+        "p25": 786904.0,
+        "p75": 786904.0,
+        "p95": 786904.0,
+        "min": 786904,
+        "max": 786904,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "legendary",
+        "n": 1,
+        "mean": 1,
+        "median": 1,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 1,
+        "max": 1,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "money",
+        "n": 1,
+        "mean": 65,
+        "median": 65,
+        "p05": 65.0,
+        "p25": 65.0,
+        "p75": 65.0,
+        "p95": 65.0,
+        "min": 65,
+        "max": 65,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "monographs",
+        "n": 1,
+        "mean": 0,
+        "median": 0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "mounts",
+        "n": 1,
+        "mean": 0,
+        "median": 0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "offlineDiscardedSeconds",
+        "n": 1,
+        "mean": 89460,
+        "median": 89460,
+        "p05": 89460.0,
+        "p25": 89460.0,
+        "p75": 89460.0,
+        "p95": 89460.0,
+        "min": 89460,
+        "max": 89460,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "offlineEligibleSeconds",
+        "n": 1,
+        "mean": 464340,
+        "median": 464340,
+        "p05": 464340.0,
+        "p25": 464340.0,
+        "p75": 464340.0,
+        "p95": 464340.0,
+        "min": 464340,
+        "max": 464340,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "pieces",
+        "n": 1,
+        "mean": 37,
+        "median": 37,
+        "p05": 37.0,
+        "p25": 37.0,
+        "p75": 37.0,
+        "p95": 37.0,
+        "min": 37,
+        "max": 37,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "prestige",
+        "n": 1,
+        "mean": 0,
+        "median": 0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "rank",
+        "n": 1,
+        "mean": 1,
+        "median": 1,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 1,
+        "max": 1,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "readyButUnclaimedDigSlotSeconds",
+        "n": 1,
+        "mean": 394380,
+        "median": 394380,
+        "p05": 394380.0,
+        "p25": 394380.0,
+        "p75": 394380.0,
+        "p95": 394380.0,
+        "min": 394380,
+        "max": 394380,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "regions",
+        "n": 1,
+        "mean": 1,
+        "median": 1,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 1,
+        "max": 1,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "relicts",
+        "n": 1,
+        "mean": 0,
+        "median": 0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "research",
+        "n": 1,
+        "mean": 32,
+        "median": 32,
+        "p05": 32.0,
+        "p25": 32.0,
+        "p75": 32.0,
+        "p95": 32.0,
+        "min": 32,
+        "max": 32,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "sightings",
+        "n": 1,
+        "mean": 135067,
+        "median": 135067,
+        "p05": 135067.0,
+        "p25": 135067.0,
+        "p75": 135067.0,
+        "p95": 135067.0,
+        "min": 135067,
+        "max": 135067,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "visited",
+        "n": 1,
+        "mean": 1,
+        "median": 1,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "min": 1,
+        "max": 1,
+        "sd": null
+      },
+      {
+        "profile": "regular",
+        "horizon": "day7",
+        "metric": "voyages",
+        "n": 1,
+        "mean": 0,
+        "median": 0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "sd": null
+      },
+      {
+        "profile": "regular",
         "horizon": "firstSession",
         "metric": "activeSeconds",
         "n": 30,
@@ -89627,9 +90111,9 @@
         "horizon": "day7",
         "minimum": 150,
         "maximum": 200,
-        "n": 0,
-        "median": null,
-        "shareInBand": null
+        "n": 1,
+        "median": 33,
+        "shareInBand": 0.0
       },
       {
         "horizon": "day14",
@@ -89901,6 +90385,10 @@
       {
         "Horizonte": "day3",
         "Mediana": 33
+      },
+      {
+        "Horizonte": "day7",
+        "Mediana": 33
       }
     ]
   },
@@ -89919,6 +90407,10 @@
     },
     {
       "Horizonte": "day3",
+      "Mediana": 33
+    },
+    {
+      "Horizonte": "day7",
       "Mediana": 33
     }
   ]

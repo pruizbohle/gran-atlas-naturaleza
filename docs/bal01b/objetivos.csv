@@ -3,7 +3,7 @@ horizon,minimum,maximum,n,median,shareInBand
 firstSession,12,20,30,8.0,0.0
 day1,35,55,30,29.5,0.0
 day3,80,110,1,33,0.0
-day7,150,200,0,,
+day7,150,200,1,33,0.0
 day14,250,310,0,,
 day30,400,470,0,,
 day60,580,660,0,,
