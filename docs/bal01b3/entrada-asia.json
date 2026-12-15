@@ -1,0 +1,183 @@
+{
+  "seed": 31,
+  "sourceSeed": 29,
+  "elapsedSeconds": 184644,
+  "activeSeconds": 11790,
+  "searches": 142,
+  "prestige": 10,
+  "events": [
+    {
+      "event": "research",
+      "id": "capacitacion_1",
+      "seconds": 84
+    },
+    {
+      "event": "research",
+      "id": "astillero",
+      "seconds": 348
+    },
+    {
+      "event": "research",
+      "id": "rutas_1",
+      "seconds": 828
+    },
+    {
+      "event": "research",
+      "id": "rutas_2",
+      "seconds": 1596
+    },
+    {
+      "event": "gather",
+      "route": "north",
+      "fragment": "asia_map_piece",
+      "amount": 10,
+      "launches": 167,
+      "slotSeconds": 30060,
+      "moneySpent": 15030,
+      "knowledgeSpent": 5845,
+      "returnedMoney": 25050,
+      "returnedKnowledge": 11690,
+      "fragments": {
+        "asia_map_piece": 10,
+        "africa_map_piece": 0,
+        "north_america_map_piece": 0
+      },
+      "firstTargetAt": 1
+    },
+    {
+      "event": "craft",
+      "id": "asia_map",
+      "seconds": 31764
+    },
+    {
+      "event": "research",
+      "id": "asia_1",
+      "seconds": 31764
+    },
+    {
+      "event": "travel",
+      "continent": "Asia",
+      "region": "HX-03-13",
+      "prestige": 10
+    },
+    {
+      "event": "gather",
+      "route": "carpathians",
+      "fragment": "africa_map_piece",
+      "amount": 10,
+      "launches": 364,
+      "slotSeconds": 152880,
+      "moneySpent": 94640,
+      "knowledgeSpent": 40040,
+      "returnedMoney": 138320,
+      "returnedKnowledge": 65520,
+      "fragments": {
+        "asia_map_piece": 16,
+        "africa_map_piece": 10,
+        "north_america_map_piece": 0
+      },
+      "firstTargetAt": 33
+    },
+    {
+      "event": "craft",
+      "id": "africa_map",
+      "seconds": 184644
+    },
+    {
+      "event": "craft",
+      "id": "brass_compass",
+      "seconds": 184644
+    },
+    {
+      "event": "research",
+      "id": "africa_1",
+      "seconds": 184644
+    },
+    {
+      "event": "craft",
+      "id": "oceanic_quadrant",
+      "seconds": 184644
+    },
+    {
+      "event": "research",
+      "id": "nuevo_mundo_1",
+      "seconds": 184644
+    }
+  ],
+  "regionActions": [
+    {
+      "continent": "Europa",
+      "minPrestige": 0,
+      "currentlyEligible": 10,
+      "unlocked": 3
+    },
+    {
+      "continent": "Asia",
+      "minPrestige": 10,
+      "currentlyEligible": 1,
+      "unlocked": 1
+    },
+    {
+      "continent": "África",
+      "minPrestige": 53,
+      "currentlyEligible": 0,
+      "unlocked": 0
+    },
+    {
+      "continent": "Norteamérica",
+      "minPrestige": 125,
+      "currentlyEligible": 0,
+      "unlocked": 0
+    }
+  ],
+  "atlantic": {
+    "id": "atlantic_survey",
+    "name": "Reconocimiento del Atlántico",
+    "destination": "Atlántico",
+    "biome": "oceano",
+    "capacity": 2,
+    "voyageOptions": [],
+    "seconds": 720,
+    "cost": 1700,
+    "knowledge": 650,
+    "moneyMet": true,
+    "knowledgeMet": true,
+    "conditions": [
+      {
+        "label": "Astillero básico",
+        "met": true,
+        "research": "astillero"
+      },
+      {
+        "label": "116 de prestigio · tienes 10",
+        "met": false
+      },
+      {
+        "label": "Cartografía naval II",
+        "met": true,
+        "research": "rutas_2"
+      },
+      {
+        "label": "Navegación al Nuevo Mundo",
+        "met": true,
+        "research": "nuevo_mundo_1"
+      }
+    ],
+    "status": "Ruta bloqueada",
+    "ready": false,
+    "missing": "116 de prestigio · tienes 10",
+    "research": null,
+    "item": null,
+    "reward": {
+      "money": 2050,
+      "knowledge": 850,
+      "sample": {
+        "id": "north_america_map_piece",
+        "name": "Parte de mapa de Norteamérica",
+        "qty": 1,
+        "art": ""
+      }
+    },
+    "symbol": "ship"
+  }
+}

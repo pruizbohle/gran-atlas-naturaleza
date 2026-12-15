@@ -1,6 +1,8 @@
 'use strict';
 const assert=require('node:assert/strict');
 const {make}=require('../tests/helpers/mec01-game.cjs');
+const targetPrestige=Number(process.argv[3]||5);
+assert.ok(Number.isInteger(targetPrestige)&&targetPrestige>=5);
 const start=Date.UTC(2027,2,1,7);
 let seed=29;
 const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/2**32;};
@@ -42,7 +44,7 @@ for(;searches<60000;){
   ascended=society.rank(s)>=2;
   if(ascended)record('ascension',{discovered:ids.length,before});
  }
- if(ascended&&publications.length)break;
+ if(ascended&&publications.length&&s.prestige>=targetPrestige)break;
 }
 g.batch(false);
 g.tick();
@@ -64,4 +66,4 @@ if(process.argv[2]){g.tick();require('node:fs').writeFileSync(process.argv[2],h.
 const result={seed:29,searches,minutes:(h.now-start)/60000,publications,ascended,final:holdings(),
  discovered:Object.keys(s.discovered).length,region:s.currentRegion,witnesses,milestones};
 console.log(JSON.stringify(result,null,2));
-assert.ok(ascended&&publications.length,'Trayectoria dirigida incompleta');
+assert.ok(ascended&&publications.length&&s.prestige>=targetPrestige,'Trayectoria dirigida incompleta');

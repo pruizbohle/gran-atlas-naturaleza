@@ -61,6 +61,13 @@ for(const id of ['capacitacion_1','astillero','rutas_1','rutas_2'])buy(id);
 gather('north','asia_map_piece',10);
 craft('asia_map');
 buy('asia_1');
+const asia=g.REGIONS.find(r=>r.continent==='Asia'&&g.regionRequirementsMet(r));
+if(asia){
+ g.unlockRegion(asia.id);
+ g.setRegion(asia.id);
+ assert.equal(s.currentRegion,asia.id);
+ events.push({event:'travel',continent:'Asia',region:asia.id,prestige:s.prestige});
+}
 gather('carpathians','africa_map_piece',10);
 craft('africa_map');
 craft('brass_compass');

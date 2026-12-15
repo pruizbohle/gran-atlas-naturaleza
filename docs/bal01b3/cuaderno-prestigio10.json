@@ -1,0 +1,1101 @@
+{
+  "seed": 29,
+  "searches": 42400,
+  "minutes": 8480,
+  "publications": [
+    "zorro_rojo",
+    "eu_esp_0656",
+    "eu_esp_0604",
+    "ciervo_rojo",
+    "eu_esp_0631",
+    "eu_esp_0636",
+    "ardilla_roja",
+    "corzo_europeo",
+    "eu_esp_0617",
+    "eu_esp_0637"
+  ],
+  "ascended": true,
+  "final": {
+    "money": 106600,
+    "knowledge": 28,
+    "prestige": 10,
+    "rank": 2
+  },
+  "discovered": 16,
+  "region": "HX-01-11",
+  "witnesses": [],
+  "milestones": [
+    {
+      "action": "stage",
+      "searches": 12840,
+      "minutes": 2568,
+      "money": 37505,
+      "knowledge": 51074,
+      "prestige": 0,
+      "rank": 1,
+      "species": "zorro_rojo",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 12840,
+      "minutes": 2568,
+      "money": 37455,
+      "knowledge": 50574,
+      "prestige": 0,
+      "rank": 1,
+      "species": "zorro_rojo",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 12840,
+      "minutes": 2568,
+      "money": 37355,
+      "knowledge": 49574,
+      "prestige": 0,
+      "rank": 1,
+      "species": "zorro_rojo",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 12840,
+      "minutes": 2568,
+      "money": 36855,
+      "knowledge": 44574,
+      "prestige": 0,
+      "rank": 1,
+      "species": "zorro_rojo",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 12840,
+      "minutes": 2568,
+      "money": 35855,
+      "knowledge": 34574,
+      "prestige": 0,
+      "rank": 1,
+      "species": "zorro_rojo",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 12840,
+      "minutes": 2568,
+      "money": 35945,
+      "knowledge": 34574,
+      "prestige": 1,
+      "rank": 1,
+      "species": "zorro_rojo",
+      "before": {
+        "money": 35855,
+        "knowledge": 34574,
+        "prestige": 0,
+        "rank": 1
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13280,
+      "minutes": 2656,
+      "money": 37200,
+      "knowledge": 36214,
+      "prestige": 1,
+      "rank": 1,
+      "species": "eu_esp_0656",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13280,
+      "minutes": 2656,
+      "money": 37150,
+      "knowledge": 35714,
+      "prestige": 1,
+      "rank": 1,
+      "species": "eu_esp_0656",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13280,
+      "minutes": 2656,
+      "money": 37050,
+      "knowledge": 34714,
+      "prestige": 1,
+      "rank": 1,
+      "species": "eu_esp_0656",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13280,
+      "minutes": 2656,
+      "money": 36550,
+      "knowledge": 29714,
+      "prestige": 1,
+      "rank": 1,
+      "species": "eu_esp_0656",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13280,
+      "minutes": 2656,
+      "money": 35550,
+      "knowledge": 19714,
+      "prestige": 1,
+      "rank": 1,
+      "species": "eu_esp_0656",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 13280,
+      "minutes": 2656,
+      "money": 35640,
+      "knowledge": 19714,
+      "prestige": 2,
+      "rank": 1,
+      "species": "eu_esp_0656",
+      "before": {
+        "money": 35550,
+        "knowledge": 19714,
+        "prestige": 1,
+        "rank": 1
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13800,
+      "minutes": 2760,
+      "money": 37125,
+      "knowledge": 21706,
+      "prestige": 2,
+      "rank": 1,
+      "species": "eu_esp_0604",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13800,
+      "minutes": 2760,
+      "money": 37075,
+      "knowledge": 21206,
+      "prestige": 2,
+      "rank": 1,
+      "species": "eu_esp_0604",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13800,
+      "minutes": 2760,
+      "money": 36975,
+      "knowledge": 20206,
+      "prestige": 2,
+      "rank": 1,
+      "species": "eu_esp_0604",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13800,
+      "minutes": 2760,
+      "money": 36475,
+      "knowledge": 15206,
+      "prestige": 2,
+      "rank": 1,
+      "species": "eu_esp_0604",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 13800,
+      "minutes": 2760,
+      "money": 35475,
+      "knowledge": 5206,
+      "prestige": 2,
+      "rank": 1,
+      "species": "eu_esp_0604",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 13800,
+      "minutes": 2760,
+      "money": 35565,
+      "knowledge": 5206,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0604",
+      "before": {
+        "money": 35475,
+        "knowledge": 5206,
+        "prestige": 2,
+        "rank": 1
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 39120,
+      "knowledge": 10036,
+      "prestige": 3,
+      "rank": 1,
+      "species": "ciervo_rojo",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 39070,
+      "knowledge": 9536,
+      "prestige": 3,
+      "rank": 1,
+      "species": "ciervo_rojo",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38970,
+      "knowledge": 8536,
+      "prestige": 3,
+      "rank": 1,
+      "species": "ciervo_rojo",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38470,
+      "knowledge": 3536,
+      "prestige": 3,
+      "rank": 1,
+      "species": "ciervo_rojo",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38460,
+      "knowledge": 3436,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0636",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38410,
+      "knowledge": 2936,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0636",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38310,
+      "knowledge": 1936,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0636",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38300,
+      "knowledge": 1836,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0617",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38250,
+      "knowledge": 1336,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0617",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38150,
+      "knowledge": 336,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0617",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38140,
+      "knowledge": 236,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0612",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38130,
+      "knowledge": 136,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0629",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 15040,
+      "minutes": 3008,
+      "money": 38120,
+      "knowledge": 36,
+      "prestige": 3,
+      "rank": 1,
+      "species": "eu_esp_0628",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 17560,
+      "minutes": 3512,
+      "money": 44365,
+      "knowledge": 118,
+      "prestige": 3,
+      "rank": 1,
+      "species": "ciervo_rojo",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 17560,
+      "minutes": 3512,
+      "money": 44455,
+      "knowledge": 118,
+      "prestige": 4,
+      "rank": 1,
+      "species": "ciervo_rojo",
+      "before": {
+        "money": 44365,
+        "knowledge": 118,
+        "prestige": 3,
+        "rank": 1
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 17560,
+      "minutes": 3512,
+      "money": 44445,
+      "knowledge": 18,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0631",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 51640,
+      "knowledge": 9636,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0631",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 51540,
+      "knowledge": 8636,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0631",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 51040,
+      "knowledge": 3636,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0631",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 51030,
+      "knowledge": 3536,
+      "prestige": 4,
+      "rank": 1,
+      "species": "ardilla_roja",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 50980,
+      "knowledge": 3036,
+      "prestige": 4,
+      "rank": 1,
+      "species": "ardilla_roja",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 50880,
+      "knowledge": 2036,
+      "prestige": 4,
+      "rank": 1,
+      "species": "ardilla_roja",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 50870,
+      "knowledge": 1936,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0637",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 50820,
+      "knowledge": 1436,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0637",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 50720,
+      "knowledge": 436,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0637",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 20080,
+      "minutes": 4016,
+      "money": 50710,
+      "knowledge": 336,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0649",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 22520,
+      "minutes": 4504,
+      "money": 56725,
+      "knowledge": 80,
+      "prestige": 4,
+      "rank": 1,
+      "species": "eu_esp_0631",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 22520,
+      "minutes": 4504,
+      "money": 56815,
+      "knowledge": 80,
+      "prestige": 5,
+      "rank": 1,
+      "species": "eu_esp_0631",
+      "before": {
+        "money": 56725,
+        "knowledge": 80,
+        "prestige": 4,
+        "rank": 1
+      }
+    },
+    {
+      "action": "ascension",
+      "searches": 22520,
+      "minutes": 4504,
+      "money": 56965,
+      "knowledge": 140,
+      "prestige": 5,
+      "rank": 2,
+      "discovered": 16,
+      "before": {
+        "money": 56815,
+        "knowledge": 80,
+        "prestige": 5,
+        "rank": 1
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 25000,
+      "minutes": 5000,
+      "money": 63595,
+      "knowledge": 5080,
+      "prestige": 5,
+      "rank": 2,
+      "species": "eu_esp_0636",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 25000,
+      "minutes": 5000,
+      "money": 63095,
+      "knowledge": 80,
+      "prestige": 5,
+      "rank": 2,
+      "species": "ardilla_roja",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 27520,
+      "minutes": 5504,
+      "money": 69340,
+      "knowledge": 154,
+      "prestige": 5,
+      "rank": 2,
+      "species": "eu_esp_0636",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 27520,
+      "minutes": 5504,
+      "money": 69430,
+      "knowledge": 154,
+      "prestige": 6,
+      "rank": 2,
+      "species": "eu_esp_0636",
+      "before": {
+        "money": 69340,
+        "knowledge": 154,
+        "prestige": 5,
+        "rank": 2
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 30000,
+      "minutes": 6000,
+      "money": 75560,
+      "knowledge": 138,
+      "prestige": 6,
+      "rank": 2,
+      "species": "ardilla_roja",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 30000,
+      "minutes": 6000,
+      "money": 75650,
+      "knowledge": 138,
+      "prestige": 7,
+      "rank": 2,
+      "species": "ardilla_roja",
+      "before": {
+        "money": 75560,
+        "knowledge": 138,
+        "prestige": 6,
+        "rank": 2
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 32520,
+      "minutes": 6504,
+      "money": 82395,
+      "knowledge": 5106,
+      "prestige": 7,
+      "rank": 2,
+      "species": "eu_esp_0617",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 32520,
+      "minutes": 6504,
+      "money": 81895,
+      "knowledge": 106,
+      "prestige": 7,
+      "rank": 2,
+      "species": "eu_esp_0637",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 89015,
+      "knowledge": 9952,
+      "prestige": 7,
+      "rank": 2,
+      "species": "corzo_europeo",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88965,
+      "knowledge": 9452,
+      "prestige": 7,
+      "rank": 2,
+      "species": "corzo_europeo",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88865,
+      "knowledge": 8452,
+      "prestige": 7,
+      "rank": 2,
+      "species": "corzo_europeo",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88365,
+      "knowledge": 3452,
+      "prestige": 7,
+      "rank": 2,
+      "species": "corzo_europeo",
+      "stage": 4,
+      "cost": {
+        "money": 500,
+        "knowledge": 5000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88315,
+      "knowledge": 2952,
+      "prestige": 7,
+      "rank": 2,
+      "species": "eu_esp_0612",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88215,
+      "knowledge": 1952,
+      "prestige": 7,
+      "rank": 2,
+      "species": "eu_esp_0612",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88205,
+      "knowledge": 1852,
+      "prestige": 7,
+      "rank": 2,
+      "species": "eu_esp_0613",
+      "stage": 1,
+      "cost": {
+        "money": 10,
+        "knowledge": 100
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88155,
+      "knowledge": 1352,
+      "prestige": 7,
+      "rank": 2,
+      "species": "eu_esp_0613",
+      "stage": 2,
+      "cost": {
+        "money": 50,
+        "knowledge": 500
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 35000,
+      "minutes": 7000,
+      "money": 88055,
+      "knowledge": 352,
+      "prestige": 7,
+      "rank": 2,
+      "species": "eu_esp_0613",
+      "stage": 3,
+      "cost": {
+        "money": 100,
+        "knowledge": 1000
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 37400,
+      "minutes": 7480,
+      "money": 93955,
+      "knowledge": 62,
+      "prestige": 7,
+      "rank": 2,
+      "species": "corzo_europeo",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 37400,
+      "minutes": 7480,
+      "money": 94045,
+      "knowledge": 62,
+      "prestige": 8,
+      "rank": 2,
+      "species": "corzo_europeo",
+      "before": {
+        "money": 93955,
+        "knowledge": 62,
+        "prestige": 7,
+        "rank": 2
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 39920,
+      "minutes": 7984,
+      "money": 100290,
+      "knowledge": 84,
+      "prestige": 8,
+      "rank": 2,
+      "species": "eu_esp_0617",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 39920,
+      "minutes": 7984,
+      "money": 100380,
+      "knowledge": 84,
+      "prestige": 9,
+      "rank": 2,
+      "species": "eu_esp_0617",
+      "before": {
+        "money": 100290,
+        "knowledge": 84,
+        "prestige": 8,
+        "rank": 2
+      }
+    },
+    {
+      "action": "stage",
+      "searches": 42400,
+      "minutes": 8480,
+      "money": 106510,
+      "knowledge": 28,
+      "prestige": 9,
+      "rank": 2,
+      "species": "eu_esp_0637",
+      "stage": 5,
+      "cost": {
+        "money": 1000,
+        "knowledge": 10000
+      }
+    },
+    {
+      "action": "publication",
+      "searches": 42400,
+      "minutes": 8480,
+      "money": 106600,
+      "knowledge": 28,
+      "prestige": 10,
+      "rank": 2,
+      "species": "eu_esp_0637",
+      "before": {
+        "money": 106510,
+        "knowledge": 28,
+        "prestige": 9,
+        "rank": 2
+      }
+    },
+    {
+      "action": "europe",
+      "searches": 42400,
+      "minutes": 8480,
+      "money": 106600,
+      "knowledge": 28,
+      "prestige": 10,
+      "rank": 2,
+      "region": "HX-01-11",
+      "arrived": true
+    }
+  ]
+}
