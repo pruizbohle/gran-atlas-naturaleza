@@ -1,0 +1,84 @@
+"""Package the frozen BAL-01B.3 runs and compare them with the prior policies."""
+from collections import defaultdict
+from pathlib import Path
+import csv
+import json
+import math
+import statistics
+import sys
+
+workspace=Path(sys.argv[1])
+out=Path('docs/bal01b3')
+historical=json.loads(Path('docs/bal01geo/comparacion.json').read_text())
+paths=[
+ *(workspace/f'original-{seed}-clock.json' for seed in (29,31)),
+ *(workspace/f'objetivos-{seed}-reserva.json' for seed in (29,31))
+]
+paths.extend(sorted(path for path in (workspace/'day1').glob('*.json') if '.checkpoint-' not in path.name))
+for seed,extensions in [(29,(30,14)),(31,(7,))]:
+    longer=next((workspace/f'objetivos-{seed}-dia{days}.json' for days in extensions
+                 if (workspace/f'objetivos-{seed}-dia{days}.json').exists()),None)
+    if longer is not None:
+        paths.remove(workspace/f'objetivos-{seed}-reserva.json')
+        paths.append(longer)
+data=[json.loads(path.read_text()) for path in paths]
+assert all(doc['tree']==historical['tree'] for doc in data)
+runs=[doc['result'] for doc in data]+[run for run in historical['runs'] if run['policy']!='original']
+rows=[]
+metrics=('sightings','discovered','identified','monographs','prestige','rank','research','regions','visited',
+ 'money','knowledge','activeSeconds','offlineEligibleSeconds','offlineDiscardedSeconds')
+for run in runs:
+    for horizon,reading in run['snapshots'].items():
+        row=dict(policy=run['policy'],seed=run['seed'],horizon=horizon)
+        row.update({key:reading[key] for key in metrics})
+        for channel in ('manual','auto','auto_active','auto_offline','auto_processed_active','auto_processed_offline'):
+            for metric in ('attempts','sightings','knowledge'):
+                row[channel+'_'+metric]=reading['searches'].get(channel,{}).get(metric)
+        row['asiaPieces']=reading['maps']['asia_map_piece']
+        row['asiaMap']=reading['maps']['asia_map']
+        assert row['sightings']==(row['manual_sightings'] or 0)+(row['auto_sightings'] or 0)
+        if row['auto_active_sightings'] is not None or row['auto_offline_sightings'] is not None:
+            assert row['auto_sightings']==(row['auto_active_sightings'] or 0)+(row['auto_offline_sightings'] or 0)
+        rows.append(row)
+grouped=defaultdict(list)
+for row in rows:
+    for key,value in row.items():
+        if key not in {'policy','seed','horizon'} and value is not None:
+            grouped[row['policy'],row['horizon'],key].append(value)
+
+def percentile(values,fraction):
+    position=(len(values)-1)*fraction
+    lower=math.floor(position)
+    return values[lower]+(position-lower)*(values[math.ceil(position)]-values[lower])
+
+stats=[]
+for (policy,horizon,key),values in sorted(grouped.items()):
+    values.sort()
+    stats.append(dict(policy=policy,horizon=horizon,metric=key,n=len(values),
+      mean=statistics.mean(values),median=statistics.median(values),p05=percentile(values,.05),
+      p25=percentile(values,.25),p75=percentile(values,.75),p95=percentile(values,.95),
+      min=values[0],max=values[-1],sd=statistics.stdev(values) if len(values)>1 else None))
+
+curve=[]
+for horizon in ('5min','firstSession','day1','day3','day7','day14','day30'):
+    line={policy:statistics.median(values) for policy in
+        ('original','equilibrada','geografica','objetivos')
+        if (values:=grouped.get((policy,horizon,'identified')))}
+    if line:
+        curve.append(dict(horizonte=horizon,**line))
+absence=json.loads((out/'ausencias.json').read_text())
+automation=json.loads((out/'automatizacion.json').read_text())['rows']
+maps=json.loads((out/'mapas-distribuciones.json').read_text())
+with (out/'prestigio.csv').open() as source:
+    prestige=list(csv.DictReader(source))
+with (out/'conocimiento-fuentes.csv').open() as source:
+    knowledge_sources=list(csv.DictReader(source))
+tables={'Fuentes de conocimiento':knowledge_sources,'Curva':curve,'Por semilla':rows,'Agregados':stats,'Automatización':automation,
+        'Ausencias':absence,'Mapas':maps,'Prestigio':prestige}
+for name,table in [('por-semilla',rows),('agregados',stats),('automatizacion',automation),('ausencias',absence)]:
+    with (out/(name+'.csv')).open('w',newline='') as target:
+        writer=csv.DictWriter(target,fieldnames=list(table[0]))
+        writer.writeheader()
+        writer.writerows(table)
+(out/'resultados.json').write_text(json.dumps(dict(baseline=historical['baseline'],tree=historical['tree'],
+    curve=curve,tables=tables,runs=runs),ensure_ascii=False,separators=(',',':'))+'\n')

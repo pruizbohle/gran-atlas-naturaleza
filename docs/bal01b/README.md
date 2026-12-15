@@ -36,3 +36,7 @@ El cierre verifica que el guardado escrito por el motor coincide con el reloj, l
 ## Continuación BAL-01-GEO y BAL-01B.2
 
 [Diagnóstico, separación manual/automática y comparación de políticas](../bal01geo/informe.md). Se conservan las cohortes y los resultados de BAL-01B.
+
+## Continuación BAL-01B.3
+
+[Pruebas dirigidas, automatización y política con reservas](../bal01b3/informe.md). Se preservan los resultados anteriores como referencia.

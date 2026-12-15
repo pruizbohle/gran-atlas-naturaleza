@@ -25,7 +25,10 @@ function build(save){
 }
 function summarize(h,kind,name){
  const a=h.window.auditAutomation();
- return {kind,name,...a,autoAttemptLimitHour:a.helpers?3600/a.intervalSeconds:0,
+ const attempts=a.helpers?3600/a.intervalSeconds:0;
+ const hit=Math.round(3*a.bonus), miss=Math.round(1.5*a.bonus);
+ return {kind,name,...a,autoAttemptLimitHour:attempts,
+  autoBaseKnowledgePerHourBeforeSaturation:a.autoEligible?attempts*(hit*a.autoChance+miss*(1-a.autoChance)):0,
   autoBaseKnowledgeHit:Math.round(3*a.bonus),autoBaseKnowledgeMiss:Math.round(1.5*a.bonus),
   manualBaseKnowledgeHit:Math.round(5*a.bonus),manualBaseKnowledgeMiss:Math.round(3*a.bonus)};
 }

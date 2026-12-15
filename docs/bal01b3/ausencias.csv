@@ -1,0 +1,29 @@
+hours,system,productionHoursCap,slotOccupiedSeconds,slotIdleSeconds,endedUnclaimedSeconds,returnStatus
+4,expedicion,4,180,14220,0,liquidado por el motor
+4,caravana,4,14400,0,0,liquidado por el motor
+4,excavacion,4,180,14220,14220,reclamable
+4,prospeccion,4,1200,13200,13200,reclamable
+6,expedicion,6,180,21420,0,liquidado por el motor
+6,caravana,6,14400,7200,0,liquidado por el motor
+6,excavacion,6,180,21420,21420,reclamable
+6,prospeccion,6,1200,20400,20400,reclamable
+8,expedicion,8,180,28620,0,liquidado por el motor
+8,caravana,8,14400,14400,0,liquidado por el motor
+8,excavacion,8,180,28620,28620,reclamable
+8,prospeccion,8,1200,27600,27600,reclamable
+10,expedicion,8,180,35820,0,liquidado por el motor
+10,caravana,8,14400,21600,0,liquidado por el motor
+10,excavacion,8,180,35820,35820,reclamable
+10,prospeccion,8,1200,34800,34800,reclamable
+12,expedicion,8,180,43020,0,liquidado por el motor
+12,caravana,8,14400,28800,0,liquidado por el motor
+12,excavacion,8,180,43020,43020,reclamable
+12,prospeccion,8,1200,42000,42000,reclamable
+24,expedicion,8,180,86220,0,liquidado por el motor
+24,caravana,8,14400,72000,0,liquidado por el motor
+24,excavacion,8,180,86220,86220,reclamable
+24,prospeccion,8,1200,85200,85200,reclamable
+72,expedicion,8,180,259020,0,liquidado por el motor
+72,caravana,8,14400,244800,0,liquidado por el motor
+72,excavacion,8,180,259020,259020,reclamable
+72,prospeccion,8,1200,258000,258000,reclamable
