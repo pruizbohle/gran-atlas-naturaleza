@@ -1145,7 +1145,11 @@
         "autoCensus": 1,
         "helpers": 0,
         "offlineMs": 28800000,
-        "autoSpeciesHourlyCap": 100
+        "autoSpeciesHourlyCap": 100,
+        "voyages": 2,
+        "excavations": 1,
+        "relictSurveys": 1,
+        "museumCapacity": 3
       }
     ],
     "effectiveFixtures": [
@@ -1159,7 +1163,11 @@
         "autoCensus": 1,
         "helpers": 0,
         "offlineMs": 28800000,
-        "autoSpeciesHourlyCap": 100
+        "autoSpeciesHourlyCap": 100,
+        "voyages": 2,
+        "excavations": 1,
+        "relictSurveys": 1,
+        "museumCapacity": 3
       },
       {
         "fixture": "B-intermedia",
@@ -1171,7 +1179,11 @@
         "autoCensus": 2,
         "helpers": 1,
         "offlineMs": 28800000,
-        "autoSpeciesHourlyCap": 100
+        "autoSpeciesHourlyCap": 100,
+        "voyages": 5,
+        "excavations": 4,
+        "relictSurveys": 3,
+        "museumCapacity": 12
       },
       {
         "fixture": "C-avanzada",
@@ -1183,7 +1195,11 @@
         "autoCensus": 2,
         "helpers": 1,
         "offlineMs": 28800000,
-        "autoSpeciesHourlyCap": 100
+        "autoSpeciesHourlyCap": 100,
+        "voyages": 5,
+        "excavations": 4,
+        "relictSurveys": 3,
+        "museumCapacity": 25
       },
       {
         "fixture": "D-final-mec09b",
@@ -1195,7 +1211,11 @@
         "autoCensus": 2,
         "helpers": 1,
         "offlineMs": 28800000,
-        "autoSpeciesHourlyCap": 100
+        "autoSpeciesHourlyCap": 100,
+        "voyages": 5,
+        "excavations": 4,
+        "relictSurveys": 4,
+        "museumCapacity": 25
       }
     ],
     "researchFloors": [
@@ -1996,6 +2016,43 @@
         "Océanos": "acreditación posterior en cadena",
         "Océanos profundos": "acreditación posterior en cadena",
         "Fosas abisales": "sin acreditación posterior en cadena"
+      }
+    ],
+    "knowledgeStages": [
+      {
+        "stage": 1,
+        "sightings": 10,
+        "libras": 10,
+        "knowledge": 100,
+        "label": "Conocer la zona donde vive"
+      },
+      {
+        "stage": 2,
+        "sightings": 50,
+        "libras": 50,
+        "knowledge": 500,
+        "label": "Identificar su nombre científico"
+      },
+      {
+        "stage": 3,
+        "sightings": 100,
+        "libras": 100,
+        "knowledge": 1000,
+        "label": "Documentar actividad y conducta"
+      },
+      {
+        "stage": 4,
+        "sightings": 200,
+        "libras": 500,
+        "knowledge": 5000,
+        "label": "Estudiar alimentación o dimorfismo"
+      },
+      {
+        "stage": 5,
+        "sightings": 500,
+        "libras": 1000,
+        "knowledge": 10000,
+        "label": "Completar monografía"
       }
     ],
     "cartography": [

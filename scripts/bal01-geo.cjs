@@ -10,12 +10,15 @@ const app=fs.readFileSync('www/js/app.js','utf8').replace(/\n\}\)\(\);\s*$/, `
 window.geo={craft:id=>recipePlan3400(id), maps:CARTOGRAPHY3400, sources:id=>inventorySources3400(id),
 effects:()=>({knowledge:knowledgeBonus(),autoInterval:autoInterval(),manualChance:manualSearchChance(),
  autoChance:automaticSearchChance(),manualCensus:researchCensusCount('manual'),autoCensus:researchCensusCount('auto'),
- helpers:state.helpers,offlineMs:MAX_OFFLINE_MS,autoSpeciesHourlyCap:MAX_AUTOMATIC_SIGHTINGS_PER_SPECIES_PER_HOUR}),
+ helpers:state.helpers,offlineMs:MAX_OFFLINE_MS,autoSpeciesHourlyCap:MAX_AUTOMATIC_SIGHTINGS_PER_SPECIES_PER_HOUR,
+ voyages:maxVoyages(),excavations:maxExcavations(),relictSurveys:maxRelictSurveys(),museumCapacity:museumCapacity()}),
+ knowledgeStages:()=>THRESHOLDS.map((sightings,index)=>({stage:index+1,sightings,libras:SPECIES_MONEY_COSTS[index],
+  knowledge:SPECIES_KNOWLEDGE_COSTS[index],label:STAGE_LABELS[index]})),
 gates:CONTINENT_RULES3300};
 })();
 `);
 const {g,window}=make({app,full:true,headless:true,now:Date.UTC(2027,2,1)});
-const {maps,effects,gates,sources}=window.geo;
+const {maps,effects,gates,sources,knowledgeStages}=window.geo;
 const samples=[{fixture:'original',...effects()}];
 for(const name of ['B-intermedia','C-avanzada','D-final-mec09b']){
  const saved=JSON.parse(fs.readFileSync('docs/mec09c/saves/'+name+'.json','utf8'));
@@ -54,7 +57,7 @@ const researchFloors=research.map(node=>{
 });
 const d={reference:'f999f6940f81a8542f16db43f3864d4bf54d383e',tree,tables:{mapSources,objects,research,
  geographicGates:Object.entries(gates).map(([continent,requirements])=>({continent,...requirements})),
- effectiveInitial:[effects()],effectiveFixtures:samples,researchFloors,cartography:maps}};
+ effectiveInitial:[effects()],effectiveFixtures:samples,researchFloors,knowledgeStages:knowledgeStages(),cartography:maps}};
 fs.writeFileSync('docs/bal01geo/motor.json',JSON.stringify(d,null,2)+'\n');
 for(const [name,rows] of Object.entries(d.tables)){
  const keys=[...new Set(rows.flatMap(Object.keys))];

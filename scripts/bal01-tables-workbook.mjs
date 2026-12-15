@@ -25,8 +25,9 @@ for(const [name,rows] of Object.entries(tables)){
 }
 if(data.curve?.length){
  const sheet=book.worksheets.getItem('Curva');
- const chart=sheet.charts.add('line',sheet.getRange('A1:B'+(data.curve.length+1)));
- chart.title='Fauna descubierta · referencia regular';
+ const columns=Object.keys(data.curve[0]).length;
+ const chart=sheet.charts.add('line',sheet.getRangeByIndexes(0,0,data.curve.length+1,columns));
+ chart.title=columns>2?'Descubrimientos por política · perfil regular':'Fauna descubierta · referencia regular';
  chart.setPosition('D2','K15');
 }
 book.recalculate();

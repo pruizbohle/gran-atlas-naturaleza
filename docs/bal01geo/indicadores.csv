@@ -1,0 +1,16 @@
+indicador,estado,dato_o_limite
+Mecánicas por continente,parcial,Matriz de acceso preliminar con filas pendientes
+Investigaciones por continente,parcial,Acreditaciones declaradas y dependencias; falta viabilidad por materiales
+Novedades por etapa,conceptual,Alternativas para revisión
+Tiempo hasta el siguiente mapa,censurado,Contadores observados sin fecha artificial
+Tiempo entre desbloqueos,censurado,Esperar transiciones de continente
+Bloqueo cartográfico,parcial,Stock y tabla de fuentes; falta separar desconocimiento de ruta y falta de recursos
+Fragmentos adelantados,parcial,Fuentes declaradas y probabilidad por llamada; muestras insuficientes
+Objetos avanzados,parcial,Recetas y fuentes visibles; falta ejecutar todas las cadenas
+Decisiones nuevas por continente,pendiente,Falta transición validada
+Utilidad de actividades anteriores,conceptual,Prueba de compatibilidad propuesta
+Prestigio por fuente,parcial,Saldos por acción registrada y regla de monografías
+Conocimiento por fuente,parcial,Encuentros por canal y delta en acciones; falta conciliación de otros subsistemas
+Tiempo de identificación,parcial,Acciones y presupuesto de decisión en la traza
+Tiempo de exploración,parcial,Sesiones y coste de acciones; falta atribución al navegar
+Estancamiento territorial,parcial,Contraste de políticas de corto plazo sin prueba de todas las rutas

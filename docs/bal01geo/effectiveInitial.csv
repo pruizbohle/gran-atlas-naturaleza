@@ -1,2 +1,2 @@
-knowledge,autoInterval,manualChance,autoChance,manualCensus,autoCensus,helpers,offlineMs,autoSpeciesHourlyCap
-"1","5","0.5","0","1","1","0","28800000","100"
+knowledge,autoInterval,manualChance,autoChance,manualCensus,autoCensus,helpers,offlineMs,autoSpeciesHourlyCap,voyages,excavations,relictSurveys,museumCapacity
+"1","5","0.5","0","1","1","0","28800000","100","2","1","1","3"

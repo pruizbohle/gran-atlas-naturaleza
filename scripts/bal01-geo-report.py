@@ -16,7 +16,7 @@ for file in sorted(args.runs.glob('*.json')):
     run=data['result']
     key=(data['policy'],run['seed'])
     if key not in runs or run['days']>runs[key][1]['days']:
-        runs[key]=(data['tree'],run)
+        runs[key]=(data['tree'],dict(run,policy=data['policy']))
 rows=[]
 groups=defaultdict(list)
 for (policy,seed),(tree,run) in sorted(runs.items()):
@@ -25,6 +25,12 @@ for (policy,seed),(tree,run) in sorted(runs.items()):
         for channel in ('manual','auto'):
             for metric in ('attempts','encounters','multiSpecies','sightings','knowledge','helpersMax','knowledgeMultiplierMax'):
                 row[channel+'_'+metric]=shot['searches'].get(channel,{}).get(metric,0)
+        for channel in ('manual','auto'):
+            attempts=row[channel+'_attempts']
+            row[channel+'_sightingsPerAttempt']=row[channel+'_sightings']/attempts if attempts else None
+            row[channel+'_knowledgePerAttempt']=row[channel+'_knowledge']/attempts if attempts else None
+            sightings=row[channel+'_sightings']
+            row[channel+'_knowledgePerSighting']=row[channel+'_knowledge']/sightings if sightings else None
         row['searchKnowledge']=row['manual_knowledge']+row['auto_knowledge']
         row['sightingsResidual']=row['sightings']-row['manual_sightings']-row['auto_sightings']
         row.update(shot['maps'])
@@ -33,7 +39,9 @@ for (policy,seed),(tree,run) in sorted(runs.items()):
 stats=[]
 for (policy,horizon),cohort in sorted(groups.items()):
     for metric in (k for k in cohort[0] if k not in ('policy','seed','horizon')):
-        values=sorted(row[metric] for row in cohort)
+        values=sorted(row[metric] for row in cohort if row[metric] is not None)
+        if not values:
+            continue
         def percentile(p):
             pos=p*(len(values)-1)
             lo=int(pos)
