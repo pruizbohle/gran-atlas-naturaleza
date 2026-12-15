@@ -15,3 +15,13 @@ Los valores declarados proceden de las tablas que carga el arnés. La pestaña `
 La costa británica declara £55 por excavación y 3 % por garra. La Cuenca Alpina declara £135 y 7,5 %. El coste esperado por garra en modalidad base es £1.833,33 frente a £1.800 respectivamente. Con Preparación de especímenes, al sumar cinco puntos porcentuales, los costes pasan a £687,50 y £1.080. La comparación excluye conocimiento, acceso, duración, ocupación, otras recompensas y tiradas adicionales. Por tanto, una ventaja puntual para un material no determina una política dominante.
 
 Los guijarros se compran por £30 tras habilitar el comercio con Astillero. También constan en el cargamento de Cabotaje de suministros y en las tablas de hallazgos de costa y Alpes. La prueba PALEO-01 compra guijarros mediante la operación ordinaria del motor y completa los 30 montajes. La prueba de alcanzabilidad se reprodujo sobre este árbol.
+
+El caso reproducido utilizó la semilla `0x507001` y reunió 1.650 fragmentos, 6 cráneos, 83 dientes, 20 guijarros, 9 garras y 9 huellas. El tiempo de 144,82 h es virtual y deriva de la política de excavación continua con financiación por subvención. No estima cuánto tardaría un jugador con sesiones. [Salida reproducible](paleo-reproduccion.json)
+
+```sh
+ATLAS_PALEO_METRICS=1 node --test --test-name-pattern='completa los 30 montajes' tests/paleo01.test.cjs
+```
+
+Como control aritmético, seis cráneos con probabilidad constante de 0,004 por excavación tardan en promedio 1.500 tiradas. Bajo ese modelo binomial, la probabilidad de seguir con menos de seis tras 2.496 tiradas es aproximadamente 6,73 %. El cálculo solo describe cráneos con tiradas independientes y probabilidad constante. Los 2.497 del ensayo corresponden al conjunto de ingredientes, y el dato observado por sí solo no demuestra una diferencia de reglas.
+
+La [comparación por yacimiento y material](yacimientos.csv) desglosa coste monetario, conocimiento y segundos de trabajo por unidad esperada en modalidad normal. Presenta tanto la base como Preparación de especímenes. El escenario preparado mantiene constantes los demás modificadores, incluido el nivel de excavación. El coste del terreno, el tiempo de ranura libre, los extras de modalidad y las restricciones de acceso se interpretan aparte.

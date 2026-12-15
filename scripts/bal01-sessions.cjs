@@ -14,7 +14,7 @@ const total = obj => Object.values(obj||{}).reduce((sum,value)=>sum+Number(value
 const count = obj => Object.values(obj||{}).filter(Boolean).length;
 const times = {claim:12, launch:18, consult:45, decision:48, search:12, close:25};
 
-function run(name,seed,days) {
+function run(name,seed,days,onHorizon=()=>{}) {
  const profile=profiles[name];
  assert.ok(profile);
  const clock=random((seed ^ 0x97ed011)>>>0);
@@ -151,7 +151,10 @@ function run(name,seed,days) {
    sessions.push(session);
    if(sessions.length===1)snapshots.firstSession={at:h.now,...snapshot()};
   }
-  if([1,3,7,14,30,60,90,180,365,540].includes(day+1))snapshots['day'+(day+1)]={at:h.now,...snapshot()};
+  if([1,3,7,14,30,60,90,180,365,540].includes(day+1)){
+   snapshots['day'+(day+1)]={at:h.now,...snapshot()};
+   onHorizon({profile:name,seed,days:day+1,sessions,actions,expenses,snapshots,final:snapshots['day'+(day+1)]});
+  }
  }
  assert.equal(s.lastTick,h.now);
  const saved=JSON.parse(h.store.gran_atlas_v05);
@@ -169,6 +172,13 @@ if(require.main===module){
  const tree=execFileSync('git',['rev-parse','HEAD:www'],{encoding:'utf8'}).trim();
  assert.equal(tree,execFileSync('git',['rev-parse','f999f694:www'],{encoding:'utf8'}).trim());
  assert.equal(execFileSync('git',['status','--porcelain','--','www'],{encoding:'utf8'}).trim(),'');
- const runs=(name?[name]:Object.keys(profiles)).map(profile=>run(profile,seed,days));
- fs.writeFileSync(out,JSON.stringify({baseline:'f999f6940f81a8542f16db43f3864d4bf54d383e',tree,times,runs},null,2)+'\n');
+ const data=runs=>({baseline:'f999f6940f81a8542f16db43f3864d4bf54d383e',tree,times,runs});
+ const encode=payload=>JSON.stringify(payload,null,2)+'\n';
+ const runs=(name?[name]:Object.keys(profiles)).map(profile=>run(profile,seed,days,checkpoint=>{
+  if(days<=1||!name)return;
+  const file=out+'.checkpoint-'+checkpoint.days+'.json';
+  fs.writeFileSync(file+'.tmp',encode({...data([checkpoint]),checkpoint:true}));
+  fs.renameSync(file+'.tmp',file);
+ }));
+ fs.writeFileSync(out,encode(data(runs)));
 }

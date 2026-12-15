@@ -26,7 +26,7 @@ for(const [name,rows] of Object.entries(tables)){
 if(data.curve?.length){
  const sheet=book.worksheets.getItem('Curva');
  const chart=sheet.charts.add('line',sheet.getRange('A1:B'+(data.curve.length+1)));
- chart.titleText='Fauna descubierta · referencia regular';
+ chart.title='Fauna descubierta · referencia regular';
  chart.setPosition('D2','K15');
 }
 book.recalculate();

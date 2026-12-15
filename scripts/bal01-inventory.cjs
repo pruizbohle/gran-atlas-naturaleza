@@ -1,5 +1,6 @@
 'use strict';
 const fs=require('node:fs');
+const path=require('node:path');
 const assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
 const {make}=require('../tests/helpers/mec01-game.cjs');
@@ -55,3 +56,18 @@ assert.equal(tables.market.find(item=>item.id==='river_pebble').cost,30);
 const out=process.argv[2];
 assert.ok(out,'Indica el archivo JSON de salida');
 fs.writeFileSync(out,JSON.stringify({baseline,tree,tables},null,2)+'\n');
+
+const columns=['yacimiento','region','investigacion','escenario','material','unidades_esperadas',
+ 'libras','conocimiento','segundos','libras_por_unidad','conocimiento_por_unidad','segundos_por_unidad'];
+const costs=archaeology.flatMap(site=>[
+ ['fragmento',site.meanFragments,site.meanFragments],
+ ['diente',site.tooth,site.tooth],
+ ['huella',site.track,site.preparedTrack],
+ ['garra',site.claw,site.preparedClaw],
+ ['craneo',site.skull,site.skull]
+].flatMap(([material,base,prepared])=>[['base',base],['preparacion_especimenes',prepared]]
+ .map(([scenario,expected])=>[site.id,site.region,site.reqResearch||'',scenario,material,expected,
+  site.money,site.knowledge,site.seconds,
+  ...[site.money,site.knowledge,site.seconds].map(cost=>Number((cost/expected).toFixed(4)))
+ ])));
+fs.writeFileSync(path.join(path.dirname(out),'yacimientos.csv'),[columns,...costs].map(row=>row.join(',')).join('\n')+'\n');
