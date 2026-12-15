@@ -32,3 +32,7 @@ Los percentiles de recuentos usan interpolación lineal y la dispersión es la d
 Para BAL-01C conviene consolidar primero decisiones de navegación y uso de modalidades visibles, separar capacidad físicamente disponible de capacidad bloqueada por requisitos, instrumentar el detalle de fuentes de conocimiento y comprobar guardado y recarga explícita entre sesiones. El piloto no mide eficacia de uso de todas las investigaciones, valor subjetivo de recompensas, utilidad de todos los duplicados, impacto de rangos tardíos ni colas de legendarios y relictos.
 
 El cierre verifica que el guardado escrito por el motor coincide con el reloj, las libras y el conocimiento en memoria. La recarga entre sesiones sigue fuera de esta prueba. Las corridas individuales de varios días escriben cortes acumulados reutilizables para el análisis aunque se interrumpa el proceso. Un corte conserva resultados ya medidos, no la imagen íntegra del ejecutor para reanudar la trayectoria.
+
+## Continuación BAL-01-GEO y BAL-01B.2
+
+[Diagnóstico, separación manual/automática y comparación de políticas](../bal01geo/informe.md). Se conservan las cohortes y los resultados de BAL-01B.
