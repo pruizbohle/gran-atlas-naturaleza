@@ -1,0 +1,170 @@
+'use strict';
+const fs = require('node:fs');
+const {execFileSync} = require('node:child_process');
+const assert = require('node:assert/strict');
+const {make} = require('../tests/helpers/mec01-game.cjs');
+const profiles = require('../docs/bal01b/perfiles.json');
+const dayMs = 86400000;
+const base = Date.UTC(2027,2,1);
+const random = seed => () => {
+ seed = (Math.imul(seed,1664525)+1013904223)>>>0;
+ return seed / 2**32;
+};
+const total = obj => Object.values(obj||{}).reduce((sum,value)=>sum+Number(value||0),0);
+const count = obj => Object.values(obj||{}).filter(Boolean).length;
+const times = {claim:12, launch:18, consult:45, decision:48, search:12, close:25};
+
+function run(name,seed,days) {
+ const profile=profiles[name];
+ assert.ok(profile);
+ const clock=random((seed ^ 0x97ed011)>>>0);
+ const pick=(lo,hi)=>lo+Math.floor(clock()*(hi-lo+1));
+ const h=make({now:base,headless:true,full:true,rng:random(seed)});
+ h.window.confirm=()=>true;
+ const g=h.g, s=g.state, camp=h.x.AtlasCampMEC02, society=h.x.AtlasMEC04;
+ const cap=g.MAX_OFFLINE_MS;
+ const snapshots={}, sessions=[], actions={}, expenses={};
+ let active=0, offline=0, lost=0, first=null, session=null, idleDig=0, blockedDig=0;
+ const snapshot=()=>({
+  activeSeconds:active, offlineEligibleSeconds:offline, offlineDiscardedSeconds:lost,
+  idleDigSlotSeconds:idleDig, readyButUnclaimedDigSlotSeconds:blockedDig,
+  discovered:count(s.discovered),identified:Object.values(s.stages||{}).filter(n=>n>=1).length,
+  sightings:total(s.sightings),monographs:count(s.published), regions:count(s.regionUnlocked),
+  visited:count(s.regionsVisited), research:g.RESEARCH_NODES.filter(n=>s.purchases[n.id]).length,
+  rank:society.rank(s), prestige:s.prestige,money:s.money,knowledge:s.knowledge,
+  pieces:count(s.collectionRegistry?.pieces), mounts:g.MUSEUM_FOSSIL_RECIPES.filter(m=>m.unique&&s.museum.collections[m.id]).length,
+  legendary:count(s.legendaryFound),relicts:count(s.museum.relicts),income:{...s.moneyLedger?.bySource},
+  camp:{...s.camp?.levels}, digs:s.museum.excavations.length, voyages:s.voyages.length
+ });
+ function advance(at) {
+  assert.ok(at>=h.now);
+  const cutoff=first===null?null:first+300000;
+  if(!snapshots['5min']&&session?.start===first&&h.now<cutoff&&at>=cutoff){
+   h.now=cutoff;
+   g.tick();
+   snapshots['5min']={at:cutoff,...snapshot(),activeSeconds:(cutoff-first)/1000};
+  }
+  h.now=at;
+  g.tick();
+ }
+ function spend(kind,operation,key=kind) {
+  const seconds=times[kind];
+  if(h.now+seconds*1000>session.end-times.close*1000)return false;
+  const beforeMoney=s.money,beforeKnowledge=s.knowledge;
+  if(operation()===false)return false;
+  const expense=expenses[key]??={money:0,knowledge:0};
+  expense.money+=Math.max(0,beforeMoney-s.money);
+  expense.knowledge+=Math.max(0,beforeKnowledge-s.knowledge);
+  active+=seconds;
+  actions[key]=(actions[key]||0)+1;
+  session.actions++;
+  advance(h.now+seconds*1000);
+  return true;
+ }
+ const regions=id=>g.REGIONS.find(r=>r.id===id);
+ const readyCraft=()=>Object.keys(g.RECIPES).find(id=>!s.craftedItems?.[id]&&g.canCraft(id));
+ const install=()=>['shipyard','workshop','excavations','caravan','surveys']
+  .find(id=>camp.check(s,id).ok);
+ function decide() {
+  const research=()=> {
+   let nodes=g.RESEARCH_NODES.filter(n=>g.canBuy(n)&&(!s.purchases[n.id]||n.repeat));
+   if(name==='fauna')nodes=nodes.filter(n=>/manual|explor|prism|avist|natural|campo/i.test(n.id+' '+n.name));
+   if(name==='museo')nodes=nodes.filter(n=>/paleo|muse|excav|capacitacion|astillero/i.test(n.id+' '+n.name));
+   if(name==='intensivo')nodes.sort((a,b)=>(a.money+a.knowledge)-(b.money+b.knowledge));
+   return nodes.length&&spend('decision',()=>{const n=nodes[0], before=s.purchases[n.id];g.buyNode(n.id);return s.purchases[n.id]!==before;},'research');
+  };
+  const notebook=()=>{
+   const id=Object.keys(s.discovered).filter(id=>s.discovered[id]&&!s.published[id])
+    .sort((a,b)=>((s.stages[b]||0)-(s.stages[a]||0))||((s.sightings[b]||0)-(s.sightings[a]||0)))[0];
+   if(!id)return false;
+   return spend('decision',()=>{
+    const before=s.stages[id]||0;
+    if(before>=5)g.publishMonograph(id);else g.advanceSpecies(id);
+    return !!s.published[id]||(s.stages[id]||0)>before;
+   },'notebook');
+  };
+  const craft=()=>{const id=readyCraft();return id&&spend('decision',()=>!!g.craftItem(id),'craft');};
+  const mount=()=>g.MUSEUM_FOSSIL_RECIPES.filter(r=>r.unique&&!s.museum.collections[r.id])
+   .some(r=>spend('decision',()=>!!g.craftMuseumFossil(r.id,1),'mount'));
+  const rank=()=>spend('decision',()=>{const old=society.rank(s);g.mec02Action('mec04-ascend','');return society.rank(s)>old;},'rank');
+  const upgrade=()=>{const id=install();return id&&spend('decision',()=>{const old=camp.level(s,id);g.mec02Action('mec02-upgrade',id);return camp.level(s,id)>old;},'camp');};
+  const explore=()=>{
+   const target=g.REGIONS.find(r=>!s.regionUnlocked[r.id]&&g.regionRequirementsMet(r));
+   return target&&spend('decision',()=>{g.unlockRegion(target.id);return !!s.regionUnlocked[target.id];},'unlock');
+  };
+  const plans={
+   casual:[research,notebook,rank],
+   regular:[rank,explore,research,upgrade,notebook,craft],
+   intensivo:[rank,explore,research,upgrade,craft,notebook],
+   completista:[rank,explore,notebook,mount,craft,research],
+   fauna:[notebook,explore,research,rank],
+   museo:[mount,upgrade,craft,research,rank]
+  };
+  return plans[name].some(operation=>operation());
+ }
+ for(let day=0;day<days;day++){
+  const n=pick(...profile.sessions);
+  let hours=profile.hours ? profile.hours.map((minute,i)=>minute+pick(-profile.jitter[i],profile.jitter[i]))
+   : Array.from({length:n},(_,i)=>450+Math.round(i*870/(n-1))+pick(-25,25));
+  while(hours.length>n)hours.splice(pick(0,hours.length-1),1);
+  for(const minute of hours){
+   const start=base+day*dayMs+minute*60000, duration=pick(...profile.minutes)*60000;
+   if(first===null)first=start;
+   const gap=start-h.now;
+   assert.ok(gap>=0);
+   if(sessions.length){
+    offline+=Math.min(gap,cap)/1000;
+    lost+=Math.max(0,gap-cap)/1000;
+    const jobs=s.museum.excavations;
+    const occupied=jobs.reduce((sum,job)=>sum+Math.max(0,Math.min(start,job.endAt)-h.now),0);
+    idleDig+=Math.max(0,g.maxExcavations()*gap-occupied)/1000;
+    blockedDig+=jobs.reduce((sum,job)=>sum+Math.max(0,start-Math.max(h.now,job.endAt)),0)/1000;
+   }
+   advance(start);
+   session={day:day+1,start,end:start+duration,actions:0,gapSeconds:sessions.length?gap/1000:0};
+   for(const job of [...s.museum.excavations])if(job.endAt<=h.now)
+    spend('claim',()=>g.collectExcavation(job.id,h.now),'collect_dig');
+   for(const job of [...s.museum.relictSurveys])if(job.endAt<=h.now)
+    spend('claim',()=>g.collectRelictSurvey(job.id,h.now),'collect_relict');
+   const launchLimit=name==='intensivo'?4:name==='casual'?1:2;
+   for(let i=0;i<launchLimit;i++){
+    const site=g.MUSEUM_DIG_SITES.find(d=>g.canStartExcavation(d.id));
+    if(name!=='fauna'&&site&&spend('launch',()=>g.startExcavation(site.id,h.now),'dig'))continue;
+    const route=name==='fauna'?null:g.VOYAGES.find(v=>g.voyageRoute3280(v).ready);
+    if(route&&spend('launch',()=>!!g.sail(route.id),'voyage'))continue;
+    const trade=name==='fauna'?null:g.TRADE_ROUTES.find(r=>g.tradeCanStart3300(r.id));
+    if(trade&&spend('launch',()=>!!g.startTrade3300(trade.id),'trade'))continue;
+    break;
+   }
+   spend('consult',()=>true);
+   spend('claim',()=>{const m=s.money;g.requestGrant();return s.money>m;},'grant');
+   for(let i=0;i<profile.decisions;i++)if(!decide())break;
+   if(['fauna','completista'].includes(name)){
+    const known=regions(s.currentRegion);
+    const target=g.REGIONS.find(r=>r.id!==known?.id&&g.regionAccessible(r)&&r.species.some(id=>!s.discovered[id]));
+    if(target)spend('decision',()=>{g.setRegion(target.id);return s.currentRegion===target.id;},'travel');
+   }
+   const fieldLimit=h.now+duration*profile.fieldShare;
+   while(h.now+times.search*1000<=fieldLimit && spend('search',()=>{g.encounter('manual',h.now,false);},'search')){}
+   active+=(session.end-h.now)/1000;
+   advance(session.end);
+   sessions.push(session);
+   if(sessions.length===1)snapshots.firstSession={at:h.now,...snapshot()};
+  }
+  if([1,3,7,14,30,60,90,180,365,540].includes(day+1))snapshots['day'+(day+1)]={at:h.now,...snapshot()};
+ }
+ assert.equal(s.lastTick,h.now);
+ return {profile:name,seed,days,sessions,actions,expenses,snapshots,final:snapshot()};
+}
+
+module.exports={run,times};
+if(require.main===module){
+ const [out,daysText='1',seedText='29',name]=process.argv.slice(2);
+ const days=Number(daysText),seed=Number(seedText);
+ assert.ok(out&&Number.isInteger(days)&&days>=1&&days<=540&&Number.isInteger(seed)&&seed>=0&&seed<=0xffffffff);
+ const tree=execFileSync('git',['rev-parse','HEAD:www'],{encoding:'utf8'}).trim();
+ assert.equal(tree,execFileSync('git',['rev-parse','f999f694:www'],{encoding:'utf8'}).trim());
+ assert.equal(execFileSync('git',['status','--porcelain','--','www'],{encoding:'utf8'}).trim(),'');
+ const runs=(name?[name]:Object.keys(profiles)).map(profile=>run(profile,seed,days));
+ fs.writeFileSync(out,JSON.stringify({baseline:'f999f6940f81a8542f16db43f3864d4bf54d383e',tree,times,runs},null,2)+'\n');
+}

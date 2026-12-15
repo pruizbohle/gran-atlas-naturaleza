@@ -1,0 +1,8 @@
+{
+ "casual":{"sessions":[1,2],"minutes":[3,6],"hours":[450,1320],"jitter":[45,45],"decisions":1,"fieldShare":0.40},
+ "regular":{"sessions":[3,4],"minutes":[8,12],"hours":[450,750,1080,1320],"jitter":[45,45,60,45],"decisions":2,"fieldShare":0.40},
+ "intensivo":{"sessions":[6,10],"minutes":[10,20],"decisions":4,"fieldShare":0.50},
+ "completista":{"sessions":[3,5],"minutes":[12,20],"decisions":3,"fieldShare":0.40},
+ "fauna":{"sessions":[3,4],"minutes":[8,15],"hours":[450,750,1080,1320],"jitter":[45,45,60,45],"decisions":2,"fieldShare":0.70},
+ "museo":{"sessions":[3,4],"minutes":[10,20],"hours":[450,750,1080,1320],"jitter":[45,45,60,45],"decisions":4,"fieldShare":0.30}
+}
