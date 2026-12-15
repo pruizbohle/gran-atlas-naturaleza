@@ -43,6 +43,16 @@ for run in runs:
         if row['auto_active_sightings'] is not None or row['auto_offline_sightings'] is not None:
             assert row['auto_sightings']==(row['auto_active_sightings'] or 0)+(row['auto_offline_sightings'] or 0)
         rows.append(row)
+by_run={(row['policy'],row['seed'],row['horizon']):row for row in rows}
+paired=[]
+for row in rows:
+    if row['policy'] not in ('objetivos','objetivos_prioridad'):
+        continue
+    peer=by_run.get(('original',row['seed'],row['horizon']))
+    if peer is None:
+        continue
+    paired.append(dict(policy=row['policy'],seed=row['seed'],horizon=row['horizon'],
+      **{metric:row[metric]-peer[metric] for metric in ('discovered','identified','monographs','prestige','research','regions','money','knowledge','asiaPieces')}))
 grouped=defaultdict(list)
 for row in rows:
     for key,value in row.items():
@@ -72,6 +82,24 @@ for horizon in ('5min','firstSession','day1','day3','day7','day14','day30'):
 absence=json.loads((out/'ausencias.json').read_text())
 automation=json.loads((out/'automatizacion.json').read_text())['rows']
 maps=json.loads((out/'mapas-distribuciones.json').read_text())
+milestones=[]
+for run in runs:
+    trace=run.get('trace',[])
+    start=run['sessions'][0]['start']
+    finish=run['sessions'][-1]['end']
+    predicates={
+        'primera monografía':lambda e:e['key']=='notebook' and e['after']['prestige']>e['before']['prestige'],
+        'primer ascenso':lambda e:e['key']=='rank',
+        'fabricación de mapa de Asia':lambda e:e['key']=='craft:asia_map',
+        'compra de Cartografía de Asia':lambda e:e['key']=='research:asia_1',
+        'viaje a Asia':lambda e:e['key']=='travel' and e.get('continent')=='Asia'
+    }
+    for label,predicate in predicates.items():
+        event=next((e for e in trace if e.get('success') and predicate(e)),None)
+        milestones.append(dict(policy=run['policy'],seed=run['seed'],event=label,
+          status='observado' if event else 'censurado',
+          daysSinceFirstSession=(event['at']-start)/86400000 if event else None,
+          observedThroughDays=(finish-start)/86400000))
 blocks=[]
 for run in runs:
     for event in run.get('trace',[]):
@@ -100,9 +128,11 @@ with (out/'prestigio.csv').open() as source:
     prestige=list(csv.DictReader(source))
 with (out/'conocimiento-fuentes.csv').open() as source:
     knowledge_sources=list(csv.DictReader(source))
-tables={'Fuentes de conocimiento':knowledge_sources,'Curva':curve,'Por semilla':rows,'Agregados':stats,'Automatización':automation,
-        'Ausencias':absence,'Bloqueos':blocks,'Mapas':maps,'Prestigio':prestige}
-for name,table in [('por-semilla',rows),('agregados',stats),('automatizacion',automation),('ausencias',absence),('bloqueos',blocks)]:
+with (out/'transiciones.csv').open() as source:
+    transitions=list(csv.DictReader(source))
+tables={'Transiciones':transitions,'Fuentes de conocimiento':knowledge_sources,'Curva':curve,'Por semilla':rows,'Diferencias pareadas':paired,'Agregados':stats,'Automatización':automation,
+        'Ausencias':absence,'Bloqueos':blocks,'Hitos':milestones,'Mapas':maps,'Prestigio':prestige}
+for name,table in [('por-semilla',rows),('agregados',stats),('automatizacion',automation),('ausencias',absence),('bloqueos',blocks),('diferencias-pareadas',paired),('hitos',milestones)]:
     with (out/(name+'.csv')).open('w',newline='') as target:
         writer=csv.DictWriter(target,fieldnames=list(table[0]))
         writer.writeheader()
