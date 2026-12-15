@@ -3,6 +3,8 @@ const fs=require('node:fs');
 
 function makeProbe(){
  const counters={};
+ let phase='active';
+ const activeWindows=[];
  const app=fs.readFileSync('www/js/app.js','utf8').replace(/\n\}\)\(\);\s*$/, `
 const auditedEncounter=encounter;
 encounter=function(...args){
@@ -11,7 +13,7 @@ encounter=function(...args){
  const result=auditedEncounter.apply(this,args);
  const success=(state.encounterSequence||0)!==sequence;
  const entries=success?(context?.deferPresentation?context.latest?.entries:state.lastEncounter?.entries)||[]:[];
- window.geoEncounter(source,entries,state.knowledge-knowledge,knowledgeBonus(),state.helpers);
+ window.geoEncounter(source,entries,state.knowledge-knowledge,knowledgeBonus(),state.helpers,args[1]??Date.now());
  return result;
 };
 })();
@@ -19,8 +21,10 @@ encounter=function(...args){
  return {
   app,
   attach(window){
-   window.geoEncounter=(source,entries,knowledge,bonus,helpers)=>{
-    const row=counters[source]??={attempts:0,encounters:0,multiSpecies:0,sightings:0,knowledge:0,
+   window.geoEncounter=(source,entries,knowledge,bonus,helpers,at)=>{
+    const clockPhase=activeWindows.some(([start,end])=>at>=start&&at<end)?'active':'offline';
+    for(const key of source==='auto'?[source,'auto_'+clockPhase,'auto_processed_'+phase]:[source]){
+    const row=counters[key]??={attempts:0,encounters:0,multiSpecies:0,sightings:0,knowledge:0,
      helpersMax:0,knowledgeMultiplierMax:0};
     row.attempts++;
     row.encounters+=Number(entries.length>0);
@@ -29,8 +33,11 @@ encounter=function(...args){
     row.knowledge+=knowledge;
     row.helpersMax=Math.max(row.helpersMax,helpers||0);
     row.knowledgeMultiplierMax=Math.max(row.knowledgeMultiplierMax,bonus);
+    }
    };
   },
+  addSession:(start,end)=>{activeWindows.push([start,end]);},
+  setPhase:value=>{phase=value;},
   read:()=>JSON.parse(JSON.stringify(counters))
  };
 }
