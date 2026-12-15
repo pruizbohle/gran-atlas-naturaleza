@@ -74,5 +74,6 @@ const regionActions=['Europa','Asia','África','Norteamérica'].map(continent=>{
  return {continent,minPrestige:regions[0]?.unlock.prestige,currentlyEligible:regions.filter(g.regionRequirementsMet).length,
    unlocked:regions.filter(r=>s.regionUnlocked[r.id]).length};
 });
+if(process.argv[3]){g.tick();fs.writeFileSync(process.argv[3],h.store.gran_atlas_v05);}
 console.log(JSON.stringify({seed:31,sourceSeed:29,elapsedSeconds:(h.now-saved.lastTick)/1000,activeSeconds,searches,
  prestige:s.prestige,events,regionActions,atlantic:g.voyageRoute3280(g.VOYAGES.find(v=>v.id==='atlantic_survey'))},null,2));

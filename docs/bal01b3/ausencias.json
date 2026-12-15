@@ -1,0 +1,254 @@
+[
+  {
+    "hours": 4,
+    "system": "expedicion",
+    "productionHoursCap": 4,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 14220,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 4,
+    "system": "caravana",
+    "productionHoursCap": 4,
+    "slotOccupiedSeconds": 14400,
+    "slotIdleSeconds": 0,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 4,
+    "system": "excavacion",
+    "productionHoursCap": 4,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 14220,
+    "endedUnclaimedSeconds": 14220,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 4,
+    "system": "prospeccion",
+    "productionHoursCap": 4,
+    "slotOccupiedSeconds": 1200,
+    "slotIdleSeconds": 13200,
+    "endedUnclaimedSeconds": 13200,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 6,
+    "system": "expedicion",
+    "productionHoursCap": 6,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 21420,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 6,
+    "system": "caravana",
+    "productionHoursCap": 6,
+    "slotOccupiedSeconds": 14400,
+    "slotIdleSeconds": 7200,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 6,
+    "system": "excavacion",
+    "productionHoursCap": 6,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 21420,
+    "endedUnclaimedSeconds": 21420,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 6,
+    "system": "prospeccion",
+    "productionHoursCap": 6,
+    "slotOccupiedSeconds": 1200,
+    "slotIdleSeconds": 20400,
+    "endedUnclaimedSeconds": 20400,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 8,
+    "system": "expedicion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 28620,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 8,
+    "system": "caravana",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 14400,
+    "slotIdleSeconds": 14400,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 8,
+    "system": "excavacion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 28620,
+    "endedUnclaimedSeconds": 28620,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 8,
+    "system": "prospeccion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 1200,
+    "slotIdleSeconds": 27600,
+    "endedUnclaimedSeconds": 27600,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 10,
+    "system": "expedicion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 35820,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 10,
+    "system": "caravana",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 14400,
+    "slotIdleSeconds": 21600,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 10,
+    "system": "excavacion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 35820,
+    "endedUnclaimedSeconds": 35820,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 10,
+    "system": "prospeccion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 1200,
+    "slotIdleSeconds": 34800,
+    "endedUnclaimedSeconds": 34800,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 12,
+    "system": "expedicion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 43020,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 12,
+    "system": "caravana",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 14400,
+    "slotIdleSeconds": 28800,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 12,
+    "system": "excavacion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 43020,
+    "endedUnclaimedSeconds": 43020,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 12,
+    "system": "prospeccion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 1200,
+    "slotIdleSeconds": 42000,
+    "endedUnclaimedSeconds": 42000,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 24,
+    "system": "expedicion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 86220,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 24,
+    "system": "caravana",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 14400,
+    "slotIdleSeconds": 72000,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 24,
+    "system": "excavacion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 86220,
+    "endedUnclaimedSeconds": 86220,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 24,
+    "system": "prospeccion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 1200,
+    "slotIdleSeconds": 85200,
+    "endedUnclaimedSeconds": 85200,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 72,
+    "system": "expedicion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 259020,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 72,
+    "system": "caravana",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 14400,
+    "slotIdleSeconds": 244800,
+    "endedUnclaimedSeconds": 0,
+    "returnStatus": "liquidado por el motor"
+  },
+  {
+    "hours": 72,
+    "system": "excavacion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 180,
+    "slotIdleSeconds": 259020,
+    "endedUnclaimedSeconds": 259020,
+    "returnStatus": "reclamable"
+  },
+  {
+    "hours": 72,
+    "system": "prospeccion",
+    "productionHoursCap": 8,
+    "slotOccupiedSeconds": 1200,
+    "slotIdleSeconds": 258000,
+    "endedUnclaimedSeconds": 258000,
+    "returnStatus": "reclamable"
+  }
+]
