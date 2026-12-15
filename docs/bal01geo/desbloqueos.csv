@@ -1,0 +1,29 @@
+id,etapa_de_acceso,condicion_verificada_o_pendiente
+campo,Islas Británicas,Partida inicial
+cuaderno,Islas Británicas,Fichas por avistamiento y requisitos de etapa
+atlas,Islas Británicas,Mapa disponible; entrar y desbloquear son operaciones distintas
+astillero,Europa,Investigación astillero
+expediciones,Europa,Astillero y requisitos de cada ruta; tabla del inventario BAL-01A
+caravana,Europa,Comparte el desbloqueo Astillero
+comercio,Europa,Astillero y condiciones de cada ruta o compra
+taller,Europa,Nivel I sin bandera de Astillero
+fabricacion,Europa,Receta e inventario; distinguir mejoras y recetas especiales
+excavaciones,Europa,Yacimiento británico en la región inicial y recursos
+prospecciones,Europa,Separar prospección de Campamento y sondeo de indicios del Museo
+museo,Europa,Acceso básico distinto de ampliaciones de ala
+reconstrucciones,Europa,Materiales y recetas; origen geográfico no equivale a compuerta
+gabinetes,Por verificar,Dependen de ala y requisitos de cada gabinete
+sociedad,Europa,Rangos con condiciones distintas
+subvenciones,Europa,Subvención inicial distinta de fondos institucionales
+encargos,Por verificar,Requisitos específicos de perfil rango y encargo
+equipamiento,Europa,Posesión y ranura; las piezas tienen fuentes propias
+artefactos,Por verificar,Fabricación y activación requieren auditoría separada por pieza
+investigaciones,Europa,Incluye dependencias continentales explícitas
+cartografia,Europa,Mapas y acreditaciones permanentes
+legendarios,Por verificar,Condiciones por especie y región
+relictos,Por verificar,Indicio y encuentro con condiciones separadas
+actividades_especializadas,Por verificar,Modalidades de instalación y destinos elegibles
+records,Por verificar,Condiciones por especie instrumento y acción
+conductas,Por verificar,Condiciones por especie y actividad
+oceanografia,Por verificar,Diferenciar modalidad del Astillero y acceso a zonas oceánicas
+exploracion_profunda,Océanos profundos,Preparación regional e instrumental; métodos y estratos específicos

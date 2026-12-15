@@ -1,0 +1,7 @@
+continent,map,piece,quantity,research,sourceResearch,routes
+"Asia","asia_map","asia_map_piece","10","asia_1","",""
+"África","africa_map","africa_map_piece","10","africa_1","",""
+"Norteamérica","north_america_map","north_america_map_piece","8","norteamerica_1","",""
+"Sudamérica","south_america_map","south_america_map_piece","10","sudamerica_1","norteamerica_1","[""atlantic_survey""]"
+"Oceanía","oceania_map","oceania_map_piece","10","oceania_1","sudamerica_1","[""atlantic_survey"",""north"",""alps""]"
+"Polos","polar_map","polar_map_piece","8","polos_1","oceania_1","[""north"",""alps""]"

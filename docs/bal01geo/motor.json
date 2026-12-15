@@ -1,0 +1,1211 @@
+{
+  "reference": "f999f6940f81a8542f16db43f3864d4bf54d383e",
+  "tree": "bb48083b9eab24f946936ee74f481cff6979b026",
+  "tables": {
+    "mapSources": [
+      {
+        "map": "asia_map",
+        "fragment": "asia_map_piece",
+        "destination": "Asia",
+        "route": "coast",
+        "channel": "rollLoot",
+        "probabilityBase": 0.01044776119402985,
+        "probabilityFeatherCap": 0.012238805970149253,
+        "probabilitySturdyPack": 0.011343283582089553,
+        "probabilityBoth": 0.013134328358208954,
+        "research": null,
+        "routeTier": null,
+        "routeMap": null,
+        "quantity": 10
+      },
+      {
+        "map": "asia_map",
+        "fragment": "asia_map_piece",
+        "destination": "Asia",
+        "route": "north",
+        "channel": "rollLoot",
+        "probabilityBase": 0.06818181818181818,
+        "probabilityFeatherCap": 0.07987012987012987,
+        "probabilitySturdyPack": 0.07402597402597404,
+        "probabilityBoth": 0.08571428571428572,
+        "research": null,
+        "routeTier": null,
+        "routeMap": null,
+        "quantity": 10
+      },
+      {
+        "map": "asia_map",
+        "fragment": "asia_map_piece",
+        "destination": "Asia",
+        "route": "alps",
+        "channel": "rollLoot",
+        "probabilityBase": 0.05675675675675675,
+        "probabilityFeatherCap": 0.06648648648648649,
+        "probabilitySturdyPack": 0.061621621621621624,
+        "probabilityBoth": 0.07135135135135136,
+        "research": null,
+        "routeTier": null,
+        "routeMap": null,
+        "quantity": 10
+      },
+      {
+        "map": "asia_map",
+        "fragment": "asia_map_piece",
+        "destination": "Asia",
+        "route": "carpathians",
+        "channel": "rollLoot",
+        "probabilityBase": 0.035507246376811595,
+        "probabilityFeatherCap": 0.041594202898550724,
+        "probabilitySturdyPack": 0.03855072463768116,
+        "probabilityBoth": 0.044637681159420295,
+        "research": null,
+        "routeTier": 1,
+        "routeMap": null,
+        "quantity": 10
+      },
+      {
+        "map": "asia_map",
+        "fragment": "asia_map_piece",
+        "destination": "Asia",
+        "route": "balkans",
+        "channel": "rollLoot",
+        "probabilityBase": 0.02364864864864865,
+        "probabilityFeatherCap": 0.027702702702702704,
+        "probabilitySturdyPack": 0.025675675675675677,
+        "probabilityBoth": 0.02972972972972973,
+        "research": null,
+        "routeTier": 2,
+        "routeMap": null,
+        "quantity": 10
+      },
+      {
+        "map": "africa_map",
+        "fragment": "africa_map_piece",
+        "destination": "África",
+        "route": "carpathians",
+        "channel": "rollLoot",
+        "probabilityBase": 0.03043478260869565,
+        "probabilityFeatherCap": 0.035652173913043476,
+        "probabilitySturdyPack": 0.03304347826086956,
+        "probabilityBoth": 0.03826086956521739,
+        "research": null,
+        "routeTier": 1,
+        "routeMap": null,
+        "quantity": 10
+      },
+      {
+        "map": "africa_map",
+        "fragment": "africa_map_piece",
+        "destination": "África",
+        "route": "balkans",
+        "channel": "rollLoot",
+        "probabilityBase": 0.05675675675675675,
+        "probabilityFeatherCap": 0.06648648648648649,
+        "probabilitySturdyPack": 0.061621621621621624,
+        "probabilityBoth": 0.07135135135135136,
+        "research": null,
+        "routeTier": 2,
+        "routeMap": null,
+        "quantity": 10
+      },
+      {
+        "map": "africa_map",
+        "fragment": "africa_map_piece",
+        "destination": "África",
+        "route": "ethiopia_survey",
+        "channel": "rollLoot",
+        "probabilityBase": 0.08333333333333333,
+        "probabilityFeatherCap": 0.0976190476190476,
+        "probabilitySturdyPack": 0.09047619047619047,
+        "probabilityBoth": 0.10476190476190475,
+        "research": null,
+        "routeTier": 2,
+        "routeMap": "africa_map",
+        "quantity": 10
+      },
+      {
+        "map": "africa_map",
+        "fragment": "africa_map_piece",
+        "destination": "África",
+        "route": "namib_survey",
+        "channel": "rollLoot",
+        "probabilityBase": 0.08953488372093023,
+        "probabilityFeatherCap": 0.10488372093023256,
+        "probabilitySturdyPack": 0.0972093023255814,
+        "probabilityBoth": 0.11255813953488372,
+        "research": null,
+        "routeTier": 2,
+        "routeMap": "africa_map",
+        "quantity": 10
+      },
+      {
+        "map": "north_america_map",
+        "fragment": "north_america_map_piece",
+        "destination": "Norteamérica",
+        "route": "atlantic_survey",
+        "channel": "rollLoot",
+        "probabilityBase": 0.1076923076923077,
+        "probabilityFeatherCap": 0.12615384615384614,
+        "probabilitySturdyPack": 0.11692307692307694,
+        "probabilityBoth": 0.13538461538461538,
+        "research": "nuevo_mundo_1",
+        "routeTier": 2,
+        "routeMap": null,
+        "quantity": 8
+      },
+      {
+        "map": "south_america_map",
+        "fragment": "south_america_map_piece",
+        "destination": "Sudamérica",
+        "route": "atlantic_survey",
+        "channel": "prepareCartography3400",
+        "probabilityBase": 0.5,
+        "research": "norteamerica_1",
+        "quantity": 10
+      },
+      {
+        "map": "oceania_map",
+        "fragment": "oceania_map_piece",
+        "destination": "Oceanía",
+        "route": "north",
+        "channel": "prepareCartography3400",
+        "probabilityBase": 0.5,
+        "research": "sudamerica_1",
+        "quantity": 10
+      },
+      {
+        "map": "oceania_map",
+        "fragment": "oceania_map_piece",
+        "destination": "Oceanía",
+        "route": "alps",
+        "channel": "prepareCartography3400",
+        "probabilityBase": 0.5,
+        "research": "sudamerica_1",
+        "quantity": 10
+      },
+      {
+        "map": "oceania_map",
+        "fragment": "oceania_map_piece",
+        "destination": "Oceanía",
+        "route": "atlantic_survey",
+        "channel": "prepareCartography3400",
+        "probabilityBase": 0.5,
+        "research": "sudamerica_1",
+        "quantity": 10
+      },
+      {
+        "map": "polar_map",
+        "fragment": "polar_map_piece",
+        "destination": "Polos",
+        "route": "north",
+        "channel": "prepareCartography3400",
+        "probabilityBase": 0.5,
+        "research": "oceania_1",
+        "quantity": 8
+      },
+      {
+        "map": "polar_map",
+        "fragment": "polar_map_piece",
+        "destination": "Polos",
+        "route": "alps",
+        "channel": "prepareCartography3400",
+        "probabilityBase": 0.5,
+        "research": "oceania_1",
+        "quantity": 8
+      }
+    ],
+    "objects": [
+      {
+        "id": "oceanic_quadrant",
+        "recipe": {
+          "requires": {
+            "brass_shard": 3,
+            "polished_lens": 2,
+            "map_fragment": 2,
+            "parchment_scrap": 1
+          }
+        },
+        "sources": [
+          "Taller: Pieza de latón antiguo ×3 · Lente pulida ×2 · Fragmento de mapa ×2 · Pergamino antiguo ×1",
+          "Fabricar con metal y materiales cartográficos"
+        ]
+      },
+      {
+        "id": "polar_coat",
+        "recipe": {
+          "requires": {
+            "rain_hood": 1,
+            "sturdy_pack": 1,
+            "carved_wood": 3,
+            "parchment_scrap": 2
+          }
+        },
+        "sources": [
+          "Taller: Capucha impermeable ×1 · Morral reforzado ×1 · Madera tallada ×3 · Pergamino antiguo ×2"
+        ]
+      },
+      {
+        "id": "sounding_kit",
+        "recipe": {
+          "requires": {
+            "brass_shard": 4,
+            "carved_wood": 4,
+            "parchment_scrap": 3,
+            "sturdy_pack": 1
+          }
+        },
+        "sources": [
+          "Taller: Pieza de latón antiguo ×4 · Madera tallada ×4 · Pergamino antiguo ×3 · Morral reforzado ×1"
+        ]
+      },
+      {
+        "id": "world_map",
+        "recipe": {
+          "requires": {
+            "asia_map": 1,
+            "africa_map": 1,
+            "north_america_map": 1,
+            "south_america_map": 1,
+            "oceania_map": 1,
+            "polar_map": 1
+          },
+          "preserveInputs": true
+        },
+        "sources": [
+          "Taller: Mapa de Asia ×1 · Mapa de África ×1 · Mapa de Norteamérica ×1 · Mapa de Sudamérica ×1 · Mapa de Oceanía ×1 · Mapa de regiones polares ×1",
+          "Taller: reunir físicamente los seis mapas completos. Ensamblaje no destructivo; no admite fragmentos sueltos ni acreditaciones históricas."
+        ]
+      },
+      {
+        "id": "asia_map",
+        "recipe": {
+          "requires": {
+            "asia_map_piece": 10
+          }
+        },
+        "sources": [
+          "Taller: Parte de mapa de Asia ×10",
+          "Fabricar con 10 partes de mapa de Asia"
+        ]
+      },
+      {
+        "id": "africa_map",
+        "recipe": {
+          "requires": {
+            "africa_map_piece": 10
+          }
+        },
+        "sources": [
+          "Taller: Parte de mapa de África ×10",
+          "Fabricar con 10 partes de mapa de África"
+        ]
+      },
+      {
+        "id": "north_america_map",
+        "recipe": {
+          "requires": {
+            "north_america_map_piece": 8
+          }
+        },
+        "sources": [
+          "Taller: Parte de mapa de Norteamérica ×8",
+          "Fabricar con 8 partes de mapa norteamericano"
+        ]
+      },
+      {
+        "id": "south_america_map",
+        "recipe": {
+          "requires": {
+            "south_america_map_piece": 10
+          }
+        },
+        "sources": [
+          "Taller: Parte de mapa de Sudamérica ×10",
+          "Taller: 10 partes propias de Sudamérica"
+        ]
+      },
+      {
+        "id": "oceania_map",
+        "recipe": {
+          "requires": {
+            "oceania_map_piece": 10
+          }
+        },
+        "sources": [
+          "Taller: Parte de mapa de Oceanía ×10",
+          "Taller: 10 partes propias de Oceanía"
+        ]
+      },
+      {
+        "id": "polar_map",
+        "recipe": {
+          "requires": {
+            "polar_map_piece": 8
+          }
+        },
+        "sources": [
+          "Taller: Parte de mapa de regiones polares ×8",
+          "Taller: 8 partes propias de regiones polares"
+        ]
+      }
+    ],
+    "research": [
+      {
+        "id": "prismaticos_1",
+        "name": "Prismáticos de latón",
+        "branch": null,
+        "requirements": [],
+        "item": null,
+        "money": 25,
+        "knowledge": 20,
+        "gateway": null
+      },
+      {
+        "id": "prismaticos_2",
+        "name": "Lentes calibrados",
+        "branch": null,
+        "requirements": [
+          "prismaticos_1"
+        ],
+        "item": null,
+        "money": 50,
+        "knowledge": 35,
+        "gateway": null
+      },
+      {
+        "id": "cuaderno_1",
+        "name": "Cuaderno ilustrado",
+        "branch": null,
+        "requirements": [],
+        "item": null,
+        "money": 20,
+        "knowledge": 20,
+        "gateway": null
+      },
+      {
+        "id": "metodo_1",
+        "name": "Método de rastreo I",
+        "branch": null,
+        "requirements": [],
+        "item": null,
+        "money": 55,
+        "knowledge": 40,
+        "gateway": null
+      },
+      {
+        "id": "metodo_2",
+        "name": "Método de rastreo II",
+        "branch": null,
+        "requirements": [
+          "metodo_1"
+        ],
+        "item": null,
+        "money": 90,
+        "knowledge": 70,
+        "gateway": null
+      },
+      {
+        "id": "metodo_3",
+        "name": "Método de rastreo III",
+        "branch": null,
+        "requirements": [
+          "metodo_2"
+        ],
+        "item": null,
+        "money": 140,
+        "knowledge": 120,
+        "gateway": null
+      },
+      {
+        "id": "metodo_4",
+        "name": "Método de rastreo IV",
+        "branch": null,
+        "requirements": [
+          "metodo_3"
+        ],
+        "item": null,
+        "money": 220,
+        "knowledge": 180,
+        "gateway": null
+      },
+      {
+        "id": "novato",
+        "name": "Contratar ayudante novato",
+        "branch": null,
+        "requirements": [],
+        "item": null,
+        "money": 45,
+        "knowledge": 10,
+        "gateway": null
+      },
+      {
+        "id": "capacitacion_1",
+        "name": "Capacitación profesional I",
+        "branch": null,
+        "requirements": [],
+        "item": null,
+        "money": 65,
+        "knowledge": 55,
+        "gateway": null
+      },
+      {
+        "id": "capacitacion_2",
+        "name": "Capacitación profesional II",
+        "branch": null,
+        "requirements": [
+          "capacitacion_1"
+        ],
+        "item": null,
+        "money": 110,
+        "knowledge": 90,
+        "gateway": null
+      },
+      {
+        "id": "astillero",
+        "name": "Astillero básico",
+        "branch": null,
+        "requirements": [
+          "capacitacion_1"
+        ],
+        "item": null,
+        "money": 150,
+        "knowledge": 90,
+        "gateway": null
+      },
+      {
+        "id": "sociedad_1",
+        "name": "Gestión de subvenciones",
+        "branch": null,
+        "requirements": [
+          "cuaderno_1"
+        ],
+        "item": null,
+        "money": 130,
+        "knowledge": 110,
+        "gateway": null
+      },
+      {
+        "id": "sociedad_2",
+        "name": "Catálogo de notas",
+        "branch": null,
+        "requirements": [
+          "sociedad_1"
+        ],
+        "item": null,
+        "money": 220,
+        "knowledge": 180,
+        "gateway": null
+      },
+      {
+        "id": "rutas_1",
+        "name": "Cartografía naval I",
+        "branch": null,
+        "requirements": [
+          "astillero"
+        ],
+        "item": null,
+        "money": 180,
+        "knowledge": 150,
+        "gateway": null
+      },
+      {
+        "id": "rutas_2",
+        "name": "Cartografía naval II",
+        "branch": null,
+        "requirements": [
+          "rutas_1"
+        ],
+        "item": null,
+        "money": 320,
+        "knowledge": 260,
+        "gateway": null
+      },
+      {
+        "id": "casco_1",
+        "name": "Casco aligerado",
+        "branch": null,
+        "requirements": [
+          "astillero"
+        ],
+        "item": null,
+        "money": 200,
+        "knowledge": 170,
+        "gateway": null
+      },
+      {
+        "id": "flota_1",
+        "name": "Segundo destacamento",
+        "branch": null,
+        "requirements": [
+          "rutas_1"
+        ],
+        "item": null,
+        "money": 260,
+        "knowledge": 220,
+        "gateway": null
+      },
+      {
+        "id": "gabinete_1",
+        "name": "Gabinete de especímenes",
+        "branch": null,
+        "requirements": [
+          "sociedad_1"
+        ],
+        "item": null,
+        "money": 520,
+        "knowledge": 460,
+        "gateway": null
+      },
+      {
+        "id": "asia_1",
+        "name": "Cartografía de Asia",
+        "branch": null,
+        "requirements": [
+          "rutas_2"
+        ],
+        "item": "asia_map",
+        "money": 800,
+        "knowledge": 650,
+        "gateway": "Asia"
+      },
+      {
+        "id": "fondos_x1",
+        "name": "Fondos científicos I · ×1",
+        "branch": null,
+        "requirements": [],
+        "item": null,
+        "money": 0,
+        "knowledge": 0,
+        "gateway": null
+      },
+      {
+        "id": "fondos_x10",
+        "name": "Fondos científicos II · ×10",
+        "branch": null,
+        "requirements": [
+          "fondos_x1"
+        ],
+        "item": null,
+        "money": 250,
+        "knowledge": 150,
+        "gateway": null
+      },
+      {
+        "id": "fondos_x100",
+        "name": "Fondos científicos III · ×100",
+        "branch": null,
+        "requirements": [
+          "fondos_x10"
+        ],
+        "item": null,
+        "money": 1200,
+        "knowledge": 650,
+        "gateway": null
+      },
+      {
+        "id": "fondos_x1000",
+        "name": "Fondos científicos IV · ×1000",
+        "branch": null,
+        "requirements": [
+          "fondos_x100"
+        ],
+        "item": null,
+        "money": 6000,
+        "knowledge": 3000,
+        "gateway": null
+      },
+      {
+        "id": "africa_1",
+        "name": "Estudios cartográficos de África",
+        "branch": null,
+        "requirements": [
+          "asia_1"
+        ],
+        "item": "africa_map",
+        "money": 1200,
+        "knowledge": 900,
+        "gateway": "África"
+      },
+      {
+        "id": "nuevo_mundo_1",
+        "name": "Navegación al Nuevo Mundo",
+        "branch": null,
+        "requirements": [
+          "africa_1"
+        ],
+        "item": "oceanic_quadrant",
+        "money": 2200,
+        "knowledge": 1800,
+        "gateway": null
+      },
+      {
+        "id": "norteamerica_1",
+        "name": "Cartografía de Norteamérica",
+        "branch": null,
+        "requirements": [
+          "nuevo_mundo_1"
+        ],
+        "item": "north_america_map",
+        "money": 2800,
+        "knowledge": 2400,
+        "gateway": "Norteamérica"
+      },
+      {
+        "id": "sudamerica_1",
+        "name": "Cartografía de Sudamérica",
+        "branch": "expediciones",
+        "requirements": [
+          "norteamerica_1"
+        ],
+        "item": null,
+        "money": 3400,
+        "knowledge": 3000,
+        "gateway": "Sudamérica"
+      },
+      {
+        "id": "oceania_1",
+        "name": "Cartografía de Oceanía",
+        "branch": "expediciones",
+        "requirements": [
+          "sudamerica_1"
+        ],
+        "item": null,
+        "money": 3800,
+        "knowledge": 3400,
+        "gateway": "Oceanía"
+      },
+      {
+        "id": "grupos_1",
+        "name": "Observación en grupo I",
+        "branch": "exploracion",
+        "requirements": [
+          "prismaticos_1"
+        ],
+        "item": null,
+        "money": 90,
+        "knowledge": 70,
+        "gateway": null
+      },
+      {
+        "id": "grupos_2",
+        "name": "Observación en grupo II",
+        "branch": "exploracion",
+        "requirements": [
+          "grupos_1"
+        ],
+        "item": null,
+        "money": 170,
+        "knowledge": 125,
+        "gateway": null
+      },
+      {
+        "id": "grupos_3",
+        "name": "Observación en grupo III",
+        "branch": "exploracion",
+        "requirements": [
+          "grupos_2"
+        ],
+        "item": null,
+        "money": 300,
+        "knowledge": 240,
+        "gateway": null
+      },
+      {
+        "id": "censo_campo_1",
+        "name": "Censo poblacional I",
+        "branch": "exploracion",
+        "requirements": [
+          "cuaderno_1"
+        ],
+        "item": null,
+        "money": 180,
+        "knowledge": 130,
+        "gateway": null
+      },
+      {
+        "id": "censo_campo_2",
+        "name": "Censo poblacional II",
+        "branch": "exploracion",
+        "requirements": [
+          "censo_campo_1"
+        ],
+        "item": null,
+        "money": 430,
+        "knowledge": 340,
+        "gateway": null
+      },
+      {
+        "id": "grupos_auto_1",
+        "name": "Patrullas de observación",
+        "branch": "exploracion",
+        "requirements": [
+          "grupos_3",
+          "metodo_2"
+        ],
+        "item": null,
+        "money": 640,
+        "knowledge": 490,
+        "gateway": null
+      },
+      {
+        "id": "censo_auto_1",
+        "name": "Censo automatizado",
+        "branch": "exploracion",
+        "requirements": [
+          "censo_campo_2",
+          "metodo_3"
+        ],
+        "item": null,
+        "money": 780,
+        "knowledge": 590,
+        "gateway": null
+      },
+      {
+        "id": "masto_1",
+        "name": "Mastozoología básica",
+        "branch": "naturalismo",
+        "requirements": [
+          "cuaderno_1"
+        ],
+        "item": null,
+        "money": 85,
+        "knowledge": 65,
+        "gateway": null
+      },
+      {
+        "id": "masto_2",
+        "name": "Mastozoología media",
+        "branch": "naturalismo",
+        "requirements": [
+          "masto_1"
+        ],
+        "item": null,
+        "money": 185,
+        "knowledge": 155,
+        "gateway": null
+      },
+      {
+        "id": "ornito_1",
+        "name": "Ornitología básica",
+        "branch": "naturalismo",
+        "requirements": [
+          "cuaderno_1"
+        ],
+        "item": null,
+        "money": 85,
+        "knowledge": 65,
+        "gateway": null
+      },
+      {
+        "id": "ornito_2",
+        "name": "Ornitología media",
+        "branch": "naturalismo",
+        "requirements": [
+          "ornito_1"
+        ],
+        "item": null,
+        "money": 185,
+        "knowledge": 155,
+        "gateway": null
+      },
+      {
+        "id": "herpeto_1",
+        "name": "Herpetología básica",
+        "branch": "naturalismo",
+        "requirements": [
+          "cuaderno_1"
+        ],
+        "item": null,
+        "money": 85,
+        "knowledge": 65,
+        "gateway": null
+      },
+      {
+        "id": "herpeto_2",
+        "name": "Herpetología media",
+        "branch": "naturalismo",
+        "requirements": [
+          "herpeto_1"
+        ],
+        "item": null,
+        "money": 185,
+        "knowledge": 155,
+        "gateway": null
+      },
+      {
+        "id": "ictio_1",
+        "name": "Ictiología básica",
+        "branch": "naturalismo",
+        "requirements": [
+          "cuaderno_1"
+        ],
+        "item": null,
+        "money": 85,
+        "knowledge": 65,
+        "gateway": null
+      },
+      {
+        "id": "ictio_2",
+        "name": "Ictiología media",
+        "branch": "naturalismo",
+        "requirements": [
+          "ictio_1"
+        ],
+        "item": null,
+        "money": 185,
+        "knowledge": 155,
+        "gateway": null
+      },
+      {
+        "id": "etologia_1",
+        "name": "Etología básica",
+        "branch": "naturalismo",
+        "requirements": [
+          "cuaderno_1"
+        ],
+        "item": null,
+        "money": 100,
+        "knowledge": 75,
+        "gateway": null
+      },
+      {
+        "id": "etologia_2",
+        "name": "Etología media",
+        "branch": "naturalismo",
+        "requirements": [
+          "etologia_1"
+        ],
+        "item": null,
+        "money": 235,
+        "knowledge": 185,
+        "gateway": null
+      },
+      {
+        "id": "paleontologia_1",
+        "name": "Paleontología básica",
+        "branch": "museologia",
+        "requirements": [
+          "astillero"
+        ],
+        "item": null,
+        "money": 100,
+        "knowledge": 70,
+        "gateway": null
+      },
+      {
+        "id": "paleontologia_2",
+        "name": "Paleontología media",
+        "branch": "museologia",
+        "requirements": [
+          "paleontologia_1"
+        ],
+        "item": null,
+        "money": 195,
+        "knowledge": 145,
+        "gateway": null
+      },
+      {
+        "id": "paleontologia_3",
+        "name": "Paleontología avanzada",
+        "branch": "museologia",
+        "requirements": [
+          "paleontologia_2"
+        ],
+        "item": null,
+        "money": 370,
+        "knowledge": 280,
+        "gateway": null
+      },
+      {
+        "id": "economia_museo_1",
+        "name": "Economía científica del Museo",
+        "branch": "museologia",
+        "requirements": [
+          "gabinete_1"
+        ],
+        "item": null,
+        "money": 260,
+        "knowledge": 180,
+        "gateway": null
+      },
+      {
+        "id": "excavaciones_1",
+        "name": "Excavaciones coordinadas",
+        "branch": "museologia",
+        "requirements": [
+          "paleontologia_1"
+        ],
+        "item": null,
+        "money": 255,
+        "knowledge": 205,
+        "gateway": null
+      },
+      {
+        "id": "preparacion_fosiles_1",
+        "name": "Laboratorio de fósiles",
+        "branch": "museologia",
+        "requirements": [
+          "excavaciones_1",
+          "paleontologia_2"
+        ],
+        "item": null,
+        "money": 430,
+        "knowledge": 340,
+        "gateway": null
+      },
+      {
+        "id": "relictos_1",
+        "name": "Archivos de historia natural",
+        "branch": "museologia",
+        "requirements": [
+          "gabinete_1"
+        ],
+        "item": null,
+        "money": 340,
+        "knowledge": 250,
+        "gateway": null
+      },
+      {
+        "id": "relictos_2",
+        "name": "Rastreo de poblaciones singulares",
+        "branch": "museologia",
+        "requirements": [
+          "relictos_1",
+          "etologia_1"
+        ],
+        "item": null,
+        "money": 550,
+        "knowledge": 420,
+        "gateway": null
+      },
+      {
+        "id": "polos_1",
+        "name": "Exploración de las regiones polares",
+        "branch": "expediciones",
+        "requirements": [
+          "oceania_1"
+        ],
+        "item": null,
+        "money": 4500,
+        "knowledge": 4000,
+        "gateway": "Polos"
+      },
+      {
+        "id": "mares_superficiales_1",
+        "name": "Navegación de mares superficiales",
+        "branch": "expediciones",
+        "requirements": [
+          "polos_1"
+        ],
+        "item": null,
+        "money": 5200,
+        "knowledge": 4600,
+        "gateway": "Océanos"
+      },
+      {
+        "id": "exploracion_profunda_1",
+        "name": "Sondeo y muestreo de océanos profundos",
+        "branch": "expediciones",
+        "requirements": [
+          "mares_superficiales_1"
+        ],
+        "item": null,
+        "money": 6000,
+        "knowledge": 5200,
+        "gateway": "Océanos profundos"
+      },
+      {
+        "id": "exploracion_abisal_1",
+        "name": "Sondeo extraordinario de fosas",
+        "branch": "expediciones",
+        "requirements": [
+          "exploracion_profunda_1"
+        ],
+        "item": null,
+        "money": 6800,
+        "knowledge": 5800,
+        "gateway": "Fosas abisales"
+      }
+    ],
+    "geographicGates": [
+      {
+        "continent": "Europa",
+        "initial": 0,
+        "step": 1,
+        "items": []
+      },
+      {
+        "continent": "Asia",
+        "initial": 10,
+        "step": 2,
+        "items": []
+      },
+      {
+        "continent": "África",
+        "initial": 53,
+        "step": 3,
+        "items": [
+          "brass_compass"
+        ]
+      },
+      {
+        "continent": "Norteamérica",
+        "initial": 125,
+        "step": 4,
+        "items": [
+          "brass_compass",
+          "oceanic_quadrant"
+        ]
+      },
+      {
+        "continent": "Sudamérica",
+        "initial": 182,
+        "step": 5,
+        "items": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope"
+        ],
+        "cartography": "south_america_map"
+      },
+      {
+        "continent": "Oceanía",
+        "initial": 233,
+        "step": 6,
+        "items": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat"
+        ],
+        "cartography": "oceania_map"
+      },
+      {
+        "continent": "Polos",
+        "initial": 282,
+        "step": 7,
+        "items": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat"
+        ],
+        "cartography": "polar_map"
+      },
+      {
+        "continent": "Océanos",
+        "initial": 332,
+        "step": 8,
+        "items": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat"
+        ],
+        "cartography": "world_map"
+      },
+      {
+        "continent": "Océanos profundos",
+        "initial": 429,
+        "step": 9,
+        "items": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat",
+          "sounding_kit"
+        ],
+        "cartography": "world_map"
+      },
+      {
+        "continent": "Fosas abisales",
+        "initial": 475,
+        "step": 10,
+        "items": [
+          "brass_compass",
+          "oceanic_quadrant",
+          "field_telescope",
+          "scholar_hat",
+          "polar_coat",
+          "sounding_kit"
+        ],
+        "cartography": "world_map"
+      }
+    ],
+    "effectiveInitial": [
+      {
+        "knowledge": 1,
+        "autoInterval": 5,
+        "manualChance": 0.5,
+        "autoChance": 0,
+        "manualCensus": 1,
+        "autoCensus": 1,
+        "helpers": 0,
+        "offlineMs": 28800000,
+        "autoSpeciesHourlyCap": 100
+      }
+    ],
+    "cartography": [
+      {
+        "continent": "Asia",
+        "map": "asia_map",
+        "piece": "asia_map_piece",
+        "quantity": 10,
+        "research": "asia_1"
+      },
+      {
+        "continent": "África",
+        "map": "africa_map",
+        "piece": "africa_map_piece",
+        "quantity": 10,
+        "research": "africa_1"
+      },
+      {
+        "continent": "Norteamérica",
+        "map": "north_america_map",
+        "piece": "north_america_map_piece",
+        "quantity": 8,
+        "research": "norteamerica_1"
+      },
+      {
+        "continent": "Sudamérica",
+        "map": "south_america_map",
+        "piece": "south_america_map_piece",
+        "quantity": 10,
+        "research": "sudamerica_1",
+        "sourceResearch": "norteamerica_1",
+        "routes": [
+          "atlantic_survey"
+        ]
+      },
+      {
+        "continent": "Oceanía",
+        "map": "oceania_map",
+        "piece": "oceania_map_piece",
+        "quantity": 10,
+        "research": "oceania_1",
+        "sourceResearch": "sudamerica_1",
+        "routes": [
+          "atlantic_survey",
+          "north",
+          "alps"
+        ]
+      },
+      {
+        "continent": "Polos",
+        "map": "polar_map",
+        "piece": "polar_map_piece",
+        "quantity": 8,
+        "research": "polos_1",
+        "sourceResearch": "oceania_1",
+        "routes": [
+          "north",
+          "alps"
+        ]
+      }
+    ]
+  }
+}

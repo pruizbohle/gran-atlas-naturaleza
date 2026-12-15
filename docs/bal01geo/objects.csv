@@ -1,0 +1,11 @@
+id,recipe,sources
+"oceanic_quadrant","{""requires"":{""brass_shard"":3,""polished_lens"":2,""map_fragment"":2,""parchment_scrap"":1}}","[""Taller: Pieza de latón antiguo ×3 · Lente pulida ×2 · Fragmento de mapa ×2 · Pergamino antiguo ×1"",""Fabricar con metal y materiales cartográficos""]"
+"polar_coat","{""requires"":{""rain_hood"":1,""sturdy_pack"":1,""carved_wood"":3,""parchment_scrap"":2}}","[""Taller: Capucha impermeable ×1 · Morral reforzado ×1 · Madera tallada ×3 · Pergamino antiguo ×2""]"
+"sounding_kit","{""requires"":{""brass_shard"":4,""carved_wood"":4,""parchment_scrap"":3,""sturdy_pack"":1}}","[""Taller: Pieza de latón antiguo ×4 · Madera tallada ×4 · Pergamino antiguo ×3 · Morral reforzado ×1""]"
+"world_map","{""requires"":{""asia_map"":1,""africa_map"":1,""north_america_map"":1,""south_america_map"":1,""oceania_map"":1,""polar_map"":1},""preserveInputs"":true}","[""Taller: Mapa de Asia ×1 · Mapa de África ×1 · Mapa de Norteamérica ×1 · Mapa de Sudamérica ×1 · Mapa de Oceanía ×1 · Mapa de regiones polares ×1"",""Taller: reunir físicamente los seis mapas completos. Ensamblaje no destructivo; no admite fragmentos sueltos ni acreditaciones históricas.""]"
+"asia_map","{""requires"":{""asia_map_piece"":10}}","[""Taller: Parte de mapa de Asia ×10"",""Fabricar con 10 partes de mapa de Asia""]"
+"africa_map","{""requires"":{""africa_map_piece"":10}}","[""Taller: Parte de mapa de África ×10"",""Fabricar con 10 partes de mapa de África""]"
+"north_america_map","{""requires"":{""north_america_map_piece"":8}}","[""Taller: Parte de mapa de Norteamérica ×8"",""Fabricar con 8 partes de mapa norteamericano""]"
+"south_america_map","{""requires"":{""south_america_map_piece"":10}}","[""Taller: Parte de mapa de Sudamérica ×10"",""Taller: 10 partes propias de Sudamérica""]"
+"oceania_map","{""requires"":{""oceania_map_piece"":10}}","[""Taller: Parte de mapa de Oceanía ×10"",""Taller: 10 partes propias de Oceanía""]"
+"polar_map","{""requires"":{""polar_map_piece"":8}}","[""Taller: Parte de mapa de regiones polares ×8"",""Taller: 8 partes propias de regiones polares""]"

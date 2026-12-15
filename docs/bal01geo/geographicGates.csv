@@ -1,0 +1,11 @@
+continent,initial,step,items,cartography
+"Europa","0","1","[]",""
+"Asia","10","2","[]",""
+"África","53","3","[""brass_compass""]",""
+"Norteamérica","125","4","[""brass_compass"",""oceanic_quadrant""]",""
+"Sudamérica","182","5","[""brass_compass"",""oceanic_quadrant"",""field_telescope""]","south_america_map"
+"Oceanía","233","6","[""brass_compass"",""oceanic_quadrant"",""field_telescope"",""scholar_hat""]","oceania_map"
+"Polos","282","7","[""brass_compass"",""oceanic_quadrant"",""field_telescope"",""scholar_hat"",""polar_coat""]","polar_map"
+"Océanos","332","8","[""brass_compass"",""oceanic_quadrant"",""field_telescope"",""scholar_hat"",""polar_coat""]","world_map"
+"Océanos profundos","429","9","[""brass_compass"",""oceanic_quadrant"",""field_telescope"",""scholar_hat"",""polar_coat"",""sounding_kit""]","world_map"
+"Fosas abisales","475","10","[""brass_compass"",""oceanic_quadrant"",""field_telescope"",""scholar_hat"",""polar_coat"",""sounding_kit""]","world_map"
