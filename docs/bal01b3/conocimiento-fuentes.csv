@@ -1,0 +1,16 @@
+fuente,operacion_motor,observacion_y_clase
+Campo manual,encounter,Base redondeada según encuentro y multiplicador; sonda por llamada
+Campo automático en sesión,encounter,Clasificado por hora virtual original del intento
+Campo automático durante ausencia,queueAutomaticSearches y processAutomaticSearches,Clasificado por hora virtual aunque el trabajo se procese después de reabrir
+Fondos científicos,spendMoneyForKnowledge,Operación libras a conocimiento; depende de multiplicador de operación habilitado
+Expedición,resolveVoyageReward,Notas por ruta con brújula y posibles extras del Museo
+Rutas comerciales,settleTrade3300,Premio de manifiesto si está presente
+Sondeo de relicto,collectRelictSurvey,Resultado y bonificaciones de cada misión
+Prospección regional,collectProspection,Recompensa al reclamar y posible complemento del Museo
+Taller,processMaterials,Conversión por receta y unidades
+Misión científica,claimScientificMission,Premio único según misión
+Encargos,commissionClaim3370,Premio según encargo
+Récords y conductas,naturalRecordsMEC07,Primer registro hito o conducta; pueden liquidarse dentro de un encuentro
+Ascenso,ascend,Premio único por rango
+Cuaderno,advanceSpecies,Destino con coste por etapa
+Canje,exchangeNotes,Destino de 40 de conocimiento por operación ordinaria

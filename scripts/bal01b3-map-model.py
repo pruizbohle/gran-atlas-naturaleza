@@ -6,17 +6,29 @@ from pathlib import Path
 
 source=json.loads(Path('docs/bal01geo/motor.json').read_text())['tables']['mapSources']
 routes={row['id']:row for row in json.loads(Path('docs/bal01b/inventario-motor.json').read_text())['tables']['expeditions']}
+catalog=Path('www/js/mec03-catalog.js').read_text()
+destinations,_=json.JSONDecoder().raw_decode(catalog.split('voyageDestinations:',1)[1])
 equipment=('probabilityBase','probabilityFeatherCap','probabilitySturdyPack','probabilityBoth')
 rows=[]
 for route in source:
-    if route['channel']!='rollLoot':
-        continue
     spec=routes[route['route']]
     target=route['quantity']
+    ordinary=route['channel']=='rollLoot'
     guaranteed=int(spec.get('sample')==route['fragment'])
-    for item in equipment:
+    destination=destinations.get(route['route'],{})
+    modes=[('normal',1,1,1,1),('ampliada',5,2,2,2)]
+    for name,level,cost,duration,requires in [
+        ('botanica',2,1.25,1.25,('land',)),('reconocimiento',2,1.25,1.25,('land','marine')),
+        ('oceanografica',3,1.25,1.25,('marine',)),('arqueologica',4,1.5,1.25,('land',)),
+        ('extraordinaria',5,2,1.5,('land','marine'))
+    ]:
+        if any(destination.get(typ) for typ in requires):
+            modes.append((name,level,1,cost,duration))
+    for item in equipment if ordinary else ('probabilityBase',):
         probability=route[item]
-        for mode,rolls,factor,shipyard in [('normal',1,1,1),('ampliada',2,2,.9)]:
+        for mode,level,rolls,factor,duration_factor in modes:
+            rolls=rolls if ordinary else 1
+            shipyard=.9 if level>=3 else 1
             gains={guaranteed+k:math.comb(rolls,k)*probability**k*(1-probability)**(rolls-k)
                    for k in range(rolls+1)}
             # E[n] solves directly after isolating the zero-gain term.
@@ -38,18 +50,18 @@ for route in source:
                         if have+gain<target:
                             updated[have+gain]+=mass*weight
                 pending=updated
-                for level,old in quantiles.items():
-                    if old is None and 1-sum(pending)>=level:
-                        quantiles[level]=day
+                for quantile,old in quantiles.items():
+                    if old is None and 1-sum(pending)>=quantile:
+                        quantiles[quantile]=day
             expected=mean[target]
-            duration=math.floor(spec['seconds']*shipyard+.5)*factor
-            rows.append(dict(fragment=route['fragment'],route=route['route'],mode=mode,equipment=item,
+            duration=math.floor(math.floor(spec['seconds']*shipyard+.5)*duration_factor+.5)
+            rows.append(dict(fragment=route['fragment'],route=route['route'],mode=mode,shipyardLevel=level,equipment=item,channel=route['channel'],
                 perRoll=probability,rolls=rolls,guaranteed=guaranteed,atLeastOne=1-gains.get(0,0),
                 meanVoyages=expected,p05=quantiles[.05],p25=quantiles[.25],p50=quantiles[.5],
                 p75=quantiles[.75],p95=quantiles[.95],meanExtraOnLast=overshoot[target],
                 meanSlotHours=expected*duration/3600,meanActiveLaunchHours=expected*18/3600,
-                meanNetLibras=expected*(spec['prize']-spec['cost']*factor),
-                meanNetKnowledge=expected*(spec['notes']-spec['knowledge']*factor)))
+                meanNetLibras=expected*(spec['prize']-spec['cost']-math.floor(spec['cost']*(factor-1)+.5)),
+                meanNetKnowledge=expected*(spec['notes']-spec['knowledge']-math.floor(spec['knowledge']*(factor-1)+.5))))
 path=Path('docs/bal01b3')
 with (path/'mapas-distribuciones.csv').open('w',newline='') as output:
     writer=csv.DictWriter(output,fieldnames=list(rows[0]))
