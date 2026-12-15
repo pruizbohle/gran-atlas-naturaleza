@@ -34,7 +34,25 @@ for(const hours of [4,6,8,10,12,24,72]){
  assert.equal(state.commerce.jobs.length,0);
  assert.equal(state.museum.excavations.length,1);
  assert.equal(state.prospections.jobs.length,1);
+ const voyage=h.g.voyageRoute3280(h.g.VOYAGES.find(v=>v.id==='north'));
+ const caravan=h.x.AtlasCampMEC02.effects(state,'caravan').routeCapacity||1;
+ const trade=h.g.TRADE_ROUTES.find(r=>r.id==='coastal_trade');
+ const capacities={
+  expedicion:{total:voyage.capacity+state.voyages.length,free:voyage.capacity,canStart:voyage.ready,
+   lackOfResources:!voyage.moneyMet||!voyage.knowledgeMet,blockedByRequirements:voyage.conditions.some(c=>!c.met)},
+  caravana:{total:caravan,free:caravan-state.commerce.jobs.length,canStart:h.g.tradeCanStart3300(trade),
+   lackOfResources:state.money<trade.cost||state.knowledge<trade.knowledge,
+   blockedByRequirements:!state.upgrades.shipyard||state.prestige<trade.prestige},
+  excavacion:{total:h.g.maxExcavations(),free:h.g.maxExcavations()-state.museum.excavations.length,
+   canStart:h.g.canStartExcavation('british_cliffs'),lackOfResources:state.money<55||state.knowledge<15,
+   blockedByRequirements:!state.regionUnlocked['HX-01-09']},
+  prospeccion:{total:h.g.maxRelictSurveys(),free:h.g.maxRelictSurveys()-state.prospections.jobs.length-state.museum.relictSurveys.length,
+   canStart:false,lackOfResources:state.money<60||state.knowledge<40}
+ };
  for(const job of jobs)rows.push({hours,system:job.system,productionHoursCap:Math.min(8,hours),
+   capacity:capacities[job.system].total,freeAtReturn:capacities[job.system].free,
+   canStartAnotherAtReturn:capacities[job.system].canStart,lackOfResources:capacities[job.system].lackOfResources,
+   blockedByRequirements:capacities[job.system].blockedByRequirements??null,
    slotOccupiedSeconds:(job.endAt-now)/1000,slotIdleSeconds:hours*3600-(job.endAt-now)/1000,
    endedUnclaimedSeconds:job.manual?hours*3600-(job.endAt-now)/1000:0,
    returnStatus:job.manual?'reclamable':'liquidado por el motor'});

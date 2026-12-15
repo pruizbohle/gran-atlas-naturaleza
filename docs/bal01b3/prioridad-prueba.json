@@ -1,0 +1,38 @@
+{
+  "precondition": {
+    "prestige": 10,
+    "maps": 1
+  },
+  "accreditation": {
+    "key": "research:asia_1",
+    "at": 1804492233000,
+    "session": 1,
+    "region": "HX-01-11",
+    "continent": "Europa",
+    "success": true,
+    "before": {
+      "money": 116000,
+      "knowledge": 5814,
+      "prestige": 10
+    },
+    "after": {
+      "money": 115200,
+      "knowledge": 5164,
+      "prestige": 10
+    }
+  },
+  "visitedAsia": true,
+  "finalContinents": [
+    "Europa",
+    "Asia"
+  ],
+  "actions": {
+    "voyage": 8,
+    "consult": 4,
+    "grant": 4,
+    "research:asia_1": 1,
+    "unlock": 7,
+    "travel": 4,
+    "search": 78
+  }
+}

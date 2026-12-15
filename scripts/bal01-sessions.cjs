@@ -14,15 +14,17 @@ const total = obj => Object.values(obj||{}).reduce((sum,value)=>sum+Number(value
 const count = obj => Object.values(obj||{}).filter(Boolean).length;
 const times = {claim:12, launch:18, consult:45, decision:48, search:12, close:25, exchange:8};
 
-function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false}={}) {
- assert.ok(['original','equilibrada','geografica','objetivos'].includes(policy));
+function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false,initialSave=null}={}) {
+ assert.ok(['original','equilibrada','geografica','objetivos','objetivos_prioridad'].includes(policy));
  const profile=profiles[name];
  assert.ok(profile);
  const clock=random((seed ^ 0x97ed011)>>>0);
  const pick=(lo,hi)=>lo+Math.floor(clock()*(hi-lo+1));
- const objectives=policy==='objetivos';
+ const objectives=['objetivos','objetivos_prioridad'].includes(policy);
+ const startClock=initialSave?JSON.parse(initialSave).lastTick:base;
+ const firstDay=initialSave?Math.ceil(startClock/dayMs)*dayMs:base;
  const probe=audit?require('./bal01-geo-probe.cjs').makeProbe():null;
- const h=make({now:base,headless:true,full:true,rng:random(seed),...(probe?{app:probe.app,prepareWindow:probe.attach}:{})});
+ const h=make({now:startClock,headless:true,full:true,rng:random(seed),...(initialSave?{store:{gran_atlas_v05:initialSave}}:{}),...(probe?{app:probe.app,prepareWindow:probe.attach}:{})});
  h.window.confirm=()=>true;
  const g=h.g, s=g.state, camp=h.x.AtlasCampMEC02, society=h.x.AtlasMEC04;
  const cap=g.MAX_OFFLINE_MS;
@@ -119,7 +121,9 @@ function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false}={}
   const rank=()=>spend('decision',()=>{const old=society.rank(s);g.mec02Action('mec04-ascend','');return society.rank(s)>old;},'rank');
   const upgrade=()=>{const id=install();return id&&spend('decision',()=>{const old=camp.level(s,id);g.mec02Action('mec02-upgrade',id);return camp.level(s,id)>old;},'camp');};
   const explore=()=>{
-   const target=g.REGIONS.find(r=>!s.regionUnlocked[r.id]&&g.regionRequirementsMet(r));
+   const available=g.REGIONS.filter(r=>!s.regionUnlocked[r.id]&&g.regionRequirementsMet(r));
+   const reached=land();
+   const target=policy==='objetivos_prioridad'?(available.find(r=>!reached.includes(r.continent))||available[0]):available[0];
    return target&&spend('decision',()=>{g.unlockRegion(target.id);return !!s.regionUnlocked[target.id];},'unlock');
   };
   const plans={
@@ -133,17 +137,21 @@ function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false}={}
   const basic=plans[name];
   if(objectives){
    const priority=['capacitacion_1','astillero','novato','rutas_1','rutas_2','asia_1','africa_1','nuevo_mundo_1','norteamerica_1'];
+   const isTerritorial=node=>['asia_1','africa_1','nuevo_mundo_1','norteamerica_1'].includes(node.id);
+   const territorial=policy==='objetivos_prioridad'&&g.RESEARCH_NODES.find(node=>isTerritorial(node)&&
+    !s.purchases[node.id]&&g.canBuy(node)&&s.money-node.money>=100);
    const buyGate=()=>{
     const id=priority.find(key=>!s.purchases[key]);
-    const node=g.RESEARCH_NODES.find(n=>n.id===id);
+    const node=territorial&&!s.purchases[territorial.id]?territorial:g.RESEARCH_NODES.find(n=>n.id===id);
     if(!node||!g.canBuy(node)||s.money-node.money<100)return false;
-    return spend('decision',()=>!!g.buyNode(id),'research:'+id);
+    return spend('decision',()=>!!g.buyNode(node.id),'research:'+node.id);
    };
    const chart=()=>{
     const id=['asia_map','africa_map','oceanic_quadrant','north_america_map'].find(key=>!s.craftedItems?.[key]&&g.canCraft(key));
     return !!id&&spend('decision',()=>!!g.craftItem(id),'craft:'+id);
    };
-   const chosen=[rank,explore,chart,notebook,buyGate].some(operation=>operation());
+   const order=territorial?[buyGate,rank,explore,chart,notebook]:[rank,explore,chart,notebook,buyGate];
+   const chosen=order.some(operation=>operation());
    if(!chosen&&audit){
     const gate=g.RESEARCH_NODES.find(node=>priority.includes(node.id)&&!s.purchases[node.id]);
     trace.push({key:'objective_blocked',at:h.now,session:sessions.length+1,region:s.currentRegion,
@@ -166,7 +174,7 @@ function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false}={}
    : Array.from({length:n},(_,i)=>450+Math.round(i*870/(n-1))+pick(-25,25));
   while(hours.length>n)hours.splice(pick(0,hours.length-1),1);
   for(const minute of hours){
-   const start=base+day*dayMs+minute*60000, duration=pick(...profile.minutes)*60000;
+   const start=firstDay+day*dayMs+minute*60000, duration=pick(...profile.minutes)*60000;
    if(first===null)first=start;
    const gap=start-h.now;
    assert.ok(gap>=0);
@@ -204,7 +212,8 @@ function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false}={}
    for(let i=0;i<profile.decisions;i++)if(!decide())break;
    if(objectives||policy==='geografica'||['fauna','completista'].includes(name)){
     const known=regions(s.currentRegion);
-    const target=g.REGIONS.find(r=>r.id!==known?.id&&g.regionAccessible(r)&&r.species.some(id=>!s.discovered[id]));
+    const available=g.REGIONS.filter(r=>r.id!==known?.id&&g.regionAccessible(r)&&r.species.some(id=>!s.discovered[id]));
+    const target=policy==='objetivos_prioridad'?(available.find(r=>r.continent!==known?.continent&&!s.regionsVisited?.[r.id])||available[0]):available[0];
     if(target)spend('decision',()=>{g.setRegion(target.id);return s.currentRegion===target.id;},'travel');
    }
    const fieldLimit=h.now+duration*profile.fieldShare;

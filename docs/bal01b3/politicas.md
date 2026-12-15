@@ -9,3 +9,9 @@ La sonda utiliza la hora virtual de la búsqueda para separar automatización de
 Para reproducir las extensiones, utilizar `node scripts/bal01-geo-run.cjs ARCHIVO objetivos SEMILLA DÍAS` y los horizontes 1, 3, 7, 14 o 30. Para el día 1 pareado ejecutar `python3 scripts/bal01b3-cohort.py DIRECTORIO`. Las semillas 29 y 31 se ejecutan como trayectorias acumuladas para reutilizar sus cortes del día 1. Las políticas anteriores se leen de sus resultados originales para evitar repetirlas.
 
 La prueba dirigida comprueba que el motor ejecuta publicaciones, ascenso, navegación europea, fabricación y acreditaciones cartográficas cuando se satisfacen sus requisitos. La prueba de ausencias cubre recarga y reclamación única en actividades representativas. La trayectoria regular conserva la misma instancia entre sesiones y no prueba una restauración integral del simulador a mitad de corrida. Los archivos de corte guardan observaciones, sin un checkpoint reanudable.
+
+## Corrección de prioridad territorial
+
+La primera versión de objetivos de la semilla 29 fabricó el mapa de Asia durante la sesión 63, pero el Cuaderno consumió las decisiones disponibles en sesiones posteriores. Al día 30 el mapa seguía en el inventario y la investigación estaba pendiente, aunque la partida tenía 31 de prestigio. Este atasco pertenece a la política observada.
+
+La variante `objetivos_prioridad` consulta primero si el motor ofrece una acreditación territorial y si la reserva de libras queda cubierta. Tras comprarla, antepone la primera apertura continental elegible a las aperturas europeas. Al viajar prioriza las regiones recién disponibles en otro continente. En la prueba dirigida partió de un guardado ordinario con el mapa de Asia y diez de prestigio. Compró `asia_1` en la primera sesión descontando £800 y 650 de conocimiento, desbloqueó Asia y entró allí. [Prueba de prioridad](prioridad-prueba.json)

@@ -1,0 +1,100 @@
+policy,seed,virtualTime,session,region,nextResearch,decisionSecondsLeft,money,knowledge,prestige,reasons
+objetivos,30,1803888885000,1,HX-01-09,novato,650.0,420,0,0,conocimiento
+objetivos,30,1803906423000,2,HX-01-09,novato,332.0,495,22,0,requisito no atribuido
+objetivos,30,1803922947000,3,HX-01-09,novato,608.0,595,69,0,requisito no atribuido
+objetivos,32,1803883845000,1,HX-01-09,novato,470.0,420,0,0,conocimiento
+objetivos,32,1803902463000,2,HX-01-09,novato,512.0,495,2,0,conocimiento
+objetivos,32,1803924807000,3,HX-01-09,novato,368.0,555,75,0,requisito no atribuido
+objetivos,33,1803888825000,1,HX-01-09,novato,530.0,420,0,0,conocimiento
+objetivos,33,1803904203000,2,HX-01-09,novato,392.0,475,10,0,requisito no atribuido
+objetivos,33,1803924567000,3,HX-01-09,novato,368.0,610,77,0,requisito no atribuido
+objetivos,34,1803884865000,1,HX-01-09,novato,590.0,420,0,0,conocimiento
+objetivos,34,1803904503000,2,HX-01-09,novato,452.0,475,16,0,requisito no atribuido
+objetivos,34,1803925347000,3,HX-01-09,novato,608.0,550,79,0,requisito no atribuido
+objetivos,35,1803884385000,1,HX-01-09,novato,410.0,420,0,0,conocimiento
+objetivos,35,1803906195000,2,HX-01-09,novato,380.0,480,45,0,requisito no atribuido
+objetivos,35,1803925155000,3,HX-01-09,novato,560.0,515,41,0,requisito no atribuido
+objetivos,36,1803885825000,1,HX-01-09,novato,470.0,420,0,0,conocimiento
+objetivos,36,1803906543000,2,HX-01-09,novato,452.0,495,8,0,conocimiento
+objetivos,36,1803925887000,3,HX-01-09,novato,548.0,575,75,0,requisito no atribuido
+objetivos,37,1803885345000,1,HX-01-09,novato,530.0,420,0,0,conocimiento
+objetivos,37,1803902763000,2,HX-01-09,novato,572.0,455,12,0,requisito no atribuido
+objetivos,37,1803925695000,3,HX-01-09,novato,560.0,455,7,0,conocimiento
+objetivos,37,1803938133000,4,HX-01-09,rutas_1,482.0,650,135,0,conocimiento
+objetivos,38,1803886845000,1,HX-01-09,novato,590.0,420,0,0,conocimiento
+objetivos,38,1803903063000,2,HX-01-09,novato,392.0,495,14,0,requisito no atribuido
+objetivos,38,1803926427000,3,HX-01-09,novato,488.0,575,69,0,requisito no atribuido
+objetivos,39,1803886365000,1,HX-01-09,novato,410.0,420,0,0,conocimiento
+objetivos,39,1803904755000,2,HX-01-09,novato,620.0,520,47,0,requisito no atribuido
+objetivos,39,1803926235000,3,HX-01-09,novato,500.0,585,77,0,requisito no atribuido
+objetivos,40,1803887805000,1,HX-01-09,novato,470.0,420,0,0,conocimiento
+objetivos,40,1803905055000,2,HX-01-09,novato,380.0,460,47,0,requisito no atribuido
+objetivos,40,1803927015000,3,HX-01-09,novato,380.0,490,43,0,requisito no atribuido
+objetivos,40,1803939915000,4,HX-01-09,novato,320.0,460,8,0,conocimiento
+objetivos,41,1803887325000,1,HX-01-09,novato,530.0,420,0,0,conocimiento
+objetivos,41,1803906783000,2,HX-01-09,novato,512.0,495,12,0,requisito no atribuido
+objetivos,41,1803926727000,3,HX-01-09,novato,488.0,575,81,0,requisito no atribuido
+objetivos,42,1803888825000,1,HX-01-09,novato,590.0,420,0,0,conocimiento
+objetivos,42,1803901623000,2,HX-01-09,novato,572.0,515,18,0,requisito no atribuido
+objetivos,43,1803888345000,1,HX-01-09,novato,410.0,420,0,0,conocimiento
+objetivos,43,1803903315000,2,HX-01-09,novato,500.0,560,53,0,requisito no atribuido
+objetivos,43,1803927315000,3,HX-01-09,novato,380.0,575,65,0,requisito no atribuido
+objetivos,44,1803884325000,1,HX-01-09,novato,470.0,420,0,0,conocimiento
+objetivos,44,1803903663000,2,HX-01-09,novato,572.0,495,12,0,requisito no atribuido
+objetivos,44,1803920835000,3,HX-01-09,novato,320.0,465,7,0,conocimiento
+objetivos,44,1803938133000,4,HX-01-09,rutas_1,362.0,600,107,0,conocimiento
+objetivos,45,1803883845000,1,HX-01-09,novato,530.0,420,0,0,conocimiento
+objetivos,45,1803905403000,2,HX-01-09,novato,452.0,515,16,0,requisito no atribuido
+objetivos,45,1803920487000,3,HX-01-09,novato,368.0,600,81,0,requisito no atribuido
+objetivos,46,1803885345000,1,HX-01-09,novato,590.0,420,0,0,conocimiento
+objetivos,46,1803905703000,2,HX-01-09,novato,512.0,475,22,0,requisito no atribuido
+objetivos,46,1803921375000,3,HX-01-09,novato,560.0,420,1,0,conocimiento
+objetivos,46,1803939933000,4,HX-01-09,rutas_1,362.0,625,141,0,conocimiento
+objetivos,47,1803884865000,1,HX-01-09,novato,650.0,420,0,0,conocimiento
+objetivos,47,1803901923000,2,HX-01-09,novato,392.0,495,28,0,requisito no atribuido
+objetivos,47,1803921027000,3,HX-01-09,novato,608.0,555,83,0,requisito no atribuido
+objetivos,48,1803886845000,1,HX-01-09,novato,470.0,420,0,0,conocimiento
+objetivos,48,1803902703000,2,HX-01-09,novato,512.0,455,0,0,conocimiento
+objetivos,48,1803920547000,3,HX-01-09,novato,488.0,565,69,0,requisito no atribuido
+objetivos,49,1803886365000,1,HX-01-09,novato,530.0,420,0,0,conocimiento
+objetivos,49,1803904443000,2,HX-01-09,novato,392.0,495,10,0,requisito no atribuido
+objetivos,49,1803927507000,3,HX-01-09,novato,488.0,575,71,0,requisito no atribuido
+objetivos,50,1803887865000,1,HX-01-09,novato,650.0,420,0,0,conocimiento
+objetivos,50,1803904743000,2,HX-01-09,novato,512.0,495,30,0,requisito no atribuido
+objetivos,51,1803887385000,1,HX-01-09,novato,410.0,420,0,0,conocimiento
+objetivos,51,1803906435000,2,HX-01-09,novato,440.0,480,45,0,requisito no atribuido
+objetivos,51,1803920835000,3,HX-01-09,novato,380.0,535,49,0,requisito no atribuido
+objetivos,52,1803888825000,1,HX-01-09,novato,470.0,420,0,0,conocimiento
+objetivos,52,1803906783000,2,HX-01-09,novato,452.0,495,2,0,conocimiento
+objetivos,52,1803921567000,3,HX-01-09,novato,368.0,595,71,0,requisito no atribuido
+objetivos,53,1803888345000,1,HX-01-09,novato,530.0,420,0,0,conocimiento
+objetivos,53,1803903003000,2,HX-01-09,novato,332.0,435,2,0,conocimiento
+objetivos,53,1803921327000,3,HX-01-09,novato,368.0,540,49,0,requisito no atribuido
+objetivos,54,1803884385000,1,HX-01-09,novato,590.0,420,0,0,conocimiento
+objetivos,54,1803903303000,2,HX-01-09,novato,392.0,475,18,0,requisito no atribuido
+objetivos,54,1803922107000,3,HX-01-09,novato,608.0,550,73,0,requisito no atribuido
+objetivos,55,1803883905000,1,HX-01-09,novato,410.0,420,0,0,conocimiento
+objetivos,55,1803905043000,2,HX-01-09,novato,572.0,515,0,0,conocimiento
+objetivos,55,1803921867000,3,HX-01-09,novato,608.0,620,79,0,requisito no atribuido
+objetivos,56,1803885345000,1,HX-01-09,novato,470.0,420,0,0,conocimiento
+objetivos,56,1803905343000,2,HX-01-09,novato,392.0,475,0,0,conocimiento
+objetivos,56,1803922647000,3,HX-01-09,novato,548.0,490,47,0,requisito no atribuido
+objetivos,57,1803884865000,1,HX-01-09,novato,530.0,420,0,0,conocimiento
+objetivos,57,1803901623000,2,HX-01-09,novato,572.0,495,14,0,requisito no atribuido
+objetivos,57,1803922455000,3,HX-01-09,novato,560.0,445,9,0,conocimiento
+objetivos,57,1803938133000,4,HX-01-09,rutas_1,422.0,625,148,0,conocimiento
+objetivos,58,1803886365000,1,HX-01-09,novato,590.0,420,0,0,conocimiento
+objetivos,58,1803901863000,2,HX-01-09,novato,332.0,435,10,0,requisito no atribuido
+objetivos,58,1803923187000,3,HX-01-09,novato,488.0,480,59,0,requisito no atribuido
+objetivos,29,1803887385000,1,HX-01-09,novato,590.0,420,0,0,conocimiento
+objetivos,29,1803906123000,2,HX-01-09,novato,512.0,495,20,0,requisito no atribuido
+objetivos,29,1803922107000,3,HX-01-09,novato,368.0,555,83,0,requisito no atribuido
+objetivos,29,1804185397000,12,HX-01-09,asia_1,538.0,945,76858,0,objeto pendiente
+objetivos,29,1804247425000,14,HX-01-09,asia_1,370.0,815,86807,1,objeto pendiente / libras o reserva de la política
+objetivos,29,1804284157000,16,HX-02-09,asia_1,418.0,935,94524,2,objeto pendiente
+objetivos,31,1803888345000,1,HX-01-09,novato,410.0,420,0,0,conocimiento
+objetivos,31,1803902655000,2,HX-01-09,novato,560.0,520,47,0,requisito no atribuido
+objetivos,31,1803922695000,3,HX-01-09,novato,320.0,565,69,0,requisito no atribuido
+objetivos,31,1804145857000,12,HX-01-09,asia_1,358.0,945,64748,0,objeto pendiente
+objetivos,31,1804186705000,14,HX-01-09,asia_1,430.0,815,74449,1,objeto pendiente / libras o reserva de la política
+objetivos,31,1804233937000,16,HX-02-09,asia_1,538.0,935,84411,2,objeto pendiente

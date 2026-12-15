@@ -5,6 +5,7 @@ import math
 from pathlib import Path
 
 source=json.loads(Path('docs/bal01geo/motor.json').read_text())['tables']['mapSources']
+map_order=['asia_map','africa_map','north_america_map','south_america_map','oceania_map','polar_map']
 routes={row['id']:row for row in json.loads(Path('docs/bal01b/inventario-motor.json').read_text())['tables']['expeditions']}
 catalog=Path('www/js/mec03-catalog.js').read_text()
 destinations,_=json.JSONDecoder().raw_decode(catalog.split('voyageDestinations:',1)[1])
@@ -55,13 +56,19 @@ for route in source:
                         quantiles[quantile]=day
             expected=mean[target]
             duration=math.floor(math.floor(spec['seconds']*shipyard+.5)*duration_factor+.5)
+            ahead={}
+            if ordinary:
+                for competing in source:
+                    if competing['route']==route['route'] and competing['channel']=='rollLoot' and map_order.index(competing['map'])>map_order.index(route['map']):
+                        ahead[competing['fragment']]=expected*rolls*competing[item]
             rows.append(dict(fragment=route['fragment'],route=route['route'],mode=mode,shipyardLevel=level,equipment=item,channel=route['channel'],
                 perRoll=probability,rolls=rolls,guaranteed=guaranteed,atLeastOne=1-gains.get(0,0),
                 meanVoyages=expected,p05=quantiles[.05],p25=quantiles[.25],p50=quantiles[.5],
                 p75=quantiles[.75],p95=quantiles[.95],meanExtraOnLast=overshoot[target],
                 meanSlotHours=expected*duration/3600,meanActiveLaunchHours=expected*18/3600,
                 meanNetLibras=expected*(spec['prize']-spec['cost']-math.floor(spec['cost']*(factor-1)+.5)),
-                meanNetKnowledge=expected*(spec['notes']-spec['knowledge']-math.floor(spec['knowledge']*(factor-1)+.5))))
+                meanNetKnowledge=expected*(spec['notes']-spec['knowledge']-math.floor(spec['knowledge']*(factor-1)+.5)),
+                expectedAhead=json.dumps(ahead,separators=(',',':'))))
 path=Path('docs/bal01b3')
 with (path/'mapas-distribuciones.csv').open('w',newline='') as output:
     writer=csv.DictWriter(output,fieldnames=list(rows[0]))

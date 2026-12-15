@@ -60,6 +60,7 @@ function craft(id){
 for(const id of ['capacitacion_1','astillero','rutas_1','rutas_2'])buy(id);
 gather('north','asia_map_piece',10);
 craft('asia_map');
+if(process.argv[4]){g.tick();fs.writeFileSync(process.argv[4],h.store.gran_atlas_v05);}
 buy('asia_1');
 const asia=g.REGIONS.find(r=>r.continent==='Asia'&&g.regionRequirementsMet(r));
 if(asia){

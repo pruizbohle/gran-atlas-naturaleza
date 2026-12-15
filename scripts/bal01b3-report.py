@@ -21,6 +21,9 @@ for seed,extensions in [(29,(30,14)),(31,(7,))]:
     if longer is not None:
         paths.remove(workspace/f'objetivos-{seed}-reserva.json')
         paths.append(longer)
+priority=workspace/'objetivos_prioridad-29-dia30.json'
+if priority.exists():
+    paths.append(priority)
 data=[json.loads(path.read_text()) for path in paths]
 assert all(doc['tree']==historical['tree'] for doc in data)
 runs=[doc['result'] for doc in data]+[run for run in historical['runs'] if run['policy']!='original']
@@ -62,20 +65,44 @@ for (policy,horizon,key),values in sorted(grouped.items()):
 curve=[]
 for horizon in ('5min','firstSession','day1','day3','day7','day14','day30'):
     line={policy:statistics.median(values) for policy in
-        ('original','equilibrada','geografica','objetivos')
+        ('original','equilibrada','geografica','objetivos','objetivos_prioridad')
         if (values:=grouped.get((policy,horizon,'identified')))}
     if line:
         curve.append(dict(horizonte=horizon,**line))
 absence=json.loads((out/'ausencias.json').read_text())
 automation=json.loads((out/'automatizacion.json').read_text())['rows']
 maps=json.loads((out/'mapas-distribuciones.json').read_text())
+blocks=[]
+for run in runs:
+    for event in run.get('trace',[]):
+        if event['key']!='objective_blocked':
+            continue
+        info=event.get('blocker') or {}
+        balance=event['balance']
+        session=run['sessions'][event['session']-1]
+        seconds=(session['end']-event['at'])/1000-25
+        reasons=[]
+        if seconds<48:
+            reasons.append('presupuesto de sesión')
+        if info.get('requirements'):
+            reasons.append('investigación previa')
+        if info.get('item') and info.get('itemCount',0)<1:
+            reasons.append('objeto pendiente')
+        if balance['money']<info.get('moneyRequired',0):
+            reasons.append('libras o reserva de la política')
+        if balance['knowledge']<info.get('knowledgeRequired',0):
+            reasons.append('conocimiento')
+        blocks.append(dict(policy=run['policy'],seed=run['seed'],virtualTime=event['at'],
+            session=event['session'],region=event['region'],nextResearch=event.get('nextResearch'),
+            decisionSecondsLeft=seconds,money=balance['money'],knowledge=balance['knowledge'],
+            prestige=balance['prestige'],reasons=' / '.join(reasons) or 'requisito no atribuido'))
 with (out/'prestigio.csv').open() as source:
     prestige=list(csv.DictReader(source))
 with (out/'conocimiento-fuentes.csv').open() as source:
     knowledge_sources=list(csv.DictReader(source))
 tables={'Fuentes de conocimiento':knowledge_sources,'Curva':curve,'Por semilla':rows,'Agregados':stats,'Automatización':automation,
-        'Ausencias':absence,'Mapas':maps,'Prestigio':prestige}
-for name,table in [('por-semilla',rows),('agregados',stats),('automatizacion',automation),('ausencias',absence)]:
+        'Ausencias':absence,'Bloqueos':blocks,'Mapas':maps,'Prestigio':prestige}
+for name,table in [('por-semilla',rows),('agregados',stats),('automatizacion',automation),('ausencias',absence),('bloqueos',blocks)]:
     with (out/(name+'.csv')).open('w',newline='') as target:
         writer=csv.DictWriter(target,fieldnames=list(table[0]))
         writer.writeheader()
