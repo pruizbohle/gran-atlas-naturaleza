@@ -154,6 +154,10 @@ function run(name,seed,days) {
   if([1,3,7,14,30,60,90,180,365,540].includes(day+1))snapshots['day'+(day+1)]={at:h.now,...snapshot()};
  }
  assert.equal(s.lastTick,h.now);
+ const saved=JSON.parse(h.store.gran_atlas_v05);
+ assert.equal(saved.lastTick,h.now);
+ assert.equal(saved.money,s.money);
+ assert.equal(saved.knowledge,s.knowledge);
  return {profile:name,seed,days,sessions,actions,expenses,snapshots,final:snapshot()};
 }
 

@@ -1,0 +1,21 @@
+id,cobertura,alcance
+I-01,parcial,Conteos en cortes; faltan marcas exactas de primer descubrimiento por acción
+I-02,parcial,Variación de los conteos entre cortes; no hay registro exhaustivo de hitos
+I-03,pendiente,Intervalo entre hitos medido en tiempo activo
+I-04,parcial,Acciones por sesión; falta medir alternativas verdaderamente disponibles
+I-05,parcial,Acciones por clase y semilla; falta desglose por sesión
+I-06,parcial,Ausencia elegible y exceso de 8 h; tiempo de ranuras de excavación sin trabajo
+I-07,parcial,Saldos y gastos netos por acción; falta valorar excedente frente a metas
+I-08,parcial,Regiones abiertas y visitadas; falta cobertura por región
+I-09,parcial,Presupuesto de Campo y costes de acción; falta registrar tiempo observado por módulo
+I-10,parcial,Valores esperados por material de excavación; falta valoración conjunta y demás actividades
+I-11,pendiente,Falta trazar destinos efectivos por categoría de duplicado
+I-12,parcial,Descubiertas al final de la primera sesión; falta serie completa por sesión
+I-13,pendiente,Faltan inventario de fauna objetivo y punto de pérdida por cambio de región
+I-14,pendiente,Falta registro de rachas y atribución por objetivo
+I-15,parcial,Niveles por instalación y ocupación aproximada de excavación
+I-16,parcial,Conteos en cortes; faltan tiempos hasta completar y suficientes hallazgos
+I-17,parcial,Conteos de piezas montajes y hallazgos; faltan logros y colecciones completas
+I-18,pendiente,Falta modalidad y destino en el registro de cada salida
+I-19,pendiente,Faltan tiempos hasta hitos avanzados en cohortes comparables
+I-20,pendiente,Faltan rangos avanzados y cohortes de horizonte suficiente

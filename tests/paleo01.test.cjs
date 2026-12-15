@@ -113,4 +113,9 @@ test('PALEO-01 completa los 30 montajes desde una partida ordinaria con una secu
  assert.equal(mounts.length,30);
  assert.equal(mounts.filter(m=>state.museum.collections[m.id]).length,30);
  assert.equal(game.museumFossilSetBonus(),0.125);
+ if(process.env.ATLAS_PALEO_METRICS==='1'){
+  console.log(JSON.stringify({mounts:mounts.length,digs,seed:'0x507001',
+   simulatedHours:+((date-1700000000000)/3_600_000).toFixed(2),
+   totals:Object.fromEntries(totals),setBonus:game.museumFossilSetBonus()}));
+ }
 });
