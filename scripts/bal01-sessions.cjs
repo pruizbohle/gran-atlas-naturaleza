@@ -14,16 +14,22 @@ const total = obj => Object.values(obj||{}).reduce((sum,value)=>sum+Number(value
 const count = obj => Object.values(obj||{}).filter(Boolean).length;
 const times = {claim:12, launch:18, consult:45, decision:48, search:12, close:25};
 
-function run(name,seed,days,onHorizon=()=>{}) {
+function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false}={}) {
+ assert.ok(['original','equilibrada','geografica'].includes(policy));
  const profile=profiles[name];
  assert.ok(profile);
  const clock=random((seed ^ 0x97ed011)>>>0);
  const pick=(lo,hi)=>lo+Math.floor(clock()*(hi-lo+1));
- const h=make({now:base,headless:true,full:true,rng:random(seed)});
+ const probe=audit?require('./bal01-geo-probe.cjs').makeProbe():null;
+ const h=make({now:base,headless:true,full:true,rng:random(seed),...(probe?{app:probe.app,prepareWindow:probe.attach}:{})});
  h.window.confirm=()=>true;
  const g=h.g, s=g.state, camp=h.x.AtlasCampMEC02, society=h.x.AtlasMEC04;
  const cap=g.MAX_OFFLINE_MS;
- const snapshots={}, sessions=[], actions={}, expenses={};
+ const snapshots={}, sessions=[], actions={}, expenses={}, trace=[];
+ const province=()=>g.REGIONS.find(r=>r.id===s.currentRegion);
+ const balances=()=>({money:s.money,knowledge:s.knowledge,prestige:s.prestige});
+ const land=()=>[...new Set(g.REGIONS.filter(r=>s.regionUnlocked[r.id]).map(r=>r.continent))];
+ const maps=()=>Object.fromEntries(g.CARTOGRAPHY3400.flatMap(row=>[[row.piece,s.inventory[row.piece]||0],[row.map,s.inventory[row.map]||0]]));
  let active=0, offline=0, lost=0, first=null, session=null, idleDig=0, blockedDig=0;
  const snapshot=()=>({
   activeSeconds:active, offlineEligibleSeconds:offline, offlineDiscardedSeconds:lost,
@@ -34,6 +40,7 @@ function run(name,seed,days,onHorizon=()=>{}) {
   rank:society.rank(s), prestige:s.prestige,money:s.money,knowledge:s.knowledge,
   pieces:count(s.collectionRegistry?.pieces), mounts:g.MUSEUM_FOSSIL_RECIPES.filter(m=>m.unique&&s.museum.collections[m.id]).length,
   legendary:count(s.legendaryFound),relicts:count(s.museum.relicts),income:{...s.moneyLedger?.bySource},
+  ...(probe?{searches:probe.read(),continents:land(),maps:maps(),availableResearch:g.RESEARCH_NODES.filter(g.canBuy).length}:{}),
   camp:{...s.camp?.levels}, digs:s.museum.excavations.length, voyages:s.voyages.length
  });
  function advance(at) {
@@ -51,7 +58,10 @@ function run(name,seed,days,onHorizon=()=>{}) {
   const seconds=times[kind];
   if(h.now+seconds*1000>session.end-times.close*1000)return false;
   const beforeMoney=s.money,beforeKnowledge=s.knowledge;
-  if(operation()===false)return false;
+  const before=audit?balances():null;
+  const result=operation();
+  if(audit&&key!=='search')trace.push({key,at:h.now,session:sessions.length+1,region:s.currentRegion,continent:province()?.continent,success:result!==false,before,after:balances()});
+  if(result===false)return false;
   const expense=expenses[key]??={money:0,knowledge:0};
   expense.money+=Math.max(0,beforeMoney-s.money);
   expense.knowledge+=Math.max(0,beforeKnowledge-s.knowledge);
@@ -62,7 +72,10 @@ function run(name,seed,days,onHorizon=()=>{}) {
   return true;
  }
  const regions=id=>g.REGIONS.find(r=>r.id===id);
- const readyCraft=()=>Object.keys(g.RECIPES).find(id=>!s.craftedItems?.[id]&&g.canCraft(id));
+ const readyCraft=()=>{
+  const choices=Object.keys(g.RECIPES).filter(id=>!s.craftedItems?.[id]&&g.canCraft(id));
+  return policy==='geografica'?(choices.find(id=>/_map$|quadrant|_compass|_coat|_kit/.test(id))||choices[0]):choices[0];
+ };
  const install=()=>['shipyard','workshop','excavations','caravan','surveys']
   .find(id=>camp.check(s,id).ok);
  function decide() {
@@ -70,11 +83,12 @@ function run(name,seed,days,onHorizon=()=>{}) {
    let nodes=g.RESEARCH_NODES.filter(n=>g.canBuy(n)&&(!s.purchases[n.id]||n.repeat));
    if(name==='fauna')nodes=nodes.filter(n=>/manual|explor|prism|avist|natural|campo/i.test(n.id+' '+n.name));
    if(name==='museo')nodes=nodes.filter(n=>/paleo|muse|excav|capacitacion|astillero/i.test(n.id+' '+n.name));
+   if(policy==='geografica')nodes.sort((a,b)=>Number(!!g.CONTINENT_RESEARCH3300[b.id])-Number(!!g.CONTINENT_RESEARCH3300[a.id]));
    if(name==='intensivo')nodes.sort((a,b)=>(a.money+a.knowledge)-(b.money+b.knowledge));
    return nodes.length&&spend('decision',()=>{const n=nodes[0], before=s.purchases[n.id];g.buyNode(n.id);return s.purchases[n.id]!==before;},'research');
   };
   const notebook=()=>{
-   const id=Object.keys(s.discovered).filter(id=>s.discovered[id]&&!s.published[id])
+   const id=Object.keys(s.discovered).filter(id=>s.discovered[id]&&!s.published[id]&&(policy==='original'||(s.stages[id]||0)>=5||g.stageRequirements(id,s.stages[id]||0).allOk))
     .sort((a,b)=>((s.stages[b]||0)-(s.stages[a]||0))||((s.sightings[b]||0)-(s.sightings[a]||0)))[0];
    if(!id)return false;
    return spend('decision',()=>{
@@ -100,7 +114,12 @@ function run(name,seed,days,onHorizon=()=>{}) {
    fauna:[notebook,explore,research,rank],
    museo:[mount,upgrade,craft,research,rank]
   };
-  return plans[name].some(operation=>operation());
+  const basic=plans[name];
+  const alternate=policy==='geografica'?[rank,explore,craft,research,notebook,upgrade]:[rank,explore,notebook,upgrade,research,craft];
+  if(policy==='original')return basic.some(operation=>operation());
+  const rotation=session.actions%2===0;
+  const order=rotation?[...alternate]:[rank,explore,notebook,research,craft,upgrade];
+  return [...new Set([...order,...basic])].some(operation=>operation());
  }
  for(let day=0;day<days;day++){
   const n=pick(...profile.sessions);
@@ -129,8 +148,10 @@ function run(name,seed,days,onHorizon=()=>{}) {
    const launchLimit=name==='intensivo'?4:name==='casual'?1:2;
    for(let i=0;i<launchLimit;i++){
     const site=g.MUSEUM_DIG_SITES.find(d=>g.canStartExcavation(d.id));
+    const ready=name==='fauna'?[]:g.VOYAGES.filter(v=>g.voyageRoute3280(v).ready);
+    const route=policy==='geografica'?(ready.find(v=>v.id==='north')||ready.find(v=>v.id==='alps')||ready[0]):ready[0];
+    if(policy==='geografica'&&route&&spend('launch',()=>!!g.sail(route.id),'voyage'))continue;
     if(name!=='fauna'&&site&&spend('launch',()=>g.startExcavation(site.id,h.now),'dig'))continue;
-    const route=name==='fauna'?null:g.VOYAGES.find(v=>g.voyageRoute3280(v).ready);
     if(route&&spend('launch',()=>!!g.sail(route.id),'voyage'))continue;
     const trade=name==='fauna'?null:g.TRADE_ROUTES.find(r=>g.tradeCanStart3300(r.id));
     if(trade&&spend('launch',()=>!!g.startTrade3300(trade.id),'trade'))continue;
@@ -139,7 +160,7 @@ function run(name,seed,days,onHorizon=()=>{}) {
    spend('consult',()=>true);
    spend('claim',()=>{const m=s.money;g.requestGrant();return s.money>m;},'grant');
    for(let i=0;i<profile.decisions;i++)if(!decide())break;
-   if(['fauna','completista'].includes(name)){
+   if(policy==='geografica'||['fauna','completista'].includes(name)){
     const known=regions(s.currentRegion);
     const target=g.REGIONS.find(r=>r.id!==known?.id&&g.regionAccessible(r)&&r.species.some(id=>!s.discovered[id]));
     if(target)spend('decision',()=>{g.setRegion(target.id);return s.currentRegion===target.id;},'travel');
@@ -161,7 +182,7 @@ function run(name,seed,days,onHorizon=()=>{}) {
  assert.equal(saved.lastTick,h.now);
  assert.equal(saved.money,s.money);
  assert.equal(saved.knowledge,s.knowledge);
- return {profile:name,seed,days,sessions,actions,expenses,snapshots,final:snapshot()};
+ return {profile:name,seed,days,sessions,actions,expenses,snapshots,final:snapshot(),...(audit?{policy,trace}:{})};
 }
 
 module.exports={run,times};

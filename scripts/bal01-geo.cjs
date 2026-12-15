@@ -16,6 +16,12 @@ gates:CONTINENT_RULES3300};
 `);
 const {g,window}=make({app,full:true,headless:true,now:Date.UTC(2027,2,1)});
 const {maps,effects,gates,sources}=window.geo;
+const samples=[{fixture:'original',...effects()}];
+for(const name of ['B-intermedia','C-avanzada','D-final-mec09b']){
+ const saved=JSON.parse(fs.readFileSync('docs/mec09c/saves/'+name+'.json','utf8'));
+ const state=make({app,full:true,headless:true,now:saved.lastTick,store:{gran_atlas_v05:JSON.stringify(saved)}});
+ samples.push({fixture:name,...state.window.geo.effects()});
+}
 const probability=(id,pool)=>pool.filter(([item])=>item===id).reduce((n,[,w])=>n+w,0)/pool.reduce((n,[,w])=>n+w,0);
 const mapSources=maps.flatMap(map=>g.VOYAGES.flatMap(voyage=>{
  const pool=[...g.V316_LOOT_BASE,...g.V316_LOOT_BY_ROUTE[voyage.id]||[]];
@@ -33,9 +39,22 @@ const objects=['oceanic_quadrant','polar_coat','sounding_kit','world_map',...map
 const research=g.RESEARCH_NODES.map(n=>({id:n.id,name:n.name,branch:n.branch||null,
  requirements:[...new Set([n.req,...n.reqAll||[]].filter(Boolean))],item:n.reqItem||null,
  money:n.money,knowledge:n.knowledge,gateway:g.CONTINENT_RESEARCH3300[n.id]||null}));
+const stages=['Europa','Asia','África','Norteamérica','Sudamérica','Oceanía','Polos','Océanos','Océanos profundos','Fosas abisales'];
+const byId=new Map(research.map(n=>[n.id,n]));
+function floor(node,seen=new Set()){
+ assert.ok(!seen.has(node.id),'Dependencia circular: '+node.id);
+ const trail=new Set([...seen,node.id]);
+ const self=node.gateway?stages.indexOf(node.gateway):0;
+ return Math.max(0,self,...node.requirements.filter(key=>byId.has(key)).map(key=>floor(byId.get(key),trail)));
+}
+const researchFloors=research.map(node=>{
+ const earliest=floor(node);
+ return {id:node.id,latestChainAccreditation:stages[earliest],...Object.fromEntries(stages.map((stage,i)=>[stage,
+  i<earliest?'acreditación posterior en cadena':'sin acreditación posterior en cadena']))};
+});
 const d={reference:'f999f6940f81a8542f16db43f3864d4bf54d383e',tree,tables:{mapSources,objects,research,
  geographicGates:Object.entries(gates).map(([continent,requirements])=>({continent,...requirements})),
- effectiveInitial:[effects()],cartography:maps}};
+ effectiveInitial:[effects()],effectiveFixtures:samples,researchFloors,cartography:maps}};
 fs.writeFileSync('docs/bal01geo/motor.json',JSON.stringify(d,null,2)+'\n');
 for(const [name,rows] of Object.entries(d.tables)){
  const keys=[...new Set(rows.flatMap(Object.keys))];

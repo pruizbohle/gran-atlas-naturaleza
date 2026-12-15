@@ -1,0 +1,5 @@
+fixture,knowledge,autoInterval,manualChance,autoChance,manualCensus,autoCensus,helpers,offlineMs,autoSpeciesHourlyCap
+"original","1","5","0.5","0","1","1","0","28800000","100"
+"B-intermedia","1.25","0.5","0.62","0.4522","3","2","1","28800000","100"
+"C-avanzada","1.25","0.5","0.62","0.4522","3","2","1","28800000","100"
+"D-final-mec09b","1.25","0.5","0.62","0.4522","3","2","1","28800000","100"
