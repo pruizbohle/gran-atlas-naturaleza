@@ -1,0 +1,13 @@
+# Registro y recuperación
+
+El prototipo de Node agrupa estado de juego y registro lateral en un único documento versionado. El registro contiene secuencia, reloj máximo observado, trabajos activos y pendientes, bitácora de transiciones y recibos. Se preserva el contrato de E.5B conceptualmente y se independiza la duración del límite pasivo. El motor de pruebas no escribe en el almacenamiento de la aplicación pública.
+
+Una operación nace programada, pasa a ejecución y al vencimiento se marca finalizada. Se produce un recibo al acreditar y pasa a liquidada con informe pendiente. Leer solo cambia pendiente a leído. Archivar conserva el historial. Cancelar solo es posible antes de finalizar. Los informes agrupan por instalación, muestran trabajos pendientes y en ejecución y destacan hasta tres elementos. Ver informe-ejemplo.json. Las fases transitorias se conservan en transitions. La fecha de abono puede ser posterior al vencimiento durante una ausencia.
+
+En el adaptador nativo cada dominio conserva su identificador con prefijo. El marcador histórico de cobro prevalece sobre un trabajo residual. Se reutilizan los resolutores de viajes y comercio y las funciones originales de excavación, prospección y documentación. El sondeo conserva su historial de evidencias. No se vuelve a facturar un trabajo heredado ni se recalcula su cartografía. Si faltaba el comienzo se indica unknownStart. La fecha final original manda. No se inventa un coste de devolución para trabajos antiguos. Se conserva la información de su objeto de origen.
+
+## Consistencia
+
+El escritor local lee una revisión bajo bloqueo de creación exclusiva y opera sobre una copia aislada. Si falla la transición se descarta esa copia. El guardado incluye recibos e inventario, sincroniza un temporal y sustituye el documento mediante renombrado en el mismo volumen. Un segundo escritor con revisión antigua debe recargar. Las pruebas interrumpen la transacción después del abono y antes de guardar, contrastan dos revisiones, repiten el cobro y verifican la lectura sin cambios en saldo.
+
+El bloqueo solo coordina escritores que usan este protocolo y sistema de archivos. Tras una caída del proceso puede quedar un bloqueo huérfano que exige comprobar el escritor antes de retirarlo. No se garantiza supervivencia a fallo de alimentación del volumen ni coordinación entre dispositivos. Un navegador necesitaría transacción de IndexedDB o exclusión y revisión equivalentes. Un reloj anterior al máximo se rechaza. Adelantarlo o restaurar una copia antigua fuera del protocolo no se puede impedir localmente. Los lotes de simulación operan en memoria, sin escritura de disco en cada encuentro. Las pruebas de interrupción usan guardados sintéticos independientes.

@@ -1,0 +1,48 @@
+{
+  "byFacility": {
+    "Astillero": [
+      {
+        "id": "breve/1",
+        "mode": "breve",
+        "target": "coast",
+        "at": 1803859290000,
+        "money": 65,
+        "knowledge": 25,
+        "items": {},
+        "collectibles": {
+          "MET-02": 1
+        },
+        "maps": {},
+        "special": [
+          "MET-02"
+        ],
+        "evidence": {}
+      }
+    ],
+    "Excavaciones": [
+      {
+        "id": "excavación/1",
+        "mode": "excavación",
+        "target": "british_cliffs",
+        "at": 1803859199999,
+        "money": 0,
+        "knowledge": 0,
+        "items": {
+          "fossil_fragment": 3
+        },
+        "collectibles": {},
+        "maps": {},
+        "special": [],
+        "evidence": {}
+      }
+    ]
+  },
+  "highlights": [
+    {
+      "id": "breve/1",
+      "item": "MET-02"
+    }
+  ],
+  "active": [],
+  "pending": []
+}

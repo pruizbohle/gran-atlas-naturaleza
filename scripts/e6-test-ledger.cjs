@@ -1,0 +1,38 @@
+'use strict';
+const L=require('./e6-ledger.cjs'),N=require('./e6-native.cjs'),assert=require('node:assert/strict'),fs=require('fs');
+const dir=fs.mkdtempSync('/tmp/atlas-e6-'),file=dir+'/synthetic.json';
+const load=()=>JSON.parse(fs.readFileSync(file)).data;
+const l=L.ledger();
+for(let i=0;i<2;i++)L.start(l,L.record(l,{facility:'Astillero',at:0,duration:10,seed:i}),0);
+function settle(state){
+ if(!L.clock(state.l,10))return state;
+ for(const r of Object.values(state.l.records))L.finish(state.l,r,10,()=>{state.cash+=7;return {money:7}});
+ return state;
+}
+L.commit(file,0,()=>({l,cash:0}));
+assert.throws(()=>L.commit(file,1,x=>{settle(x);throw Error('corte')}),/corte/);
+assert.equal(load().cash,0);
+L.commit(file,1,settle);assert.throws(()=>L.commit(file,1,settle),/obsoleta/);
+const x=settle(load());assert.equal(x.cash,14);
+assert.equal(L.report(x.l).byFacility.Astillero.length,2);
+assert(!L.clock(x.l,9));L.read(x.l,'e6/1');L.read(x.l,'e6/1',true);
+assert.equal(x.cash,14);assert.equal(L.report(x.l).byFacility.Astillero.length,1);
+assert.equal(L.report(x.l,true).byFacility.Astillero.length,2);
+const now=Date.UTC(2027,2,1),plan=require('./e5b-plan.cjs')('B-INT',29);
+const make=()=>require('./e5-model.cjs').game('INT',29,now,undefined,a=>N.expose(plan.extend(a)));
+const h=make(),g=h.g,s=g.state,b=L.ledger();
+s.money=s.knowledge=5000;s.upgrades.shipyard=true;g.sail('coast');
+const site=g.MUSEUM_DIG_SITES[0];s.regionUnlocked[site.region]=true;
+s.regionsVisited[g.REGIONS.find(r=>r.continent==='Norteamérica').id]=true;
+g.startExcavation(site.id,h.now);assert(s.museum.excavations.length);
+const j=s.museum.excavations[0];j.endAt=now-1;
+s.museum.excavations.push({...j,id:999});s.museum.excavationSettled={999:true};
+const bridge=N.attach(h,b,29);
+assert.equal(s.museum.excavations.length,1);
+bridge.afterTick();assert.equal(s.museum.excavations.length,0);
+assert.equal(b.records['excavación/'+j.id].phase,'liquidada');
+h.now+=120000;g.tick();bridge.afterTick();bridge.sync();
+assert.equal(b.records['breve/1'].phase,'liquidada');
+const before=JSON.stringify(s.inventory);bridge.afterTick();bridge.sync();
+assert.equal(JSON.stringify(s.inventory),before);
+fs.writeFileSync('docs/bal01e6/informe-ejemplo.json',JSON.stringify(L.report(b),null,2)+'\n');
