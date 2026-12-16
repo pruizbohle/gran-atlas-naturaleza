@@ -16,6 +16,7 @@ function setup(spec,tree,stages,geography){
  window.e4={geo,continent:cartographicContinent3400,compile:()=>compileAtlas(),interval:()=>autoInterval(),loot:roll=>rollLoot('carpathians',roll)};
  if(spec.cart){
   geo.migrate();
+  for(const v of VOYAGES)if(CARTOGRAPHY3400.some(d=>d.piece===v.sample))delete v.sample;
   for(const d of CARTOGRAPHY3400){
    d.quantity=RECIPES[d.map].requires[d.piece]=10;
    ITEMS[d.piece].kind='key';

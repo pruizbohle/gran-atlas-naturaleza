@@ -1,0 +1,942 @@
+requisito,destino,tipo,cantidad
+visita Islas Británicas,metodo_1,requiere,1
+money,metodo_1,gasto,55
+knowledge,metodo_1,gasto,40
+visita Islas Británicas,capacitacion_1,requiere,1
+money,capacitacion_1,gasto,65
+knowledge,capacitacion_1,gasto,55
+visita Islas Británicas,novato,requiere,1
+money,novato,gasto,45
+knowledge,novato,gasto,10
+visita Islas Británicas,astillero,requiere,1
+capacitacion_1,astillero,requiere,1
+money,astillero,gasto,150
+knowledge,astillero,gasto,90
+visita Islas Británicas,cuaderno_1,requiere,1
+money,cuaderno_1,gasto,20
+knowledge,cuaderno_1,gasto,20
+visita Islas Británicas,rutas_1,requiere,1
+astillero,rutas_1,requiere,1
+money,rutas_1,gasto,180
+knowledge,rutas_1,gasto,150
+visita Islas Británicas,prismaticos_1,requiere,1
+money,prismaticos_1,gasto,25
+knowledge,prismaticos_1,gasto,20
+visita Islas Británicas,fondos_x1,requiere,1
+visita Europa,metodo_2,requiere,1
+metodo_1,metodo_2,requiere,1
+money,metodo_2,gasto,90
+knowledge,metodo_2,gasto,70
+visita Europa,n_auxiliar_0,requiere,1
+novato,n_auxiliar_0,requiere,1
+sociedad_1,n_auxiliar_0,requiere,1
+money,n_auxiliar_0,gasto,300
+knowledge,n_auxiliar_0,gasto,230
+visita Europa,n_cart_as,requiere,1
+rutas_1,n_cart_as,requiere,1
+money,n_cart_as,gasto,260
+knowledge,n_cart_as,gasto,200
+visita Europa,censo_campo_1,requiere,1
+cuaderno_1,censo_campo_1,requiere,1
+money,censo_campo_1,gasto,180
+knowledge,censo_campo_1,gasto,130
+visita Europa,n_conserv_1,requiere,1
+gabinete_1,n_conserv_1,requiere,1
+money,n_conserv_1,gasto,300
+knowledge,n_conserv_1,gasto,220
+visita Europa,n_equip_1,requiere,1
+n_taller_1,n_equip_1,requiere,1
+money,n_equip_1,gasto,240
+knowledge,n_equip_1,gasto,180
+visita Europa,casco_1,requiere,1
+astillero,casco_1,requiere,1
+money,casco_1,gasto,200
+knowledge,casco_1,gasto,170
+visita Europa,n_taller_1,requiere,1
+cuaderno_1,n_taller_1,requiere,1
+money,n_taller_1,gasto,110
+knowledge,n_taller_1,gasto,80
+visita Europa,masto_1,requiere,1
+cuaderno_1,masto_1,requiere,1
+money,masto_1,gasto,85
+knowledge,masto_1,gasto,65
+visita Europa,gabinete_1,requiere,1
+sociedad_1,gabinete_1,requiere,1
+money,gabinete_1,gasto,520
+knowledge,gabinete_1,gasto,460
+visita Europa,n_museo_1,requiere,1
+gabinete_1,n_museo_1,requiere,1
+money,n_museo_1,gasto,150
+knowledge,n_museo_1,gasto,110
+visita Europa,rutas_2,requiere,1
+rutas_1,rutas_2,requiere,1
+money,rutas_2,gasto,320
+knowledge,rutas_2,gasto,260
+visita Europa,prismaticos_2,requiere,1
+prismaticos_1,prismaticos_2,requiere,1
+money,prismaticos_2,gasto,50
+knowledge,prismaticos_2,gasto,35
+visita Europa,ornito_1,requiere,1
+cuaderno_1,ornito_1,requiere,1
+money,ornito_1,gasto,85
+knowledge,ornito_1,gasto,65
+visita Europa,paleontologia_1,requiere,1
+astillero,paleontologia_1,requiere,1
+money,paleontologia_1,gasto,100
+knowledge,paleontologia_1,gasto,70
+visita Europa,grupos_1,requiere,1
+prismaticos_1,grupos_1,requiere,1
+money,grupos_1,gasto,90
+knowledge,grupos_1,gasto,70
+visita Europa,sociedad_1,requiere,1
+cuaderno_1,sociedad_1,requiere,1
+money,sociedad_1,gasto,130
+knowledge,sociedad_1,gasto,110
+visita Europa,sociedad_2,requiere,1
+sociedad_1,sociedad_2,requiere,1
+money,sociedad_2,gasto,220
+knowledge,sociedad_2,gasto,180
+visita Asia,metodo_3,requiere,1
+metodo_2,metodo_3,requiere,1
+money,metodo_3,gasto,140
+knowledge,metodo_3,gasto,120
+visita Asia,capacitacion_2,requiere,1
+capacitacion_1,capacitacion_2,requiere,1
+money,capacitacion_2,gasto,110
+knowledge,capacitacion_2,gasto,90
+visita Asia,n_auxiliar_1,requiere,1
+capacitacion_2,n_auxiliar_1,requiere,1
+n_auxiliar_0,n_auxiliar_1,requiere,1
+money,n_auxiliar_1,gasto,520
+knowledge,n_auxiliar_1,gasto,380
+visita Europa,asia_1,requiere,1
+rutas_2,asia_1,requiere,1
+asia_map,asia_1,requiere,1
+money,asia_1,gasto,800
+knowledge,asia_1,gasto,650
+visita Asia,n_cart_af,requiere,1
+n_caravana_1,n_cart_af,requiere,1
+asia_1,n_cart_af,requiere,1
+money,n_cart_af,gasto,480
+knowledge,n_cart_af,gasto,360
+visita Asia,n_censo_as,requiere,1
+censo_campo_1,n_censo_as,requiere,1
+money,n_censo_as,gasto,560
+knowledge,n_censo_as,gasto,420
+visita Asia,n_caravana_1,requiere,1
+money,n_caravana_1,gasto,420
+knowledge,n_caravana_1,gasto,300
+visita Asia,n_equip_2,requiere,1
+n_equip_1,n_equip_2,requiere,1
+money,n_equip_2,gasto,650
+knowledge,n_equip_2,gasto,480
+visita Asia,etologia_1,requiere,1
+cuaderno_1,etologia_1,requiere,1
+money,etologia_1,gasto,100
+knowledge,etologia_1,gasto,75
+visita Asia,herpeto_1,requiere,1
+cuaderno_1,herpeto_1,requiere,1
+money,herpeto_1,gasto,85
+knowledge,herpeto_1,gasto,65
+visita Asia,flota_1,requiere,1
+rutas_1,flota_1,requiere,1
+money,flota_1,gasto,260
+knowledge,flota_1,gasto,220
+visita Asia,economia_museo_1,requiere,1
+gabinete_1,economia_museo_1,requiere,1
+money,economia_museo_1,gasto,260
+knowledge,economia_museo_1,gasto,180
+visita Asia,grupos_2,requiere,1
+grupos_1,grupos_2,requiere,1
+money,grupos_2,gasto,170
+knowledge,grupos_2,gasto,125
+visita Asia,fondos_x10,requiere,1
+fondos_x1,fondos_x10,requiere,1
+money,fondos_x10,gasto,250
+knowledge,fondos_x10,gasto,150
+visita África,metodo_4,requiere,1
+metodo_3,metodo_4,requiere,1
+money,metodo_4,gasto,220
+knowledge,metodo_4,gasto,180
+visita África,n_auxiliar_2,requiere,1
+n_auxiliar_1,n_auxiliar_2,requiere,1
+money,n_auxiliar_2,gasto,540
+knowledge,n_auxiliar_2,gasto,405
+visita Asia,africa_1,requiere,1
+asia_1,africa_1,requiere,1
+africa_map,africa_1,requiere,1
+money,africa_1,gasto,1200
+knowledge,africa_1,gasto,900
+visita África,censo_campo_2,requiere,1
+censo_campo_1,censo_campo_2,requiere,1
+money,censo_campo_2,gasto,430
+knowledge,censo_campo_2,gasto,340
+visita África,n_censo_af,requiere,1
+n_censo_as,n_censo_af,requiere,1
+money,n_censo_af,gasto,585
+knowledge,n_censo_af,gasto,440
+visita África,etologia_2,requiere,1
+etologia_1,etologia_2,requiere,1
+money,etologia_2,gasto,235
+knowledge,etologia_2,gasto,185
+visita África,masto_2,requiere,1
+masto_1,masto_2,requiere,1
+money,masto_2,gasto,185
+knowledge,masto_2,gasto,155
+visita África,n_nav_af,requiere,1
+africa_1,n_nav_af,requiere,1
+money,n_nav_af,gasto,585
+knowledge,n_nav_af,gasto,450
+visita África,nuevo_mundo_1,requiere,1
+africa_1,nuevo_mundo_1,requiere,1
+oceanic_quadrant,nuevo_mundo_1,requiere,1
+money,nuevo_mundo_1,gasto,2200
+knowledge,nuevo_mundo_1,gasto,1800
+visita África,grupos_3,requiere,1
+grupos_2,grupos_3,requiere,1
+money,grupos_3,gasto,300
+knowledge,grupos_3,gasto,240
+visita África,n_prosp_1,requiere,1
+money,n_prosp_1,gasto,495
+knowledge,n_prosp_1,gasto,380
+visita África,relictos_1,requiere,1
+gabinete_1,relictos_1,requiere,1
+money,relictos_1,gasto,340
+knowledge,relictos_1,gasto,250
+visita África,n_prosp_2,requiere,1
+n_prosp_1,n_prosp_2,requiere,1
+money,n_prosp_2,gasto,675
+knowledge,n_prosp_2,gasto,520
+visita África,relictos_2,requiere,1
+relictos_1,relictos_2,requiere,1
+etologia_1,relictos_2,requiere,1
+money,relictos_2,gasto,550
+knowledge,relictos_2,gasto,420
+visita África,fondos_x100,requiere,1
+fondos_x10,fondos_x100,requiere,1
+money,fondos_x100,gasto,1200
+knowledge,fondos_x100,gasto,650
+visita Norteamérica,grupos_auto_1,requiere,1
+grupos_3,grupos_auto_1,requiere,1
+metodo_2,grupos_auto_1,requiere,1
+money,grupos_auto_1,gasto,640
+knowledge,grupos_auto_1,gasto,490
+visita Norteamérica,n_auxiliar_3,requiere,1
+n_auxiliar_2,n_auxiliar_3,requiere,1
+money,n_auxiliar_3,gasto,945
+knowledge,n_auxiliar_3,gasto,720
+visita África,norteamerica_1,requiere,1
+nuevo_mundo_1,norteamerica_1,requiere,1
+north_america_map,norteamerica_1,requiere,1
+money,norteamerica_1,gasto,2800
+knowledge,norteamerica_1,gasto,2400
+visita Norteamérica,n_cart_sa,requiere,1
+norteamerica_1,n_cart_sa,requiere,1
+money,n_cart_sa,gasto,1080
+knowledge,n_cart_sa,gasto,855
+visita Norteamérica,n_censo_na,requiere,1
+n_censo_af,n_censo_na,requiere,1
+money,n_censo_na,gasto,1035
+knowledge,n_censo_na,gasto,810
+visita Norteamérica,ictio_1,requiere,1
+cuaderno_1,ictio_1,requiere,1
+money,ictio_1,gasto,85
+knowledge,ictio_1,gasto,65
+visita Norteamérica,n_museo_2,requiere,1
+n_museo_1,n_museo_2,requiere,1
+paleontologia_2,n_museo_2,requiere,1
+money,n_museo_2,gasto,1125
+knowledge,n_museo_2,gasto,855
+visita Norteamérica,excavaciones_1,requiere,1
+paleontologia_1,excavaciones_1,requiere,1
+money,excavaciones_1,gasto,255
+knowledge,excavaciones_1,gasto,205
+visita Norteamérica,paleontologia_2,requiere,1
+paleontologia_1,paleontologia_2,requiere,1
+money,paleontologia_2,gasto,195
+knowledge,paleontologia_2,gasto,145
+visita Norteamérica,preparacion_fosiles_1,requiere,1
+excavaciones_1,preparacion_fosiles_1,requiere,1
+paleontologia_2,preparacion_fosiles_1,requiere,1
+money,preparacion_fosiles_1,gasto,430
+knowledge,preparacion_fosiles_1,gasto,340
+visita Norteamérica,n_montaje_na,requiere,1
+preparacion_fosiles_1,n_montaje_na,requiere,1
+money,n_montaje_na,gasto,1170
+knowledge,n_montaje_na,gasto,900
+visita Sudamérica,censo_auto_1,requiere,1
+censo_campo_2,censo_auto_1,requiere,1
+metodo_3,censo_auto_1,requiere,1
+money,censo_auto_1,gasto,780
+knowledge,censo_auto_1,gasto,590
+visita Norteamérica,sudamerica_1,requiere,1
+norteamerica_1,sudamerica_1,requiere,1
+money,sudamerica_1,gasto,3400
+knowledge,sudamerica_1,gasto,3000
+visita Sudamérica,n_cart_oc,requiere,1
+sudamerica_1,n_cart_oc,requiere,1
+money,n_cart_oc,gasto,1575
+knowledge,n_cart_oc,gasto,1215
+visita Sudamérica,n_equip_3,requiere,1
+n_equip_2,n_equip_3,requiere,1
+money,n_equip_3,gasto,1440
+knowledge,n_equip_3,gasto,1125
+visita Sudamérica,herpeto_2,requiere,1
+herpeto_1,herpeto_2,requiere,1
+money,herpeto_2,gasto,185
+knowledge,herpeto_2,gasto,155
+visita Sudamérica,ornito_2,requiere,1
+ornito_1,ornito_2,requiere,1
+money,ornito_2,gasto,185
+knowledge,ornito_2,gasto,155
+visita Sudamérica,paleontologia_3,requiere,1
+paleontologia_2,paleontologia_3,requiere,1
+money,paleontologia_3,gasto,370
+knowledge,paleontologia_3,gasto,280
+visita Sudamérica,n_prosp_3,requiere,1
+n_prosp_2,n_prosp_3,requiere,1
+money,n_prosp_3,gasto,1530
+knowledge,n_prosp_3,gasto,1190
+visita Sudamérica,oceania_1,requiere,1
+sudamerica_1,oceania_1,requiere,1
+money,oceania_1,gasto,3800
+knowledge,oceania_1,gasto,3400
+visita Oceanía,n_cart_po,requiere,1
+oceania_1,n_cart_po,requiere,1
+money,n_cart_po,gasto,1890
+knowledge,n_cart_po,gasto,1485
+visita Oceanía,n_equip_4,requiere,1
+n_equip_3,n_equip_4,requiere,1
+money,n_equip_4,gasto,1935
+knowledge,n_equip_4,gasto,1530
+visita Oceanía,n_exp_oc,requiere,1
+money,n_exp_oc,gasto,1800
+knowledge,n_exp_oc,gasto,1440
+visita Oceanía,ictio_2,requiere,1
+ictio_1,ictio_2,requiere,1
+money,ictio_2,gasto,185
+knowledge,ictio_2,gasto,155
+visita Oceanía,n_museo_3,requiere,1
+n_museo_2,n_museo_3,requiere,1
+money,n_museo_3,gasto,1800
+knowledge,n_museo_3,gasto,1395
+visita Polos,n_cart_ma,requiere,1
+polos_1,n_cart_ma,requiere,1
+money,n_cart_ma,gasto,2250
+knowledge,n_cart_ma,gasto,1980
+visita Polos,n_polo_equip,requiere,1
+money,n_polo_equip,gasto,2160
+knowledge,n_polo_equip,gasto,1890
+visita Oceanía,polos_1,requiere,1
+oceania_1,polos_1,requiere,1
+money,polos_1,gasto,4500
+knowledge,polos_1,gasto,4000
+visita Océanos,n_cart_pr,requiere,1
+n_ocean_1,n_cart_pr,requiere,1
+mares_superficiales_1,n_cart_pr,requiere,1
+money,n_cart_pr,gasto,2520
+knowledge,n_cart_pr,gasto,2205
+visita Océanos,n_ictio_ma,requiere,1
+ictio_2,n_ictio_ma,requiere,1
+money,n_ictio_ma,gasto,2430
+knowledge,n_ictio_ma,gasto,2140
+visita Polos,mares_superficiales_1,requiere,1
+polos_1,mares_superficiales_1,requiere,1
+money,mares_superficiales_1,gasto,5200
+knowledge,mares_superficiales_1,gasto,4600
+visita Océanos,n_ocean_1,requiere,1
+money,n_ocean_1,gasto,2385
+knowledge,n_ocean_1,gasto,2115
+visita Océanos,n_ocean_2,requiere,1
+n_ocean_1,n_ocean_2,requiere,1
+money,n_ocean_2,gasto,2475
+knowledge,n_ocean_2,gasto,2160
+visita Océanos,fondos_x1000,requiere,1
+fondos_x100,fondos_x1000,requiere,1
+money,fondos_x1000,gasto,6000
+knowledge,fondos_x1000,gasto,3000
+visita Océanos,exploracion_profunda_1,requiere,1
+mares_superficiales_1,exploracion_profunda_1,requiere,1
+money,exploracion_profunda_1,gasto,6000
+knowledge,exploracion_profunda_1,gasto,5200
+visita Océanos profundos,exploracion_abisal_1,requiere,1
+exploracion_profunda_1,exploracion_abisal_1,requiere,1
+money,exploracion_abisal_1,gasto,6800
+knowledge,exploracion_abisal_1,gasto,5800
+visita Fosas abisales,n_registro,requiere,1
+money,n_registro,gasto,3240
+knowledge,n_registro,gasto,2790
+visita Norteamérica,metodo_5,requiere,1
+metodo_4,metodo_5,requiere,1
+money,metodo_5,gasto,480
+knowledge,metodo_5,gasto,360
+visita Sudamérica,metodo_6,requiere,1
+metodo_5,metodo_6,requiere,1
+money,metodo_6,gasto,850
+knowledge,metodo_6,gasto,640
+visita Islas Británicas,shipyard1,requiere,1
+astillero,shipyard1,requiere,1
+visita Europa,shipyard2,requiere,1
+shipyard1,shipyard2,requiere,1
+astillero,shipyard2,requiere,1
+money,shipyard2,gasto,500
+knowledge,shipyard2,gasto,300
+prestige,shipyard2,umbral,2
+visita Asia,shipyard3,requiere,1
+shipyard2,shipyard3,requiere,1
+astillero,shipyard3,requiere,1
+money,shipyard3,gasto,2000
+knowledge,shipyard3,gasto,1200
+prestige,shipyard3,umbral,5
+visita África,shipyard4,requiere,1
+shipyard3,shipyard4,requiere,1
+astillero,shipyard4,requiere,1
+rango 5,shipyard4,requiere,1
+money,shipyard4,gasto,8000
+knowledge,shipyard4,gasto,4000
+prestige,shipyard4,umbral,10
+visita Norteamérica,shipyard5,requiere,1
+shipyard4,shipyard5,requiere,1
+astillero,shipyard5,requiere,1
+rango 9,shipyard5,requiere,1
+money,shipyard5,gasto,25000
+knowledge,shipyard5,gasto,12000
+prestige,shipyard5,umbral,20
+visita Europa,caravan1,requiere,1
+visita Asia,caravan2,requiere,1
+caravan1,caravan2,requiere,1
+money,caravan2,gasto,500
+knowledge,caravan2,gasto,300
+prestige,caravan2,umbral,2
+visita Asia,caravan3,requiere,1
+caravan2,caravan3,requiere,1
+money,caravan3,gasto,2000
+knowledge,caravan3,gasto,1200
+prestige,caravan3,umbral,5
+visita África,caravan4,requiere,1
+caravan3,caravan4,requiere,1
+rango 6,caravan4,requiere,1
+money,caravan4,gasto,8000
+knowledge,caravan4,gasto,4000
+prestige,caravan4,umbral,10
+visita Oceanía,caravan5,requiere,1
+caravan4,caravan5,requiere,1
+rango 9,caravan5,requiere,1
+money,caravan5,gasto,25000
+knowledge,caravan5,gasto,12000
+prestige,caravan5,umbral,20
+visita Europa,workshop1,requiere,1
+visita Europa,workshop2,requiere,1
+workshop1,workshop2,requiere,1
+money,workshop2,gasto,500
+knowledge,workshop2,gasto,300
+prestige,workshop2,umbral,2
+visita Asia,workshop3,requiere,1
+workshop2,workshop3,requiere,1
+money,workshop3,gasto,2000
+knowledge,workshop3,gasto,1200
+prestige,workshop3,umbral,5
+visita Norteamérica,workshop4,requiere,1
+workshop3,workshop4,requiere,1
+rango 5,workshop4,requiere,1
+money,workshop4,gasto,8000
+knowledge,workshop4,gasto,4000
+prestige,workshop4,umbral,10
+visita Sudamérica,workshop5,requiere,1
+workshop4,workshop5,requiere,1
+rango 9,workshop5,requiere,1
+money,workshop5,gasto,25000
+knowledge,workshop5,gasto,12000
+prestige,workshop5,umbral,20
+visita África,surveys1,requiere,1
+visita África,surveys2,requiere,1
+surveys1,surveys2,requiere,1
+money,surveys2,gasto,500
+knowledge,surveys2,gasto,300
+prestige,surveys2,umbral,2
+visita Norteamérica,surveys3,requiere,1
+surveys2,surveys3,requiere,1
+money,surveys3,gasto,2000
+knowledge,surveys3,gasto,1200
+prestige,surveys3,umbral,5
+visita Sudamérica,surveys4,requiere,1
+surveys3,surveys4,requiere,1
+rango 6,surveys4,requiere,1
+money,surveys4,gasto,8000
+knowledge,surveys4,gasto,4000
+prestige,surveys4,umbral,10
+visita Oceanía,surveys5,requiere,1
+surveys4,surveys5,requiere,1
+rango 10,surveys5,requiere,1
+money,surveys5,gasto,25000
+knowledge,surveys5,gasto,12000
+prestige,surveys5,umbral,20
+visita Norteamérica,excavations1,requiere,1
+visita Norteamérica,excavations2,requiere,1
+excavations1,excavations2,requiere,1
+money,excavations2,gasto,500
+knowledge,excavations2,gasto,300
+prestige,excavations2,umbral,2
+visita Sudamérica,excavations3,requiere,1
+excavations2,excavations3,requiere,1
+money,excavations3,gasto,2000
+knowledge,excavations3,gasto,1200
+prestige,excavations3,umbral,5
+visita Oceanía,excavations4,requiere,1
+excavations3,excavations4,requiere,1
+rango 6,excavations4,requiere,1
+money,excavations4,gasto,8000
+knowledge,excavations4,gasto,4000
+prestige,excavations4,umbral,10
+visita Polos,excavations5,requiere,1
+excavations4,excavations5,requiere,1
+rango 10,excavations5,requiere,1
+money,excavations5,gasto,25000
+knowledge,excavations5,gasto,12000
+prestige,excavations5,umbral,20
+métrica prestige,rango 1,umbral,0
+rango 1,rango 2,requiere,1
+métrica prestige,rango 2,umbral,4
+métrica species,rango 2,umbral,10
+rango 2,rango 3,requiere,1
+métrica prestige,rango 3,umbral,12
+métrica research,rango 3,umbral,3
+métrica income,rango 3,umbral,1000
+rango 3,rango 4,requiere,1
+métrica prestige,rango 4,umbral,25
+métrica species,rango 4,umbral,40
+métrica collectibles,rango 4,umbral,3
+rango 4,rango 5,requiere,1
+métrica prestige,rango 5,umbral,45
+métrica monographs,rango 5,umbral,10
+métrica regions,rango 5,umbral,5
+rango 5,rango 6,requiere,1
+métrica prestige,rango 6,umbral,70
+métrica collectibles,rango 6,umbral,15
+métrica voyages,rango 6,umbral,3
+rango 6,rango 7,requiere,1
+métrica prestige,rango 7,umbral,100
+métrica species,rango 7,umbral,100
+métrica research,rango 7,umbral,12
+métrica income,rango 7,umbral,20000
+rango 7,rango 8,requiere,1
+métrica prestige,rango 8,umbral,135
+métrica voyages,rango 8,umbral,10
+métrica regions,rango 8,umbral,12
+rango 8,rango 9,requiere,1
+métrica prestige,rango 9,umbral,175
+métrica monographs,rango 9,umbral,60
+métrica collectibles,rango 9,umbral,40
+rango 9,rango 10,requiere,1
+métrica prestige,rango 10,umbral,215
+métrica research,rango 10,umbral,20
+métrica collections,rango 10,umbral,1
+métrica income,rango 10,umbral,100000
+rango 10,rango 11,requiere,1
+métrica prestige,rango 11,umbral,255
+métrica species,rango 11,umbral,250
+métrica collectibles,rango 11,umbral,70
+rango 11,rango 12,requiere,1
+métrica prestige,rango 12,umbral,295
+métrica regions,rango 12,umbral,30
+métrica voyages,rango 12,umbral,25
+rango 12,rango 13,requiere,1
+métrica prestige,rango 13,umbral,335
+métrica monographs,rango 13,umbral,150
+métrica research,rango 13,umbral,28
+rango 13,rango 14,requiere,1
+métrica prestige,rango 14,umbral,375
+métrica collectibles,rango 14,umbral,110
+métrica income,rango 14,umbral,500000
+rango 14,rango 15,requiere,1
+métrica prestige,rango 15,umbral,410
+métrica species,rango 15,umbral,400
+métrica collections,rango 15,umbral,3
+rango 15,rango 16,requiere,1
+métrica prestige,rango 16,umbral,440
+métrica regions,rango 16,umbral,55
+métrica voyages,rango 16,umbral,50
+rango 16,rango 17,requiere,1
+métrica prestige,rango 17,umbral,465
+métrica monographs,rango 17,umbral,250
+métrica research,rango 17,umbral,36
+rango 17,rango 18,requiere,1
+métrica prestige,rango 18,umbral,480
+métrica collectibles,rango 18,umbral,160
+métrica income,rango 18,umbral,2000000
+rango 18,rango 19,requiere,1
+métrica prestige,rango 19,umbral,485
+métrica species,rango 19,umbral,500
+métrica regions,rango 19,umbral,75
+rango 19,rango 20,requiere,1
+métrica prestige,rango 20,umbral,500
+métrica monographs,rango 20,umbral,300
+métrica collectibles,rango 20,umbral,200
+métrica collections,rango 20,umbral,6
+workshop1,field_hat,requiere,1
+pressed_flower,field_hat,consumir,2
+parchment_scrap,field_hat,consumir,2
+workshop1,brass_compass,requiere,1
+ancient_coin,brass_compass,consumir,1
+map_fragment,brass_compass,consumir,1
+workshop1,feather_cap,requiere,1
+owl_feather,feather_cap,consumir,2
+pressed_flower,feather_cap,consumir,1
+workshop1,amulet,requiere,1
+ancient_coin,amulet,consumir,1
+otter_whisker,amulet,consumir,1
+workshop1,amber_charm,requiere,1
+pressed_flower,amber_charm,consumir,1
+wolf_tooth,amber_charm,consumir,1
+workshop1,sturdy_pack,requiere,1
+animal_trace,sturdy_pack,consumir,2
+beaver_tail_scale,sturdy_pack,consumir,1
+workshop1,shell_necklace,requiere,1
+ancient_coin,shell_necklace,consumir,1
+fossil_fragment,shell_necklace,consumir,1
+workshop1,rain_hood,requiere,1
+pressed_flower,rain_hood,consumir,1
+animal_trace,rain_hood,consumir,1
+workshop1,binoculars,requiere,1
+polished_lens,binoculars,consumir,2
+map_fragment,binoculars,consumir,1
+workshop1,asia_map,requiere,1
+asia_map_piece,asia_map,consumir,10
+workshop1,africa_map,requiere,1
+africa_map_piece,africa_map,consumir,10
+workshop1,north_america_map,requiere,1
+north_america_map_piece,north_america_map,consumir,10
+workshop1,field_telescope,requiere,1
+binoculars,field_telescope,consumir,1
+polished_lens,field_telescope,consumir,2
+brass_shard,field_telescope,consumir,2
+parchment_scrap,field_telescope,consumir,2
+workshop1,scholar_hat,requiere,1
+field_hat,scholar_hat,consumir,1
+feather_cap,scholar_hat,consumir,1
+old_ink,scholar_hat,consumir,1
+pressed_flower,scholar_hat,consumir,3
+workshop1,museum_medallion,requiere,1
+amulet,museum_medallion,consumir,1
+fossil_amber,museum_medallion,consumir,1
+river_pearl,museum_medallion,consumir,1
+brass_shard,museum_medallion,consumir,1
+workshop1,oceanic_quadrant,requiere,1
+brass_shard,oceanic_quadrant,consumir,3
+polished_lens,oceanic_quadrant,consumir,2
+map_fragment,oceanic_quadrant,consumir,2
+parchment_scrap,oceanic_quadrant,consumir,1
+workshop1,polar_coat,requiere,1
+rain_hood,polar_coat,consumir,1
+sturdy_pack,polar_coat,consumir,1
+carved_wood,polar_coat,consumir,3
+parchment_scrap,polar_coat,consumir,2
+workshop1,sounding_kit,requiere,1
+brass_shard,sounding_kit,consumir,4
+carved_wood,sounding_kit,consumir,4
+parchment_scrap,sounding_kit,consumir,3
+sturdy_pack,sounding_kit,consumir,1
+workshop1,south_america_map,requiere,1
+south_america_map_piece,south_america_map,consumir,10
+workshop1,oceania_map,requiere,1
+oceania_map_piece,oceania_map,consumir,10
+workshop1,polar_map,requiere,1
+polar_map_piece,polar_map,consumir,10
+workshop1,world_map,requiere,1
+asia_map,world_map,conservar,1
+africa_map,world_map,conservar,1
+north_america_map,world_map,conservar,1
+south_america_map,world_map,conservar,1
+oceania_map,world_map,conservar,1
+polar_map,world_map,conservar,1
+workshop2,engranaje,requiere,1
+brass_shard,engranaje,consumir,2
+workshop3,espejo,requiere,1
+polished_lens,espejo,consumir,1
+brass_shard,espejo,consumir,1
+workshop3,carta_estelar,requiere,1
+parchment_scrap,carta_estelar,consumir,1
+old_ink,carta_estelar,consumir,1
+workshop4,placa_daguerrotipo,requiere,1
+brass_shard,placa_daguerrotipo,consumir,1
+polished_lens,placa_daguerrotipo,consumir,1
+workshop4,modulo_luminoso,requiere,1
+polished_lens,modulo_luminoso,consumir,1
+brass_shard,modulo_luminoso,consumir,1
+carved_wood,modulo_luminoso,consumir,1
+workshop4,componente_electrico,requiere,1
+brass_shard,componente_electrico,consumir,2
+river_pebble,componente_electrico,consumir,1
+visita África,oceanic_quadrant,requiere,1
+visita Oceanía,polar_coat,requiere,1
+visita Océanos,sounding_kit,requiere,1
+shipyard1,coast,requiere,1
+money,coast,gasto,35
+knowledge,coast,gasto,10
+shipyard1,north,requiere,1
+money,north,gasto,90
+knowledge,north,gasto,35
+prestige,north,umbral,1
+shipyard1,alps,requiere,1
+money,alps,gasto,180
+knowledge,alps,gasto,75
+prestige,alps,umbral,2
+shipyard1,carpathians,requiere,1
+money,carpathians,gasto,260
+knowledge,carpathians,gasto,110
+prestige,carpathians,umbral,4
+rutas_1,carpathians,requiere,1
+shipyard1,balkans,requiere,1
+money,balkans,gasto,340
+knowledge,balkans,gasto,150
+prestige,balkans,umbral,6
+rutas_2,balkans,requiere,1
+shipyard1,ethiopia_survey,requiere,1
+money,ethiopia_survey,gasto,950
+knowledge,ethiopia_survey,gasto,380
+prestige,ethiopia_survey,umbral,92
+africa_map,ethiopia_survey,requiere,1
+rutas_2,ethiopia_survey,requiere,1
+shipyard1,namib_survey,requiere,1
+money,namib_survey,gasto,1250
+knowledge,namib_survey,gasto,460
+prestige,namib_survey,umbral,95
+africa_map,namib_survey,requiere,1
+rutas_2,namib_survey,requiere,1
+shipyard1,atlantic_survey,requiere,1
+money,atlantic_survey,gasto,1700
+knowledge,atlantic_survey,gasto,650
+prestige,atlantic_survey,umbral,116
+nuevo_mundo_1,atlantic_survey,requiere,1
+rutas_2,atlantic_survey,requiere,1
+shipyard1,mesoamerica_survey,requiere,1
+money,mesoamerica_survey,gasto,1500
+knowledge,mesoamerica_survey,gasto,560
+prestige,mesoamerica_survey,umbral,130
+norteamerica_1,mesoamerica_survey,requiere,1
+north_america_map,mesoamerica_survey,requiere,1
+rutas_2,mesoamerica_survey,requiere,1
+shipyard1,asia_survey,requiere,1
+money,asia_survey,gasto,1300
+knowledge,asia_survey,gasto,520
+prestige,asia_survey,umbral,100
+asia_1,asia_survey,requiere,1
+asia_map,asia_survey,requiere,1
+rutas_2,asia_survey,requiere,1
+shipyard1,andes_survey,requiere,1
+money,andes_survey,gasto,1900
+knowledge,andes_survey,gasto,640
+prestige,andes_survey,umbral,190
+sudamerica_1,andes_survey,requiere,1
+south_america_map,andes_survey,requiere,1
+rutas_2,andes_survey,requiere,1
+shipyard1,pacific_survey,requiere,1
+money,pacific_survey,gasto,2300
+knowledge,pacific_survey,gasto,760
+prestige,pacific_survey,umbral,240
+oceania_1,pacific_survey,requiere,1
+oceania_map,pacific_survey,requiere,1
+rutas_2,pacific_survey,requiere,1
+shipyard1,polar_survey,requiere,1
+money,polar_survey,gasto,2800
+knowledge,polar_survey,gasto,900
+prestige,polar_survey,umbral,285
+polos_1,polar_survey,requiere,1
+polar_map,polar_survey,requiere,1
+rutas_2,polar_survey,requiere,1
+shipyard1,himalaya_survey,requiere,1
+money,himalaya_survey,gasto,1600
+knowledge,himalaya_survey,gasto,560
+prestige,himalaya_survey,umbral,120
+asia_1,himalaya_survey,requiere,1
+asia_map,himalaya_survey,requiere,1
+rutas_2,himalaya_survey,requiere,1
+shipyard1,malay_survey,requiere,1
+money,malay_survey,gasto,1800
+knowledge,malay_survey,gasto,600
+prestige,malay_survey,umbral,150
+asia_1,malay_survey,requiere,1
+asia_map,malay_survey,requiere,1
+rutas_2,malay_survey,requiere,1
+shipyard1,amazon_survey,requiere,1
+money,amazon_survey,gasto,1850
+knowledge,amazon_survey,gasto,620
+prestige,amazon_survey,umbral,185
+sudamerica_1,amazon_survey,requiere,1
+south_america_map,amazon_survey,requiere,1
+rutas_2,amazon_survey,requiere,1
+shipyard1,nz_survey,requiere,1
+money,nz_survey,gasto,2200
+knowledge,nz_survey,gasto,740
+prestige,nz_survey,umbral,235
+oceania_1,nz_survey,requiere,1
+oceania_map,nz_survey,requiere,1
+rutas_2,nz_survey,requiere,1
+shipyard1,antarctic_survey,requiere,1
+money,antarctic_survey,gasto,2900
+knowledge,antarctic_survey,gasto,920
+prestige,antarctic_survey,umbral,290
+polos_1,antarctic_survey,requiere,1
+polar_map,antarctic_survey,requiere,1
+rutas_2,antarctic_survey,requiere,1
+shipyard1,indian_ocean_survey,requiere,1
+money,indian_ocean_survey,gasto,2600
+knowledge,indian_ocean_survey,gasto,820
+prestige,indian_ocean_survey,umbral,340
+mares_superficiales_1,indian_ocean_survey,requiere,1
+world_map,indian_ocean_survey,requiere,1
+rutas_2,indian_ocean_survey,requiere,1
+north,asia_map_piece,alternativa dirigida,0.35
+alps,asia_map_piece,alternativa dirigida,0.40249999999999997
+carpathians,africa_map_piece,alternativa dirigida,0.35
+balkans,africa_map_piece,alternativa dirigida,0.40249999999999997
+atlantic_survey,north_america_map_piece,alternativa dirigida,0.35
+atlantic_survey,south_america_map_piece,alternativa dirigida,0.35
+atlantic_survey,oceania_map_piece,alternativa dirigida,0.35
+alps,oceania_map_piece,alternativa dirigida,0.40249999999999997
+alps,polar_map_piece,alternativa dirigida,0.35
+north,polar_map_piece,alternativa dirigida,0.21
+coast,ancient_coin,botín posible,1
+coast,map_fragment,botín posible,1
+coast,polished_lens,botín posible,1
+coast,brass_shard,botín posible,1
+coast,parchment_scrap,botín posible,1
+coast,animal_trace,botín posible,1
+coast,carved_wood,botín posible,1
+coast,old_ink,botín posible,1
+coast,pressed_flower,botín posible,1
+gabinete_1,beaver_tail_scale,encuentro elegible,1
+gabinete_1,owl_feather,encuentro elegible,1
+gabinete_1,otter_whisker,encuentro elegible,1
+gabinete_1,wolf_tooth,encuentro elegible,1
+prestige,visita Europa,umbral,1
+visita Europa,asia_map_piece,requiere,1
+asia_1,región Asia,requiere,1
+prestige,región Asia,umbral,10
+región Asia,visita Asia,viaje de Campo,1
+visita Asia,africa_map_piece,requiere,1
+brass_compass,africa_1,requiere,1
+africa_1,región África,requiere,1
+prestige,región África,umbral,53
+región África,visita África,viaje de Campo,1
+visita África,north_america_map_piece,requiere,1
+brass_compass,norteamerica_1,requiere,1
+oceanic_quadrant,norteamerica_1,requiere,1
+norteamerica_1,región Norteamérica,requiere,1
+prestige,región Norteamérica,umbral,125
+región Norteamérica,visita Norteamérica,viaje de Campo,1
+visita Norteamérica,south_america_map_piece,requiere,1
+brass_compass,sudamerica_1,requiere,1
+oceanic_quadrant,sudamerica_1,requiere,1
+field_telescope,sudamerica_1,requiere,1
+south_america_map,sudamerica_1,requiere,1
+sudamerica_1,región Sudamérica,requiere,1
+prestige,región Sudamérica,umbral,182
+región Sudamérica,visita Sudamérica,viaje de Campo,1
+visita Sudamérica,oceania_map_piece,requiere,1
+brass_compass,oceania_1,requiere,1
+oceanic_quadrant,oceania_1,requiere,1
+field_telescope,oceania_1,requiere,1
+scholar_hat,oceania_1,requiere,1
+oceania_map,oceania_1,requiere,1
+oceania_1,región Oceanía,requiere,1
+prestige,región Oceanía,umbral,233
+región Oceanía,visita Oceanía,viaje de Campo,1
+visita Oceanía,polar_map_piece,requiere,1
+brass_compass,polos_1,requiere,1
+oceanic_quadrant,polos_1,requiere,1
+field_telescope,polos_1,requiere,1
+scholar_hat,polos_1,requiere,1
+polar_coat,polos_1,requiere,1
+polar_map,polos_1,requiere,1
+polos_1,región Polos,requiere,1
+prestige,región Polos,umbral,282
+región Polos,visita Polos,viaje de Campo,1
+brass_compass,mares_superficiales_1,requiere,1
+oceanic_quadrant,mares_superficiales_1,requiere,1
+field_telescope,mares_superficiales_1,requiere,1
+scholar_hat,mares_superficiales_1,requiere,1
+polar_coat,mares_superficiales_1,requiere,1
+world_map,mares_superficiales_1,requiere,1
+mares_superficiales_1,región Océanos,requiere,1
+prestige,región Océanos,umbral,332
+región Océanos,visita Océanos,viaje de Campo,1
+brass_compass,exploracion_profunda_1,requiere,1
+oceanic_quadrant,exploracion_profunda_1,requiere,1
+field_telescope,exploracion_profunda_1,requiere,1
+scholar_hat,exploracion_profunda_1,requiere,1
+polar_coat,exploracion_profunda_1,requiere,1
+sounding_kit,exploracion_profunda_1,requiere,1
+world_map,exploracion_profunda_1,requiere,1
+exploracion_profunda_1,región Océanos profundos,requiere,1
+prestige,región Océanos profundos,umbral,429
+región Océanos profundos,visita Océanos profundos,viaje de Campo,1
+brass_compass,exploracion_abisal_1,requiere,1
+oceanic_quadrant,exploracion_abisal_1,requiere,1
+field_telescope,exploracion_abisal_1,requiere,1
+scholar_hat,exploracion_abisal_1,requiere,1
+polar_coat,exploracion_abisal_1,requiere,1
+sounding_kit,exploracion_abisal_1,requiere,1
+world_map,exploracion_abisal_1,requiere,1
+exploracion_abisal_1,región Fosas abisales,requiere,1
+prestige,región Fosas abisales,umbral,475
+región Fosas abisales,visita Fosas abisales,viaje de Campo,1
+excavations1,british_cliffs,requiere,1
+región HX-01-09,british_cliffs,requiere,1
+money,british_cliffs,gasto,55
+knowledge,british_cliffs,gasto,15
+excavations1,alpine_basin,requiere,1
+región HX-02-09,alpine_basin,requiere,1
+money,alpine_basin,gasto,135
+knowledge,alpine_basin,gasto,45
+excavations1,namib_rocks,requiere,1
+región HX-11-08,namib_rocks,requiere,1
+africa_1,namib_rocks,requiere,1
+money,namib_rocks,gasto,550
+knowledge,namib_rocks,gasto,160
+excavations1,canadian_rocks,requiere,1
+región HX-02-02,canadian_rocks,requiere,1
+norteamerica_1,canadian_rocks,requiere,1
+money,canadian_rocks,gasto,750
+knowledge,canadian_rocks,gasto,225
+excavations1,anatolia_strata,requiere,1
+región HX-03-15,anatolia_strata,requiere,1
+asia_1,anatolia_strata,requiere,1
+money,anatolia_strata,gasto,600
+knowledge,anatolia_strata,gasto,180
+excavations1,andes_strata,requiere,1
+región sa_andes_centrales,andes_strata,requiere,1
+sudamerica_1,andes_strata,requiere,1
+money,andes_strata,gasto,750
+knowledge,andes_strata,gasto,220
+excavations1,australia_strata,requiere,1
+región oc_desierto_australiano,australia_strata,requiere,1
+oceania_1,australia_strata,requiere,1
+money,australia_strata,gasto,850
+knowledge,australia_strata,gasto,260
+excavations1,siwalik_beds,requiere,1
+región HX-05-16,siwalik_beds,requiere,1
+asia_1,siwalik_beds,requiere,1
+money,siwalik_beds,gasto,680
+knowledge,siwalik_beds,gasto,200
+excavations1,punta_alta,requiere,1
+región sa_pampas,punta_alta,requiere,1
+sudamerica_1,punta_alta,requiere,1
+money,punta_alta,gasto,720
+knowledge,punta_alta,gasto,210
+excavations1,moa_deposits,requiere,1
+región oc_nueva_zelanda,moa_deposits,requiere,1
+oceania_1,moa_deposits,requiere,1
+money,moa_deposits,gasto,800
+knowledge,moa_deposits,gasto,240
+visita Islas Británicas,"Campo, Cuaderno, Atlas, Astillero",habilita,1
+visita Europa,"Taller, Sociedad, Museo, comercio y mapas",habilita,1
+visita Asia,Caravana avanzada y rutas extendidas,habilita,1
+visita África,Prospecciones y Cuadrante,habilita,1
+visita Norteamérica,Excavaciones y reconstrucción,habilita,1
+visita Sudamérica,Especialización,habilita,1
+visita Oceanía,Logística y Abrigo,habilita,1
+visita Polos,Exploración extrema,habilita,1
+visita Océanos,Oceanografía y sondeo preparatorio,habilita,1
+visita Océanos profundos,Sondeo especializado,habilita,1
+visita Fosas abisales,Registro abisal,habilita,1
