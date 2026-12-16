@@ -1,0 +1,280 @@
+{
+ "total": 104,
+ "revision": {
+  "Mantener": 76,
+  "Candidato a retirar": 11,
+  "Redefinir": 16,
+  "Retirar": 1
+ },
+ "clase": {
+  "C": 29,
+  "R": 28,
+  "N": 27,
+  "P": 19,
+  "Q": 1
+ },
+ "por_etapa_compra": {
+  "Islas Británicas": 8,
+  "Europa": 20,
+  "Asia": 15,
+  "África": 16,
+  "Norteamérica": 12,
+  "Sudamérica": 11,
+  "Oceanía": 7,
+  "Polos": 4,
+  "Océanos": 6,
+  "Océanos profundos": 3,
+  "Fosas abisales": 2
+ },
+ "por_etapa_bal01d": {
+  "Islas Británicas": 8,
+  "Europa": 19,
+  "Asia": 15,
+  "África": 16,
+  "Norteamérica": 12,
+  "Sudamérica": 11,
+  "Oceanía": 7,
+  "Polos": 4,
+  "Océanos": 6,
+  "Océanos profundos": 3,
+  "Fosas abisales": 3
+ },
+ "totales": {
+  "conservadora": [
+   114435,
+   92765
+  ],
+  "intermedia": [
+   145635,
+   118520
+  ],
+  "avanzada": [
+   183075,
+   149425
+  ]
+ },
+ "totales_historicos": [
+  53455,
+  42845
+ ],
+ "sin_candidatos_a_retirar": {
+  "conservadora": [
+   95110,
+   76800
+  ],
+  "intermedia": [
+   116035,
+   94020
+  ],
+  "avanzada": [
+   141145,
+   114685
+  ]
+ },
+ "nodos_sin_candidatos": 92,
+ "por_etapa_coste": {
+  "conservadora": {
+   "Islas Británicas": [
+    8,
+    540,
+    385
+   ],
+   "Europa": [
+    20,
+    4360,
+    3445
+   ],
+   "Asia": [
+    15,
+    5905,
+    4385
+   ],
+   "África": [
+    16,
+    11790,
+    9165
+   ],
+   "Norteamérica": [
+    12,
+    11350,
+    9150
+   ],
+   "Sudamérica": [
+    11,
+    14050,
+    11350
+   ],
+   "Oceanía": [
+    7,
+    13955,
+    11465
+   ],
+   "Polos": [
+    4,
+    11815,
+    10405
+   ],
+   "Océanos": [
+    6,
+    21810,
+    16820
+   ],
+   "Océanos profundos": [
+    3,
+    12470,
+    10705
+   ],
+   "Fosas abisales": [
+    2,
+    6390,
+    5490
+   ]
+  },
+  "intermedia": {
+   "Islas Británicas": [
+    8,
+    540,
+    385
+   ],
+   "Europa": [
+    20,
+    4360,
+    3445
+   ],
+   "Asia": [
+    15,
+    5905,
+    4385
+   ],
+   "África": [
+    16,
+    13640,
+    10580
+   ],
+   "Norteamérica": [
+    12,
+    14875,
+    11875
+   ],
+   "Sudamérica": [
+    11,
+    18900,
+    15115
+   ],
+   "Oceanía": [
+    7,
+    19105,
+    15530
+   ],
+   "Polos": [
+    4,
+    15490,
+    13630
+   ],
+   "Océanos": [
+    6,
+    27260,
+    21605
+   ],
+   "Océanos profundos": [
+    3,
+    15620,
+    13430
+   ],
+   "Fosas abisales": [
+    2,
+    9940,
+    8540
+   ]
+  },
+  "avanzada": {
+   "Islas Británicas": [
+    8,
+    540,
+    385
+   ],
+   "Europa": [
+    20,
+    4360,
+    3445
+   ],
+   "Asia": [
+    15,
+    5905,
+    4385
+   ],
+   "África": [
+    16,
+    15860,
+    12280
+   ],
+   "Norteamérica": [
+    12,
+    19105,
+    15145
+   ],
+   "Sudamérica": [
+    11,
+    24720,
+    19630
+   ],
+   "Oceanía": [
+    7,
+    25285,
+    20405
+   ],
+   "Polos": [
+    4,
+    19900,
+    17500
+   ],
+   "Océanos": [
+    6,
+    33800,
+    27350
+   ],
+   "Océanos profundos": [
+    3,
+    19400,
+    16700
+   ],
+   "Fosas abisales": [
+    2,
+    14200,
+    12200
+   ]
+  }
+ },
+ "retirar": [
+  "n_comercio_1",
+  "n_caravana_2",
+  "n_conserv_2",
+  "n_yac_na",
+  "n_etno_sa",
+  "n_colec_1",
+  "n_yac_sa",
+  "n_yac_oc",
+  "n_sociedad_po",
+  "n_ocean_3",
+  "n_ocean_4",
+  "n_ocean_5"
+ ],
+ "redefinir": [
+  "n_conserv_1",
+  "n_taller_1",
+  "n_museo_1",
+  "n_caravana_1",
+  "n_prosp_1",
+  "n_prosp_2",
+  "n_museo_2",
+  "n_montaje_na",
+  "n_prosp_3",
+  "n_exp_oc",
+  "n_museo_3",
+  "n_cart_ma",
+  "n_polo_equip",
+  "n_cart_pr",
+  "n_ocean_1",
+  "n_registro"
+ ]
+}
