@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Europa",
+    "region": "HX-01-11",
+    "dig": false,
+    "returnStage": 1,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Asia",
+    "region": "HX-03-13",
+    "dig": false,
+    "returnStage": 2,
+    "tipo": "sintético"
+  },
+  {
+    "name": "África",
+    "region": "HX-06-09",
+    "dig": false,
+    "returnStage": 3,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Norteamérica",
+    "region": "HX-01-05",
+    "dig": true,
+    "returnStage": 4,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Sudamérica",
+    "region": "sa_caribe_sudamericano",
+    "dig": true,
+    "returnStage": 5,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Oceanía",
+    "region": "oc_nueva_guinea",
+    "dig": true,
+    "returnStage": 6,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Polos",
+    "region": "polar_hielo_artico_occidental",
+    "dig": true,
+    "returnStage": 7,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Océanos",
+    "region": "mar_atlantico_septentrional",
+    "dig": true,
+    "returnStage": 8,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Océanos profundos",
+    "region": "profundo_atlantico_profundo_norte",
+    "dig": true,
+    "returnStage": 9,
+    "tipo": "sintético"
+  },
+  {
+    "name": "Fosas abisales",
+    "region": "abisal_fosa_oceanica_occidental",
+    "dig": true,
+    "returnStage": 10,
+    "tipo": "sintético"
+  }
+]

@@ -36,3 +36,71 @@ for(const id of ['BASE','FIRST','GEO-INTEGRAL','R5']){
  assert.equal(a.prestige,id==='BASE'?4:id==='FIRST'?1:2);
 }
 save('ediciones',tests);
+const demo=game('GEO-INTEGRAL'),a=demo.g,b=a.state,geo=demo.window.e4.geo;
+demo.window.confirm=()=>true;
+b.knowledge=b.money=1e7;b.prestige=550;
+const evidence=[];
+function supply(id){
+ for(const [k,v] of Object.entries(a.RECIPES[id].requires))b.inventory[k]=v;
+}
+function buy(id){
+ a.buyNode(id);assert.ok(b.purchases[id],id);
+}
+for(const id of ['capacitacion_1','astillero','rutas_1'])buy(id);
+supply('oceanic_quadrant');
+const site=a.MUSEUM_DIG_SITES[0];
+b.regionUnlocked[site.region]=true;
+const stages=require('../docs/bal01e4/etapas.json');
+for(const {stage:i,name} of stages.slice(1)){
+ const r=a.REGIONS.find(r=>demo.window.e4.continent(r)===name&&r.id!==a.REGIONS[0].id);
+ if(i===2){
+  buy('rutas_2');buy('paleontologia_1');
+  for(const id of ['brass_compass','field_telescope','scholar_hat']){supply(id);a.craftItem(id)}
+ }
+ if(i===4||i===7||i===9){
+  const obj={4:'oceanic_quadrant',7:'polar_coat',9:'sounding_kit'}[i];
+  supply(obj);a.craftItem(obj);assert.ok(b.craftedItems[obj],obj);
+  if(i===4)buy('nuevo_mundo_1');
+ }
+ if(i<=3)assert.ok(!a.canCraft('oceanic_quadrant'));
+ if(i>=2&&i<=7){
+  const d=a.CARTOGRAPHY3400[i-2];
+  for(let j=0;j<12;j++)geo.award(d.piece);
+  assert.equal(b.inventory[d.piece],10);
+  a.craftItem(d.map);assert.ok(b.craftedItems[d.map],d.map);
+  geo.award(d.piece);assert.equal(b.inventory[d.piece],0);
+  buy(d.research);
+ }
+ if(i===8)a.craftItem('world_map');
+ if(i>=8)buy(['mares_superficiales_1','exploracion_profunda_1','exploracion_abisal_1'][i-8]);
+ assert.ok(a.regionRequirementsMet(r),name);
+ a.unlockRegion(r.id);
+ assert.equal(geo.stage(),i-1);
+ a.setRegion(r.id);assert.equal(geo.stage(),i);
+ if(i===4)buy('excavaciones_1');
+ a.setRegion(a.REGIONS[0].id);assert.equal(geo.stage(),i);
+ const dig=a.canStartExcavation(site.id);
+ assert.equal(!!dig,i>=4);
+ evidence.push({name,region:r.id,dig,returnStage:geo.stage(),tipo:'sintético'});
+}
+save('transiciones',evidence);
+const compatibility=[];
+for(const i of [0,1,2,3,4,10,11]){
+ const x=game('GEO-INTEGRAL'),st=x.g.state,gg=x.window.e4.geo;
+ for(const t of stages.slice(1,i+1))st.regionsVisited[x.g.REGIONS.find(r=>x.window.e4.continent(r)===t.name&&r.id!==x.g.REGIONS[0].id).id]=true;
+ if(i){
+  st.inventory.asia_map_piece=14;st.helpers=9;st.camp.levels.shipyard=4;
+  st.inventory.fossil_skull=3;st.voyages.push({id:99,type:'north',endAt:1e12});
+  if(i>=2)st.purchases.asia_1=1;
+  if(i===11){st.craftedItems.oceanic_quadrant=true;st.craftedItems.polar_map=true;}
+  if(i===10)st.inventory.world_map=1;
+  if(i===1)st.inventory.north_america_map=1;
+ }
+ const before=JSON.stringify(st,(k,v)=>['inventory','craftedItems','e4Legacy'].includes(k)?undefined:v);
+ gg.migrate();const once=JSON.stringify(st);gg.migrate();assert.equal(once,JSON.stringify(st));
+ assert.equal(before,JSON.stringify(st,(k,v)=>['inventory','craftedItems','e4Legacy'].includes(k)?undefined:v));
+ if(i){assert.equal(st.e4Legacy.asia_map_piece,4);assert.equal(st.inventory.asia_map_piece,10);assert.equal(st.inventory.fossil_skull,3)}
+ if(i===1)assert.ok(st.craftedItems.north_america_map);
+ compatibility.push({perfil:['Nueva','Europa avanzada','Asia','África','América'][i]|| (i===10?'Mundial':'Anticipada'),stage:gg.stage(),exceso:st.e4Legacy?.asia_map_piece||0,idempotente:true});
+}
+save('compatibilidad',compatibility);

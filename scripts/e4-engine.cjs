@@ -72,7 +72,7 @@ function engine(id){
   if(name==='mec02-camp')s=s.replace('const next=f.levels[lv],reasons=[];', '$&\nif(typeof window.e4Stage==="function"&&window.e4Stage()<('+JSON.stringify(floors)+')[id][lv])reasons.push("Falta visita");');
   return old.preludeTransform(name,s);
  },transform(s){
-  s=old.transform(s);
+  s=old.transform(s).replace('const canProspect=(type,regionId)=>{','$&if(window.e4Stage&&window.e4Stage()<3)return false;');
   if(spec.cart)s=s.replace('newJob.cartography=prepareCartography3400(newJob);','newJob.e4Parts=window.e4.draw(newJob);')
    .replace('if(job.cartography?.version===1)','for(const part of job.e4Parts||[])window.e4.geo.award(part); if(false)');
   return s.replace(/\n\}\)\(\);\s*$/,()=> '\n('+setup+')('+[spec,tree,stages].map(x=>JSON.stringify(x)).join(',')+','+geography+');\n})();\n');

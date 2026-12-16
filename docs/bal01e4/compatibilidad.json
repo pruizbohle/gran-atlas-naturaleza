@@ -1,0 +1,44 @@
+[
+  {
+    "perfil": "Nueva",
+    "stage": 0,
+    "exceso": 0,
+    "idempotente": true
+  },
+  {
+    "perfil": "Europa avanzada",
+    "stage": 1,
+    "exceso": 4,
+    "idempotente": true
+  },
+  {
+    "perfil": "Asia",
+    "stage": 2,
+    "exceso": 4,
+    "idempotente": true
+  },
+  {
+    "perfil": "África",
+    "stage": 3,
+    "exceso": 4,
+    "idempotente": true
+  },
+  {
+    "perfil": "América",
+    "stage": 4,
+    "exceso": 4,
+    "idempotente": true
+  },
+  {
+    "perfil": "Mundial",
+    "stage": 10,
+    "exceso": 4,
+    "idempotente": true
+  },
+  {
+    "perfil": "Anticipada",
+    "stage": 10,
+    "exceso": 4,
+    "idempotente": true
+  }
+]
