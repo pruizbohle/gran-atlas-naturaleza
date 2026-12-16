@@ -42,6 +42,7 @@ function policy(h,mode){
    if(i.startsWith('n_cart_')&&next&&i==='n_cart_'+['as','af','','sa','oc','po'][g.CARTOGRAPHY3400.indexOf(next)]&&!saving)score=62;
    if(i==='excavaciones_1')score=95;
    if(h.window.b&&!score&&["n_metodo_1","n_conducta_1","n_logistica_1","n_museo_1","n_paleo_cons","n_series_1","n_prosp_1","n_caravana_1","n_taller_1","n_equip_1"].includes(i))score=48;
+   if(h.e6&&['d4_campanas','n_turnos_1','d4_largo','d4_gran','n_auxiliar_2','n_auxiliar_3'].includes(i))score=52;
    if(!score)continue;
    add(i,(extra?'ayudante:':'investigación:')+i,extra?16:gate?40:28,score,()=>g.buyNode(i),!gate&&!early,n.money);
   }

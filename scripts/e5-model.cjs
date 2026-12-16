@@ -59,7 +59,8 @@ function game(id,seed,base,store,extension){
  const plugin=cfg.prize?'('+install+')('+[cfg,awards,editions].map(x=>JSON.stringify(x)).join(',')+');':'';
  app=app.replace(/\n\}\)\(\);\s*$/,()=> '\n'+extra+'\nwindow.audit=('+ledger+')(state);'+plugin+fossilPlugin+'\n})();');
  if(extension)app=extension(app);
- return make({full:true,headless:true,now:base,rng:()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296),preludeTransform,app,store});
+ const instance=make({full:true,headless:true,now:base,rng:()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296),preludeTransform,app,store});
+ instance.getSeed=()=>seed;instance.setSeed=n=>{seed=n};return instance;
 }
 function reconcile(s,log){
  for(const [k,n] of Object.entries(log.opening)){

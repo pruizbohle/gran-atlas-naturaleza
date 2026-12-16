@@ -1,0 +1,191 @@
+[
+ {
+  "cap": 8,
+  "absence": 8,
+  "passive": 8,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 8,
+  "absence": 10,
+  "passive": 8,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 8,
+  "absence": 12,
+  "passive": 8,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 8,
+  "absence": 24,
+  "passive": 8,
+  "museum": 8,
+  "completed": 2,
+  "running": 1,
+  "waiting": 1
+ },
+ {
+  "cap": 8,
+  "absence": 48,
+  "passive": 8,
+  "museum": 8,
+  "completed": 3,
+  "running": 1,
+  "waiting": 0
+ },
+ {
+  "cap": 8,
+  "absence": 72,
+  "passive": 8,
+  "museum": 8,
+  "completed": 4,
+  "running": 0,
+  "waiting": 0
+ },
+ {
+  "cap": 8,
+  "absence": 168,
+  "passive": 8,
+  "museum": 8,
+  "completed": 4,
+  "running": 0,
+  "waiting": 0
+ },
+ {
+  "cap": 10,
+  "absence": 8,
+  "passive": 8,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 10,
+  "absence": 10,
+  "passive": 10,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 10,
+  "absence": 12,
+  "passive": 10,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 10,
+  "absence": 24,
+  "passive": 10,
+  "museum": 8,
+  "completed": 2,
+  "running": 1,
+  "waiting": 1
+ },
+ {
+  "cap": 10,
+  "absence": 48,
+  "passive": 10,
+  "museum": 8,
+  "completed": 3,
+  "running": 1,
+  "waiting": 0
+ },
+ {
+  "cap": 10,
+  "absence": 72,
+  "passive": 10,
+  "museum": 8,
+  "completed": 4,
+  "running": 0,
+  "waiting": 0
+ },
+ {
+  "cap": 10,
+  "absence": 168,
+  "passive": 10,
+  "museum": 8,
+  "completed": 4,
+  "running": 0,
+  "waiting": 0
+ },
+ {
+  "cap": 12,
+  "absence": 8,
+  "passive": 8,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 12,
+  "absence": 10,
+  "passive": 10,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 12,
+  "absence": 12,
+  "passive": 12,
+  "museum": 8,
+  "completed": 1,
+  "running": 1,
+  "waiting": 2
+ },
+ {
+  "cap": 12,
+  "absence": 24,
+  "passive": 12,
+  "museum": 8,
+  "completed": 2,
+  "running": 1,
+  "waiting": 1
+ },
+ {
+  "cap": 12,
+  "absence": 48,
+  "passive": 12,
+  "museum": 8,
+  "completed": 3,
+  "running": 1,
+  "waiting": 0
+ },
+ {
+  "cap": 12,
+  "absence": 72,
+  "passive": 12,
+  "museum": 8,
+  "completed": 4,
+  "running": 0,
+  "waiting": 0
+ },
+ {
+  "cap": 12,
+  "absence": 168,
+  "passive": 12,
+  "museum": 8,
+  "completed": 4,
+  "running": 0,
+  "waiting": 0
+ }
+]

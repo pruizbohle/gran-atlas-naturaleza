@@ -29,7 +29,7 @@ function advance(at){
   capacity+=slots;idle+=slots-s.voyages.reduce((n,j)=>n+Math.max(0,Math.min(j.endAt,at)-h.now)/1000,0);
  }
  for(const item of Object.values(s.equipment))if(item&&exposure[item])exposure[item].seconds=(exposure[item].seconds||0)+(at-h.now)/1000;
- h.now=at;audit.action='automático';g.tick();
+ h.now=at;audit.action='automático';if(h.e6)h.e6.tick();else g.tick();
 }
 function act(key,seconds,fn){
  if(h.now+seconds*1000>end-25000)return false;
@@ -53,8 +53,24 @@ function launch(){
   const t=g.TRADE_ROUTES.find(r=>g.tradeCanStart3300(r));
   if(t)act('comercio:'+t.id,22,()=>g.startTrade3300(t.id));
  }
+ if(h.e6&&s.purchases.d4_campanas&&s.money>reserve+600){
+  const stage=e.geo.stage(),proposals=[];
+  if(stage>=5&&session%5===0)proposals.push(['gran',session%2?'cartografico':'cientifico']);
+  if(stage>=4&&session%4===0)proposals.push(['largo',session%8?'oceano':'paleo']);
+  if(stage>=3&&session%3===0)proposals.push(['nocturna',session%2?'censo':'conducta']);
+  if(stage>=2)proposals.push(['extendida',session%2?'regional':'geologica']);
+  proposals.push(['intermedia',['flora','fauna','levantamiento'][session%3]]);
+  for(const [mode,target] of proposals){
+   if(act('programar:'+target,18,()=>{
+    try{h.e6.begin('mod_'+mode,target)}catch(err){
+     if(!/pendiente|insuficientes|cola completa|sin litoral|duplicado|visitada/.test(err.message))throw err;
+    }
+   }))break;
+  }
+ }
  const target=e.geo.stage()<2?'north':e.geo.stage()===2?'carpathians':'atlantic_survey';
  for(let i=0;i<Math.min(g.maxVoyages(),profile==='casual'?1:3);i++){
+  if(h.e6&&h.e6.free()<=0)break;
   const ready=g.VOYAGES.filter(v=>s.money>=v.cost+100&&g.voyageRoute3280(v).ready);
   const v=ready.find(v=>v.id===target)||ready.find(v=>v.id==='north')||ready[0];
   if(!v||!act('viaje:'+v.id,18,()=>g.sail(v.id)))break;
@@ -99,6 +115,7 @@ for(day=1;day<=days;day++){
   const start=base+(day-1)*86400000+minute*60000,duration=pick(...p.minutes)*60000;
   if(variant)(h.window.b.windows??=[]).push([start,start+duration]);end=start+duration;ops=[];chosen=0;session++;audit.session=session;
   advance(start);act('consulta',35,()=>{});act('subvención',12,()=>g.requestGrant());
+  if(h.e6)for(const r of Object.values(h.e6.l.records))if(r.report==="pendiente")r.report="leído";
   launch();h.window.e5?.scan();track();
   const limit=decisions(duration);
   const field=Math.min(end-25000,h.now+duration*.4);
@@ -110,6 +127,7 @@ for(day=1;day<=days;day++){
   reconcile(s,audit);
   const v={fossils:JSON.parse(JSON.stringify(h.window.e5Fossils||{})),voyages:s.museum.voyagesCompleted,identified:Object.values(s.stages).filter(n=>n>=1).length,regions:count(s.regionsVisited),paid:{...s.e5Paid},ledger:{...audit.totals},day,money:s.money,knowledge:s.knowledge,prestige:s.prestige,rank:x.AtlasMEC04.rank(s),books:count(s.published),species:count(s.discovered),research:count(s.purchases),helpers:s.helpers,levels:{...s.camp.levels},gear:{...s.equipment},exhibits:count(s.museum.exhibits),reserve,idle,capacity,marks:{...marks},pending:s.autoPending.length};
   if(variant)variant.snapshot(h,v);curve.push(v);console.log(id,seed,day,v.prestige,v.research,v.exhibits,v.pending,marks.Asia,marks['África'],marks.Norteamérica);
+  if(h.e6&&day===days)fs.writeFileSync(file+".gz",require("zlib").gzipSync(JSON.stringify(h.e6.exportData())));
   if(!variant&&day===days)fs.writeFileSync(file+'.gz',require('zlib').gzipSync(JSON.stringify(audit.records)));
   fs.writeFileSync(file,JSON.stringify({id,profile,seed,day,marks,curve,sessions,transitions,exposure})+'\n');
  }
