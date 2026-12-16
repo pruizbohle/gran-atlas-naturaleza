@@ -1,0 +1,106 @@
+[
+  {
+    "id": "n_conserv_1",
+    "rows": 0
+  },
+  {
+    "id": "n_equip_1",
+    "rows": 2
+  },
+  {
+    "id": "n_taller_1",
+    "rows": 3
+  },
+  {
+    "id": "n_museo_1",
+    "rows": 32
+  },
+  {
+    "id": "n_censo_as",
+    "rows": 0
+  },
+  {
+    "id": "n_caravana_1",
+    "rows": 4
+  },
+  {
+    "id": "n_equip_2",
+    "rows": 2
+  },
+  {
+    "id": "n_censo_af",
+    "rows": 0
+  },
+  {
+    "id": "n_nav_af",
+    "rows": 14
+  },
+  {
+    "id": "n_prosp_1",
+    "rows": 0
+  },
+  {
+    "id": "n_prosp_2",
+    "rows": 36
+  },
+  {
+    "id": "n_censo_na",
+    "rows": 0
+  },
+  {
+    "id": "n_museo_2",
+    "rows": 30
+  },
+  {
+    "id": "n_montaje_na",
+    "rows": 0
+  },
+  {
+    "id": "n_equip_3",
+    "rows": 2
+  },
+  {
+    "id": "n_prosp_3",
+    "rows": 0
+  },
+  {
+    "id": "n_equip_4",
+    "rows": 2
+  },
+  {
+    "id": "n_exp_oc",
+    "rows": 0
+  },
+  {
+    "id": "n_museo_3",
+    "rows": 0
+  },
+  {
+    "id": "n_cart_ma",
+    "rows": 6
+  },
+  {
+    "id": "n_polo_equip",
+    "rows": 5
+  },
+  {
+    "id": "n_cart_pr",
+    "rows": 4
+  },
+  {
+    "id": "n_ictio_ma",
+    "rows": 0
+  },
+  {
+    "id": "n_ocean_1",
+    "rows": 3
+  },
+  {
+    "id": "n_ocean_2",
+    "rows": 1
+  },
+  {
+    "id": "n_registro",
+    "rows": 1
+  }
+]

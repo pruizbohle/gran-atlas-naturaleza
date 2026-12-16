@@ -24,6 +24,7 @@ for k in ['as','af','sa','oc','po']:changes['n_cart_'+k]='Mejora opcional de rut
 stages=['Islas Británicas','Europa','Asia','África','Norteamérica','Sudamérica','Oceanía','Polos','Océanos','Océanos profundos','Fosas abisales']
 modules=['Campo, Cuaderno, Atlas, Astillero','Taller, Sociedad, Museo, comercio y mapas','Caravana avanzada y rutas extendidas','Prospecciones y Cuadrante','Excavaciones y reconstrucción','Especialización','Logística y Abrigo','Exploración extrema','Oceanografía y sondeo preparatorio','Sondeo especializado','Registro abisal']
 save('etapas',[dict(stage=i,name=n,module=modules[i]) for i,n in enumerate(stages)])
+changes.update(n_equip_1='Comparar sombreros de campo',n_equip_2='Comparar prismáticos y brújula',n_equip_3='Comparar capucha y morral',n_equip_4='Comparar sombrero académico y telescopio',n_polo_equip='Prever insumos conjuntos de abrigo y sondeo',n_ocean_2='Comparar hábitats y cobertura del inventario marino por región',n_ocean_1='Comparar especies registradas por profundidad',n_prosp_2='Filtrar minerales pendientes',n_conserv_1='Listar duplicados por colección',n_nav_af='Comparar costes y margen de reconocimientos',n_ictio_ma='Consultar pesos de observación en superficie',n_museo_3='Agrupar series completas por procedencia',n_censo_as='Especies observadas en Asia por bioma compatible',n_censo_af='Especies observadas en África por horario compatible',n_censo_na='Especies observadas en Norteamérica por estación compatible')
 tree=[]
 for r in rows:
  i=r['id']

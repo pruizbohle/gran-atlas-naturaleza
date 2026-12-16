@@ -104,3 +104,48 @@ for(const i of [0,1,2,3,4,10,11]){
  compatibility.push({perfil:['Nueva','Europa avanzada','Asia','África','América'][i]|| (i===10?'Mundial':'Anticipada'),stage:gg.stage(),exceso:st.e4Legacy?.asia_map_piece||0,idempotente:true});
 }
 save('compatibilidad',compatibility);
+const u=game('GEO-INTEGRAL'),ut=u.window.e4.geo,us=u.g.state;
+assert.equal(ut.visibility().filter(v=>v==='anticipado').length,1);
+assert.ok(ut.hint().includes('europeo'));
+us.regionsVisited[u.g.REGIONS[1].id]=true;
+assert.equal(ut.stage(),1);
+const job={type:'north',id:1,startedAt:1};
+assert.deepEqual(Array.from(ut.draw(job,{rate:.25,ahead:.001},()=>0)),['asia_map_piece','africa_map_piece']);
+assert.deepEqual(Array.from(ut.draw({...job,type:'coast'},{rate:.35,ahead:.002},()=>0)),[]);
+assert.ok(!u.x.AtlasCampMEC02.check(us,'caravan').ok);
+us.purchases.asia_1=1;ut.migrate();
+assert.equal(us.inventory.asia_map,1);
+assert.equal(ut.progress()[0].progress,'10/10');
+assert.equal(ut.draw(job,{rate:.25,ahead:.001},()=>0).length,1);
+us.inventory.asia_map_piece=15;ut.migrate();u.g.persist();
+const cfg=engine('GEO-INTEGRAL');
+const reload=require('../tests/helpers/mec01-game.cjs').make({full:true,headless:true,store:{gran_atlas_v05:JSON.stringify(us)},app:cfg.transform(fs.readFileSync('www/js/app.js','utf8')),preludeTransform:cfg.preludeTransform});
+assert.equal(reload.g.state.e4Legacy.asia_map_piece,5);
+assert.ok(reload.window.e4.geo.progress()[0].complete);
+const ficha=require('./e4-fichas.cjs');
+const reports=[];
+for(const node of require('../docs/bal01e4/arbol.json').filter(n=>!n.before&&!/^(metodo_|n_auxiliar_|n_cart_(as|af|sa|po|oc)$)/.test(n.id))){
+ assert.equal(ficha(h,node.id),null);
+ s.purchases[node.id]=1;
+ const rows=ficha(h,node.id,['field_hat','rain_hood']);
+ assert.ok(Array.isArray(rows),node.id);
+ reports.push({id:node.id,rows:rows.length});
+}
+assert.equal(reports.length,26);
+save('consultas',reports);
+const {catalog}=g.AtlasBeta560Actions;
+assert.deepEqual([Object.keys(g.SPECIES).length,g.REGIONS.length,catalog.pieces.length,catalog.collections.size,
+ g.MUSEUM_FOSSIL_RECIPES.filter(r=>r.unique).length,g.LEGENDARY_SPECIMENS.length,g.MUSEUM_RELICTS.length,
+ Object.keys(s.equipment).length,g.MAX_OFFLINE_MS],[1000,125,431,32,30,30,20,4,28800000]);
+const auto=game('GEO-INTEGRAL'),at=auto.g.state;
+at.money=at.knowledge=1e6;
+for(let i=0;i<5;i++){
+ if(i){
+  const r=auto.g.REGIONS.find(r=>r.continent===stages[i].name&&r.id!==auto.g.REGIONS[0].id);
+  at.regionsVisited[r.id]=true;
+  at.purchases.sociedad_1=at.purchases.capacitacion_2=1;
+  auto.g.buyNode('n_auxiliar_'+(i-1));
+ }
+ for(let k=0;k<3;k++)auto.g.buyNode('novato');
+ assert.equal(at.helpers,(i+1)*2);
+}

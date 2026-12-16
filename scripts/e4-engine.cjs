@@ -13,7 +13,7 @@ function setup(spec,tree,stages,geography){
  const geo=geography(state,CARTOGRAPHY3400,REGIONS.map(r=>({id:r.id,continent:cartographicContinent3400(r)})),stages);
  const active=i=>geo.stage()>=i;
  window.e4Stage=geo.stage;
- window.e4={geo,continent:cartographicContinent3400,compile:()=>compileAtlas(),interval:()=>autoInterval(),loot:roll=>rollLoot('carpathians',roll)};
+ window.e4={geo,weight:researchRarityWeight,continent:cartographicContinent3400,compile:()=>compileAtlas(),interval:()=>autoInterval(),loot:roll=>rollLoot('carpathians',roll)};
  if(spec.cart){
   geo.migrate();
   for(const v of VOYAGES)if(CARTOGRAPHY3400.some(d=>d.piece===v.sample))delete v.sample;
@@ -21,7 +21,8 @@ function setup(spec,tree,stages,geography){
    d.quantity=RECIPES[d.map].requires[d.piece]=10;
    ITEMS[d.piece].kind='key';
   }
-  const ordinary=rollLoot;
+  const ordinary=rollLoot,category=inventoryCategory3400;
+  inventoryCategory3400=id=>CARTOGRAPHY3400.some(d=>d.piece===id)?'key':category(id);
   rollLoot=(...args)=>{
    const id=ordinary(...args);
    return CARTOGRAPHY3400.some(d=>d.piece===id)?null:id;
@@ -74,8 +75,9 @@ function engine(id){
   return old.preludeTransform(name,s);
  },transform(s){
   s=old.transform(s).replace('const canProspect=(type,regionId)=>{','$&if(window.e4Stage&&window.e4Stage()<3)return false;');
-  if(spec.cart)s=s.replace('newJob.cartography=prepareCartography3400(newJob);','newJob.e4Parts=window.e4.draw(newJob);')
-   .replace('if(job.cartography?.version===1)','for(const part of job.e4Parts||[])window.e4.geo.award(part); if(false)');
+  if(spec.cart)s=s.replace("if(typeof prepareCartography3400==='function')newJob.cartography=prepareCartography3400(newJob);",'newJob.e4Parts=window.e4.draw(newJob);')
+   .replace('if(job.cartography?.version===1)','for(const part of job.e4Parts||[])window.e4.geo.award(part); if(!job.e4Parts&&job.cartography?.version===1)');
+  if(spec.cart)s=s.replace("addInventory(id,1);pushLog('Documento cartográfico:", "window.e4.geo.award(id);pushLog('Documento cartográfico:");
   return s.replace(/\n\}\)\(\);\s*$/,()=> '\n('+setup+')('+[spec,tree,stages].map(x=>JSON.stringify(x)).join(',')+','+geography+');\n})();\n');
  }};
 }

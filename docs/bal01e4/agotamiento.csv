@@ -1,0 +1,485 @@
+id,profile,seed,day,etapa,compradas,total,porcentaje
+GEO-INTEGRAL,casual,29,1,Islas Británicas,2,8,25.0
+GEO-INTEGRAL,casual,29,1,Europa,0,19,0.0
+GEO-INTEGRAL,casual,29,1,Asia,0,14,0.0
+GEO-INTEGRAL,casual,29,1,África,0,15,0.0
+GEO-INTEGRAL,casual,29,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,casual,29,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,casual,29,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,casual,29,1,Polos,0,3,0.0
+GEO-INTEGRAL,casual,29,1,Océanos,0,6,0.0
+GEO-INTEGRAL,casual,29,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,casual,29,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,casual,29,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,casual,29,3,Europa,0,19,0.0
+GEO-INTEGRAL,casual,29,3,Asia,0,14,0.0
+GEO-INTEGRAL,casual,29,3,África,0,15,0.0
+GEO-INTEGRAL,casual,29,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,casual,29,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,casual,29,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,casual,29,3,Polos,0,3,0.0
+GEO-INTEGRAL,casual,29,3,Océanos,0,6,0.0
+GEO-INTEGRAL,casual,29,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,casual,29,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,casual,29,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,casual,29,7,Europa,0,19,0.0
+GEO-INTEGRAL,casual,29,7,Asia,0,14,0.0
+GEO-INTEGRAL,casual,29,7,África,0,15,0.0
+GEO-INTEGRAL,casual,29,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,casual,29,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,casual,29,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,casual,29,7,Polos,0,3,0.0
+GEO-INTEGRAL,casual,29,7,Océanos,0,6,0.0
+GEO-INTEGRAL,casual,29,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,casual,29,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,intensivo,29,1,Islas Británicas,8,8,100.0
+GEO-INTEGRAL,intensivo,29,1,Europa,0,19,0.0
+GEO-INTEGRAL,intensivo,29,1,Asia,0,14,0.0
+GEO-INTEGRAL,intensivo,29,1,África,0,15,0.0
+GEO-INTEGRAL,intensivo,29,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,intensivo,29,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,intensivo,29,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,intensivo,29,1,Polos,0,3,0.0
+GEO-INTEGRAL,intensivo,29,1,Océanos,0,6,0.0
+GEO-INTEGRAL,intensivo,29,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,intensivo,29,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,intensivo,29,3,Islas Británicas,8,8,100.0
+GEO-INTEGRAL,intensivo,29,3,Europa,5,19,26.3
+GEO-INTEGRAL,intensivo,29,3,Asia,0,14,0.0
+GEO-INTEGRAL,intensivo,29,3,África,0,15,0.0
+GEO-INTEGRAL,intensivo,29,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,intensivo,29,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,intensivo,29,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,intensivo,29,3,Polos,0,3,0.0
+GEO-INTEGRAL,intensivo,29,3,Océanos,0,6,0.0
+GEO-INTEGRAL,intensivo,29,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,intensivo,29,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,intensivo,29,7,Islas Británicas,8,8,100.0
+GEO-INTEGRAL,intensivo,29,7,Europa,6,19,31.6
+GEO-INTEGRAL,intensivo,29,7,Asia,0,14,0.0
+GEO-INTEGRAL,intensivo,29,7,África,0,15,0.0
+GEO-INTEGRAL,intensivo,29,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,intensivo,29,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,intensivo,29,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,intensivo,29,7,Polos,0,3,0.0
+GEO-INTEGRAL,intensivo,29,7,Océanos,0,6,0.0
+GEO-INTEGRAL,intensivo,29,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,intensivo,29,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,29,1,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,29,1,Europa,0,19,0.0
+GEO-INTEGRAL,regular,29,1,Asia,0,14,0.0
+GEO-INTEGRAL,regular,29,1,África,0,15,0.0
+GEO-INTEGRAL,regular,29,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,29,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,29,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,29,1,Polos,0,3,0.0
+GEO-INTEGRAL,regular,29,1,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,29,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,29,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,29,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,29,3,Europa,2,19,10.5
+GEO-INTEGRAL,regular,29,3,Asia,0,14,0.0
+GEO-INTEGRAL,regular,29,3,África,0,15,0.0
+GEO-INTEGRAL,regular,29,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,29,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,29,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,29,3,Polos,0,3,0.0
+GEO-INTEGRAL,regular,29,3,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,29,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,29,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,29,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,29,7,Europa,3,19,15.8
+GEO-INTEGRAL,regular,29,7,Asia,0,14,0.0
+GEO-INTEGRAL,regular,29,7,África,0,15,0.0
+GEO-INTEGRAL,regular,29,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,29,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,29,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,29,7,Polos,0,3,0.0
+GEO-INTEGRAL,regular,29,7,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,29,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,29,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,29,10,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,29,10,Europa,3,19,15.8
+GEO-INTEGRAL,regular,29,10,Asia,0,14,0.0
+GEO-INTEGRAL,regular,29,10,África,0,15,0.0
+GEO-INTEGRAL,regular,29,10,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,29,10,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,29,10,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,29,10,Polos,0,3,0.0
+GEO-INTEGRAL,regular,29,10,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,29,10,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,29,10,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,29,14,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,29,14,Europa,3,19,15.8
+GEO-INTEGRAL,regular,29,14,Asia,1,14,7.1
+GEO-INTEGRAL,regular,29,14,África,0,15,0.0
+GEO-INTEGRAL,regular,29,14,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,29,14,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,29,14,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,29,14,Polos,0,3,0.0
+GEO-INTEGRAL,regular,29,14,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,29,14,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,29,14,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,31,1,Islas Británicas,5,8,62.5
+GEO-INTEGRAL,regular,31,1,Europa,0,19,0.0
+GEO-INTEGRAL,regular,31,1,Asia,0,14,0.0
+GEO-INTEGRAL,regular,31,1,África,0,15,0.0
+GEO-INTEGRAL,regular,31,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,31,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,31,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,31,1,Polos,0,3,0.0
+GEO-INTEGRAL,regular,31,1,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,31,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,31,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,31,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,31,3,Europa,2,19,10.5
+GEO-INTEGRAL,regular,31,3,Asia,0,14,0.0
+GEO-INTEGRAL,regular,31,3,África,0,15,0.0
+GEO-INTEGRAL,regular,31,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,31,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,31,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,31,3,Polos,0,3,0.0
+GEO-INTEGRAL,regular,31,3,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,31,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,31,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,31,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,31,7,Europa,2,19,10.5
+GEO-INTEGRAL,regular,31,7,Asia,0,14,0.0
+GEO-INTEGRAL,regular,31,7,África,0,15,0.0
+GEO-INTEGRAL,regular,31,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,31,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,31,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,31,7,Polos,0,3,0.0
+GEO-INTEGRAL,regular,31,7,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,31,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,31,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,31,10,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,31,10,Europa,3,19,15.8
+GEO-INTEGRAL,regular,31,10,Asia,0,14,0.0
+GEO-INTEGRAL,regular,31,10,África,0,15,0.0
+GEO-INTEGRAL,regular,31,10,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,31,10,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,31,10,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,31,10,Polos,0,3,0.0
+GEO-INTEGRAL,regular,31,10,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,31,10,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,31,10,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,31,14,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,31,14,Europa,3,19,15.8
+GEO-INTEGRAL,regular,31,14,Asia,0,14,0.0
+GEO-INTEGRAL,regular,31,14,África,0,15,0.0
+GEO-INTEGRAL,regular,31,14,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,31,14,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,31,14,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,31,14,Polos,0,3,0.0
+GEO-INTEGRAL,regular,31,14,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,31,14,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,31,14,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,37,1,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,37,1,Europa,0,19,0.0
+GEO-INTEGRAL,regular,37,1,Asia,0,14,0.0
+GEO-INTEGRAL,regular,37,1,África,0,15,0.0
+GEO-INTEGRAL,regular,37,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,37,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,37,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,37,1,Polos,0,3,0.0
+GEO-INTEGRAL,regular,37,1,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,37,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,37,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,37,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,37,3,Europa,2,19,10.5
+GEO-INTEGRAL,regular,37,3,Asia,0,14,0.0
+GEO-INTEGRAL,regular,37,3,África,0,15,0.0
+GEO-INTEGRAL,regular,37,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,37,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,37,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,37,3,Polos,0,3,0.0
+GEO-INTEGRAL,regular,37,3,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,37,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,37,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,37,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,37,7,Europa,3,19,15.8
+GEO-INTEGRAL,regular,37,7,Asia,0,14,0.0
+GEO-INTEGRAL,regular,37,7,África,0,15,0.0
+GEO-INTEGRAL,regular,37,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,37,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,37,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,37,7,Polos,0,3,0.0
+GEO-INTEGRAL,regular,37,7,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,37,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,37,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,37,10,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,37,10,Europa,3,19,15.8
+GEO-INTEGRAL,regular,37,10,Asia,0,14,0.0
+GEO-INTEGRAL,regular,37,10,África,0,15,0.0
+GEO-INTEGRAL,regular,37,10,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,37,10,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,37,10,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,37,10,Polos,0,3,0.0
+GEO-INTEGRAL,regular,37,10,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,37,10,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,37,10,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,37,14,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,37,14,Europa,3,19,15.8
+GEO-INTEGRAL,regular,37,14,Asia,1,14,7.1
+GEO-INTEGRAL,regular,37,14,África,0,15,0.0
+GEO-INTEGRAL,regular,37,14,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,37,14,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,37,14,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,37,14,Polos,0,3,0.0
+GEO-INTEGRAL,regular,37,14,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,37,14,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,37,14,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,1,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,1,Europa,0,19,0.0
+GEO-INTEGRAL,regular,41,1,Asia,0,14,0.0
+GEO-INTEGRAL,regular,41,1,África,0,15,0.0
+GEO-INTEGRAL,regular,41,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,1,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,1,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,3,Europa,2,19,10.5
+GEO-INTEGRAL,regular,41,3,Asia,0,14,0.0
+GEO-INTEGRAL,regular,41,3,África,0,15,0.0
+GEO-INTEGRAL,regular,41,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,3,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,3,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,7,Europa,3,19,15.8
+GEO-INTEGRAL,regular,41,7,Asia,0,14,0.0
+GEO-INTEGRAL,regular,41,7,África,0,15,0.0
+GEO-INTEGRAL,regular,41,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,7,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,7,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,10,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,10,Europa,3,19,15.8
+GEO-INTEGRAL,regular,41,10,Asia,0,14,0.0
+GEO-INTEGRAL,regular,41,10,África,0,15,0.0
+GEO-INTEGRAL,regular,41,10,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,10,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,10,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,10,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,10,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,10,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,10,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,14,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,14,Europa,3,19,15.8
+GEO-INTEGRAL,regular,41,14,Asia,0,14,0.0
+GEO-INTEGRAL,regular,41,14,África,0,15,0.0
+GEO-INTEGRAL,regular,41,14,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,14,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,14,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,14,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,14,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,14,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,14,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,30,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,30,Europa,3,19,15.8
+GEO-INTEGRAL,regular,41,30,Asia,1,14,7.1
+GEO-INTEGRAL,regular,41,30,África,0,15,0.0
+GEO-INTEGRAL,regular,41,30,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,30,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,30,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,30,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,30,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,30,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,30,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,60,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,60,Europa,3,19,15.8
+GEO-INTEGRAL,regular,41,60,Asia,1,14,7.1
+GEO-INTEGRAL,regular,41,60,África,1,15,6.7
+GEO-INTEGRAL,regular,41,60,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,60,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,60,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,60,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,60,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,60,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,60,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,41,90,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,41,90,Europa,3,19,15.8
+GEO-INTEGRAL,regular,41,90,Asia,1,14,7.1
+GEO-INTEGRAL,regular,41,90,África,1,15,6.7
+GEO-INTEGRAL,regular,41,90,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,41,90,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,41,90,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,41,90,Polos,0,3,0.0
+GEO-INTEGRAL,regular,41,90,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,41,90,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,41,90,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,43,1,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,43,1,Europa,0,19,0.0
+GEO-INTEGRAL,regular,43,1,Asia,0,14,0.0
+GEO-INTEGRAL,regular,43,1,África,0,15,0.0
+GEO-INTEGRAL,regular,43,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,43,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,43,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,43,1,Polos,0,3,0.0
+GEO-INTEGRAL,regular,43,1,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,43,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,43,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,43,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,43,3,Europa,2,19,10.5
+GEO-INTEGRAL,regular,43,3,Asia,0,14,0.0
+GEO-INTEGRAL,regular,43,3,África,0,15,0.0
+GEO-INTEGRAL,regular,43,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,43,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,43,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,43,3,Polos,0,3,0.0
+GEO-INTEGRAL,regular,43,3,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,43,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,43,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,43,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,43,7,Europa,2,19,10.5
+GEO-INTEGRAL,regular,43,7,Asia,0,14,0.0
+GEO-INTEGRAL,regular,43,7,África,0,15,0.0
+GEO-INTEGRAL,regular,43,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,43,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,43,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,43,7,Polos,0,3,0.0
+GEO-INTEGRAL,regular,43,7,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,43,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,43,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,43,10,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,43,10,Europa,3,19,15.8
+GEO-INTEGRAL,regular,43,10,Asia,0,14,0.0
+GEO-INTEGRAL,regular,43,10,África,0,15,0.0
+GEO-INTEGRAL,regular,43,10,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,43,10,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,43,10,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,43,10,Polos,0,3,0.0
+GEO-INTEGRAL,regular,43,10,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,43,10,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,43,10,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,43,14,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,43,14,Europa,3,19,15.8
+GEO-INTEGRAL,regular,43,14,Asia,1,14,7.1
+GEO-INTEGRAL,regular,43,14,África,0,15,0.0
+GEO-INTEGRAL,regular,43,14,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,43,14,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,43,14,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,43,14,Polos,0,3,0.0
+GEO-INTEGRAL,regular,43,14,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,43,14,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,43,14,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,47,1,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,47,1,Europa,0,19,0.0
+GEO-INTEGRAL,regular,47,1,Asia,0,14,0.0
+GEO-INTEGRAL,regular,47,1,África,0,15,0.0
+GEO-INTEGRAL,regular,47,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,47,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,47,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,47,1,Polos,0,3,0.0
+GEO-INTEGRAL,regular,47,1,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,47,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,47,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,47,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,47,3,Europa,2,19,10.5
+GEO-INTEGRAL,regular,47,3,Asia,0,14,0.0
+GEO-INTEGRAL,regular,47,3,África,0,15,0.0
+GEO-INTEGRAL,regular,47,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,47,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,47,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,47,3,Polos,0,3,0.0
+GEO-INTEGRAL,regular,47,3,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,47,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,47,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,47,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,47,7,Europa,3,19,15.8
+GEO-INTEGRAL,regular,47,7,Asia,0,14,0.0
+GEO-INTEGRAL,regular,47,7,África,0,15,0.0
+GEO-INTEGRAL,regular,47,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,47,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,47,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,47,7,Polos,0,3,0.0
+GEO-INTEGRAL,regular,47,7,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,47,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,47,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,47,10,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,47,10,Europa,3,19,15.8
+GEO-INTEGRAL,regular,47,10,Asia,0,14,0.0
+GEO-INTEGRAL,regular,47,10,África,0,15,0.0
+GEO-INTEGRAL,regular,47,10,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,47,10,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,47,10,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,47,10,Polos,0,3,0.0
+GEO-INTEGRAL,regular,47,10,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,47,10,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,47,10,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,47,14,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,47,14,Europa,3,19,15.8
+GEO-INTEGRAL,regular,47,14,Asia,1,14,7.1
+GEO-INTEGRAL,regular,47,14,África,0,15,0.0
+GEO-INTEGRAL,regular,47,14,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,47,14,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,47,14,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,47,14,Polos,0,3,0.0
+GEO-INTEGRAL,regular,47,14,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,47,14,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,47,14,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,53,1,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,53,1,Europa,0,19,0.0
+GEO-INTEGRAL,regular,53,1,Asia,0,14,0.0
+GEO-INTEGRAL,regular,53,1,África,0,15,0.0
+GEO-INTEGRAL,regular,53,1,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,53,1,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,53,1,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,53,1,Polos,0,3,0.0
+GEO-INTEGRAL,regular,53,1,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,53,1,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,53,1,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,53,3,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,53,3,Europa,2,19,10.5
+GEO-INTEGRAL,regular,53,3,Asia,0,14,0.0
+GEO-INTEGRAL,regular,53,3,África,0,15,0.0
+GEO-INTEGRAL,regular,53,3,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,53,3,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,53,3,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,53,3,Polos,0,3,0.0
+GEO-INTEGRAL,regular,53,3,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,53,3,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,53,3,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,53,7,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,53,7,Europa,3,19,15.8
+GEO-INTEGRAL,regular,53,7,Asia,0,14,0.0
+GEO-INTEGRAL,regular,53,7,África,0,15,0.0
+GEO-INTEGRAL,regular,53,7,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,53,7,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,53,7,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,53,7,Polos,0,3,0.0
+GEO-INTEGRAL,regular,53,7,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,53,7,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,53,7,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,53,10,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,53,10,Europa,3,19,15.8
+GEO-INTEGRAL,regular,53,10,Asia,0,14,0.0
+GEO-INTEGRAL,regular,53,10,África,0,15,0.0
+GEO-INTEGRAL,regular,53,10,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,53,10,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,53,10,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,53,10,Polos,0,3,0.0
+GEO-INTEGRAL,regular,53,10,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,53,10,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,53,10,Fosas abisales,0,1,0.0
+GEO-INTEGRAL,regular,53,14,Islas Británicas,6,8,75.0
+GEO-INTEGRAL,regular,53,14,Europa,3,19,15.8
+GEO-INTEGRAL,regular,53,14,Asia,1,14,7.1
+GEO-INTEGRAL,regular,53,14,África,0,15,0.0
+GEO-INTEGRAL,regular,53,14,Norteamérica,0,12,0.0
+GEO-INTEGRAL,regular,53,14,Sudamérica,0,9,0.0
+GEO-INTEGRAL,regular,53,14,Oceanía,0,6,0.0
+GEO-INTEGRAL,regular,53,14,Polos,0,3,0.0
+GEO-INTEGRAL,regular,53,14,Océanos,0,6,0.0
+GEO-INTEGRAL,regular,53,14,Océanos profundos,0,1,0.0
+GEO-INTEGRAL,regular,53,14,Fosas abisales,0,1,0.0

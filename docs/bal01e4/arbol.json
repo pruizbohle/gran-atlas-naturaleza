@@ -206,7 +206,7 @@
     "money": 300,
     "knowledge": 220,
     "before": null,
-    "effect": "Clasificar duplicados por material de canje",
+    "effect": "Listar duplicados por colección",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Reserva de especímenes en Europa"
   },
   {
@@ -223,8 +223,8 @@
     "money": 240,
     "knowledge": 180,
     "before": null,
-    "effect": "Habilita la receta del Chaleco de naturalista",
-    "reason": "Probar referencia conservadora por utilidad de Sastrería de campo en Europa"
+    "effect": "Comparar sombreros de campo",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Sastrería de campo en Europa"
   },
   {
     "id": "casco_1",
@@ -531,7 +531,7 @@
     "money": 560,
     "knowledge": 420,
     "before": null,
-    "effect": "Desglosar censos regionales por bioma",
+    "effect": "Especies observadas en Asia por bioma compatible",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Censo regional de Asia en Asia"
   },
   {
@@ -563,8 +563,8 @@
     "money": 650,
     "knowledge": 480,
     "before": null,
-    "effect": "Habilita la receta de la Chaqueta de exploración",
-    "reason": "Probar referencia conservadora por utilidad de Sastrería de viaje en Asia"
+    "effect": "Comparar prismáticos y brújula",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Sastrería de viaje en Asia"
   },
   {
     "id": "etologia_1",
@@ -750,7 +750,7 @@
     "money": 585,
     "knowledge": 440,
     "before": null,
-    "effect": "Desglosar censos regionales por horario",
+    "effect": "Especies observadas en África por horario compatible",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Censo de sabana en África"
   },
   {
@@ -801,7 +801,7 @@
     "money": 585,
     "knowledge": 450,
     "before": null,
-    "effect": "Comparar rutas transatlánticas por coste de materiales",
+    "effect": "Comparar costes y margen de reconocimientos",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Tablas náuticas transatlánticas en África"
   },
   {
@@ -884,7 +884,7 @@
     "money": 675,
     "knowledge": 520,
     "before": null,
-    "effect": "Priorizar minerales dentro del modo geológico",
+    "effect": "Filtrar minerales pendientes",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Prospección geológica en África"
   },
   {
@@ -1005,7 +1005,7 @@
     "money": 1035,
     "knowledge": 810,
     "before": null,
-    "effect": "Desglosar censos regionales por estación",
+    "effect": "Especies observadas en Norteamérica por estación compatible",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Censo de praderas en Norteamérica"
   },
   {
@@ -1178,8 +1178,8 @@
     "money": 1440,
     "knowledge": 1125,
     "before": null,
-    "effect": "Habilita la receta del Abrigo impermeable",
-    "reason": "Probar referencia conservadora por utilidad de Impermeables de selva en Sudamérica"
+    "effect": "Comparar capucha y morral",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Impermeables de selva en Sudamérica"
   },
   {
     "id": "herpeto_2",
@@ -1297,8 +1297,8 @@
     "money": 1935,
     "knowledge": 1530,
     "before": null,
-    "effect": "Habilita la receta del Abrigo avanzado de expedición",
-    "reason": "Probar referencia conservadora por utilidad de Equipo de expedición avanzada en Oceanía"
+    "effect": "Comparar sombrero académico y telescopio",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Equipo de expedición avanzada en Oceanía"
   },
   {
     "id": "n_exp_oc",
@@ -1346,7 +1346,7 @@
     "money": 1800,
     "knowledge": 1395,
     "before": null,
-    "effect": "Exhibir series completas por procedencia",
+    "effect": "Agrupar series completas por procedencia",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Colecciones del Pacífico en Oceanía"
   },
   {
@@ -1378,7 +1378,7 @@
     "money": 2160,
     "knowledge": 1890,
     "before": null,
-    "effect": "Comparar aislamiento polar",
+    "effect": "Prever insumos conjuntos de abrigo y sondeo",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Técnicas de campamento polar en Polos"
   },
   {
@@ -1430,8 +1430,8 @@
     "money": 2430,
     "knowledge": 2140,
     "before": null,
-    "effect": "Pesos de peces marinos",
-    "reason": "Probar referencia conservadora por utilidad de Ictiología marina en Océanos"
+    "effect": "Consultar pesos de observación en superficie",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Ictiología marina en Océanos"
   },
   {
     "id": "mares_superficiales_1",
@@ -1462,7 +1462,7 @@
     "money": 2385,
     "knowledge": 2115,
     "before": null,
-    "effect": "Registrar muestras por profundidad",
+    "effect": "Comparar especies registradas por profundidad",
     "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Muestreo de superficie en Océanos"
   },
   {
@@ -1479,8 +1479,8 @@
     "money": 2475,
     "knowledge": 2160,
     "before": null,
-    "effect": "Condiciones marinas visibles en el mapa; reducen el tiempo de viaje en océano",
-    "reason": "Probar referencia conservadora por utilidad de Corrientes y mareas en Océanos"
+    "effect": "Comparar hábitats y cobertura del inventario marino por región",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Corrientes y mareas en Océanos"
   },
   {
     "id": "fondos_x1000",

@@ -61,4 +61,4 @@ graph={}
 for e in edges:graph.setdefault(e['destino'],set()).add(e['requisito'])
 print(len(edges),len(list(graphlib.TopologicalSorter(graph).static_order())))
 with (D/'grafo.csv').open('w') as f:
- w=csv.DictWriter(f,fieldnames=edges[0]);w.writeheader();w.writerows(edges)
+ w=csv.DictWriter(f,fieldnames=edges[0],lineterminator='\n');w.writeheader();w.writerows(edges)

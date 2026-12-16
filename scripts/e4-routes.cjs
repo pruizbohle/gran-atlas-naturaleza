@@ -4,6 +4,7 @@ const {transform,preludeTransform}=engine('GEO-INTEGRAL');
 const h=require('../tests/helpers/mec01-game.cjs').make({full:true,headless:true,preludeTransform,app:transform(fs.readFileSync('www/js/app.js','utf8'))});
 const g=h.g,s=g.state,e=h.window.e4,geo=e.geo;
 const save=(key,val)=>fs.writeFileSync('docs/bal01e4/'+key+'.json',JSON.stringify(val,null,2)+'\n');
+s.collectionId="E4-rutas-29";
 const source=g.REGIONS.find(r=>r.continent==='Europa'&&r.id!==g.REGIONS[0].id);
 s.regionsVisited[source.id]=true;
 for(const v of g.VOYAGES)assert.ok(!g.CARTOGRAPHY3400.some(d=>d.piece===v.sample));

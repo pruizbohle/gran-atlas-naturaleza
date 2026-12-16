@@ -1,0 +1,96 @@
+id,profile,seed,day,destino,pendiente,déficit_P,fragmentos
+BASE,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+BASE,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+BASE,regular,29,7,Asia,"mapa, acreditación, prestigio",6,1
+BASE,regular,29,10,Asia,"mapa, acreditación, prestigio",1,1
+BASE,regular,29,14,Asia,"mapa, acreditación",0,2
+BASE,regular,31,1,Asia,"mapa, acreditación, prestigio",10,0
+BASE,regular,31,3,Asia,"mapa, acreditación, prestigio",9,0
+BASE,regular,31,7,Asia,"mapa, acreditación, prestigio",4,1
+BASE,regular,31,10,Asia,"mapa, acreditación",0,3
+BASE,regular,31,14,Asia,"mapa, acreditación",0,4
+BASE,regular,37,1,Asia,"mapa, acreditación, prestigio",10,0
+BASE,regular,37,3,Asia,"mapa, acreditación, prestigio",9,0
+BASE,regular,37,7,Asia,"mapa, acreditación, prestigio",5,2
+BASE,regular,37,10,Asia,"mapa, acreditación",0,5
+BASE,regular,37,14,Asia,"mapa, acreditación",0,7
+GEO-AUTO,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-AUTO,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+GEO-AUTO,regular,29,7,Asia,"mapa, acreditación, prestigio",2,3
+GEO-AUTO,regular,29,10,Asia,"mapa, acreditación",0,6
+GEO-CART,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-CART,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+GEO-CART,regular,29,7,Asia,"mapa, acreditación, prestigio",5,8
+GEO-CART,regular,29,10,Asia,desbloqueo o viaje,0,0
+GEO-CORE,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-CORE,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+GEO-CORE,regular,29,7,Asia,"mapa, acreditación, prestigio",5,0
+GEO-CORE,regular,29,10,Asia,"mapa, acreditación",0,0
+GEO-CUAD,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-CUAD,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+GEO-CUAD,regular,29,7,Asia,"mapa, acreditación, prestigio",5,0
+GEO-CUAD,regular,29,10,Asia,"mapa, acreditación",0,0
+GEO-INTEGRAL,casual,29,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,casual,29,3,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,casual,29,7,Asia,"mapa, acreditación, prestigio",9,0
+GEO-INTEGRAL,intensivo,29,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,intensivo,29,3,Asia,"mapa, acreditación",0,7
+GEO-INTEGRAL,intensivo,29,7,África,"acreditación, prestigio, brass_compass",18,0
+GEO-INTEGRAL,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+GEO-INTEGRAL,regular,29,7,África,"mapa, acreditación, prestigio",43,0
+GEO-INTEGRAL,regular,29,10,África,"mapa, acreditación, prestigio",40,8
+GEO-INTEGRAL,regular,29,14,África,prestigio,34,0
+GEO-INTEGRAL,regular,31,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,regular,31,3,Asia,"mapa, acreditación, prestigio",9,0
+GEO-INTEGRAL,regular,31,7,Asia,"mapa, acreditación, prestigio",4,8
+GEO-INTEGRAL,regular,31,10,África,"mapa, acreditación, prestigio, brass_compass",39,4
+GEO-INTEGRAL,regular,31,14,África,"mapa, acreditación, prestigio, brass_compass",34,8
+GEO-INTEGRAL,regular,37,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,regular,37,3,Asia,"mapa, acreditación, prestigio",9,2
+GEO-INTEGRAL,regular,37,7,Asia,prestigio,3,0
+GEO-INTEGRAL,regular,37,10,África,"mapa, acreditación, prestigio",40,4
+GEO-INTEGRAL,regular,37,14,África,prestigio,34,0
+GEO-INTEGRAL,regular,41,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,regular,41,3,Asia,"mapa, acreditación, prestigio",8,1
+GEO-INTEGRAL,regular,41,7,Asia,prestigio,3,0
+GEO-INTEGRAL,regular,41,10,África,"mapa, acreditación, prestigio, brass_compass",41,3
+GEO-INTEGRAL,regular,41,14,África,"acreditación, prestigio, brass_compass",33,0
+GEO-INTEGRAL,regular,41,30,África,prestigio,14,0
+GEO-INTEGRAL,regular,41,60,Norteamérica,"mapa, acreditación, prestigio",50,1
+GEO-INTEGRAL,regular,41,90,Norteamérica,"mapa, acreditación, prestigio",14,1
+GEO-INTEGRAL,regular,43,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,regular,43,3,Asia,"mapa, acreditación, prestigio",9,1
+GEO-INTEGRAL,regular,43,7,Asia,"mapa, acreditación, prestigio",4,6
+GEO-INTEGRAL,regular,43,10,África,"mapa, acreditación, prestigio, brass_compass",39,2
+GEO-INTEGRAL,regular,43,14,África,prestigio,32,0
+GEO-INTEGRAL,regular,47,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,regular,47,3,Asia,"mapa, acreditación, prestigio",9,2
+GEO-INTEGRAL,regular,47,7,África,"mapa, acreditación, prestigio",42,1
+GEO-INTEGRAL,regular,47,10,África,"mapa, acreditación, prestigio",39,10
+GEO-INTEGRAL,regular,47,14,África,prestigio,32,0
+GEO-INTEGRAL,regular,53,1,Asia,"mapa, acreditación, prestigio",10,0
+GEO-INTEGRAL,regular,53,3,Asia,"mapa, acreditación, prestigio",8,3
+GEO-INTEGRAL,regular,53,7,Asia,prestigio,3,0
+GEO-INTEGRAL,regular,53,10,África,"mapa, acreditación, prestigio",41,6
+GEO-INTEGRAL,regular,53,14,África,prestigio,35,0
+M25,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+M25,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+M25,regular,29,7,Asia,"mapa, acreditación, prestigio",2,7
+M25,regular,29,10,África,"mapa, acreditación, prestigio",40,2
+M30,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+M30,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+M30,regular,29,7,Asia,"mapa, acreditación, prestigio",2,8
+M30,regular,29,10,África,"mapa, acreditación, prestigio",40,3
+M40,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+M40,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+M40,regular,29,7,África,"mapa, acreditación, prestigio",43,0
+M40,regular,29,10,África,"mapa, acreditación, prestigio",40,9
+P0,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+P0,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+P0,regular,29,7,Asia,prestigio,2,0
+P0,regular,29,10,África,"mapa, acreditación, prestigio",41,4
+R5,regular,29,1,Asia,"mapa, acreditación, prestigio",10,0
+R5,regular,29,3,Asia,"mapa, acreditación, prestigio",9,0
+R5,regular,29,7,África,"mapa, acreditación, prestigio",43,0
+R5,regular,29,10,África,"mapa, acreditación, prestigio",40,8

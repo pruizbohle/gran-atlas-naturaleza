@@ -1,0 +1,1146 @@
+id,profile,seed,día,sesión,ausencia_s,acciones
+BASE,regular,29,1,1,0,consult / research
+BASE,regular,29,1,2,18000,dig / consult / grant / research:capacitacion_1 / research:novato
+BASE,regular,29,1,3,15360,collect_dig / dig / consult / grant / research:astillero / research:metodo_1
+BASE,regular,29,1,4,17340,collect_dig / voyage / voyage / consult / grant / research:rutas_1 / research:rutas_2
+BASE,regular,29,2,5,34740,voyage / voyage / consult / grant / research:metodo_2 / notebook
+BASE,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research
+BASE,regular,29,3,8,34320,voyage / voyage / consult / grant / exchange_notes / exchange_notes / notebook / notebook
+BASE,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,29,3,10,19800,voyage / voyage / consult / grant / craft:brass_compass / notebook
+BASE,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,29,4,12,36840,voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research / notebook
+BASE,regular,29,4,13,11280,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,5,14,49440,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+BASE,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / unlock / travel
+BASE,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,6,18,15900,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,29,6,20,12660,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,7,22,24840,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,29,7,23,8100,voyage / voyage / consult / grant / craft:oceanic_quadrant
+BASE,regular,29,8,24,36240,voyage / voyage / consult / grant
+BASE,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / rank
+BASE,regular,29,8,26,20220,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / unlock / travel
+BASE,regular,29,9,30,15180,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,10,33,16920,voyage / voyage / consult / grant / unlock / unlock / travel
+BASE,regular,29,10,34,19500,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,11,36,34860,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,11,37,15780,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,11,38,35640,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,12,39,31560,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,12,40,15960,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,12,41,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,13,42,53940,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,13,43,18840,voyage / voyage / consult / grant / notebook / rank / travel
+BASE,regular,29,13,44,14640,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,14,45,34920,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,14,46,12420,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,29,14,47,34020,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,1,1,0,consult / research
+BASE,regular,31,1,2,13800,dig / consult / grant / research:novato / research:capacitacion_1
+BASE,regular,31,1,3,19320,collect_dig / dig / consult / grant / research:astillero / research:metodo_1
+BASE,regular,31,1,4,13140,collect_dig / voyage / voyage / consult / grant / research:rutas_1 / research:rutas_2
+BASE,regular,31,2,5,54240,voyage / voyage / consult / grant / research:metodo_2 / notebook
+BASE,regular,31,2,6,22080,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,31,2,7,10860,voyage / voyage / consult / grant / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research
+BASE,regular,31,3,8,33540,voyage / voyage / consult / grant / exchange_notes / exchange_notes / notebook / notebook
+BASE,regular,31,3,9,16860,voyage / consult / grant / unlock / notebook / travel
+BASE,regular,31,3,10,16920,voyage / voyage / consult / grant / craft:brass_compass / notebook
+BASE,regular,31,3,11,18180,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,31,4,12,32640,voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research / notebook
+BASE,regular,31,4,13,19860,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,4,14,19920,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,4,15,11760,voyage / voyage / consult / grant / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+BASE,regular,31,5,16,34380,voyage / voyage / consult / grant / notebook / unlock / travel
+BASE,regular,31,5,17,17100,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,5,18,13980,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,31,5,19,19860,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,31,6,20,29880,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,31,6,21,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,6,22,17520,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,31,6,23,13920,voyage / voyage / consult / grant / notebook / rank
+BASE,regular,31,7,24,35580,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,31,7,25,18840,voyage / voyage / consult / grant / craft:oceanic_quadrant / notebook / travel
+BASE,regular,31,7,26,13320,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,31,7,27,17820,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,31,8,28,30960,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,31,8,29,20580,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,8,30,14340,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,8,31,17760,voyage / voyage / consult / grant / notebook / unlock / travel
+BASE,regular,31,9,32,35580,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,9,33,14880,voyage / voyage / consult / grant / unlock / unlock / travel
+BASE,regular,31,9,34,18720,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,9,35,15660,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,10,36,30420,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,10,37,39780,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,10,38,13020,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,11,39,35820,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,11,40,16020,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,11,41,35640,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,12,42,29340,voyage / voyage / consult / grant / rank / notebook / travel
+BASE,regular,31,12,43,37200,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,12,44,16260,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,13,45,35100,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,13,46,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,13,47,21300,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,13,48,11880,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,14,49,51120,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,14,50,19380,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,31,14,51,14100,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,1,1,0,consult / research
+BASE,regular,37,1,2,16740,dig / consult / grant / research:capacitacion_1 / research:novato
+BASE,regular,37,1,3,22200,collect_dig / dig / consult / grant / research:astillero / research:metodo_1
+BASE,regular,37,1,4,11700,collect_dig / voyage / voyage / consult / grant / research:rutas_1 / research:rutas_2
+BASE,regular,37,2,5,31860,voyage / voyage / consult / grant / research:metodo_2 / notebook
+BASE,regular,37,2,6,19980,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,2,7,15360,voyage / voyage / consult / grant / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research
+BASE,regular,37,2,8,17880,voyage / voyage / consult / grant / exchange_notes / exchange_notes / notebook / notebook
+BASE,regular,37,3,9,30900,voyage / consult / grant / unlock / notebook / travel
+BASE,regular,37,3,10,19800,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,3,11,18300,voyage / voyage / consult / grant / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research
+BASE,regular,37,4,12,47340,voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / notebook / travel
+BASE,regular,37,4,13,18240,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,4,14,17820,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,5,15,47400,voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / notebook
+BASE,regular,37,5,16,22140,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,37,5,17,32760,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,6,18,31200,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,6,19,20400,voyage / voyage / consult / grant / notebook / unlock / travel
+BASE,regular,37,6,20,18600,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,6,21,14160,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,7,22,30840,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,7,23,19200,voyage / voyage / consult / grant / rank / unlock / travel
+BASE,regular,37,7,24,18540,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,7,25,12300,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,8,26,34920,voyage / voyage / consult / grant / notebook / notebook
+BASE,regular,37,8,27,19020,voyage / voyage / consult / grant / unlock / notebook / travel
+BASE,regular,37,8,28,18660,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,8,29,11520,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,9,30,33060,voyage / voyage / consult / grant / notebook / unlock / travel
+BASE,regular,37,9,31,19080,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+BASE,regular,37,9,32,21840,voyage / voyage / consult / grant / unlock / unlock / travel
+BASE,regular,37,10,33,47220,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,10,34,34140,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,10,35,13080,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,11,36,35460,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,11,37,37920,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,11,38,10440,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,12,39,36180,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,12,40,39720,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,12,41,11040,voyage / voyage / consult / grant / notebook / rank / travel
+BASE,regular,37,13,42,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,13,43,15780,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,13,44,35880,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,14,45,52020,voyage / voyage / consult / grant / craft:oceanic_quadrant / notebook / travel
+BASE,regular,37,14,46,18840,voyage / voyage / consult / grant / notebook / notebook / travel
+BASE,regular,37,14,47,14040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,1,1,0,consult / research
+GEO-AUTO,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+GEO-AUTO,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+GEO-AUTO,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-AUTO,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+GEO-AUTO,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+GEO-AUTO,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+GEO-AUTO,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+GEO-AUTO,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / travel
+GEO-AUTO,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research
+GEO-AUTO,regular,29,4,11,47100,voyage / voyage / consult / grant / research:metodo_2 / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+GEO-AUTO,regular,29,4,12,36840,voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,4,13,11280,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-AUTO,regular,29,5,14,49440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / rank / travel
+GEO-AUTO,regular,29,6,17,33540,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-AUTO,regular,29,6,18,15900,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-AUTO,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,7,22,24840,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-AUTO,regular,29,7,23,8100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,8,24,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,8,25,17100,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-AUTO,regular,29,8,26,20220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,9,30,15180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-AUTO,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / rank / travel
+GEO-AUTO,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,1,1,0,consult / research
+GEO-CART,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+GEO-CART,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+GEO-CART,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-CART,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / travel
+GEO-CART,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research
+GEO-CART,regular,29,4,11,47100,voyage / voyage / consult / grant / research:metodo_2 / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+GEO-CART,regular,29,4,12,36840,voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,4,13,11280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,5,14,49440,voyage / voyage / consult / grant / craft:brass_compass / notebook
+GEO-CART,regular,29,5,15,23460,voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / notebook / notebook
+GEO-CART,regular,29,5,16,12000,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CART,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,6,18,15900,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-CART,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,7,22,24840,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,7,23,8100,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-CART,regular,29,8,24,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,8,26,20220,voyage / voyage / consult / grant / craft:asia_map / research:asia_1
+GEO-CART,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook
+GEO-CART,regular,29,9,28,36300,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CART,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,9,30,15180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-CART,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CART,regular,29,10,34,19500,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-CART,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,1,1,0,consult / research
+GEO-CORE,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+GEO-CORE,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+GEO-CORE,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-CORE,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / travel
+GEO-CORE,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research
+GEO-CORE,regular,29,4,11,47100,voyage / voyage / consult / grant / research:metodo_2 / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+GEO-CORE,regular,29,4,12,36840,voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,4,13,11280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,5,14,49440,voyage / voyage / consult / grant / craft:brass_compass / notebook
+GEO-CORE,regular,29,5,15,23460,voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / notebook / notebook
+GEO-CORE,regular,29,5,16,12000,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CORE,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,6,18,15900,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-CORE,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,7,22,24840,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,7,23,8100,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-CORE,regular,29,8,24,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,8,26,20220,voyage / voyage / consult / grant / notebook / notebook
+GEO-CORE,regular,29,8,27,11040,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CORE,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,9,30,15180,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-CORE,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CORE,regular,29,10,34,19500,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CORE,regular,29,10,35,12120,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CUAD,regular,29,1,1,0,consult / research
+GEO-CUAD,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+GEO-CUAD,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+GEO-CUAD,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-CUAD,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CUAD,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+GEO-CUAD,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,4,12,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,4,13,11280,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,5,14,49440,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,5,15,23460,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CUAD,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,6,18,15900,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-CUAD,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,7,22,24840,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-CUAD,regular,29,7,23,8100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,8,24,36240,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / notebook
+GEO-CUAD,regular,29,8,26,20220,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-CUAD,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,9,28,36300,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-CUAD,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,9,30,15180,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-CUAD,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,10,33,16920,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+GEO-CUAD,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-CUAD,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,casual,29,1,1,0,consult / research
+GEO-INTEGRAL,casual,29,1,2,52680,consult / grant / research:novato
+GEO-INTEGRAL,casual,29,2,3,33360,consult / grant / research:capacitacion_1
+GEO-INTEGRAL,casual,29,2,4,48840,consult / grant / research:astillero
+GEO-INTEGRAL,casual,29,3,5,34140,voyage / consult / grant / research:metodo_1
+GEO-INTEGRAL,casual,29,3,6,56100,voyage / consult / grant / research:rutas_1
+GEO-INTEGRAL,casual,29,4,7,81840,voyage / consult / grant / notebook
+GEO-INTEGRAL,casual,29,5,8,37980,voyage / consult / grant / notebook
+GEO-INTEGRAL,casual,29,5,9,48780,voyage / consult / grant / notebook
+GEO-INTEGRAL,casual,29,6,10,34440,voyage / consult / grant / notebook
+GEO-INTEGRAL,casual,29,7,11,85740,voyage / consult / grant / notebook
+GEO-INTEGRAL,casual,29,7,12,51300,voyage / consult / grant / notebook
+GEO-INTEGRAL,intensivo,29,1,1,0,consult / research
+GEO-INTEGRAL,intensivo,29,1,2,7020,consult / grant / research:capacitacion_1 / research:novato / research:metodo_1 / research
+GEO-INTEGRAL,intensivo,29,1,3,4440,consult / grant / research:astillero / research:rutas_1 / notebook / notebook
+GEO-INTEGRAL,intensivo,29,1,4,8340,voyage / voyage / consult / grant / notebook / notebook / notebook / notebook
+GEO-INTEGRAL,intensivo,29,1,5,5820,voyage / voyage / consult / grant / notebook / notebook / notebook / notebook
+GEO-INTEGRAL,intensivo,29,1,6,6840,voyage / voyage / consult / grant / notebook / notebook / notebook / notebook
+GEO-INTEGRAL,intensivo,29,1,7,4740,voyage / voyage / consult / grant / notebook / notebook / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+GEO-INTEGRAL,intensivo,29,1,8,7140,consult / grant / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / notebook
+GEO-INTEGRAL,intensivo,29,2,9,33300,consult / grant / notebook / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+GEO-INTEGRAL,intensivo,29,2,10,10380,consult / grant / notebook / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes
+GEO-INTEGRAL,intensivo,29,2,11,10440,voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / notebook / unlock / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / travel
+GEO-INTEGRAL,intensivo,29,2,12,9420,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2 / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook
+GEO-INTEGRAL,intensivo,29,2,13,7860,consult / grant / notebook / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / camp / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / research / travel
+GEO-INTEGRAL,intensivo,29,2,14,11100,voyage / voyage / voyage / consult / grant / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / notebook / unlock / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,15,31440,consult / grant / notebook / rank / unlock / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / exchange_notes / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,16,5340,voyage / voyage / voyage / consult / grant / notebook / unlock / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,17,7320,voyage / voyage / voyage / consult / grant / unlock / notebook / notebook / exchange_notes / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,18,5700,voyage / voyage / consult / grant / notebook / unlock / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,19,3840,voyage / voyage / voyage / consult / grant / notebook / notebook / exchange_notes / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,20,4860,voyage / voyage / voyage / consult / grant / unlock / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,21,5820,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / unlock / travel
+GEO-INTEGRAL,intensivo,29,3,22,5040,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,3,23,7980,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,4,24,32280,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,4,25,5580,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / craft:asia_map / travel
+GEO-INTEGRAL,intensivo,29,4,26,5220,voyage / voyage / voyage / consult / grant / research:asia_1 / rank / unlock / unlock / travel
+GEO-INTEGRAL,intensivo,29,4,27,7140,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / unlock / travel
+GEO-INTEGRAL,intensivo,29,4,28,4020,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,4,29,8220,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,4,30,3060,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,4,31,8280,voyage / voyage / voyage / consult / grant / unlock / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,4,32,2880,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / unlock / travel
+GEO-INTEGRAL,intensivo,29,5,33,33720,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,5,34,9480,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,5,35,5640,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,5,36,10680,voyage / voyage / voyage / consult / grant / unlock / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,5,37,6420,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,5,38,9000,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,5,39,5520,voyage / voyage / voyage / consult / grant / notebook / unlock / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,40,34680,voyage / voyage / voyage / consult / grant / craft:africa_map / unlock / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,41,4740,voyage / voyage / voyage / consult / grant / notebook / notebook / rank / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,42,6480,voyage / voyage / voyage / consult / grant / unlock / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,43,5820,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,44,3420,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,45,4740,voyage / voyage / voyage / consult / grant / unlock / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,46,6720,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,47,7080,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,6,48,4800,voyage / voyage / voyage / consult / grant / notebook / unlock / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,7,49,32640,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,7,50,8160,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,7,51,7320,voyage / voyage / voyage / consult / grant / notebook / notebook / unlock / notebook / travel
+GEO-INTEGRAL,intensivo,29,7,52,3720,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,7,53,7920,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,7,54,5700,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / unlock / travel
+GEO-INTEGRAL,intensivo,29,7,55,6060,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,intensivo,29,7,56,8160,voyage / voyage / voyage / consult / grant / notebook / notebook / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,1,1,0,consult / research
+GEO-INTEGRAL,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+GEO-INTEGRAL,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+GEO-INTEGRAL,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-INTEGRAL,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+GEO-INTEGRAL,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,4,12,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,4,13,11280,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,29,5,14,49440,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,6,18,15900,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+GEO-INTEGRAL,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,7,22,24840,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+GEO-INTEGRAL,regular,29,7,23,8100,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,29,8,24,36240,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,8,26,20220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,9,30,15180,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,11,36,34860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,11,37,15780,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,29,11,38,35640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,12,39,31560,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,12,40,15960,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,29,12,41,33540,voyage / voyage / consult / grant / craft:africa_map / research:africa_1 / travel
+GEO-INTEGRAL,regular,29,13,42,53940,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,29,13,43,18840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,13,44,14640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,14,45,34920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,14,46,12420,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,29,14,47,34020,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,1,1,0,consult / research
+GEO-INTEGRAL,regular,31,1,2,13800,consult / grant / research:capacitacion_1
+GEO-INTEGRAL,regular,31,1,3,19320,consult / grant / research:astillero
+GEO-INTEGRAL,regular,31,1,4,13140,voyage / voyage / consult / grant / research:novato / research:metodo_1
+GEO-INTEGRAL,regular,31,2,5,54240,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-INTEGRAL,regular,31,2,6,22080,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,2,7,10860,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,3,8,33540,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,3,9,16860,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,3,10,16920,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,3,11,18180,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+GEO-INTEGRAL,regular,31,4,12,32640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,4,13,19860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,4,14,19920,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,4,15,11760,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,5,16,34380,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,5,17,17100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,5,18,13980,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,5,19,19860,voyage / voyage / consult / grant / notebook / rank
+GEO-INTEGRAL,regular,31,6,20,29880,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,6,21,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,6,22,17520,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,6,23,13920,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,31,7,24,35580,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,7,25,18840,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,7,26,13320,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,31,7,27,17820,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,8,28,30960,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,31,8,29,20580,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,8,30,14340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,8,31,17760,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,31,9,32,35580,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+GEO-INTEGRAL,regular,31,9,33,14880,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,9,34,18720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,9,35,15660,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,10,36,30420,voyage / voyage / consult / grant / notebook / rank / travel
+GEO-INTEGRAL,regular,31,10,37,39780,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,10,38,13020,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,11,39,35820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,11,40,16020,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,11,41,35640,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,31,12,42,29340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,12,43,37200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,12,44,16260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,13,45,35100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,13,46,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,13,47,21300,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,31,13,48,11880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,14,49,51120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,14,50,19380,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,31,14,51,14100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,1,1,0,consult / research
+GEO-INTEGRAL,regular,37,1,2,16740,consult / grant / research:capacitacion_1 / research:novato
+GEO-INTEGRAL,regular,37,1,3,22200,consult / grant / research:astillero / research:metodo_1
+GEO-INTEGRAL,regular,37,1,4,11700,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-INTEGRAL,regular,37,2,5,31860,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,37,2,6,19980,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,37,2,7,15360,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,37,2,8,17880,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,37,3,9,30900,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,37,3,10,19800,voyage / voyage / consult / grant / craft:brass_compass / research:rutas_2
+GEO-INTEGRAL,regular,37,3,11,18300,voyage / voyage / consult / grant / research:metodo_2 / notebook
+GEO-INTEGRAL,regular,37,4,12,47340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,4,13,18240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,4,14,17820,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,37,5,15,47400,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,37,5,16,22140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,5,17,32760,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,37,6,18,31200,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,37,6,19,20400,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,37,6,20,18600,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+GEO-INTEGRAL,regular,37,6,21,14160,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,37,7,22,30840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,7,23,19200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,7,24,18540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,7,25,12300,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,37,8,26,34920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,8,27,19020,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,8,28,18660,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,37,8,29,11520,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,9,30,33060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,9,31,19080,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,37,9,32,21840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,10,33,47220,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,37,10,34,34140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,10,35,13080,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,11,36,35460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,11,37,37920,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,37,11,38,10440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,12,39,36180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,12,40,39720,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,37,12,41,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,13,42,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,13,43,15780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,13,44,35880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,37,14,45,52020,voyage / voyage / consult / grant / craft:africa_map / research:africa_1 / travel
+GEO-INTEGRAL,regular,37,14,46,18840,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,37,14,47,14040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,1,1,0,consult / research
+GEO-INTEGRAL,regular,41,1,2,18780,consult / grant / research:capacitacion_1 / research:novato
+GEO-INTEGRAL,regular,41,1,3,19320,consult / grant / research:astillero / research:metodo_1
+GEO-INTEGRAL,regular,41,1,4,8880,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-INTEGRAL,regular,41,2,5,38160,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,41,2,6,14100,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,41,2,7,23340,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,41,2,8,10440,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,41,3,9,51000,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,3,10,21360,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+GEO-INTEGRAL,regular,41,3,11,14160,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,4,12,31860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,4,13,19380,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,41,4,14,30000,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,41,5,15,34140,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,5,16,18540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,5,17,16620,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,41,5,18,17460,voyage / voyage / consult / grant / notebook / rank
+GEO-INTEGRAL,regular,41,6,19,34980,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,6,20,16740,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,6,21,20280,voyage / voyage / consult / grant / craft:asia_map / research:asia_1
+GEO-INTEGRAL,regular,41,6,22,9480,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,41,7,23,32400,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,7,24,20280,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,7,25,20940,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,7,26,11820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,8,27,35340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,8,28,36000,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,8,29,11760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,9,30,37140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,9,31,32700,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,41,9,32,14820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,10,33,34440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,10,34,40980,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,10,35,13140,voyage / voyage / consult / grant / notebook / rank / travel
+GEO-INTEGRAL,regular,41,11,36,31980,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,11,37,17400,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,11,38,20460,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,11,39,10140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,12,40,32520,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,12,41,22440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,12,42,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,12,43,13440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,13,44,31380,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,13,45,19260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,13,46,19200,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,14,47,49800,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,14,48,35280,voyage / voyage / consult / grant / craft:africa_map / unlock / travel
+GEO-INTEGRAL,regular,41,14,49,16200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,15,50,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,15,51,13320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,15,52,18840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,16,53,50760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,16,54,19740,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,16,55,13620,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,16,56,17400,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,17,57,30960,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,17,58,42780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,17,59,12660,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,18,60,28860,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,18,61,21360,voyage / voyage / consult / grant / rank / notebook / travel
+GEO-INTEGRAL,regular,41,18,62,20340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,18,63,8340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,19,64,37200,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,19,65,16440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,19,66,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,19,67,12540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,20,68,31920,voyage / voyage / consult / grant / craft:brass_compass / research:africa_1 / travel
+GEO-INTEGRAL,regular,41,20,69,17820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,20,70,17820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,20,71,16500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,21,72,36420,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,21,73,15240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,21,74,18720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,21,75,13260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,22,76,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,22,77,14040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,22,78,24720,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,22,79,9480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,23,80,51480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,23,81,16740,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,23,82,17760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,24,83,30480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,24,84,41400,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,24,85,11640,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,25,86,32220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,25,87,17580,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,25,88,19860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,25,89,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,26,90,33780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,26,91,16440,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,26,92,17280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,26,93,14220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,27,94,33360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,27,95,19200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,27,96,34560,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,28,97,32340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,28,98,19500,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,28,99,19320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,28,100,11820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,29,101,32040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,29,102,20760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,29,103,16380,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,29,104,12960,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,30,105,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,30,106,16500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,30,107,20460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,31,108,42720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,31,109,20340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,31,110,18600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,31,111,13920,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,32,112,36540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,32,113,12780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,32,114,17940,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,32,115,16200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,33,116,32160,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,33,117,19920,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,33,118,17700,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,33,119,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,34,120,33000,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,34,121,18660,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,34,122,17820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,34,123,12480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,35,124,36960,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,35,125,13200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,35,126,22680,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,35,127,14040,voyage / voyage / consult / grant / notebook / rank / travel
+GEO-INTEGRAL,regular,41,36,128,32700,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,36,129,16500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,36,130,19860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,36,131,11580,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,37,132,33180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,37,133,18360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,37,134,37920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,38,135,28440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,38,136,20460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,38,137,19380,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,39,138,47940,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,41,39,139,17040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,39,140,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,39,141,14460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,40,142,47400,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,40,143,22500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,40,144,14460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,41,145,50520,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,41,146,22200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,41,147,12600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,42,148,32340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,42,149,15060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,42,150,18840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,42,151,15360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,43,152,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,43,153,16980,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,43,154,30660,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,44,155,36720,voyage / voyage / consult / grant / craft:oceanic_quadrant / research:nuevo_mundo_1 / travel
+GEO-INTEGRAL,regular,41,44,156,15480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,44,157,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,44,158,18660,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,45,159,29640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,45,160,20880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,45,161,20880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,45,162,11880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,46,163,34320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,46,164,15540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,46,165,22560,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,46,166,8460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,47,167,55980,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,47,168,16980,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,47,169,15840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,48,170,33240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,48,171,13800,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,48,172,22560,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,48,173,13440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,49,174,31680,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,49,175,20340,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,49,176,14580,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,49,177,17880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,50,178,31020,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,50,179,21120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,50,180,31740,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,51,181,53220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,51,182,14340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,51,183,16260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,52,184,33000,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,52,185,17520,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,52,186,22560,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,52,187,14220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,53,188,46620,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,53,189,22140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,53,190,14160,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,54,191,32940,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,54,192,14940,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,54,193,19680,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,54,194,15600,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,55,195,34620,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,55,196,14100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,55,197,22560,voyage / voyage / consult / grant / notebook / rank / travel
+GEO-INTEGRAL,regular,41,56,198,45780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,56,199,17760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,56,200,16320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,57,201,50280,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,57,202,18060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,57,203,18060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,57,204,16500,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,58,205,34080,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,58,206,18600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,58,207,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,58,208,14700,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,59,209,32760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,59,210,39360,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,59,211,10140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,60,212,35700,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,60,213,16440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,60,214,17460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,60,215,16020,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,61,216,33420,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,61,217,16980,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,61,218,35100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,62,219,29820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,62,220,20940,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,62,221,17760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,62,222,13920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,63,223,36360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,63,224,16980,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,63,225,16800,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,63,226,12480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,64,227,35340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,64,228,15120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,64,229,23340,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,65,230,47460,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,65,231,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,65,232,19320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,65,233,11340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,66,234,38640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,66,235,12720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,66,236,17940,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,41,66,237,16380,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,67,238,53940,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,67,239,16140,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,67,240,14100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,68,241,36420,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,68,242,35640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,68,243,14760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,69,244,51240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,69,245,20160,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,69,246,13380,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,70,247,32820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,70,248,19740,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,70,249,15960,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,70,250,15180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,71,251,31560,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,71,252,18600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,71,253,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,72,254,47820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,72,255,42720,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,72,256,13020,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,73,257,33420,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,73,258,15420,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,73,259,15960,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,73,260,15420,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,74,261,36720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,74,262,14220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,74,263,20280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,74,264,16980,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,75,265,30480,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,75,266,18840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,75,267,35580,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,76,268,29040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,76,269,17880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,76,270,34320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,77,271,35220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,77,272,15720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,77,273,21840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,77,274,12600,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,78,275,35280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,78,276,13440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,78,277,20700,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,78,278,15300,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,79,279,30240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,79,280,17040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,79,281,18840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,79,282,14100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,80,283,33780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,80,284,19200,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,80,285,34920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,81,286,34740,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,81,287,12840,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,81,288,18240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,81,289,16440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,82,290,53640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,82,291,15600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,82,292,14760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,83,293,55200,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,83,294,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,83,295,15780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,84,296,32520,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,84,297,17760,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,84,298,15660,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,84,299,13740,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,85,300,54900,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,85,301,17520,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,85,302,13440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,86,303,36060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,86,304,18480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,86,305,19080,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,86,306,12900,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,41,87,307,32580,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,87,308,18480,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,87,309,19260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,88,310,47640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,88,311,18360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,88,312,13440,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,88,313,14760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,89,314,52080,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,89,315,22680,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,89,316,10860,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,41,90,317,35640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,90,318,19200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,90,319,17640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,41,90,320,11280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,1,1,0,consult / research
+GEO-INTEGRAL,regular,43,1,2,14460,consult / grant / research:capacitacion_1 / research:novato
+GEO-INTEGRAL,regular,43,1,3,23340,consult / grant / research:astillero / research:metodo_1
+GEO-INTEGRAL,regular,43,1,4,10260,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-INTEGRAL,regular,43,2,5,53040,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,2,6,21120,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,2,7,10080,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,3,8,34140,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,3,9,39600,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,43,3,10,9720,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+GEO-INTEGRAL,regular,43,4,11,33600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,4,12,17220,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,4,13,23220,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,4,14,12060,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,5,15,30600,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,43,5,16,19320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,5,17,19800,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,6,18,49620,voyage / voyage / consult / grant / notebook / rank
+GEO-INTEGRAL,regular,43,6,19,15240,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,43,6,20,19980,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,6,21,16260,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,7,22,32760,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,43,7,23,15300,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,7,24,22260,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,7,25,8760,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,43,8,26,35580,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,43,8,27,18780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,8,28,21540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,8,29,10980,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,43,9,30,48540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,9,31,19740,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+GEO-INTEGRAL,regular,43,9,32,13320,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,43,10,33,36300,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,43,10,34,17760,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,43,10,35,19380,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,10,36,14280,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,43,11,37,33360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,11,38,17820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,11,39,16620,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,11,40,13620,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,43,12,41,36060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,12,42,13200,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,12,43,20820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,12,44,17100,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,13,45,32880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,13,46,15540,voyage / voyage / consult / grant / craft:africa_map / unlock / travel
+GEO-INTEGRAL,regular,43,13,47,21660,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,43,13,48,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,14,49,33060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,43,14,50,17100,voyage / voyage / consult / grant / craft:brass_compass / research:africa_1 / travel
+GEO-INTEGRAL,regular,43,14,51,18180,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,1,1,0,consult / research
+GEO-INTEGRAL,regular,47,1,2,16260,consult / grant / research:capacitacion_1 / research:novato
+GEO-INTEGRAL,regular,47,1,3,18600,consult / grant / research:astillero / research:metodo_1
+GEO-INTEGRAL,regular,47,1,4,14460,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-INTEGRAL,regular,47,2,5,53520,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,47,2,6,21840,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,47,2,7,9780,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,47,3,8,32760,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,47,3,9,19980,voyage / voyage / consult / grant / craft:brass_compass / research:rutas_2
+GEO-INTEGRAL,regular,47,3,10,35460,voyage / voyage / consult / grant / research:metodo_2 / notebook
+GEO-INTEGRAL,regular,47,4,11,31080,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,47,4,12,18540,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,4,13,16140,voyage / voyage / consult / grant / notebook / rank / travel
+GEO-INTEGRAL,regular,47,4,14,14520,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,47,5,15,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,5,16,20880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,5,17,13620,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,47,5,18,14880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,6,19,34740,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,6,20,17340,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,47,6,21,21720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,6,22,11640,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,7,23,34020,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+GEO-INTEGRAL,regular,47,7,24,16620,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,47,7,25,17700,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,47,7,26,15300,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,8,27,51900,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,8,28,22920,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,8,29,11280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,9,30,34980,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,47,9,31,13680,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,9,32,21360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,9,33,10800,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,10,34,34380,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,10,35,17820,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,10,36,18780,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,10,37,16080,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,47,11,38,35340,voyage / voyage / consult / grant / craft:africa_map / research:africa_1 / travel
+GEO-INTEGRAL,regular,47,11,39,12960,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,47,11,40,21900,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,12,41,46320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,12,42,16320,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,47,12,43,24960,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,12,44,12360,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,13,45,30720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,13,46,19020,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,13,47,19260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,14,48,44580,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,47,14,49,20880,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,14,50,15720,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,47,14,51,17040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,1,1,0,consult / research
+GEO-INTEGRAL,regular,53,1,2,13980,consult / grant / research:capacitacion_1 / research:novato
+GEO-INTEGRAL,regular,53,1,3,17880,consult / grant / research:astillero / research:metodo_1
+GEO-INTEGRAL,regular,53,1,4,18060,voyage / voyage / consult / grant / research:rutas_1 / notebook
+GEO-INTEGRAL,regular,53,2,5,34140,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,2,6,16320,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,2,7,17940,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,2,8,14100,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,3,9,31200,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,53,3,10,20460,voyage / voyage / consult / grant / craft:brass_compass / research:rutas_2
+GEO-INTEGRAL,regular,53,3,11,18360,voyage / voyage / consult / grant / research:metodo_2 / notebook
+GEO-INTEGRAL,regular,53,3,12,13860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,4,13,32940,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,4,14,18540,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,4,15,21600,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,53,4,16,9240,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,5,17,37860,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,5,18,15600,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,5,19,16740,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,53,5,20,13320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,6,21,33420,voyage / voyage / consult / grant / notebook / notebook
+GEO-INTEGRAL,regular,53,6,22,17580,voyage / voyage / consult / grant / craft:asia_map / research:asia_1
+GEO-INTEGRAL,regular,53,6,23,25200,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,53,6,24,8760,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,7,25,36900,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,53,7,26,14340,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,7,27,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,8,28,33300,voyage / voyage / consult / grant / unlock / unlock / travel
+GEO-INTEGRAL,regular,53,8,29,17100,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,53,8,30,17040,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,9,31,68280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,9,32,22860,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,9,33,13560,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,10,34,33420,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,10,35,17580,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,10,36,14340,voyage / voyage / consult / grant / rank / unlock / travel
+GEO-INTEGRAL,regular,53,10,37,14400,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,11,38,37320,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,11,39,38280,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,11,40,9000,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,12,41,35400,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,12,42,18060,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,12,43,34440,voyage / voyage / consult / grant / unlock / notebook / travel
+GEO-INTEGRAL,regular,53,13,44,31260,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,13,45,18600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,13,46,18000,voyage / voyage / consult / grant / notebook / unlock / travel
+GEO-INTEGRAL,regular,53,13,47,15600,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,14,48,48300,voyage / voyage / consult / grant / notebook / notebook / travel
+GEO-INTEGRAL,regular,53,14,49,21480,voyage / voyage / consult / grant / craft:africa_map / research:africa_1 / travel
+GEO-INTEGRAL,regular,53,14,50,11640,voyage / voyage / consult / grant / unlock / notebook / travel
+M25,regular,29,1,1,0,consult / research
+M25,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+M25,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+M25,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+M25,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+M25,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+M25,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+M25,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+M25,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+M25,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+M25,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,4,12,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,4,13,11280,voyage / voyage / consult / grant / rank / unlock / travel
+M25,regular,29,5,14,49440,voyage / voyage / consult / grant / unlock / notebook / travel
+M25,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / unlock / travel
+M25,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,6,18,15900,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+M25,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook
+M25,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / unlock / travel
+M25,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,7,22,24840,voyage / voyage / consult / grant / unlock / unlock / travel
+M25,regular,29,7,23,8100,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,8,24,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,8,25,17100,voyage / voyage / consult / grant / unlock / notebook / travel
+M25,regular,29,8,26,20220,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,9,30,15180,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+M25,regular,29,9,31,16860,voyage / voyage / consult / grant / rank / unlock / travel
+M25,regular,29,10,32,34260,voyage / voyage / consult / grant / unlock / notebook / travel
+M25,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+M25,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,1,1,0,consult / research
+M30,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+M30,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+M30,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+M30,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+M30,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+M30,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+M30,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+M30,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+M30,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+M30,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,4,12,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,4,13,11280,voyage / voyage / consult / grant / rank / unlock / travel
+M30,regular,29,5,14,49440,voyage / voyage / consult / grant / unlock / notebook / travel
+M30,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / unlock / travel
+M30,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,6,18,15900,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+M30,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook
+M30,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / unlock / travel
+M30,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,7,22,24840,voyage / voyage / consult / grant / unlock / unlock / travel
+M30,regular,29,7,23,8100,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,8,24,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,8,25,17100,voyage / voyage / consult / grant / unlock / notebook / travel
+M30,regular,29,8,26,20220,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,9,28,36300,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+M30,regular,29,9,29,19140,voyage / voyage / consult / grant / unlock / notebook / travel
+M30,regular,29,9,30,15180,voyage / voyage / consult / grant / rank / unlock / travel
+M30,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+M30,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,1,1,0,consult / research
+M40,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+M40,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+M40,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+M40,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+M40,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+M40,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+M40,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+M40,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+M40,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+M40,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,4,12,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,4,13,11280,voyage / voyage / consult / grant / rank / unlock / travel
+M40,regular,29,5,14,49440,voyage / voyage / consult / grant / unlock / notebook / travel
+M40,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / unlock / travel
+M40,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,6,18,15900,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+M40,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook
+M40,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / unlock / travel
+M40,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,7,22,24840,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+M40,regular,29,7,23,8100,voyage / voyage / consult / grant / unlock / unlock / travel
+M40,regular,29,8,24,36240,voyage / voyage / consult / grant / unlock / unlock / travel
+M40,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,8,26,20220,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,9,30,15180,voyage / voyage / consult / grant / rank / unlock / travel
+M40,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+M40,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,1,1,0,consult / research
+P0,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+P0,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+P0,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+P0,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+P0,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+P0,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+P0,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+P0,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+P0,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+P0,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,4,12,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,4,13,11280,voyage / voyage / consult / grant / rank / unlock / travel
+P0,regular,29,5,14,49440,voyage / voyage / consult / grant / unlock / notebook / travel
+P0,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,5,16,12000,voyage / voyage / consult / grant / notebook / unlock / travel
+P0,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,6,18,15900,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+P0,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook
+P0,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / unlock / travel
+P0,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,7,22,24840,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+P0,regular,29,7,23,8100,voyage / voyage / consult / grant / unlock / unlock / travel
+P0,regular,29,8,24,36240,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,8,26,20220,voyage / voyage / consult / grant / unlock / notebook / travel
+P0,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / unlock / travel
+P0,regular,29,9,30,15180,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+P0,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,1,1,0,consult / research
+R5,regular,29,1,2,18000,consult / grant / research:capacitacion_1 / research:novato
+R5,regular,29,1,3,15360,consult / grant / research:astillero / research:metodo_1
+R5,regular,29,1,4,17340,voyage / voyage / consult / grant / research:rutas_1 / notebook
+R5,regular,29,2,5,34740,voyage / voyage / consult / grant / notebook / notebook
+R5,regular,29,2,6,13380,voyage / voyage / consult / grant / notebook / notebook
+R5,regular,29,2,7,35700,voyage / voyage / consult / grant / notebook / notebook
+R5,regular,29,3,8,34320,voyage / voyage / consult / grant / notebook / notebook
+R5,regular,29,3,9,18780,voyage / voyage / consult / grant / unlock / notebook / travel
+R5,regular,29,3,10,19800,voyage / voyage / consult / grant / research:rutas_2 / research:metodo_2
+R5,regular,29,4,11,47100,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,4,12,36840,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,4,13,11280,voyage / voyage / consult / grant / unlock / unlock / travel
+R5,regular,29,5,14,49440,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,5,15,23460,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,5,16,12000,voyage / voyage / consult / grant / rank / unlock / travel
+R5,regular,29,6,17,33540,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,6,18,15900,voyage / voyage / consult / grant / craft:brass_compass / notebook / travel
+R5,regular,29,6,19,23040,voyage / voyage / consult / grant / notebook / notebook
+R5,regular,29,6,20,12660,voyage / voyage / consult / grant / notebook / unlock / travel
+R5,regular,29,7,21,48180,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,7,22,24840,voyage / voyage / consult / grant / craft:asia_map / research:asia_1 / travel
+R5,regular,29,7,23,8100,voyage / voyage / consult / grant / unlock / unlock / travel
+R5,regular,29,8,24,36240,voyage / voyage / consult / grant / unlock / unlock / travel
+R5,regular,29,8,25,17100,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,8,26,20220,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,8,27,11040,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,9,28,36300,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,9,29,19140,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,9,30,15180,voyage / voyage / consult / grant / rank / unlock / travel
+R5,regular,29,9,31,16860,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,10,32,34260,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,10,33,16920,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,10,34,19500,voyage / voyage / consult / grant / notebook / notebook / travel
+R5,regular,29,10,35,12120,voyage / voyage / consult / grant / notebook / notebook / travel

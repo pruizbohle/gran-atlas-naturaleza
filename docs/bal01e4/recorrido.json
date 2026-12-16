@@ -1,0 +1,592 @@
+[
+  {
+    "event": "inicio",
+    "at": 1803859200000,
+    "prestige": 0,
+    "money": 420,
+    "knowledge": 0,
+    "books": 0,
+    "stage": 0,
+    "voyages": 0
+  },
+  {
+    "event": "novato",
+    "at": 1803860100000,
+    "prestige": 0,
+    "money": 490,
+    "knowledge": 28,
+    "books": 0,
+    "stage": 0,
+    "voyages": 0
+  },
+  {
+    "event": "cuaderno_1",
+    "at": 1803860100000,
+    "prestige": 0,
+    "money": 470,
+    "knowledge": 8,
+    "books": 0,
+    "stage": 0,
+    "voyages": 0
+  },
+  {
+    "event": "capacitacion_1",
+    "at": 1803861000000,
+    "prestige": 0,
+    "money": 900,
+    "knowledge": 513,
+    "books": 0,
+    "stage": 0,
+    "voyages": 0
+  },
+  {
+    "event": "astillero",
+    "at": 1803861000000,
+    "prestige": 0,
+    "money": 750,
+    "knowledge": 423,
+    "books": 0,
+    "stage": 0,
+    "voyages": 0
+  },
+  {
+    "event": "metodo_1",
+    "at": 1803861000000,
+    "prestige": 0,
+    "money": 695,
+    "knowledge": 383,
+    "books": 0,
+    "stage": 0,
+    "voyages": 0
+  },
+  {
+    "event": "rutas_1",
+    "at": 1803861000000,
+    "prestige": 0,
+    "money": 515,
+    "knowledge": 233,
+    "books": 0,
+    "stage": 0,
+    "voyages": 0
+  },
+  {
+    "event": "control 199",
+    "at": 1804039200000,
+    "prestige": 0,
+    "money": 34890,
+    "knowledge": 3889,
+    "books": 0,
+    "stage": 0,
+    "voyages": 396
+  },
+  {
+    "event": "visita Europa",
+    "at": 1804076100000,
+    "prestige": 1,
+    "money": 41640,
+    "knowledge": 123,
+    "books": 1,
+    "stage": 1,
+    "voyages": 478
+  },
+  {
+    "event": "sociedad_1",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 42040,
+    "knowledge": 919,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "gabinete_1",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 41520,
+    "knowledge": 459,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "rutas_2",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 41200,
+    "knowledge": 199,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "brass_compass",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 41200,
+    "knowledge": 199,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "binoculars",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 41200,
+    "knowledge": 199,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "field_telescope",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 41200,
+    "knowledge": 199,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "field_hat",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 41200,
+    "knowledge": 199,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "rain_hood",
+    "at": 1804077000000,
+    "prestige": 1,
+    "money": 41200,
+    "knowledge": 199,
+    "books": 1,
+    "stage": 1,
+    "voyages": 480
+  },
+  {
+    "event": "asia_map",
+    "at": 1804087800000,
+    "prestige": 1,
+    "money": 45646,
+    "knowledge": 3805,
+    "books": 1,
+    "stage": 1,
+    "voyages": 504
+  },
+  {
+    "event": "asia_1",
+    "at": 1804087800000,
+    "prestige": 1,
+    "money": 44846,
+    "knowledge": 3155,
+    "books": 1,
+    "stage": 1,
+    "voyages": 504
+  },
+  {
+    "event": "control 399",
+    "at": 1804219200000,
+    "prestige": 4,
+    "money": 122243,
+    "knowledge": 3969,
+    "books": 2,
+    "stage": 1,
+    "voyages": 796
+  },
+  {
+    "event": "control 599",
+    "at": 1804399200000,
+    "prestige": 9,
+    "money": 261132,
+    "knowledge": 8297,
+    "books": 7,
+    "stage": 1,
+    "voyages": 1196
+  },
+  {
+    "event": "visita Asia",
+    "at": 1804401000000,
+    "prestige": 10,
+    "money": 262023,
+    "knowledge": 79,
+    "books": 8,
+    "stage": 2,
+    "voyages": 1200
+  },
+  {
+    "event": "africa_map",
+    "at": 1804411800000,
+    "prestige": 10,
+    "money": 274005,
+    "knowledge": 5095,
+    "books": 8,
+    "stage": 2,
+    "voyages": 1224
+  },
+  {
+    "event": "africa_1",
+    "at": 1804411800000,
+    "prestige": 10,
+    "money": 272805,
+    "knowledge": 4195,
+    "books": 8,
+    "stage": 2,
+    "voyages": 1224
+  },
+  {
+    "event": "sturdy_pack",
+    "at": 1804420800000,
+    "prestige": 10,
+    "money": 282765,
+    "knowledge": 9209,
+    "books": 8,
+    "stage": 2,
+    "voyages": 1244
+  },
+  {
+    "event": "feather_cap",
+    "at": 1804497300000,
+    "prestige": 14,
+    "money": 363685,
+    "knowledge": 9985,
+    "books": 12,
+    "stage": 2,
+    "voyages": 1414
+  },
+  {
+    "event": "scholar_hat",
+    "at": 1804497300000,
+    "prestige": 14,
+    "money": 363685,
+    "knowledge": 9985,
+    "books": 12,
+    "stage": 2,
+    "voyages": 1414
+  },
+  {
+    "event": "control 799",
+    "at": 1804579200000,
+    "prestige": 17,
+    "money": 449051,
+    "knowledge": 4491,
+    "books": 15,
+    "stage": 2,
+    "voyages": 1596
+  },
+  {
+    "event": "control 999",
+    "at": 1804759200000,
+    "prestige": 21,
+    "money": 656587,
+    "knowledge": 5553,
+    "books": 18,
+    "stage": 2,
+    "voyages": 1996
+  },
+  {
+    "event": "visita África",
+    "at": 1804802400000,
+    "prestige": 53,
+    "money": 711497,
+    "knowledge": 15779,
+    "books": 20,
+    "stage": 3,
+    "voyages": 2092
+  },
+  {
+    "event": "oceanic_quadrant",
+    "at": 1804803300000,
+    "prestige": 53,
+    "money": 713506,
+    "knowledge": 16993,
+    "books": 20,
+    "stage": 3,
+    "voyages": 2094
+  },
+  {
+    "event": "nuevo_mundo_1",
+    "at": 1804803300000,
+    "prestige": 53,
+    "money": 711306,
+    "knowledge": 15193,
+    "books": 20,
+    "stage": 3,
+    "voyages": 2094
+  },
+  {
+    "event": "north_america_map",
+    "at": 1804869900000,
+    "prestige": 127,
+    "money": 805750,
+    "knowledge": 45697,
+    "books": 20,
+    "stage": 3,
+    "voyages": 2116
+  },
+  {
+    "event": "norteamerica_1",
+    "at": 1804869900000,
+    "prestige": 127,
+    "money": 802950,
+    "knowledge": 43297,
+    "books": 20,
+    "stage": 3,
+    "voyages": 2116
+  },
+  {
+    "event": "visita Norteamérica",
+    "at": 1804869900000,
+    "prestige": 128,
+    "money": 799550,
+    "knowledge": 41497,
+    "books": 20,
+    "stage": 4,
+    "voyages": 2116
+  },
+  {
+    "event": "paleontologia_1",
+    "at": 1804869900000,
+    "prestige": 128,
+    "money": 799450,
+    "knowledge": 41427,
+    "books": 20,
+    "stage": 4,
+    "voyages": 2116
+  },
+  {
+    "event": "excavaciones_1",
+    "at": 1804869900000,
+    "prestige": 128,
+    "money": 799195,
+    "knowledge": 41222,
+    "books": 20,
+    "stage": 4,
+    "voyages": 2116
+  },
+  {
+    "event": "excavación británica",
+    "at": 1804869900000,
+    "prestige": 128,
+    "money": 799140,
+    "knowledge": 41207,
+    "books": 20,
+    "stage": 4,
+    "voyages": 2116
+  },
+  {
+    "event": "south_america_map",
+    "at": 1804882500000,
+    "prestige": 144,
+    "money": 833688,
+    "knowledge": 53731,
+    "books": 20,
+    "stage": 4,
+    "voyages": 2144
+  },
+  {
+    "event": "sudamerica_1",
+    "at": 1804882500000,
+    "prestige": 144,
+    "money": 830288,
+    "knowledge": 50731,
+    "books": 20,
+    "stage": 4,
+    "voyages": 2144
+  },
+  {
+    "event": "visita Sudamérica",
+    "at": 1804915800000,
+    "prestige": 182,
+    "money": 913849,
+    "knowledge": 76699,
+    "books": 20,
+    "stage": 5,
+    "voyages": 2218
+  },
+  {
+    "event": "oceania_map",
+    "at": 1804926600000,
+    "prestige": 193,
+    "money": 942224,
+    "knowledge": 84283,
+    "books": 20,
+    "stage": 5,
+    "voyages": 2242
+  },
+  {
+    "event": "oceania_1",
+    "at": 1804926600000,
+    "prestige": 193,
+    "money": 938424,
+    "knowledge": 80883,
+    "books": 20,
+    "stage": 5,
+    "voyages": 2242
+  },
+  {
+    "event": "control 1199",
+    "at": 1804939200000,
+    "prestige": 208,
+    "money": 966288,
+    "knowledge": 86553,
+    "books": 20,
+    "stage": 5,
+    "voyages": 2270
+  },
+  {
+    "event": "visita Oceanía",
+    "at": 1804961700000,
+    "prestige": 233,
+    "money": 1016688,
+    "knowledge": 97815,
+    "books": 20,
+    "stage": 6,
+    "voyages": 2320
+  },
+  {
+    "event": "polar_coat",
+    "at": 1804962600000,
+    "prestige": 233,
+    "money": 1019341,
+    "knowledge": 98891,
+    "books": 20,
+    "stage": 6,
+    "voyages": 2322
+  },
+  {
+    "event": "polar_map",
+    "at": 1804971600000,
+    "prestige": 243,
+    "money": 1040372,
+    "knowledge": 103415,
+    "books": 20,
+    "stage": 6,
+    "voyages": 2342
+  },
+  {
+    "event": "world_map",
+    "at": 1804971600000,
+    "prestige": 243,
+    "money": 1040372,
+    "knowledge": 103415,
+    "books": 20,
+    "stage": 6,
+    "voyages": 2342
+  },
+  {
+    "event": "polos_1",
+    "at": 1804971600000,
+    "prestige": 243,
+    "money": 1035872,
+    "knowledge": 99415,
+    "books": 20,
+    "stage": 6,
+    "voyages": 2342
+  },
+  {
+    "event": "visita Polos",
+    "at": 1805005800000,
+    "prestige": 282,
+    "money": 1115464,
+    "knowledge": 116029,
+    "books": 20,
+    "stage": 7,
+    "voyages": 2418
+  },
+  {
+    "event": "mares_superficiales_1",
+    "at": 1805006700000,
+    "prestige": 282,
+    "money": 1112919,
+    "knowledge": 112573,
+    "books": 20,
+    "stage": 7,
+    "voyages": 2420
+  },
+  {
+    "event": "visita Océanos",
+    "at": 1805049000000,
+    "prestige": 332,
+    "money": 1206919,
+    "knowledge": 128829,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  },
+  {
+    "event": "control 1399",
+    "at": 1805119200000,
+    "prestige": 414,
+    "money": 1375991,
+    "knowledge": 156503,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  },
+  {
+    "event": "control 1599",
+    "at": 1805299200000,
+    "prestige": 480,
+    "money": 1808591,
+    "knowledge": 293897,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  },
+  {
+    "event": "control 1799",
+    "at": 1805479200000,
+    "prestige": 482,
+    "money": 2288342,
+    "knowledge": 464727,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  },
+  {
+    "event": "control 1999",
+    "at": 1805659200000,
+    "prestige": 486,
+    "money": 2909382,
+    "knowledge": 635195,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  },
+  {
+    "event": "control 2199",
+    "at": 1805839200000,
+    "prestige": 486,
+    "money": 3626232,
+    "knowledge": 805919,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  },
+  {
+    "event": "control 2399",
+    "at": 1806019200000,
+    "prestige": 486,
+    "money": 4518582,
+    "knowledge": 976897,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  },
+  {
+    "event": "cierre",
+    "at": 1806019200000,
+    "prestige": 486,
+    "money": 4518582,
+    "knowledge": 976897,
+    "books": 20,
+    "stage": 8,
+    "voyages": 2420
+  }
+]
