@@ -1,0 +1,38 @@
+[
+ {
+  "file": "E6-INT-casual-29.json.gz",
+  "segments": 38,
+  "passes": 293,
+  "beforeK": 346179,
+  "additionalK": 136700,
+  "additionalMoney": 300,
+  "elapsed": 0
+ },
+ {
+  "file": "E6-INT-casual-41.json.gz",
+  "segments": 39,
+  "passes": 295,
+  "beforeK": 347115,
+  "additionalK": 137365,
+  "additionalMoney": 45,
+  "elapsed": 0
+ },
+ {
+  "file": "E6-INT-intensivo-29.json.gz",
+  "segments": 0,
+  "passes": 0,
+  "beforeK": 4181,
+  "additionalK": 0,
+  "additionalMoney": 0,
+  "elapsed": 0
+ },
+ {
+  "file": "E6-INT-intensivo-41.json.gz",
+  "segments": 0,
+  "passes": 0,
+  "beforeK": 3718,
+  "additionalK": 0,
+  "additionalMoney": 0,
+  "elapsed": 0
+ }
+]

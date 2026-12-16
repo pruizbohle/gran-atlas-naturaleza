@@ -7,7 +7,8 @@ function adapter(h,seed,options={},saved){
  const level=f=>s.camp.levels[names[f]]||1;
  const slots=f=>f===facility?g.maxVoyages():({Caravana:[1,2,2,3,4],Prospecciones:[1,2,2,2,3],Excavaciones:[1,2,2,3,3]})[f]?.[level(f)-1]||0;
  const limit=f=>options.queues?Q.capacity(level(f),options.extra||0).total:0;
- const q=Q.queue(l,s,{seed,slots,limit,credit:j=>R.credit(h,j)});
+ const other=require("./e6-facilities.cjs")(h);
+ const q=Q.queue(l,s,{seed,slots,limit,credit:j=>j.config.native?other.credit(j):R.credit(h,j)});
  const original=g.tick;
  const tick=()=>{
   if(h.now<l.clock){l.anomalies++;return}
@@ -19,6 +20,11 @@ function adapter(h,seed,options={},saved){
  function begin(mode,target,region=s.currentRegion){
   native.sync();
   return q.plan(R.prepare(h,mode,target,region,options.reward),h.now);
+ }
+ function reserve(mode,target,option){
+  if(h.now<l.clock)throw Error("reloj anterior");
+  native.sync();
+  return other.begin(q,f=>slots(f)+limit(f)-q.active(f).length-q.waiting(f).length,mode,target,option);
  }
  function free(){native.sync();return slots(facility)-q.active(facility).length}
  function summary(){
@@ -33,6 +39,6 @@ function adapter(h,seed,options={},saved){
    modes:completed.reduce((a,j)=>{a[j.mode]=(a[j.mode]||0)+1;return a},{})};
  }
  function exportData(){native.sync();return L.copy({game:s,ledger:l,rng:h.getSeed?.(),time:h.now})}
- return {tick,begin,free,l,q,summary,exportData,slots,limit};
+ return {tick,begin,reserve,free,l,q,summary,exportData,slots,limit};
 }
 module.exports=adapter;

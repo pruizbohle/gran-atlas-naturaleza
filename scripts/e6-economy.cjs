@@ -4,6 +4,7 @@ const nodes=require('../docs/bal01e5b/catalogo.json').map(r=>({...r}));
 for(const n of ad.nodos_nuevos)nodes.push({id:n.id,nombre:n.nombre,stage:{Europa:1,'Norteamérica':4,'Sudamérica':5}[n.visita],money:n.libras,knowledge:n.conocimiento,deps:n.deps.join(' '),efecto:n.efecto});
 nodes.find(n=>n.id==='n_logistica_1').deps+=' d4_campanas';
 for(const a of ad.ajustes)nodes.find(n=>n.id===a.id).efecto+=' '+a.cambio;
+nodes.find(n=>n.id==='n_exp_oc').efecto='Descuento del 20 % en Nueva Zelanda, Nocturna, Largo y Gran. No se acumula con Logística.';
 function rate(mode,elapsed,count){
  if(mode==='35')return .35;
  if(mode==='60')return .60;

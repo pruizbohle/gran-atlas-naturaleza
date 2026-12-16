@@ -1,0 +1,47 @@
+[
+ {
+  "prueba": "e6-audit.cjs",
+  "huella": "a9acd7a4b7ab6ea77659e35e5f635180f48b7f3bb21d7fe98bc3f1254b61faf4",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-test-contracts.cjs",
+  "huella": "19ae36ba956b17f0604c7b3962503f9b837d230491bc925c4f361558a8f53379",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-test-facilities.cjs",
+  "huella": "5e09218125000b7381f7c38e7ff6e7ef654b44fde020a48676e7db97948b096c",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-test-ledger.cjs",
+  "huella": "eb17788a429eb68ffc886101a5c570d50ea387ebec868b632da8439b89e2a3eb",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-test-migration.cjs",
+  "huella": "c6e6631fc6f714f871d232a3d46e649883b0e85bdcd19dcb826c4b2b67be349a",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-test-queue.cjs",
+  "huella": "06529c244c845a82ad1bf509ad7721a22b925b378e81ddf27264637a5eaeaed9",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-test-rewards.cjs",
+  "huella": "2aaca8d57419c63880b265b2fcdab9fbccd007e0fc79c8964f86b79d24268c1b",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-test-save.cjs",
+  "huella": "67b208220bbf0f259dcfedc6fdf4a17efe46e2f9530203c19d19ee74e97578a4",
+  "resultado": "Correcto"
+ },
+ {
+  "prueba": "e6-pressure.cjs",
+  "huella": "4f89fbf92cfe0067032ba38319b2159525bb73f025674c1ee845a2ed02502b7d",
+  "resultado": "Correcto"
+ }
+]

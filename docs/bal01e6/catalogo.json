@@ -717,7 +717,7 @@
   "deps": "oceania_1",
   "money": 1235,
   "knowledge": 925,
-  "efecto": "Reducir 20 % las libras de la expedición a Nueva Zelanda. Sin modalidades nuevas. El −20 % de libras se extiende a Gran expedición (además de Nocturna y Largo recorrido). No se acumula con n_logistica_1 (ámbitos disjuntos)."
+  "efecto": "Descuento del 20 % en Nueva Zelanda, Nocturna, Largo y Gran. No se acumula con Logística."
  },
  {
   "id": "n_isla_1",

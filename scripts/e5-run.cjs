@@ -29,7 +29,13 @@ function advance(at){
   capacity+=slots;idle+=slots-s.voyages.reduce((n,j)=>n+Math.max(0,Math.min(j.endAt,at)-h.now)/1000,0);
  }
  for(const item of Object.values(s.equipment))if(item&&exposure[item])exposure[item].seconds=(exposure[item].seconds||0)+(at-h.now)/1000;
- h.now=at;audit.action='automático';if(h.e6)h.e6.tick();else g.tick();
+ h.now=at;audit.action='automático';if(h.e6){
+  h.e6.tick();
+  if(id==='E6-DRAIN'){
+   let batches=0;
+   while(s.autoPending.length){assert(++batches<=5000);h.e6.tick()}
+  }
+ }else g.tick();
 }
 function act(key,seconds,fn){
  if(h.now+seconds*1000>end-25000)return false;

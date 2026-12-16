@@ -1,0 +1,51 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),L=require('./e6-ledger.cjs');
+const base=Date.UTC(2027,2,1),H=3600000,plan=require('./e6-plan.cjs')('E6-INT',41);
+const h=plan.game(base),s=h.g.state,e=h.e6,initial=s.currentRegion;
+s.money=s.knowledge=1e6;s.upgrades.shipyard=true;s.purchases.astillero=1;s.camp.levels.shipyard=2;
+for(const id of ['polished_lens','parchment_scrap','brass_shard','carved_wood','old_ink','river_pebble'])s.inventory[id]=40;
+const local=()=>e.begin('mod_intermedia','flora');
+assert.throws(local,/pendiente/);assert.equal(s.money,1e6);
+const visit=c=>{const r=h.g.REGIONS.find((r,i)=>i&&h.window.e4.continent(r)===c);s.regionsVisited[r.id]=true};
+visit('Europa');h.g.buyNode('d4_campanas');assert(s.purchases.d4_campanas);
+assert.equal(e.slots('Astillero'),3);
+const first=local();local();local();assert.throws(local,/cola completa/);
+const cash=s.money;h.now+=45*60000;e.tick();
+assert.equal(s.money,cash+300);assert.equal(first.phase,'liquidada');
+s.camp.levels.shipyard=5;
+visit('Asia');visit('África');visit('Norteamérica');visit('Sudamérica');
+assert.throws(()=>e.begin('mod_largo','paleo'),/pendiente/);
+for(const i of ['n_logistica_1','n_turnos_1','d4_largo','d4_gran','n_auxiliar_1','n_auxiliar_3'])s.purchases[i]=1;
+assert.equal(initial,s.currentRegion);
+const night=e.begin('mod_nocturna','conducta'),long=e.begin('mod_largo','paleo');
+const big=e.begin('mod_gran','cartografico');
+assert.throws(()=>e.begin('mod_gran','cartografico'),/duplicado/);
+const many=[e.begin('mod_gran','cientifico'),local(),local(),local()];
+assert(many[1].reserved);
+const snapshot=e.exportData(),reloaded=plan.game(base,snapshot);
+assert.equal(reloaded.e6.summary().passive,12);
+h.now+=8*H;e.tick();assert.equal(night.phase,'liquidada');
+assert.equal(many[1].start,night.end);
+h.now+=4*H;e.tick();assert.equal(long.phase,'liquidada');
+h.now+=12*H;e.tick();assert.equal(big.phase,'liquidada');
+h.now+=168*H;e.tick();const after=L.report(e.l);
+assert.equal(after.byFacility.Astillero.length,10);assert(after.highlights.length<=3);
+const balance=s.money;
+h.now-=180*H;e.tick();assert.equal(e.l.anomalies,1);assert.equal(s.money,balance);
+for(const j of Object.values(e.l.records)){
+ assert(!Object.keys(j.receipt.items).some(id=>/relict|legendary|variant|skull/.test(id)));
+ L.read(e.l,j.id);
+}
+assert.equal(s.money,balance);assert.deepEqual(L.report(e.l).byFacility,{});
+const store=fs.mkdtempSync('/tmp/e6-')+'/state';
+L.commit(store,0,()=>snapshot);
+function resume(data){
+ const t=plan.game(base,data);t.now+=192*H;t.e6.tick();return t.e6.exportData();
+}
+assert.throws(()=>L.commit(store,1,data=>{resume(data);throw Error('corte')}),/corte/);
+assert.deepEqual(JSON.parse(fs.readFileSync(store)).data,snapshot);
+L.commit(store,1,resume);
+const restored=JSON.parse(fs.readFileSync(store)).data;
+assert.equal(restored.game.money,balance);
+assert.deepEqual(L.report(restored.ledger),after);
+assert.throws(()=>L.commit(store,1,resume),/obsoleta/);

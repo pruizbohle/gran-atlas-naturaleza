@@ -1,7 +1,7 @@
 'use strict';
 const L=require('./e6-ledger.cjs');
 function expose(app){
- return app.replace(/\n\}\)\(\);\s*$/,()=>`
+ return app.replace("addInventory(id,1);pushLog('Documento cartográfico: ","if(window.e4.geo.done(CARTOGRAPHY3400.find(d=>d.piece===id))||(state.inventory[id]||0)>=10)continue;window.e4.geo.award(id);pushLog('Documento cartográfico: ").replace(/\n\}\)\(\);\s*$/,()=>`
  window.e6Native={collectExcavation,collectRelictSurvey,processDeep3330,random:Math,
   setObserve(fn){
    const voyage=resolveVoyageReward,trade=settleTrade3300;

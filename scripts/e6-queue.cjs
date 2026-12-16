@@ -20,17 +20,18 @@ function queue(l,s,{seed,slots,limit,credit}){
   s.money+=cost.money*factor;s.knowledge+=cost.knowledge*factor;
   for(const [k,n] of Object.entries(cost.items))s.inventory[k]=(s.inventory[k]||0)+Math.floor(n*factor);
  }
- function plan(spec,at){
+ function plan(spec,at,prepaid=false){
   const {facility:f,cost:c,duration}=spec;
   if(!Number.isSafeInteger(at)||at<l.clock||!Number.isSafeInteger(duration)||duration<=0)throw Error('fecha inválida');
   if(!Number.isInteger(slots(f))||slots(f)<1)throw Error('instalación cerrada');
   if(![c.money,c.knowledge,...Object.values(c.items)].every(n=>Number.isSafeInteger(n)&&n>=0))throw Error('coste inválido');
-  if(s.money<c.money||s.knowledge<c.knowledge||Object.entries(c.items).some(([id,n])=>(s.inventory[id]||0)<n))throw Error('recursos insuficientes');
+  if(!prepaid&&(s.money<c.money||s.knowledge<c.knowledge||Object.entries(c.items).some(([id,n])=>(s.inventory[id]||0)<n)))throw Error('recursos insuficientes');
   const delayed=active(f).length>=slots(f);
   if(delayed&&waiting(f).length>=limit(f))throw Error('cola completa');
   if(spec.target==='cartografico'&&[...active(f),...waiting(f)].some(j=>j.target===spec.target&&j.config.map===spec.config.map))throw Error('proyecto duplicado');
   const j=L.record(l,{...spec,at,seed:hash(seed+'|'+(l.seq+1)+'|'+spec.target),reserved:delayed});
-  transfer(c,-1);l.clock=at;
+  if(!prepaid)transfer(c,-1);
+  l.clock=at;
   if(delayed)l.pending.push(j.id);else L.start(l,j,at);
   return j;
  }
