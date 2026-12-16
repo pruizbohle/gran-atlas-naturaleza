@@ -1,0 +1,17 @@
+# Identidad de las salidas
+
+Las rutas breves conservan las tablas nativas, incluida la costera de 90 segundos. Para las otras cinco modalidades se toma la duración central de D.4, 45 minutos, 3, 8, 12 y 24 horas. Cada una consume una ranura del Astillero. La región debe haber sido visitada y la compra habilitante debe constar. El requisito regional es más estricto que aceptar cualquier destino de un continente visitado. Se añadió un objetivo histórico al proyecto de 24 horas para cubrir la preferencia del propietario con colecciones existentes. No se crean objetos.
+
+modalidades.json define requisitos, materiales de partida, pesos y retornos. Solo se aplica el número de tiradas cartográficas del objetivo, no el máximo de toda la modalidad. L0 conserva la base de D.4 con las excepciones del propietario. L1 añade el 60 % redondeado de tiradas como unidades de la primera especialidad y un 10 % de oportunidad de colección. L2 usa el 65 % sin cantidad adicional. L3 combina 30 % de unidades específicas, 40 % de oportunidad y una tirada de evidencia al 60 % si existe una especie conocida de la región. La evidencia reduce hasta 20 observaciones de la serie poblacional única y nunca aumenta avistamientos ni conocimiento por individuo. La muestra paleontológica superficial requiere haber llegado a Norteamérica. No se superpone al filtro previo. Se conserva una tirada de diente al 12 % en ese objetivo.
+
+El conjunto elegible exige colección compatible, origen mundial o continente coincidente y, si existe, origen regional concordante. Oceanografía requiere litoral. Solo se aceptan rarezas 0, 1 y 2, con probabilidad condicional 100, 55 y 15 % tras elegir la pieza. Un conjunto vacío no genera sustitutos arbitrarios. No se conceden legendarios, variantes, relictos ni indicios nuevos. Las modalidades de 8 a 24 horas dejan margen monetario negativo por diseño. La utilidad se registra como materiales, piezas y evidencia, sin convertirlos a un precio de venta ficticio.
+
+## Comparación reproducible
+
+recompensas.json contiene 2.000 semillas por objetivo y variante, en una región europea costera sintética con especie conocida, compras completas, descuentos y collar. Son 104.000 liquidaciones teóricas. Los campos de evidencia representan oferta antes de agotar el máximo de la especie. La utilidad realizada puede ser inferior por duplicados. El collar añade 5 % una vez. Las dos investigaciones de logística tienen ámbitos disjuntos.
+
+## Cartografía
+
+Se congela al programar la prioridad global de E.4 para evitar cambiar el destino de una salida ya pagada. No hay presupuesto por día. Levantamiento ofrece una tirada, Regional dos y Gran cartográfico tres. Cada tirada ofrece 35 % dirigido más dos puntos si procede y 0,2 % adelantado en una banda disjunta. El máximo es tres piezas en una Gran. Se comprueba antes de cada oportunidad que aún se necesitan piezas. Diez siguen siendo el tope y la receta. El lanzamiento breve conserva sus probabilidades por ruta. La prueba impone éxito artificial para verificar el límite desde nueve y dos operaciones consecutivas con seis éxitos sin cupo. No se utiliza ese éxito forzado en las campañas.
+
+Con probabilidad base, sin saturación, una interacción de programación aporta 0,35, 0,70 o 1,05 piezas esperadas respectivamente. Por hora ocupada son 0,467, 0,233 y 0,044. Las rutas breves son preferibles si se puede volver en minutos. Las largas dan más oportunidades por interacción durante ausencias. El progreso territorial se mide en visitas reales, sin inferirlo solo de estas tasas.
