@@ -1,0 +1,57 @@
+[
+  {
+    "stage": 0,
+    "name": "Islas Británicas",
+    "module": "Campo, Cuaderno, Atlas, Astillero"
+  },
+  {
+    "stage": 1,
+    "name": "Europa",
+    "module": "Taller, Sociedad, Museo, comercio y mapas"
+  },
+  {
+    "stage": 2,
+    "name": "Asia",
+    "module": "Caravana avanzada y rutas extendidas"
+  },
+  {
+    "stage": 3,
+    "name": "África",
+    "module": "Prospecciones y Cuadrante"
+  },
+  {
+    "stage": 4,
+    "name": "Norteamérica",
+    "module": "Excavaciones y reconstrucción"
+  },
+  {
+    "stage": 5,
+    "name": "Sudamérica",
+    "module": "Especialización"
+  },
+  {
+    "stage": 6,
+    "name": "Oceanía",
+    "module": "Logística y Abrigo"
+  },
+  {
+    "stage": 7,
+    "name": "Polos",
+    "module": "Exploración extrema"
+  },
+  {
+    "stage": 8,
+    "name": "Océanos",
+    "module": "Oceanografía y sondeo preparatorio"
+  },
+  {
+    "stage": 9,
+    "name": "Océanos profundos",
+    "module": "Sondeo especializado"
+  },
+  {
+    "stage": 10,
+    "name": "Fosas abisales",
+    "module": "Registro abisal"
+  }
+]

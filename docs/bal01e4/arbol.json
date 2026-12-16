@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "metodo_1",
+    "name": "Método de rastreo I",
+    "family": "Automatización",
+    "stage": 0,
+    "req": [],
+    "item": "",
+    "oldMoney": "55",
+    "oldKnowledge": "40",
+    "money": 55,
+    "knowledge": 40,
+    "before": "Búsqueda automática cada 3 s",
+    "effect": "Intervalo (s) 3",
+    "reason": "Conservar coste histórico de Método de rastreo I en Islas Británicas"
+  },
+  {
+    "id": "capacitacion_1",
+    "name": "Capacitación profesional I",
+    "family": "Ayudantes",
+    "stage": 0,
+    "req": [],
+    "item": "",
+    "oldMoney": "65",
+    "oldKnowledge": "55",
+    "money": 65,
+    "knowledge": 55,
+    "before": "+8 % relativo a probabilidad automática (se acumula con ayudantes hasta +45 %)",
+    "effect": "+8 % relativo a probabilidad automática (se acumula con ayudantes hasta +45 %)",
+    "reason": "Conservar coste histórico de Capacitación profesional I en Islas Británicas"
+  },
+  {
+    "id": "novato",
+    "name": "Contratar ayudante novato",
+    "family": "Ayudantes",
+    "stage": 0,
+    "req": [],
+    "item": "",
+    "oldMoney": "45",
+    "oldKnowledge": "10",
+    "money": 45,
+    "knowledge": 10,
+    "before": "Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (máx. 10, bonificación combinada con capacitación limitada a +45 %)",
+    "effect": "Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (máx. 10, bonificación combinada con capacitación limitada a +45 %)",
+    "reason": "Conservar coste histórico de Contratar ayudante novato en Islas Británicas"
+  },
+  {
+    "id": "astillero",
+    "name": "Astillero básico",
+    "family": "Expediciones",
+    "stage": 0,
+    "req": [
+      "capacitacion_1"
+    ],
+    "item": "",
+    "oldMoney": "150",
+    "oldKnowledge": "90",
+    "money": 150,
+    "knowledge": 90,
+    "before": "Desbloquea expediciones",
+    "effect": "Desbloquea expediciones",
+    "reason": "Conservar coste histórico de Astillero básico en Islas Británicas"
+  },
+  {
+    "id": "cuaderno_1",
+    "name": "Cuaderno ilustrado",
+    "family": "Métodos científicos",
+    "stage": 0,
+    "req": [],
+    "item": "",
+    "oldMoney": "20",
+    "oldKnowledge": "20",
+    "money": 20,
+    "knowledge": 20,
+    "before": "+25% conocimiento por observación",
+    "effect": "+25% conocimiento por observación",
+    "reason": "Conservar coste histórico de Cuaderno ilustrado en Islas Británicas"
+  },
+  {
+    "id": "rutas_1",
+    "name": "Cartografía naval I",
+    "family": "Navegación",
+    "stage": 0,
+    "req": [
+      "astillero"
+    ],
+    "item": "",
+    "oldMoney": "180",
+    "oldKnowledge": "150",
+    "money": 180,
+    "knowledge": 150,
+    "before": "Desbloquea nuevas rutas de expedición",
+    "effect": "Desbloquea nuevas rutas de expedición",
+    "reason": "Conservar coste histórico de Cartografía naval I en Islas Británicas"
+  },
+  {
+    "id": "prismaticos_1",
+    "name": "Prismáticos de latón",
+    "family": "Observación",
+    "stage": 0,
+    "req": [],
+    "item": "",
+    "oldMoney": "25",
+    "oldKnowledge": "20",
+    "money": 25,
+    "knowledge": 20,
+    "before": "+12 % relativo sobre probabilidad base manual (50 % → 56 %)",
+    "effect": "+12 % relativo sobre probabilidad base manual (50 % → 56 %)",
+    "reason": "Conservar coste histórico de Prismáticos de latón en Islas Británicas"
+  },
+  {
+    "id": "fondos_x1",
+    "name": "Fondos científicos I · ×1",
+    "family": "Sociedad",
+    "stage": 0,
+    "req": [],
+    "item": "",
+    "oldMoney": "0",
+    "oldKnowledge": "0",
+    "money": 0,
+    "knowledge": 0,
+    "before": "Habilita el aporte básico £100 → 70 conocimiento en Sociedad",
+    "effect": "Habilita el aporte básico £100 → 70 conocimiento en Sociedad",
+    "reason": "Conservar coste histórico de Fondos científicos I · ×1 en Islas Británicas"
+  },
+  {
+    "id": "metodo_2",
+    "name": "Método de rastreo II",
+    "family": "Automatización",
+    "stage": 1,
+    "req": [
+      "metodo_1"
+    ],
+    "item": "",
+    "oldMoney": "90",
+    "oldKnowledge": "70",
+    "money": 90,
+    "knowledge": 70,
+    "before": "Búsqueda automática cada 2 s",
+    "effect": "Intervalo (s) 2.5",
+    "reason": "Conservar coste histórico de Método de rastreo II en Europa"
+  },
+  {
+    "id": "n_auxiliar_0",
+    "name": "Ayudantes de la Sociedad",
+    "family": "Ayudantes",
+    "stage": 1,
+    "req": [
+      "novato",
+      "sociedad_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 300,
+    "knowledge": 230,
+    "before": null,
+    "effect": "Sube el tope de ayudantes de 2 a 4",
+    "reason": "Probar referencia conservadora por utilidad de Ayudantes de la Sociedad en Europa"
+  },
+  {
+    "id": "n_cart_as",
+    "name": "Informes de viajeros del Oriente",
+    "family": "Cartografía",
+    "stage": 1,
+    "req": [
+      "rutas_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 260,
+    "knowledge": 200,
+    "before": null,
+    "effect": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Informes de viajeros del Oriente en Europa"
+  },
+  {
+    "id": "censo_campo_1",
+    "name": "Censo poblacional I",
+    "family": "Censos",
+    "stage": 1,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": "180",
+    "oldKnowledge": "130",
+    "money": 180,
+    "knowledge": 130,
+    "before": "×2 avistamientos de la misma especie en búsquedas manuales.",
+    "effect": "×2 avistamientos de la misma especie en búsquedas manuales.",
+    "reason": "Conservar coste histórico de Censo poblacional I en Europa"
+  },
+  {
+    "id": "n_conserv_1",
+    "name": "Reserva de especímenes",
+    "family": "Conservación",
+    "stage": 1,
+    "req": [
+      "gabinete_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 300,
+    "knowledge": 220,
+    "before": null,
+    "effect": "Clasificar duplicados por material de canje",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Reserva de especímenes en Europa"
+  },
+  {
+    "id": "n_equip_1",
+    "name": "Sastrería de campo",
+    "family": "Equipamiento",
+    "stage": 1,
+    "req": [
+      "n_taller_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 240,
+    "knowledge": 180,
+    "before": null,
+    "effect": "Habilita la receta del Chaleco de naturalista",
+    "reason": "Probar referencia conservadora por utilidad de Sastrería de campo en Europa"
+  },
+  {
+    "id": "casco_1",
+    "name": "Casco aligerado",
+    "family": "Logística",
+    "stage": 1,
+    "req": [
+      "astillero"
+    ],
+    "item": "",
+    "oldMoney": "200",
+    "oldKnowledge": "170",
+    "money": 200,
+    "knowledge": 170,
+    "before": "Reduce 15% el tiempo de viaje",
+    "effect": "Reduce 15% el tiempo de viaje",
+    "reason": "Conservar coste histórico de Casco aligerado en Europa"
+  },
+  {
+    "id": "n_taller_1",
+    "name": "Banco de trabajo del naturalista",
+    "family": "Logística",
+    "stage": 1,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 110,
+    "knowledge": 80,
+    "before": null,
+    "effect": "Comparar ingredientes de dos recetas",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Banco de trabajo del naturalista en Europa"
+  },
+  {
+    "id": "masto_1",
+    "name": "Mastozoología básica",
+    "family": "Mastozoología",
+    "stage": 1,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": "85",
+    "oldKnowledge": "65",
+    "money": 85,
+    "knowledge": 65,
+    "before": "Peso relativo de mamíferos: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "effect": "Peso relativo de mamíferos: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "reason": "Conservar coste histórico de Mastozoología básica en Europa"
+  },
+  {
+    "id": "gabinete_1",
+    "name": "Gabinete de especímenes",
+    "family": "Museología",
+    "stage": 1,
+    "req": [
+      "sociedad_1"
+    ],
+    "item": "",
+    "oldMoney": "520",
+    "oldKnowledge": "460",
+    "money": 520,
+    "knowledge": 460,
+    "before": "Habilita muestras de especies elegibles: 2 % por encuentro manual y 0,5 % por automático",
+    "effect": "Habilita muestras de especies elegibles: 2 % por encuentro manual y 0,5 % por automático",
+    "reason": "Conservar coste histórico de Gabinete de especímenes en Europa"
+  },
+  {
+    "id": "n_museo_1",
+    "name": "Sala de exposiciones",
+    "family": "Museología",
+    "stage": 1,
+    "req": [
+      "gabinete_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 150,
+    "knowledge": 110,
+    "before": null,
+    "effect": "Ordenar vitrinas por conjuntos incompletos",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Sala de exposiciones en Europa"
+  },
+  {
+    "id": "rutas_2",
+    "name": "Cartografía naval II",
+    "family": "Navegación",
+    "stage": 1,
+    "req": [
+      "rutas_1"
+    ],
+    "item": "",
+    "oldMoney": "320",
+    "oldKnowledge": "260",
+    "money": 320,
+    "knowledge": 260,
+    "before": "Desbloquea rutas avanzadas",
+    "effect": "Desbloquea rutas avanzadas",
+    "reason": "Conservar coste histórico de Cartografía naval II en Europa"
+  },
+  {
+    "id": "prismaticos_2",
+    "name": "Lentes calibrados",
+    "family": "Observación",
+    "stage": 1,
+    "req": [
+      "prismaticos_1"
+    ],
+    "item": "",
+    "oldMoney": "50",
+    "oldKnowledge": "35",
+    "money": 50,
+    "knowledge": 35,
+    "before": "+24 % relativo acumulado (50 % → 62 %, sin equipo)",
+    "effect": "+24 % relativo acumulado (50 % → 62 %, sin equipo)",
+    "reason": "Conservar coste histórico de Lentes calibrados en Europa"
+  },
+  {
+    "id": "ornito_1",
+    "name": "Ornitología básica",
+    "family": "Ornitología",
+    "stage": 1,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": "85",
+    "oldKnowledge": "65",
+    "money": 85,
+    "knowledge": 65,
+    "before": "Peso relativo de aves: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "effect": "Peso relativo de aves: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "reason": "Conservar coste histórico de Ornitología básica en Europa"
+  },
+  {
+    "id": "paleontologia_1",
+    "name": "Paleontología básica",
+    "family": "Paleontología",
+    "stage": 1,
+    "req": [
+      "astillero"
+    ],
+    "item": "",
+    "oldMoney": "100",
+    "oldKnowledge": "70",
+    "money": 100,
+    "knowledge": 70,
+    "before": "Por viaje, tirada extra: 24 % fragmento fósil o 2,5 % diente (además del botín habitual).",
+    "effect": "Por viaje, tirada extra: 24 % fragmento fósil o 2,5 % diente (además del botín habitual).",
+    "reason": "Conservar coste histórico de Paleontología básica en Europa"
+  },
+  {
+    "id": "grupos_1",
+    "name": "Observación en grupo I",
+    "family": "Precisión",
+    "stage": 1,
+    "req": [
+      "prismaticos_1"
+    ],
+    "item": "",
+    "oldMoney": "90",
+    "oldKnowledge": "70",
+    "money": 90,
+    "knowledge": 70,
+    "before": "10 % de registrar una segunda especie por búsqueda manual.",
+    "effect": "10 % de registrar una segunda especie por búsqueda manual.",
+    "reason": "Conservar coste histórico de Observación en grupo I en Europa"
+  },
+  {
+    "id": "sociedad_1",
+    "name": "Gestión de subvenciones",
+    "family": "Sociedad",
+    "stage": 1,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": "130",
+    "oldKnowledge": "110",
+    "money": 130,
+    "knowledge": 110,
+    "before": "+25% libras al solicitar subvención",
+    "effect": "+25% libras al solicitar subvención",
+    "reason": "Conservar coste histórico de Gestión de subvenciones en Europa"
+  },
+  {
+    "id": "sociedad_2",
+    "name": "Catálogo de notas",
+    "family": "Sociedad",
+    "stage": 1,
+    "req": [
+      "sociedad_1"
+    ],
+    "item": "",
+    "oldMoney": "220",
+    "oldKnowledge": "180",
+    "money": 220,
+    "knowledge": 180,
+    "before": "+50% libras al canjear notas de campo",
+    "effect": "+50% libras al canjear notas de campo",
+    "reason": "Conservar coste histórico de Catálogo de notas en Europa"
+  },
+  {
+    "id": "metodo_3",
+    "name": "Método de rastreo III",
+    "family": "Automatización",
+    "stage": 2,
+    "req": [
+      "metodo_2"
+    ],
+    "item": "",
+    "oldMoney": "140",
+    "oldKnowledge": "120",
+    "money": 140,
+    "knowledge": 120,
+    "before": "Búsqueda automática cada 1 s",
+    "effect": "Intervalo (s) 1.5",
+    "reason": "Conservar coste histórico de Método de rastreo III en Asia"
+  },
+  {
+    "id": "capacitacion_2",
+    "name": "Capacitación profesional II",
+    "family": "Ayudantes",
+    "stage": 2,
+    "req": [
+      "capacitacion_1"
+    ],
+    "item": "",
+    "oldMoney": "110",
+    "oldKnowledge": "90",
+    "money": 110,
+    "knowledge": 90,
+    "before": "+16 % relativo total por capacitación; comparte límite +45 % con ayudantes",
+    "effect": "+16 % relativo total por capacitación; comparte límite +45 % con ayudantes",
+    "reason": "Conservar coste histórico de Capacitación profesional II en Asia"
+  },
+  {
+    "id": "n_auxiliar_1",
+    "name": "Auxiliares regionales",
+    "family": "Ayudantes",
+    "stage": 2,
+    "req": [
+      "capacitacion_2",
+      "n_auxiliar_0"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 520,
+    "knowledge": 380,
+    "before": null,
+    "effect": "Sube el tope de ayudantes de 4 a 6",
+    "reason": "Probar referencia conservadora por utilidad de Auxiliares regionales en Asia"
+  },
+  {
+    "id": "asia_1",
+    "name": "Cartografía de Asia",
+    "family": "Cartografía",
+    "stage": 1,
+    "req": [
+      "rutas_2"
+    ],
+    "item": "asia_map",
+    "oldMoney": "800",
+    "oldKnowledge": "650",
+    "money": 800,
+    "knowledge": 650,
+    "before": "Desbloquea el acceso a Asia; cada región exige un prestigio mínimo acumulado, sin consumirlo",
+    "effect": "Desbloquea el acceso a Asia; cada región exige un prestigio mínimo acumulado, sin consumirlo",
+    "reason": "Conservar coste histórico de Cartografía de Asia en Europa"
+  },
+  {
+    "id": "n_cart_af",
+    "name": "Informes de las rutas caravaneras",
+    "family": "Cartografía",
+    "stage": 2,
+    "req": [
+      "n_caravana_1",
+      "asia_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 480,
+    "knowledge": 360,
+    "before": null,
+    "effect": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Informes de las rutas caravaneras en Asia"
+  },
+  {
+    "id": "n_censo_as",
+    "name": "Censo regional de Asia",
+    "family": "Censos",
+    "stage": 2,
+    "req": [
+      "censo_campo_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 560,
+    "knowledge": 420,
+    "before": null,
+    "effect": "Desglosar censos regionales por bioma",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Censo regional de Asia en Asia"
+  },
+  {
+    "id": "n_caravana_1",
+    "name": "Caravana regional",
+    "family": "Comercio",
+    "stage": 2,
+    "req": [],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 420,
+    "knowledge": 300,
+    "before": null,
+    "effect": "Comparar rendimientos regionales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Caravana regional en Asia"
+  },
+  {
+    "id": "n_equip_2",
+    "name": "Sastrería de viaje",
+    "family": "Equipamiento",
+    "stage": 2,
+    "req": [
+      "n_equip_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 650,
+    "knowledge": 480,
+    "before": null,
+    "effect": "Habilita la receta de la Chaqueta de exploración",
+    "reason": "Probar referencia conservadora por utilidad de Sastrería de viaje en Asia"
+  },
+  {
+    "id": "etologia_1",
+    "name": "Etología básica",
+    "family": "Etología",
+    "stage": 2,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": "100",
+    "oldKnowledge": "75",
+    "money": 100,
+    "knowledge": 75,
+    "before": "Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %.",
+    "effect": "Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %.",
+    "reason": "Conservar coste histórico de Etología básica en Asia"
+  },
+  {
+    "id": "herpeto_1",
+    "name": "Herpetología básica",
+    "family": "Herpetología",
+    "stage": 2,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": "85",
+    "oldKnowledge": "65",
+    "money": 85,
+    "knowledge": 65,
+    "before": "Peso relativo de reptiles y anfibios: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "effect": "Peso relativo de reptiles y anfibios: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "reason": "Conservar coste histórico de Herpetología básica en Asia"
+  },
+  {
+    "id": "flota_1",
+    "name": "Segundo destacamento",
+    "family": "Logística",
+    "stage": 2,
+    "req": [
+      "rutas_1"
+    ],
+    "item": "",
+    "oldMoney": "260",
+    "oldKnowledge": "220",
+    "money": 260,
+    "knowledge": 220,
+    "before": "Permite una expedición adicional simultánea",
+    "effect": "Permite una expedición adicional simultánea",
+    "reason": "Conservar coste histórico de Segundo destacamento en Asia"
+  },
+  {
+    "id": "economia_museo_1",
+    "name": "Economía científica del Museo",
+    "family": "Museología",
+    "stage": 2,
+    "req": [
+      "gabinete_1"
+    ],
+    "item": "",
+    "oldMoney": "260",
+    "oldKnowledge": "180",
+    "money": 260,
+    "knowledge": 180,
+    "before": "Aumenta en 15 % el ingreso periódico de exposiciones.",
+    "effect": "Aumenta en 15 % el ingreso periódico de exposiciones.",
+    "reason": "Conservar coste histórico de Economía científica del Museo en Asia"
+  },
+  {
+    "id": "grupos_2",
+    "name": "Observación en grupo II",
+    "family": "Precisión",
+    "stage": 2,
+    "req": [
+      "grupos_1"
+    ],
+    "item": "",
+    "oldMoney": "170",
+    "oldKnowledge": "125",
+    "money": 170,
+    "knowledge": 125,
+    "before": "20 % de registrar una segunda especie por búsqueda manual.",
+    "effect": "20 % de registrar una segunda especie por búsqueda manual.",
+    "reason": "Conservar coste histórico de Observación en grupo II en Asia"
+  },
+  {
+    "id": "fondos_x10",
+    "name": "Fondos científicos II · ×10",
+    "family": "Sociedad",
+    "stage": 2,
+    "req": [
+      "fondos_x1"
+    ],
+    "item": "",
+    "oldMoney": "250",
+    "oldKnowledge": "150",
+    "money": 250,
+    "knowledge": 150,
+    "before": "Permite aportes de £1.000 → 700 conocimiento en una operación",
+    "effect": "Permite aportes de £1.000 → 700 conocimiento en una operación",
+    "reason": "Conservar coste histórico de Fondos científicos II · ×10 en Asia"
+  },
+  {
+    "id": "metodo_4",
+    "name": "Método de rastreo IV",
+    "family": "Automatización",
+    "stage": 3,
+    "req": [
+      "metodo_3"
+    ],
+    "item": "",
+    "oldMoney": "220",
+    "oldKnowledge": "180",
+    "money": 220,
+    "knowledge": 180,
+    "before": "Búsqueda automática cada 0,5 s",
+    "effect": "Intervalo (s) 1",
+    "reason": "Conservar coste histórico de Método de rastreo IV en África"
+  },
+  {
+    "id": "n_auxiliar_2",
+    "name": "Ayudantes de campo africanos",
+    "family": "Ayudantes",
+    "stage": 3,
+    "req": [
+      "n_auxiliar_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 540,
+    "knowledge": 405,
+    "before": null,
+    "effect": "Sube el tope de ayudantes de 6 a 8",
+    "reason": "Probar referencia conservadora por utilidad de Ayudantes de campo africanos en África"
+  },
+  {
+    "id": "africa_1",
+    "name": "Estudios cartográficos de África",
+    "family": "Cartografía",
+    "stage": 2,
+    "req": [
+      "asia_1"
+    ],
+    "item": "africa_map",
+    "oldMoney": "1200",
+    "oldKnowledge": "900",
+    "money": 1200,
+    "knowledge": 900,
+    "before": "Investiga África; requiere conservar el Mapa de África. Preparación acumulativa fabricada (no se consume): Brújula de latón.",
+    "effect": "Investiga África; requiere conservar el Mapa de África. Preparación acumulativa fabricada (no se consume): Brújula de latón.",
+    "reason": "Conservar coste histórico de Estudios cartográficos de África en Asia"
+  },
+  {
+    "id": "censo_campo_2",
+    "name": "Censo poblacional II",
+    "family": "Censos",
+    "stage": 3,
+    "req": [
+      "censo_campo_1"
+    ],
+    "item": "",
+    "oldMoney": "430",
+    "oldKnowledge": "340",
+    "money": 430,
+    "knowledge": 340,
+    "before": "×3 avistamientos de la misma especie en búsquedas manuales.",
+    "effect": "×3 avistamientos de la misma especie en búsquedas manuales.",
+    "reason": "Conservar coste histórico de Censo poblacional II en África"
+  },
+  {
+    "id": "n_censo_af",
+    "name": "Censo de sabana",
+    "family": "Censos",
+    "stage": 3,
+    "req": [
+      "n_censo_as"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 585,
+    "knowledge": 440,
+    "before": null,
+    "effect": "Desglosar censos regionales por horario",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Censo de sabana en África"
+  },
+  {
+    "id": "etologia_2",
+    "name": "Etología media",
+    "family": "Etología",
+    "stage": 3,
+    "req": [
+      "etologia_1"
+    ],
+    "item": "",
+    "oldMoney": "235",
+    "oldKnowledge": "185",
+    "money": 235,
+    "knowledge": 185,
+    "before": "Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,5 %.",
+    "effect": "Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,5 %.",
+    "reason": "Conservar coste histórico de Etología media en África"
+  },
+  {
+    "id": "masto_2",
+    "name": "Mastozoología media",
+    "family": "Mastozoología",
+    "stage": 3,
+    "req": [
+      "masto_1"
+    ],
+    "item": "",
+    "oldMoney": "185",
+    "oldKnowledge": "155",
+    "money": 185,
+    "knowledge": 155,
+    "before": "Peso relativo de mamíferos: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "effect": "Peso relativo de mamíferos: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "reason": "Conservar coste histórico de Mastozoología media en África"
+  },
+  {
+    "id": "n_nav_af",
+    "name": "Tablas náuticas transatlánticas",
+    "family": "Navegación",
+    "stage": 3,
+    "req": [
+      "africa_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 585,
+    "knowledge": 450,
+    "before": null,
+    "effect": "Comparar rutas transatlánticas por coste de materiales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Tablas náuticas transatlánticas en África"
+  },
+  {
+    "id": "nuevo_mundo_1",
+    "name": "Navegación al Nuevo Mundo",
+    "family": "Navegación",
+    "stage": 3,
+    "req": [
+      "africa_1"
+    ],
+    "item": "oceanic_quadrant",
+    "oldMoney": "2200",
+    "oldKnowledge": "1800",
+    "money": 2200,
+    "knowledge": 1800,
+    "before": "Permite viajes atlánticos, exige Cuadrante transatlántico.",
+    "effect": "Permite viajes atlánticos, exige Cuadrante transatlántico.",
+    "reason": "Conservar coste histórico de Navegación al Nuevo Mundo en África"
+  },
+  {
+    "id": "grupos_3",
+    "name": "Observación en grupo III",
+    "family": "Precisión",
+    "stage": 3,
+    "req": [
+      "grupos_2"
+    ],
+    "item": "",
+    "oldMoney": "300",
+    "oldKnowledge": "240",
+    "money": 300,
+    "knowledge": 240,
+    "before": "25 % de dos especies y 5 % de tres especies por búsqueda manual.",
+    "effect": "25 % de dos especies y 5 % de tres especies por búsqueda manual.",
+    "reason": "Conservar coste histórico de Observación en grupo III en África"
+  },
+  {
+    "id": "n_prosp_1",
+    "name": "Reconocimiento regional",
+    "family": "Prospecciones",
+    "stage": 3,
+    "req": [],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 495,
+    "knowledge": 380,
+    "before": null,
+    "effect": "Filtrar familias regionales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Reconocimiento regional en África"
+  },
+  {
+    "id": "relictos_1",
+    "name": "Archivos de historia natural",
+    "family": "Prospecciones",
+    "stage": 3,
+    "req": [
+      "gabinete_1"
+    ],
+    "item": "",
+    "oldMoney": "340",
+    "oldKnowledge": "250",
+    "money": 340,
+    "knowledge": 250,
+    "before": "Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al investigar, registra un indicio si hay un expediente accesible.",
+    "effect": "Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al investigar, registra un indicio si hay un expediente accesible.",
+    "reason": "Conservar coste histórico de Archivos de historia natural en África"
+  },
+  {
+    "id": "n_prosp_2",
+    "name": "Prospección geológica",
+    "family": "Prospecciones",
+    "stage": 3,
+    "req": [
+      "n_prosp_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 675,
+    "knowledge": 520,
+    "before": null,
+    "effect": "Priorizar minerales dentro del modo geológico",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Prospección geológica en África"
+  },
+  {
+    "id": "relictos_2",
+    "name": "Rastreo de poblaciones singulares",
+    "family": "Prospecciones",
+    "stage": 3,
+    "req": [
+      "relictos_1",
+      "etologia_1"
+    ],
+    "item": "",
+    "oldMoney": "550",
+    "oldKnowledge": "420",
+    "money": 550,
+    "knowledge": 420,
+    "before": "Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible.",
+    "effect": "Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible.",
+    "reason": "Conservar coste histórico de Rastreo de poblaciones singulares en África"
+  },
+  {
+    "id": "fondos_x100",
+    "name": "Fondos científicos III · ×100",
+    "family": "Sociedad",
+    "stage": 3,
+    "req": [
+      "fondos_x10"
+    ],
+    "item": "",
+    "oldMoney": "1200",
+    "oldKnowledge": "650",
+    "money": 1200,
+    "knowledge": 650,
+    "before": "Permite aportes de £10.000 → 7.000 conocimiento en una operación",
+    "effect": "Permite aportes de £10.000 → 7.000 conocimiento en una operación",
+    "reason": "Conservar coste histórico de Fondos científicos III · ×100 en África"
+  },
+  {
+    "id": "grupos_auto_1",
+    "name": "Patrullas de observación",
+    "family": "Automatización",
+    "stage": 4,
+    "req": [
+      "grupos_3",
+      "metodo_2"
+    ],
+    "item": "",
+    "oldMoney": "640",
+    "oldKnowledge": "490",
+    "money": 640,
+    "knowledge": 490,
+    "before": "Permite grupos automáticos: 12 % de dos especies y 2 % de tres (si hay suficientes).",
+    "effect": "Permite grupos automáticos: 12 % de dos especies y 2 % de tres (si hay suficientes).",
+    "reason": "Conservar coste histórico de Patrullas de observación en Norteamérica"
+  },
+  {
+    "id": "n_auxiliar_3",
+    "name": "Naturalistas de la frontera",
+    "family": "Ayudantes",
+    "stage": 4,
+    "req": [
+      "n_auxiliar_2"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 945,
+    "knowledge": 720,
+    "before": null,
+    "effect": "Tope de ayudantes de 8 a 10",
+    "reason": "Probar referencia conservadora por utilidad de Naturalistas de la frontera en Norteamérica"
+  },
+  {
+    "id": "norteamerica_1",
+    "name": "Cartografía de Norteamérica",
+    "family": "Cartografía",
+    "stage": 3,
+    "req": [
+      "nuevo_mundo_1"
+    ],
+    "item": "north_america_map",
+    "oldMoney": "2800",
+    "oldKnowledge": "2400",
+    "money": 2800,
+    "knowledge": 2400,
+    "before": "Habilita Norteamérica; requiere mapa completo y navegación atlántica. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico.",
+    "effect": "Habilita Norteamérica; requiere mapa completo y navegación atlántica. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico.",
+    "reason": "Conservar coste histórico de Cartografía de Norteamérica en África"
+  },
+  {
+    "id": "n_cart_sa",
+    "name": "Cartas del istmo",
+    "family": "Cartografía",
+    "stage": 4,
+    "req": [
+      "norteamerica_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1080,
+    "knowledge": 855,
+    "before": null,
+    "effect": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Cartas del istmo en Norteamérica"
+  },
+  {
+    "id": "n_censo_na",
+    "name": "Censo de praderas",
+    "family": "Censos",
+    "stage": 4,
+    "req": [
+      "n_censo_af"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1035,
+    "knowledge": 810,
+    "before": null,
+    "effect": "Desglosar censos regionales por estación",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Censo de praderas en Norteamérica"
+  },
+  {
+    "id": "ictio_1",
+    "name": "Ictiología básica",
+    "family": "Ictiología",
+    "stage": 4,
+    "req": [
+      "cuaderno_1"
+    ],
+    "item": "",
+    "oldMoney": "85",
+    "oldKnowledge": "65",
+    "money": 85,
+    "knowledge": 65,
+    "before": "Peso relativo de peces: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "effect": "Peso relativo de peces: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+    "reason": "Conservar coste histórico de Ictiología básica en Norteamérica"
+  },
+  {
+    "id": "n_museo_2",
+    "name": "Ala de paleontología",
+    "family": "Museología",
+    "stage": 4,
+    "req": [
+      "n_museo_1",
+      "paleontologia_2"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1125,
+    "knowledge": 855,
+    "before": null,
+    "effect": "Mostrar huecos de series fósiles",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Ala de paleontología en Norteamérica"
+  },
+  {
+    "id": "excavaciones_1",
+    "name": "Excavaciones coordinadas",
+    "family": "Paleontología",
+    "stage": 4,
+    "req": [
+      "paleontologia_1"
+    ],
+    "item": "",
+    "oldMoney": "255",
+    "oldKnowledge": "205",
+    "money": 255,
+    "knowledge": 205,
+    "before": "Permite 2 yacimientos simultáneos y añade 1 fragmento fósil garantizado en cada excavación.",
+    "effect": "Permite 2 yacimientos simultáneos y añade 1 fragmento fósil garantizado en cada excavación.",
+    "reason": "Conservar coste histórico de Excavaciones coordinadas en Norteamérica"
+  },
+  {
+    "id": "paleontologia_2",
+    "name": "Paleontología media",
+    "family": "Paleontología",
+    "stage": 4,
+    "req": [
+      "paleontologia_1"
+    ],
+    "item": "",
+    "oldMoney": "195",
+    "oldKnowledge": "145",
+    "money": 195,
+    "knowledge": 145,
+    "before": "Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo.",
+    "effect": "Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo.",
+    "reason": "Conservar coste histórico de Paleontología media en Norteamérica"
+  },
+  {
+    "id": "preparacion_fosiles_1",
+    "name": "Laboratorio de fósiles",
+    "family": "Paleontología",
+    "stage": 4,
+    "req": [
+      "excavaciones_1",
+      "paleontologia_2"
+    ],
+    "item": "",
+    "oldMoney": "430",
+    "oldKnowledge": "340",
+    "money": 430,
+    "knowledge": 340,
+    "before": "Añade 10 puntos porcentuales a huellas fosilizadas y 5 puntos a garras fósiles en excavaciones.",
+    "effect": "Añade 10 puntos porcentuales a huellas fosilizadas y 5 puntos a garras fósiles en excavaciones.",
+    "reason": "Conservar coste histórico de Laboratorio de fósiles en Norteamérica"
+  },
+  {
+    "id": "n_montaje_na",
+    "name": "Montaje de ejemplares mayores",
+    "family": "Paleontología",
+    "stage": 4,
+    "req": [
+      "preparacion_fosiles_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1170,
+    "knowledge": 900,
+    "before": null,
+    "effect": "Planificar montajes con piezas compartidas",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Montaje de ejemplares mayores en Norteamérica"
+  },
+  {
+    "id": "censo_auto_1",
+    "name": "Censo automatizado",
+    "family": "Automatización",
+    "stage": 5,
+    "req": [
+      "censo_campo_2",
+      "metodo_3"
+    ],
+    "item": "",
+    "oldMoney": "780",
+    "oldKnowledge": "590",
+    "money": 780,
+    "knowledge": 590,
+    "before": "Autoriza censos automáticos ×2, con límite por especie y hora.",
+    "effect": "Autoriza censos automáticos ×2, con límite por especie y hora.",
+    "reason": "Conservar coste histórico de Censo automatizado en Sudamérica"
+  },
+  {
+    "id": "sudamerica_1",
+    "name": "Cartografía de Sudamérica",
+    "family": "Cartografía",
+    "stage": 4,
+    "req": [
+      "norteamerica_1"
+    ],
+    "item": "",
+    "oldMoney": "3400",
+    "oldKnowledge": "3000",
+    "money": 3400,
+    "knowledge": 3000,
+    "before": "Extiende la cartografía del Nuevo Mundo hacia el sur. Cada región exige prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión. Cartografía permanente: Mapa de Sudamérica. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "effect": "Extiende la cartografía del Nuevo Mundo hacia el sur. Cada región exige prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión. Cartografía permanente: Mapa de Sudamérica. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "reason": "Conservar coste histórico de Cartografía de Sudamérica en Norteamérica"
+  },
+  {
+    "id": "n_cart_oc",
+    "name": "Cartas del Pacífico",
+    "family": "Cartografía",
+    "stage": 5,
+    "req": [
+      "sudamerica_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1575,
+    "knowledge": 1215,
+    "before": null,
+    "effect": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Cartas del Pacífico en Sudamérica"
+  },
+  {
+    "id": "n_equip_3",
+    "name": "Impermeables de selva",
+    "family": "Equipamiento",
+    "stage": 5,
+    "req": [
+      "n_equip_2"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1440,
+    "knowledge": 1125,
+    "before": null,
+    "effect": "Habilita la receta del Abrigo impermeable",
+    "reason": "Probar referencia conservadora por utilidad de Impermeables de selva en Sudamérica"
+  },
+  {
+    "id": "herpeto_2",
+    "name": "Herpetología media",
+    "family": "Herpetología",
+    "stage": 5,
+    "req": [
+      "herpeto_1"
+    ],
+    "item": "",
+    "oldMoney": "185",
+    "oldKnowledge": "155",
+    "money": 185,
+    "knowledge": 155,
+    "before": "Peso relativo de reptiles y anfibios: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "effect": "Peso relativo de reptiles y anfibios: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "reason": "Conservar coste histórico de Herpetología media en Sudamérica"
+  },
+  {
+    "id": "ornito_2",
+    "name": "Ornitología media",
+    "family": "Ornitología",
+    "stage": 5,
+    "req": [
+      "ornito_1"
+    ],
+    "item": "",
+    "oldMoney": "185",
+    "oldKnowledge": "155",
+    "money": 185,
+    "knowledge": 155,
+    "before": "Peso relativo de aves: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "effect": "Peso relativo de aves: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "reason": "Conservar coste histórico de Ornitología media en Sudamérica"
+  },
+  {
+    "id": "paleontologia_3",
+    "name": "Paleontología avanzada",
+    "family": "Paleontología",
+    "stage": 5,
+    "req": [
+      "paleontologia_2"
+    ],
+    "item": "",
+    "oldMoney": "370",
+    "oldKnowledge": "280",
+    "money": 370,
+    "knowledge": 280,
+    "before": "Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo.",
+    "effect": "Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo.",
+    "reason": "Conservar coste histórico de Paleontología avanzada en Sudamérica"
+  },
+  {
+    "id": "n_prosp_3",
+    "name": "Prospección especializada",
+    "family": "Prospecciones",
+    "stage": 5,
+    "req": [
+      "n_prosp_2"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1530,
+    "knowledge": 1190,
+    "before": null,
+    "effect": "Seleccionar familia de colección pendiente",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Prospección especializada en Sudamérica"
+  },
+  {
+    "id": "oceania_1",
+    "name": "Cartografía de Oceanía",
+    "family": "Cartografía",
+    "stage": 5,
+    "req": [
+      "sudamerica_1"
+    ],
+    "item": "",
+    "oldMoney": "3800",
+    "oldKnowledge": "3400",
+    "money": 3800,
+    "knowledge": 3400,
+    "before": "Rutas del Pacífico; prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión, Sombrero académico. Cartografía permanente: Mapa de Oceanía. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "effect": "Rutas del Pacífico; prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión, Sombrero académico. Cartografía permanente: Mapa de Oceanía. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "reason": "Conservar coste histórico de Cartografía de Oceanía en Sudamérica"
+  },
+  {
+    "id": "n_cart_po",
+    "name": "Cartas polares",
+    "family": "Cartografía",
+    "stage": 6,
+    "req": [
+      "oceania_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1890,
+    "knowledge": 1485,
+    "before": null,
+    "effect": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Cartas polares en Oceanía"
+  },
+  {
+    "id": "n_equip_4",
+    "name": "Equipo de expedición avanzada",
+    "family": "Equipamiento",
+    "stage": 6,
+    "req": [
+      "n_equip_3"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1935,
+    "knowledge": 1530,
+    "before": null,
+    "effect": "Habilita la receta del Abrigo avanzado de expedición",
+    "reason": "Probar referencia conservadora por utilidad de Equipo de expedición avanzada en Oceanía"
+  },
+  {
+    "id": "n_exp_oc",
+    "name": "Expediciones de largo recorrido",
+    "family": "Expediciones",
+    "stage": 6,
+    "req": [],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1800,
+    "knowledge": 1440,
+    "before": null,
+    "effect": "Planificar rutas de 12–24 h",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Expediciones de largo recorrido en Oceanía"
+  },
+  {
+    "id": "ictio_2",
+    "name": "Ictiología media",
+    "family": "Ictiología",
+    "stage": 6,
+    "req": [
+      "ictio_1"
+    ],
+    "item": "",
+    "oldMoney": "185",
+    "oldKnowledge": "155",
+    "money": 185,
+    "knowledge": 155,
+    "before": "Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "effect": "Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+    "reason": "Conservar coste histórico de Ictiología media en Oceanía"
+  },
+  {
+    "id": "n_museo_3",
+    "name": "Colecciones del Pacífico",
+    "family": "Museología",
+    "stage": 6,
+    "req": [
+      "n_museo_2"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 1800,
+    "knowledge": 1395,
+    "before": null,
+    "effect": "Exhibir series completas por procedencia",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Colecciones del Pacífico en Oceanía"
+  },
+  {
+    "id": "n_cart_ma",
+    "name": "Preparación oceanográfica",
+    "family": "Cartografía",
+    "stage": 7,
+    "req": [
+      "polos_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 2250,
+    "knowledge": 1980,
+    "before": null,
+    "effect": "Localizar mapas físicos pendientes del Mapamundi",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Preparación oceanográfica en Polos"
+  },
+  {
+    "id": "n_polo_equip",
+    "name": "Técnicas de campamento polar",
+    "family": "Equipamiento",
+    "stage": 7,
+    "req": [],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 2160,
+    "knowledge": 1890,
+    "before": null,
+    "effect": "Comparar aislamiento polar",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Técnicas de campamento polar en Polos"
+  },
+  {
+    "id": "polos_1",
+    "name": "Exploración de las regiones polares",
+    "family": "Expediciones",
+    "stage": 6,
+    "req": [
+      "oceania_1"
+    ],
+    "item": "",
+    "oldMoney": "4500",
+    "oldKnowledge": "4000",
+    "money": 4500,
+    "knowledge": 4000,
+    "before": "Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas. Cartografía permanente: Mapa de regiones polares. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "effect": "Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas. Cartografía permanente: Mapa de regiones polares. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "reason": "Conservar coste histórico de Exploración de las regiones polares en Oceanía"
+  },
+  {
+    "id": "n_cart_pr",
+    "name": "Preparación del sondeo",
+    "family": "Cartografía",
+    "stage": 8,
+    "req": [
+      "n_ocean_1",
+      "mares_superficiales_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 2520,
+    "knowledge": 2205,
+    "before": null,
+    "effect": "Localizar insumos de sondeo",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Preparación del sondeo en Océanos"
+  },
+  {
+    "id": "n_ictio_ma",
+    "name": "Ictiología marina",
+    "family": "Ictiología",
+    "stage": 8,
+    "req": [
+      "ictio_2"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 2430,
+    "knowledge": 2140,
+    "before": null,
+    "effect": "Pesos de peces marinos",
+    "reason": "Probar referencia conservadora por utilidad de Ictiología marina en Océanos"
+  },
+  {
+    "id": "mares_superficiales_1",
+    "name": "Navegación de mares superficiales",
+    "family": "Oceanografía",
+    "stage": 7,
+    "req": [
+      "polos_1"
+    ],
+    "item": "",
+    "oldMoney": "5200",
+    "oldKnowledge": "4600",
+    "money": 5200,
+    "knowledge": 4600,
+    "before": "Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "effect": "Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "reason": "Conservar coste histórico de Navegación de mares superficiales en Polos"
+  },
+  {
+    "id": "n_ocean_1",
+    "name": "Muestreo de superficie",
+    "family": "Oceanografía",
+    "stage": 8,
+    "req": [],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 2385,
+    "knowledge": 2115,
+    "before": null,
+    "effect": "Registrar muestras por profundidad",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Muestreo de superficie en Océanos"
+  },
+  {
+    "id": "n_ocean_2",
+    "name": "Corrientes y mareas",
+    "family": "Oceanografía",
+    "stage": 8,
+    "req": [
+      "n_ocean_1"
+    ],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 2475,
+    "knowledge": 2160,
+    "before": null,
+    "effect": "Condiciones marinas visibles en el mapa; reducen el tiempo de viaje en océano",
+    "reason": "Probar referencia conservadora por utilidad de Corrientes y mareas en Océanos"
+  },
+  {
+    "id": "fondos_x1000",
+    "name": "Fondos científicos IV · ×1000",
+    "family": "Sociedad",
+    "stage": 8,
+    "req": [
+      "fondos_x100"
+    ],
+    "item": "",
+    "oldMoney": "6000",
+    "oldKnowledge": "3000",
+    "money": 6000,
+    "knowledge": 3000,
+    "before": "Permite aportes de £100.000 → 70.000 conocimiento en una operación",
+    "effect": "Permite aportes de £100.000 → 70.000 conocimiento en una operación",
+    "reason": "Conservar coste histórico de Fondos científicos IV · ×1000 en Océanos"
+  },
+  {
+    "id": "exploracion_profunda_1",
+    "name": "Sondeo y muestreo de océanos profundos",
+    "family": "Oceanografía",
+    "stage": 8,
+    "req": [
+      "mares_superficiales_1"
+    ],
+    "item": "",
+    "oldMoney": "6000",
+    "oldKnowledge": "5200",
+    "money": 6000,
+    "knowledge": 5200,
+    "before": "Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "effect": "Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "reason": "Conservar coste histórico de Sondeo y muestreo de océanos profundos en Océanos"
+  },
+  {
+    "id": "exploracion_abisal_1",
+    "name": "Sondeo extraordinario de fosas",
+    "family": "Oceanografía",
+    "stage": 9,
+    "req": [
+      "exploracion_profunda_1"
+    ],
+    "item": "",
+    "oldMoney": "6800",
+    "oldKnowledge": "5800",
+    "money": 6800,
+    "knowledge": 5800,
+    "before": "Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las reconstrucciones hadales son una abstracción lúdica que excede las capacidades reales de 1842. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "effect": "Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las reconstrucciones hadales son una abstracción lúdica que excede las capacidades reales de 1842. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+    "reason": "Conservar coste histórico de Sondeo extraordinario de fosas en Océanos profundos"
+  },
+  {
+    "id": "n_registro",
+    "name": "Registro científico final",
+    "family": "Sociedad",
+    "stage": 10,
+    "req": [],
+    "item": "",
+    "oldMoney": null,
+    "oldKnowledge": null,
+    "money": 3240,
+    "knowledge": 2790,
+    "before": null,
+    "effect": "Exportar registro de expediciones abisales",
+    "reason": "Evitar duplicar permisos o variar cupos. Probar referencia conservadora por utilidad de Registro científico final en Fosas abisales"
+  },
+  {
+    "id": "metodo_5",
+    "name": "Método de rastreo 5",
+    "family": "Automatización",
+    "stage": 4,
+    "req": [
+      "metodo_4"
+    ],
+    "money": 480,
+    "knowledge": 360,
+    "effect": "Intervalo (s) 0.75",
+    "reason": "Compra separada por rendimiento pasivo acumulativo"
+  },
+  {
+    "id": "metodo_6",
+    "name": "Método de rastreo 6",
+    "family": "Automatización",
+    "stage": 5,
+    "req": [
+      "metodo_5"
+    ],
+    "money": 850,
+    "knowledge": 640,
+    "effect": "Intervalo (s) 0.5",
+    "reason": "Compra separada por rendimiento pasivo acumulativo"
+  }
+]

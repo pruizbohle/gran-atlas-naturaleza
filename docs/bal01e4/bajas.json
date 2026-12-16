@@ -1,0 +1,50 @@
+[
+  {
+    "id": "n_comercio_1",
+    "motivo": "Doble puerta sin función propia"
+  },
+  {
+    "id": "n_caravana_2",
+    "motivo": "Duplica el nivel 3 de Caravana"
+  },
+  {
+    "id": "n_conserv_2",
+    "motivo": "Duplica el intercambio por nivel"
+  },
+  {
+    "id": "n_yac_na",
+    "motivo": "Duplica la puerta existente; la especialidad es un parámetro del yacimiento"
+  },
+  {
+    "id": "n_etno_sa",
+    "motivo": "Contradice el diseño de relictos vigente"
+  },
+  {
+    "id": "n_colec_1",
+    "motivo": "Duplica el intercambio por nivel"
+  },
+  {
+    "id": "n_yac_sa",
+    "motivo": ""
+  },
+  {
+    "id": "n_yac_oc",
+    "motivo": ""
+  },
+  {
+    "id": "n_sociedad_po",
+    "motivo": "Duplica un desbloqueo de rango"
+  },
+  {
+    "id": "n_ocean_3",
+    "motivo": "Duplica la puerta existente"
+  },
+  {
+    "id": "n_ocean_4",
+    "motivo": "Duplica el objeto clave"
+  },
+  {
+    "id": "n_ocean_5",
+    "motivo": "Duplica la puerta existente"
+  }
+]
