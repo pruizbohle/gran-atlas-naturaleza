@@ -1,11 +1,11 @@
 'use strict';
 const fs=require('node:fs');
 
-function makeProbe(){
+function makeProbe(transform=source=>source){
  const counters={};
  let phase='active';
  const activeWindows=[];
- const app=fs.readFileSync('www/js/app.js','utf8').replace(/\n\}\)\(\);\s*$/, `
+ const app=transform(fs.readFileSync('www/js/app.js','utf8')).replace(/\n\}\)\(\);\s*$/, `
 const auditedEncounter=encounter;
 encounter=function(...args){
  const source=args[0]||'manual', context=args[3], sequence=state.encounterSequence||0;

@@ -14,7 +14,7 @@ function make(options={}){
  // full: también los catálogos GM-06/GM-07 que carga www/index.html (12 regiones y 52 especies más:
  // 125 regiones en total). Por defecto el arnés reproduce la base histórica de las pruebas (113).
  const full=options.full?['gm06/catalog','gm06/art','gm07-m01/art','gm07-p04/catalog','gm07-a04/catalog'].map(n=>read('www/js/'+n+'.js')).join('\n')+'\n':'';
- const h=inv({...options,gameSource:full+(options.noBeta?'':options.noCamp?NO_CAMP:options.without?FILES.filter(n=>!options.without.includes(n)).map(n=>read('www/js/'+n+'.js')).join('\n'):PRELUDE)+'\n'+app});
+ const h=inv({...options,gameSource:full+(options.noBeta?'':options.noCamp?NO_CAMP:options.without?FILES.filter(n=>!options.without.includes(n)).map(n=>read('www/js/'+n+'.js')).join('\n'):options.preludeTransform?FILES.map(n=>options.preludeTransform(n,read('www/js/'+n+'.js'))).join('\n'):PRELUDE)+'\n'+app});
  const extra=h.window.__mec01;
  const g=new Proxy(h.g,{get(t,k){return k in t?t[k]:extra[k];}});
  // Object.create conserva los accesores del arnés (now con su setter).

@@ -14,7 +14,7 @@ const total = obj => Object.values(obj||{}).reduce((sum,value)=>sum+Number(value
 const count = obj => Object.values(obj||{}).filter(Boolean).length;
 const times = {claim:12, launch:18, consult:45, decision:48, search:12, close:25, exchange:8};
 
-function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false,initialSave=null}={}) {
+function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false,initialSave=null,transform,preludeTransform}={}) {
  assert.ok(['original','equilibrada','geografica','objetivos','objetivos_prioridad'].includes(policy));
  const profile=profiles[name];
  assert.ok(profile);
@@ -23,8 +23,8 @@ function run(name,seed,days,onHorizon=()=>{}, {policy='original',audit=false,ini
  const objectives=['objetivos','objetivos_prioridad'].includes(policy);
  const startClock=initialSave?JSON.parse(initialSave).lastTick:base;
  const firstDay=initialSave?Math.ceil(startClock/dayMs)*dayMs:base;
- const probe=audit?require('./bal01-geo-probe.cjs').makeProbe():null;
- const h=make({now:startClock,headless:true,full:true,rng:random(seed),...(initialSave?{store:{gran_atlas_v05:initialSave}}:{}),...(probe?{app:probe.app,prepareWindow:probe.attach}:{})});
+ const probe=audit?require('./bal01-geo-probe.cjs').makeProbe(transform):null;
+ const h=make({now:startClock,headless:true,full:true,preludeTransform,rng:random(seed),...(initialSave?{store:{gran_atlas_v05:initialSave}}:{}),...(probe?{app:probe.app,prepareWindow:probe.attach}:{})});
  h.window.confirm=()=>true;
  const g=h.g, s=g.state, camp=h.x.AtlasCampMEC02, society=h.x.AtlasMEC04;
  const cap=g.MAX_OFFLINE_MS;

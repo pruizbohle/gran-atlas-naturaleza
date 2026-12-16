@@ -1,0 +1,51 @@
+{
+  "tree": "bb48083b9eab24f946936ee74f481cff6979b026",
+  "counts": {
+    "species": 1000,
+    "regions": 125,
+    "collectibles": 431,
+    "collections": 32,
+    "mounts": 30,
+    "legendary": 30,
+    "relics": 20,
+    "research": 57,
+    "proposedConceptual": 104
+  },
+  "atlasRepeat": {
+    "synthetic": true,
+    "attempts": 4,
+    "credits": 3,
+    "knowledgePerCredit": 500
+  },
+  "configurationHashes": {
+    "base": "4af7749c4cd60fc366f9be66e48cdbfe3bd3e90abeb1340cfd4afc1c106368c4",
+    "C1": "dbd9b6b7ff0adef54a216793a896e31ad07119d67ce9fab38b625ce2ba2973ce",
+    "C2": "c17878c3a3b5d3d93cc8c5a3ca7352fefd2c20d98530a7dec38ffee4f9266031",
+    "C3": "ae29ca7f86bdcdfbb4154bf2a2623339caaf096dc65a6910208e1b9c83b32975",
+    "C4L": "cd0e88d464179615a70e264919ec3905ce9fb4659e5b4a87013ee89dba04b402",
+    "C4K": "0b238313f68b43eda0ca4f654f355400155dd577f661ec0516f506aa801325a5",
+    "C4": "2ef03d948d905c5aba20b1f7897273f2e7417250f1eb4dcc14e978807811a6a1",
+    "R4": "4cab91f29c2efa865f5715f245d330bec9a09f82e1e7c7b5107fa6539f3113aa",
+    "PMapa": "324fb4d584f557fcfbd93bd7cb5bae615047b24c5f69ad0e36d3a37f0c26318b",
+    "PColeccion": "8fd52fe75ec3ede90b947e2f8e37550026453b672446c1744984daeccc423c8c",
+    "PMontaje": "3b191c0e4258d32180695ab60cb089fec4db84bcc8e0f8da614b701f5278e540",
+    "PRelicto": "6649526faeaf02d3967674709051f9dbb71a2ad0594549ac0b01f930742d9ce9",
+    "PLegendario": "a01a8c16a6158dd7752db8a313261ee9254c224f7403f6ba78b475303deb70c7",
+    "A1": "261b92e345fa5fe129b3ee971493746fcca1740f88a98debddd679dc7d89272f",
+    "A2": "b6a9ba51631817f528a8cd39c900877fd3f14f5764dc8cfd06fd586454f93a84",
+    "A3": "20ccc5d338973387c870656da5da6fe120c17ee45eaff204f95779ef3826dd03",
+    "A4": "8c886f5420d8046363f9073688a90a78ab05cece8cffdc9dd68c783e4810bc05",
+    "M1": "efdc553eb14d8135e6c6524348d1d7c37129e10ed64079d7f35983d6cfc68838",
+    "M2": "9c0da30576aeb48219795afdf472ce804def8107c4e1daff4e2406748df391e8",
+    "M3": "9e95f85eb09422529bcd930fc0517a6ab9f10fb6a84c40ae9b578290e1783ea1",
+    "M4": "be8ac142c61583032ec5be36af57ab876a7d7394356fa08ef6863a6a0f6d09df",
+    "M3Todas": "f6c6dd226adcd8df623635dde72fe30a6f702b34af0b4eae234ae0cf1d4fc56c",
+    "M3Dirigida": "37e621a718f390f5ae5eb21fd042efa9f0c6556f181842e4f2cf4f60d4811c26",
+    "M3Proteccion": "6e9cd561f939357b0661774cc967d9f8bda2e2f90222b6ba3fd71336aa98fe51",
+    "M3Ad010": "dbca4e0238173bf4de70d7afe0432542e64deec4be578480773d497d9aa60e4a",
+    "M3Ad020": "c09dd18be9eb583ec8760582f96c26b33eea39bc28f1c75f603d652be30d93b9",
+    "M3Ad050": "66b96856efe6ca94c848ffc309d706f2b48f1692dd045512205e42e7afbc2712",
+    "Cuadrante": "f60b169fad54dbe20539a3194a23361d61f1e83c5a17468c735796d7d2ff49dd",
+    "Combinado": "369eb76fa6a7782ad53bb57b2a4c9fbd268da23e586f96a88c4f4a1627e81fe7"
+  }
+}
