@@ -1,0 +1,16 @@
+﻿curva,nivel,multiplicador,fragmentos,dientes,cráneos,huellas,garras,piedras,excavaciones_limitantes,excavaciones_totales
+moderada,I,1,1650,83,6,9,9,20,344,1057
+moderada,II,1.5,2517,100,6,14,14,30,462,1345
+moderada,III,2,3473,113,6,17,15,44,637,1592
+moderada,IV,2.5,4525,128,6,22,26,58,830,1961
+moderada,V,3,5392,250,22,24,33,72,1111,3504
+progresiva,I,1,1650,83,6,9,9,20,344,1057
+progresiva,II,1.5,2482,100,6,14,14,30,455,1339
+progresiva,III,2.3,3908,119,6,19,17,48,717,1720
+progresiva,IV,3.2,5403,137,6,27,28,66,991,2192
+progresiva,V,4.2,7045,274,22,32,38,88,1293,3974
+completismo,I,1,1650,83,6,9,9,20,344,1057
+completismo,II,2,3266,109,6,15,15,40,599,1532
+completismo,III,3.5,5922,145,6,25,23,74,1087,2269
+completismo,IV,6,10066,197,6,37,41,128,1847,3442
+completismo,V,10,16602,399,22,57,66,212,3046,6570

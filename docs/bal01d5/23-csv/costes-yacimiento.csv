@@ -1,0 +1,11 @@
+﻿id,libras,conocimiento,segundos,fragmentos,valor,libras_por_valor,segundos_por_valor
+british_cliffs,55,15,180,2.5,2.08,26.4,86
+alpine_basin,135,45,300,4.0,3.57,37.8,84
+namib_rocks,550,160,540,6.5,6.05,90.9,89
+canadian_rocks,750,225,660,7.5,7.28,103.0,91
+anatolia_strata,600,180,600,5.5,4.92,122.1,122
+andes_strata,750,220,660,5.5,5.23,143.3,126
+australia_strata,850,260,720,6.5,5.85,145.3,123
+siwalik_beds,680,200,640,5.5,4.98,136.4,128
+punta_alta,720,210,660,5.5,5.18,139.0,127
+moa_deposits,800,240,700,5.5,4.86,164.8,144

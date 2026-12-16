@@ -1,0 +1,212 @@
+{
+ "trex_mount": {
+  "scientificName": "Tyrannosaurus",
+  "group": "Dinosaurio terópodo · Tyrannosauridae",
+  "period": "Cretácico tardío (Maastrichtiense)",
+  "diet": "Carnívoro",
+  "dimensions": "Unos 12–13 m de longitud en los adultos grandes."
+ },
+ "velociraptor_mount": {
+  "scientificName": "Velociraptor",
+  "group": "Dinosaurio terópodo · Dromaeosauridae",
+  "period": "Cretácico tardío (Campaniense)",
+  "diet": "Carnívoro",
+  "dimensions": "Alrededor de 2 m de longitud, incluida la cola."
+ },
+ "triceratops_mount": {
+  "scientificName": "Triceratops",
+  "group": "Dinosaurio ceratópsido · Ceratopsidae",
+  "period": "Cretácico tardío (Maastrichtiense)",
+  "diet": "Herbívoro",
+  "dimensions": "Alrededor de 8–9 m de longitud."
+ },
+ "stegosaurus_mount": {
+  "scientificName": "Stegosaurus",
+  "group": "Dinosaurio tireóforo · Stegosauridae",
+  "period": "Jurásico tardío",
+  "diet": "Herbívoro",
+  "dimensions": "Aproximadamente 6–9 m de longitud, según el ejemplar."
+ },
+ "brachiosaurus_mount": {
+  "scientificName": "Brachiosaurus",
+  "group": "Dinosaurio saurópodo · Brachiosauridae",
+  "period": "Jurásico tardío",
+  "diet": "Herbívoro",
+  "dimensions": "Probablemente cerca de 20 m de longitud. El esqueleto conocido es incompleto."
+ },
+ "diplodocus_mount": {
+  "scientificName": "Diplodocus",
+  "group": "Dinosaurio saurópodo · Diplodocidae",
+  "period": "Jurásico tardío",
+  "diet": "Herbívoro",
+  "dimensions": "Alrededor de 24–27 m de longitud en adultos grandes, según la especie y el ejemplar."
+ },
+ "apatosaurus_mount": {
+  "scientificName": "Apatosaurus",
+  "group": "Dinosaurio saurópodo · Diplodocidae",
+  "period": "Jurásico tardío",
+  "diet": "Herbívoro",
+  "dimensions": "Unos 20–23 m de longitud, según el ejemplar."
+ },
+ "spinosaurus_mount": {
+  "scientificName": "Spinosaurus",
+  "group": "Dinosaurio terópodo · Spinosauridae",
+  "period": "Cretácico tardío (Cenomaniense)",
+  "diet": "Carnívoro, con peces como parte importante de la dieta.",
+  "dimensions": "Aproximadamente 12–15 m de longitud. Las estimaciones varían por lo incompleto de los ejemplares."
+ },
+ "allosaurus_mount": {
+  "scientificName": "Allosaurus",
+  "group": "Dinosaurio terópodo · Allosauridae",
+  "period": "Jurásico tardío",
+  "diet": "Carnívoro",
+  "dimensions": "Alrededor de 8–10 m de longitud en adultos grandes."
+ },
+ "ankylosaurus_mount": {
+  "scientificName": "Ankylosaurus",
+  "group": "Dinosaurio tireóforo · Ankylosauridae",
+  "period": "Cretácico tardío (Maastrichtiense)",
+  "diet": "Herbívoro",
+  "dimensions": "Aproximadamente 6–8 m de longitud. Los restos son incompletos."
+ },
+ "iguanodon_mount": {
+  "scientificName": "Iguanodon",
+  "group": "Dinosaurio ornitópodo · Styracosterna",
+  "period": "Cretácico temprano",
+  "diet": "Herbívoro",
+  "dimensions": "Alrededor de 9–10 m de longitud para Iguanodon bernissartensis."
+ },
+ "parasaurolophus_mount": {
+  "scientificName": "Parasaurolophus",
+  "group": "Dinosaurio ornitópodo · Hadrosauridae",
+  "period": "Cretácico tardío (Campaniense)",
+  "diet": "Herbívoro",
+  "dimensions": "Cerca de 8–10 m de longitud en adultos."
+ },
+ "pachycephalosaurus_mount": {
+  "scientificName": "Pachycephalosaurus",
+  "group": "Dinosaurio marginocéfalo · Pachycephalosauridae",
+  "period": "Cretácico tardío (Maastrichtiense)",
+  "diet": "Probablemente herbívoro u omnívoro. La dieta exacta se desconoce.",
+  "dimensions": "En torno a 4–5 m de longitud. La estimación depende de restos poscraneales escasos."
+ },
+ "gallimimus_mount": {
+  "scientificName": "Gallimimus",
+  "group": "Dinosaurio terópodo · Ornithomimidae",
+  "period": "Cretácico tardío (Maastrichtiense)",
+  "diet": "Incierta. Se han propuesto dietas omnívoras o principalmente vegetales.",
+  "dimensions": "Unos 5–6 m de longitud."
+ },
+ "carnotaurus_mount": {
+  "scientificName": "Carnotaurus",
+  "group": "Dinosaurio terópodo · Abelisauridae",
+  "period": "Cretácico tardío",
+  "diet": "Carnívoro",
+  "dimensions": "Alrededor de 7–8 m de longitud para el ejemplar tipo."
+ },
+ "compsognathus_mount": {
+  "scientificName": "Compsognathus",
+  "group": "Dinosaurio terópodo · Compsognathidae",
+  "period": "Jurásico tardío",
+  "diet": "Carnívoro. Hay evidencia directa del consumo de pequeños vertebrados.",
+  "dimensions": "Aproximadamente 0,7–1,3 m entre los ejemplares conocidos."
+ },
+ "archaeopteryx_mount": {
+  "scientificName": "Archaeopteryx",
+  "group": "Dinosaurio terópodo avialano",
+  "period": "Jurásico tardío (Titoniense)",
+  "diet": "Probablemente pequeños invertebrados o vertebrados. La dieta exacta se desconoce.",
+  "dimensions": "Aproximadamente 0,5 m de longitud, incluida la cola."
+ },
+ "baryonyx_mount": {
+  "scientificName": "Baryonyx",
+  "group": "Dinosaurio terópodo · Spinosauridae",
+  "period": "Cretácico temprano (Barremiense)",
+  "diet": "Carnívoro. Se han descrito peces y material de un dinosaurio herbívoro en la región abdominal del tipo.",
+  "dimensions": "Alrededor de 8–10 m de longitud. El ejemplar tipo es incompleto."
+ },
+ "utahraptor_mount": {
+  "scientificName": "Utahraptor",
+  "group": "Dinosaurio terópodo · Dromaeosauridae",
+  "period": "Cretácico temprano",
+  "diet": "Carnívoro",
+  "dimensions": "Aproximadamente 5–6 m de longitud. El tamaño adulto se estima a partir de restos parciales."
+ },
+ "deinonychus_mount": {
+  "scientificName": "Deinonychus",
+  "group": "Dinosaurio terópodo · Dromaeosauridae",
+  "period": "Cretácico temprano (Aptiense–Albiense)",
+  "diet": "Carnívoro",
+  "dimensions": "Alrededor de 3–3,5 m de longitud."
+ },
+ "oviraptor_mount": {
+  "scientificName": "Oviraptor",
+  "group": "Dinosaurio terópodo · Oviraptoridae",
+  "period": "Cretácico tardío (Campaniense)",
+  "diet": "Incierta. Se han propuesto dietas omnívoras y otras especializaciones.",
+  "dimensions": "Cerca de 1,5–2 m de longitud. El ejemplar tipo es incompleto."
+ },
+ "therizinosaurus_mount": {
+  "scientificName": "Therizinosaurus",
+  "group": "Dinosaurio terópodo · Therizinosauridae",
+  "period": "Cretácico tardío (Maastrichtiense)",
+  "diet": "Probablemente herbívoro, inferido en parte de sus parientes mejor conocidos.",
+  "dimensions": "Aproximadamente 9–10 m de longitud, una extrapolación a partir de fósiles incompletos."
+ },
+ "styracosaurus_mount": {
+  "scientificName": "Styracosaurus",
+  "group": "Dinosaurio ceratópsido · Ceratopsidae",
+  "period": "Cretácico tardío (Campaniense)",
+  "diet": "Herbívoro",
+  "dimensions": "Alrededor de 5–6 m de longitud."
+ },
+ "pteranodon_mount": {
+  "scientificName": "Pteranodon",
+  "group": "Pterosaurio · Pteranodontidae",
+  "period": "Cretácico tardío (Coniaciense–Campaniense)",
+  "diet": "Principalmente piscívoro.",
+  "dimensions": "En torno a 4–7 m de envergadura, con variación entre ejemplares."
+ },
+ "quetzalcoatlus_mount": {
+  "scientificName": "Quetzalcoatlus",
+  "group": "Pterosaurio · Azhdarchidae",
+  "period": "Cretácico tardío (Maastrichtiense)",
+  "diet": "Probablemente pequeños animales capturados en tierra. Es una hipótesis ecológica.",
+  "dimensions": "Alrededor de 10–11 m de envergadura estimada para Q. northropi. Q. lawsoni era menor."
+ },
+ "pterodactylus_mount": {
+  "scientificName": "Pterodactylus",
+  "group": "Pterosaurio · Pterodactyloidea",
+  "period": "Jurásico tardío (Titoniense)",
+  "diet": "Probablemente pequeños peces e invertebrados. La proporción de cada presa es incierta.",
+  "dimensions": "Alrededor de 1 m de envergadura en ejemplares grandes. Muchos fósiles son juveniles."
+ },
+ "mosasaurus_mount": {
+  "scientificName": "Mosasaurus",
+  "group": "Reptil marino escamoso · Mosasauridae",
+  "period": "Cretácico tardío (Campaniense–Maastrichtiense)",
+  "diet": "Carnívoro marino.",
+  "dimensions": "Unos 10–15 m de longitud en las mayores estimaciones para M. hoffmannii, según el método."
+ },
+ "plesiosaurus_mount": {
+  "scientificName": "Plesiosaurus",
+  "group": "Reptil marino · Plesiosauridae",
+  "period": "Jurásico temprano",
+  "diet": "Carnívoro marino, probablemente peces y cefalópodos.",
+  "dimensions": "Alrededor de 3 m de longitud para P. dolichodeirus."
+ },
+ "elasmosaurus_mount": {
+  "scientificName": "Elasmosaurus",
+  "group": "Reptil marino · Elasmosauridae",
+  "period": "Cretácico tardío (Campaniense)",
+  "diet": "Carnívoro marino, probablemente peces y otros animales pequeños.",
+  "dimensions": "Aproximadamente 10–11 m de longitud, de los cuales unos 7 m correspondían al cuello."
+ },
+ "ichthyosaurus_mount": {
+  "scientificName": "Ichthyosaurus",
+  "group": "Reptil marino · Ichthyosauridae",
+  "period": "Jurásico temprano",
+  "diet": "Carnívoro marino, con peces y cefalópodos.",
+  "dimensions": "Unos 2–3 m de longitud en varias especies del género."
+ }
+}

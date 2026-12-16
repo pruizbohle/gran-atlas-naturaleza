@@ -1,0 +1,61 @@
+﻿yacimiento,material,historica,propuesta,multiplicador_perfil,nota
+british_cliffs,diente,0.12,0.1277,1.2,Reponderación neutra: conserva el valor de escasez del yacimiento
+british_cliffs,huella,0.24,0.2128,1.0,Reponderación neutra: conserva el valor de escasez del yacimiento
+british_cliffs,garra,0.03,0.0346,1.3,Reponderación neutra: conserva el valor de escasez del yacimiento
+british_cliffs,fragmento,"[2, 3]","[2, 3]",1,Sin cambio
+british_cliffs,cráneo,0.004,0.004,1,Sin cambio; no se garantiza
+british_cliffs,hallazgo particular,0,0.015,—,fossil_bony_fin
+alpine_basin,diente,0.2,0.1517,0.8,Reponderación neutra: conserva el valor de escasez del yacimiento
+alpine_basin,huella,0.32,0.4552,1.5,Reponderación neutra: conserva el valor de escasez del yacimiento
+alpine_basin,garra,0.075,0.0569,0.8,Reponderación neutra: conserva el valor de escasez del yacimiento
+alpine_basin,fragmento,"[3, 5]","[3, 5]",1,Sin cambio
+alpine_basin,cráneo,0.009,0.009,1,Sin cambio; no se garantiza
+alpine_basin,hallazgo particular,0,0.015,—,fossil_feather_impression
+namib_rocks,diente,0.3,0.3635,1.3,Reponderación neutra: conserva el valor de escasez del yacimiento
+namib_rocks,huella,0.43,0.2805,0.7,Reponderación neutra: conserva el valor de escasez del yacimiento
+namib_rocks,garra,0.13,0.1454,1.2,Reponderación neutra: conserva el valor de escasez del yacimiento
+namib_rocks,fragmento,"[5, 8]","[5, 8]",1,Sin cambio
+namib_rocks,cráneo,0.025,0.025,1,Sin cambio; no se garantiza
+namib_rocks,hallazgo particular,0,0.015,—,fossil_sail
+canadian_rocks,diente,0.32,0.4178,1.3,Reponderación neutra: conserva el valor de escasez del yacimiento
+canadian_rocks,huella,0.5,0.4018,0.8,Reponderación neutra: conserva el valor de escasez del yacimiento
+canadian_rocks,garra,0.16,0.1446,0.9,Reponderación neutra: conserva el valor de escasez del yacimiento
+canadian_rocks,fragmento,"[6, 9]","[6, 9]",1,Sin cambio
+canadian_rocks,cráneo,0.035,0.035,1,Sin cambio; no se garantiza
+canadian_rocks,hallazgo particular,0,0.015,—,fossil_horn
+anatolia_strata,diente,0.25,0.2181,0.9,Reponderación neutra: conserva el valor de escasez del yacimiento
+anatolia_strata,huella,0.35,0.4749,1.4,Reponderación neutra: conserva el valor de escasez del yacimiento
+anatolia_strata,garra,0.1,0.0775,0.8,Reponderación neutra: conserva el valor de escasez del yacimiento
+anatolia_strata,fragmento,"[4, 7]","[4, 7]",1,Sin cambio
+anatolia_strata,cráneo,0.02,0.02,1,Sin cambio; no se garantiza
+anatolia_strata,hallazgo particular,0,0.015,—,fossil_hollow_bone
+andes_strata,diente,0.25,0.2414,1.0,Reponderación neutra: conserva el valor de escasez del yacimiento
+andes_strata,huella,0.4,0.2704,0.7,Reponderación neutra: conserva el valor de escasez del yacimiento
+andes_strata,garra,0.12,0.1622,1.4,Reponderación neutra: conserva el valor de escasez del yacimiento
+andes_strata,fragmento,"[4, 7]","[4, 7]",1,Sin cambio
+andes_strata,cráneo,0.02,0.02,1,Sin cambio; no se garantiza
+andes_strata,hallazgo particular,0,0.015,—,fossil_horn
+australia_strata,diente,0.28,0.3355,1.2,Reponderación neutra: conserva el valor de escasez del yacimiento
+australia_strata,huella,0.42,0.3355,0.8,Reponderación neutra: conserva el valor de escasez del yacimiento
+australia_strata,garra,0.12,0.1198,1.0,Reponderación neutra: conserva el valor de escasez del yacimiento
+australia_strata,fragmento,"[5, 8]","[5, 8]",1,Sin cambio
+australia_strata,cráneo,0.025,0.025,1,Sin cambio; no se garantiza
+australia_strata,hallazgo particular,0,0.015,—,fossil_bony_fin
+siwalik_beds,diente,0.26,0.198,0.8,Reponderación neutra: conserva el valor de escasez del yacimiento
+siwalik_beds,huella,0.36,0.3427,1.0,Reponderación neutra: conserva el valor de escasez del yacimiento
+siwalik_beds,garra,0.1,0.1333,1.4,Reponderación neutra: conserva el valor de escasez del yacimiento
+siwalik_beds,fragmento,"[4, 7]","[4, 7]",1,Sin cambio
+siwalik_beds,cráneo,0.02,0.02,1,Sin cambio; no se garantiza
+siwalik_beds,hallazgo particular,0,0.015,—,fossil_claw
+punta_alta,diente,0.25,0.3261,1.3,Reponderación neutra: conserva el valor de escasez del yacimiento
+punta_alta,huella,0.38,0.3432,0.9,Reponderación neutra: conserva el valor de escasez del yacimiento
+punta_alta,garra,0.12,0.0963,0.8,Reponderación neutra: conserva el valor de escasez del yacimiento
+punta_alta,fragmento,"[4, 7]","[4, 7]",1,Sin cambio
+punta_alta,cráneo,0.02,0.02,1,Sin cambio; no se garantiza
+punta_alta,hallazgo particular,0,0.015,—,fossil_rib
+moa_deposits,diente,0.18,0.0993,0.6,Reponderación neutra: conserva el valor de escasez del yacimiento
+moa_deposits,huella,0.3,0.3312,1.2,Reponderación neutra: conserva el valor de escasez del yacimiento
+moa_deposits,garra,0.14,0.1674,1.3,Reponderación neutra: conserva el valor de escasez del yacimiento
+moa_deposits,fragmento,"[4, 7]","[4, 7]",1,Sin cambio
+moa_deposits,cráneo,0.02,0.02,1,Sin cambio; no se garantiza
+moa_deposits,hallazgo particular,0,0.015,—,fossil_hollow_bone

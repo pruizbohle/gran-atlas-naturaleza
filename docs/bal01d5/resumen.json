@@ -1,0 +1,25 @@
+{
+ "reconstrucciones": 30,
+ "niveles": 150,
+ "yacimientos": 10,
+ "recetas": 44,
+ "pruebas": 30,
+ "csv": [
+  "beneficios.csv",
+  "costes-yacimiento.csv",
+  "curvas.csv",
+  "evaluacion-orientaciones.csv",
+  "hitos-globales.csv",
+  "ingredientes.csv",
+  "migracion.csv",
+  "niveles.csv",
+  "orientaciones.csv",
+  "probabilidades.csv",
+  "pruebas.csv",
+  "recetas-historicas.csv",
+  "reconstrucciones.csv",
+  "series.csv",
+  "sobrantes.csv",
+  "yacimientos.csv"
+ ]
+}

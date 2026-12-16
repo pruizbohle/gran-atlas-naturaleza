@@ -1,0 +1,22 @@
+﻿id,nombre,tipo,rendimiento_medio_por_excavacion,excavaciones_por_unidad,usos_en_recetas
+fossil_fragment,Fragmento fósil,material básico,5.45,0.2,42
+fossil_tooth,Diente fósil,material básico,0.241,4.1,21
+fossil_skull,Cráneo fósil,material básico,0.0198,50.5,8
+fossil_track,Huella fosilizada,material básico,0.37,2.7,6
+fossil_claw,Garra fósil,material básico,0.1095,9.1,5
+river_pebble,Piedra de río pulida,material básico,0,,3
+fossil_amber,Ámbar fósil,material básico,0,,0
+bone_short,Hueso corto,componente fabricado,,0.37,15
+bone_long,Hueso largo,componente fabricado,,0.73,20
+carnivore_skull,Cráneo carnívoro,componente fabricado,,50.51,3
+herbivore_skull,Cráneo herbívoro,componente fabricado,,50.51,3
+fossil_horn,Cuerno fósil,componente fabricado,,8.3,3
+hard_bone,Hueso duro,componente fabricado,,1.1,2
+fossil_plate,Placa fósil dorsal,componente fabricado,,0.92,2
+fossil_sail,Espina de vela fósil,componente fabricado,,8.3,1
+fossil_rib,Costilla fósil,componente fabricado,,0.55,9
+fossil_vertebra,Vértebra fósil,componente fabricado,,0.55,9
+fossil_hollow_bone,Hueso hueco,componente fabricado,,0.37,10
+fossil_bony_fin,Aleta ósea fósil,componente fabricado,,0.73,4
+fossil_feather_impression,Impresión de pluma fósil,componente fabricado,,2.7,5
+fossil_cranial_crest,Cresta craneal fósil,componente fabricado,,4.15,4

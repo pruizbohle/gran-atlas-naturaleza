@@ -1,0 +1,202 @@
+[
+ {
+  "id": "british_cliffs",
+  "name": "Estratos de las Islas Británicas",
+  "region": "HX-01-09",
+  "seconds": 180,
+  "money": 55,
+  "knowledge": 15,
+  "fragments": [
+   2,
+   3
+  ],
+  "tooth": 0.12,
+  "track": 0.24,
+  "claw": 0.03,
+  "skull": 0.004,
+  "regionName": "Islas Británicas",
+  "continent": "Europa"
+ },
+ {
+  "id": "alpine_basin",
+  "name": "Cuenca sedimentaria alpina",
+  "region": "HX-02-09",
+  "seconds": 300,
+  "money": 135,
+  "knowledge": 45,
+  "fragments": [
+   3,
+   5
+  ],
+  "tooth": 0.2,
+  "track": 0.32,
+  "claw": 0.075,
+  "skull": 0.009,
+  "regionName": "Alpes",
+  "continent": "Europa"
+ },
+ {
+  "id": "namib_rocks",
+  "name": "Estratos del desierto del Namib",
+  "region": "HX-11-08",
+  "seconds": 540,
+  "money": 550,
+  "knowledge": 160,
+  "fragments": [
+   5,
+   8
+  ],
+  "tooth": 0.3,
+  "track": 0.43,
+  "claw": 0.13,
+  "skull": 0.025,
+  "reqResearch": "africa_1",
+  "regionName": "Desierto del Namib",
+  "continent": "África"
+ },
+ {
+  "id": "canadian_rocks",
+  "name": "Sedimentos de Columbia Británica",
+  "region": "HX-02-02",
+  "seconds": 660,
+  "money": 750,
+  "knowledge": 225,
+  "fragments": [
+   6,
+   9
+  ],
+  "tooth": 0.32,
+  "track": 0.5,
+  "claw": 0.16,
+  "skull": 0.035,
+  "reqResearch": "norteamerica_1",
+  "regionName": "Columbia Británica",
+  "continent": "Norteamérica"
+ },
+ {
+  "id": "anatolia_strata",
+  "name": "Estratos de Anatolia",
+  "region": "HX-03-15",
+  "seconds": 600,
+  "money": 600,
+  "knowledge": 180,
+  "fragments": [
+   4,
+   7
+  ],
+  "tooth": 0.25,
+  "track": 0.35,
+  "claw": 0.1,
+  "skull": 0.02,
+  "reqResearch": "asia_1",
+  "mec04": true,
+  "regionName": "Anatolia",
+  "continent": "Asia"
+ },
+ {
+  "id": "andes_strata",
+  "name": "Estratos andinos",
+  "region": "sa_andes_centrales",
+  "seconds": 660,
+  "money": 750,
+  "knowledge": 220,
+  "fragments": [
+   4,
+   7
+  ],
+  "tooth": 0.25,
+  "track": 0.4,
+  "claw": 0.12,
+  "skull": 0.02,
+  "reqResearch": "sudamerica_1",
+  "mec04": true,
+  "regionName": "Andes Centrales",
+  "continent": "Sudamérica"
+ },
+ {
+  "id": "australia_strata",
+  "name": "Estratos del desierto australiano",
+  "region": "oc_desierto_australiano",
+  "seconds": 720,
+  "money": 850,
+  "knowledge": 260,
+  "fragments": [
+   5,
+   8
+  ],
+  "tooth": 0.28,
+  "track": 0.42,
+  "claw": 0.12,
+  "skull": 0.025,
+  "reqResearch": "oceania_1",
+  "mec04": true,
+  "regionName": "Interior árido australiano",
+  "continent": "Oceanía"
+ },
+ {
+  "mec09b": true,
+  "id": "siwalik_beds",
+  "name": "Colinas de Siwalik",
+  "region": "HX-05-16",
+  "seconds": 640,
+  "money": 680,
+  "knowledge": 200,
+  "fragments": [
+   4,
+   7
+  ],
+  "tooth": 0.26,
+  "track": 0.36,
+  "claw": 0.1,
+  "skull": 0.02,
+  "reqResearch": "asia_1",
+  "inherits": "anatolia_strata",
+  "gap": "Asia: un solo yacimiento (anatolia_strata) para 23 regiones",
+  "regionName": "Subcontinente Indio",
+  "continent": "Asia"
+ },
+ {
+  "mec09b": true,
+  "id": "punta_alta",
+  "name": "Barrancas de Punta Alta",
+  "region": "sa_pampas",
+  "seconds": 660,
+  "money": 720,
+  "knowledge": 210,
+  "fragments": [
+   4,
+   7
+  ],
+  "tooth": 0.25,
+  "track": 0.38,
+  "claw": 0.12,
+  "skull": 0.02,
+  "reqResearch": "sudamerica_1",
+  "inherits": "andes_strata",
+  "gap": "Sudamérica: un solo yacimiento (andes_strata); los fósiles de las Pampas son históricamente célebres",
+  "regionName": "Pampas",
+  "continent": "Sudamérica"
+ },
+ {
+  "mec09b": true,
+  "id": "moa_deposits",
+  "name": "Depósitos de moa de Nueva Zelanda",
+  "region": "oc_nueva_zelanda",
+  "seconds": 700,
+  "money": 800,
+  "knowledge": 240,
+  "fragments": [
+   4,
+   7
+  ],
+  "tooth": 0.18,
+  "track": 0.3,
+  "claw": 0.14,
+  "skull": 0.02,
+  "reqResearch": "oceania_1",
+  "inherits": "australia_strata",
+  "gap": "Oceanía: un solo yacimiento (australia_strata, interior australiano)",
+  "regionName": "Nueva Zelanda",
+  "continent": "Oceanía"
+ }
+]

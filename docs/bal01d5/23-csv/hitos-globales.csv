@@ -1,0 +1,8 @@
+﻿id,nombre,condicion,prestigio,nota
+G01,Primera reconstrucción,Obtener cualquier reconstrucción en nivel I,1,Conserva el reconocimiento de la primera reconstrucción [P]
+G02,Diez reconstrucciones,10 reconstrucciones en nivel I o superior,1,
+G03,Colección completa,Las 30 reconstrucciones en nivel I,1,
+G04,Primer ejemplar de referencia,Primera reconstrucción en nivel IV,0,Solo reconocimiento
+G05,Primer ejemplar magistral,Primera reconstrucción en nivel V,1,
+G06,Diez muestras detalladas,10 reconstrucciones en nivel III o superior,1,
+G07,Galería magistral,Las 30 reconstrucciones en nivel V,2,Hito final

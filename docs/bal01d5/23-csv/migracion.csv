@@ -1,0 +1,10 @@
+﻿caso,origen,tratamiento,nota
+Reconstrucción histórica completada,collections[id]===true,Se reconoce como nivel I (`paleo.levels[id]=1`),Sin coste; exposición y bonificaciones históricas intactas
+Materiales ya consumidos en el montaje,—,Se registran como aportados al nivel I (`contributed`),Mejora posterior cobra solo el incremento
+Exposición,displays[collection:id],Se conserva el estado expuesto/retirado,—
+Conjuntos históricos (`MUSEUM_FOSSIL_SETS`),—,Se mantienen sobre el ingreso,No se pagan dos veces: son un bono distinto al paleontológico
+Componentes sin usar en inventario,inventory[bone_short…],Se mantienen como existencias,Sirven para niveles II–V
+Ejemplares «idénticos»,Los montajes son únicos [C]: no existen duplicados,"No aplica a montajes; solo a componentes, que son apilables",Sin conversión
+Partida sin reconstrucciones,—,`paleo.levels` vacío,Nada que migrar
+Hitos globales,—,"Se calculan al cargar desde los niveles (idempotentes, sin pagar con retroactivo duplicado)",Prestigio se acredita una vez por hito en un registro
+Migración fallida,—,Se conserva el estado heredado y se reintenta,Sin pérdida

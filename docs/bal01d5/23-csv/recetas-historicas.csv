@@ -1,0 +1,45 @@
+﻿id,nombre,tipo,grupo,requiere,expandido,excavaciones_limitantes
+bone_short,Hueso corto,componente,,"{""fossil_fragment"": 2}","{""fossil_fragment"": 2}",0.4
+bone_long,Hueso largo,componente,,"{""fossil_fragment"": 4}","{""fossil_fragment"": 4}",0.7
+carnivore_skull,Cráneo carnívoro,componente,,"{""fossil_skull"": 1, ""fossil_tooth"": 10}","{""fossil_skull"": 1, ""fossil_tooth"": 10}",50.5
+trex_mount,Reconstrucción de T. rex,reconstrucción,,"{""bone_long"": 10, ""bone_short"": 25, ""carnivore_skull"": 1}","{""fossil_fragment"": 90, ""fossil_skull"": 1, ""fossil_tooth"": 10}",50.5
+herbivore_skull,Cráneo herbívoro,componente,,"{""fossil_skull"": 1, ""fossil_tooth"": 4}","{""fossil_skull"": 1, ""fossil_tooth"": 4}",50.5
+fossil_horn,Cuerno fósil,componente,,"{""fossil_fragment"": 4, ""fossil_tooth"": 2}","{""fossil_fragment"": 4, ""fossil_tooth"": 2}",8.3
+hard_bone,Hueso duro,componente,,"{""fossil_fragment"": 6, ""river_pebble"": 2}","{""fossil_fragment"": 6, ""river_pebble"": 2}",1.1
+fossil_plate,Placa fósil dorsal,componente,,"{""fossil_fragment"": 5}","{""fossil_fragment"": 5}",0.9
+fossil_sail,Espina de vela fósil,componente,,"{""fossil_fragment"": 8, ""fossil_tooth"": 2}","{""fossil_fragment"": 8, ""fossil_tooth"": 2}",8.3
+triceratops_mount,Reconstrucción de Triceratops,reconstrucción,,"{""bone_long"": 8, ""bone_short"": 18, ""fossil_horn"": 3, ""herbivore_skull"": 1}","{""fossil_fragment"": 80, ""fossil_skull"": 1, ""fossil_tooth"": 10}",50.5
+stegosaurus_mount,Reconstrucción de Estegosaurio,reconstrucción,,"{""bone_long"": 12, ""bone_short"": 20, ""fossil_plate"": 5}","{""fossil_fragment"": 113}",20.7
+spinosaurus_mount,Reconstrucción de Espinosaurio,reconstrucción,,"{""bone_long"": 14, ""bone_short"": 18, ""carnivore_skull"": 1, ""fossil_sail"": 3}","{""fossil_fragment"": 116, ""fossil_skull"": 1, ""fossil_tooth"": 16}",66.4
+fossil_rib,Costilla fósil,componente,,"{""fossil_fragment"": 3}","{""fossil_fragment"": 3}",0.6
+ankylosaurus_mount,Reconstrucción de Anquilosaurio,reconstrucción,,"{""bone_long"": 9, ""bone_short"": 15, ""fossil_plate"": 4, ""fossil_rib"": 4, ""hard_bone"": 4}","{""fossil_fragment"": 122, ""river_pebble"": 8}",22.4
+iguanodon_mount,Reconstrucción de Iguanodonte,reconstrucción,,"{""bone_long"": 10, ""bone_short"": 13, ""fossil_claw"": 2, ""fossil_rib"": 5, ""herbivore_skull"": 1}","{""fossil_claw"": 2, ""fossil_fragment"": 81, ""fossil_skull"": 1, ""fossil_tooth"": 4}",50.5
+pachycephalosaurus_mount,Reconstrucción de Paquicefalosaurio,reconstrucción,,"{""bone_long"": 7, ""bone_short"": 13, ""fossil_rib"": 3, ""hard_bone"": 6, ""herbivore_skull"": 1}","{""fossil_fragment"": 99, ""fossil_skull"": 1, ""fossil_tooth"": 4, ""river_pebble"": 12}",50.5
+carnotaurus_mount,Reconstrucción de Carnotauro,reconstrucción,,"{""bone_long"": 9, ""bone_short"": 15, ""carnivore_skull"": 1, ""fossil_claw"": 3, ""fossil_horn"": 2}","{""fossil_claw"": 3, ""fossil_fragment"": 74, ""fossil_skull"": 1, ""fossil_tooth"": 14}",58.1
+fossil_vertebra,Vértebra fósil,componente,,"{""fossil_fragment"": 3}","{""fossil_fragment"": 3}",0.6
+fossil_hollow_bone,Hueso hueco,componente,,"{""fossil_fragment"": 2}","{""fossil_fragment"": 2}",0.4
+fossil_bony_fin,Aleta ósea fósil,componente,,"{""fossil_fragment"": 4}","{""fossil_fragment"": 4}",0.7
+fossil_feather_impression,Impresión de pluma fósil,componente,,"{""fossil_fragment"": 2, ""fossil_track"": 1}","{""fossil_fragment"": 2, ""fossil_track"": 1}",2.7
+fossil_cranial_crest,Cresta craneal fósil,componente,,"{""fossil_fragment"": 4, ""fossil_tooth"": 1}","{""fossil_fragment"": 4, ""fossil_tooth"": 1}",4.1
+velociraptor_mount,Reconstrucción de Velociraptor,reconstrucción,dinosaur,"{""bone_short"": 5, ""fossil_feather_impression"": 1, ""fossil_hollow_bone"": 3}","{""fossil_fragment"": 18, ""fossil_track"": 1}",3.3
+brachiosaurus_mount,Reconstrucción de Brachiosaurus,reconstrucción,dinosaur,"{""bone_long"": 12, ""fossil_rib"": 3, ""fossil_vertebra"": 6}","{""fossil_fragment"": 75}",13.8
+diplodocus_mount,Reconstrucción de Diplodocus,reconstrucción,dinosaur,"{""bone_long"": 10, ""bone_short"": 6, ""fossil_vertebra"": 8}","{""fossil_fragment"": 76}",13.9
+apatosaurus_mount,Reconstrucción de Apatosaurus,reconstrucción,dinosaur,"{""bone_long"": 10, ""fossil_rib"": 5, ""fossil_vertebra"": 5}","{""fossil_fragment"": 70}",12.8
+allosaurus_mount,Reconstrucción de Allosaurus,reconstrucción,dinosaur,"{""bone_long"": 8, ""fossil_tooth"": 4, ""fossil_vertebra"": 3}","{""fossil_fragment"": 41, ""fossil_tooth"": 4}",16.6
+parasaurolophus_mount,Reconstrucción de Parasaurolophus,reconstrucción,dinosaur,"{""bone_long"": 7, ""fossil_cranial_crest"": 3, ""fossil_rib"": 3}","{""fossil_fragment"": 49, ""fossil_tooth"": 3}",12.4
+gallimimus_mount,Reconstrucción de Gallimimus,reconstrucción,dinosaur,"{""bone_long"": 5, ""fossil_feather_impression"": 1, ""fossil_hollow_bone"": 5}","{""fossil_fragment"": 32, ""fossil_track"": 1}",5.9
+compsognathus_mount,Reconstrucción de Compsognathus,reconstrucción,dinosaur,"{""bone_short"": 6, ""fossil_hollow_bone"": 2, ""fossil_tooth"": 1}","{""fossil_fragment"": 16, ""fossil_tooth"": 1}",4.1
+archaeopteryx_mount,Reconstrucción de Archaeopteryx,reconstrucción,dinosaur,"{""bone_short"": 5, ""fossil_feather_impression"": 3, ""fossil_hollow_bone"": 2}","{""fossil_fragment"": 20, ""fossil_track"": 3}",8.1
+baryonyx_mount,Reconstrucción de Baryonyx,reconstrucción,dinosaur,"{""bone_long"": 7, ""fossil_claw"": 1, ""fossil_vertebra"": 3}","{""fossil_claw"": 1, ""fossil_fragment"": 37}",9.1
+utahraptor_mount,Reconstrucción de Utahraptor,reconstrucción,dinosaur,"{""bone_long"": 5, ""fossil_claw"": 1, ""fossil_hollow_bone"": 4}","{""fossil_claw"": 1, ""fossil_fragment"": 28}",9.1
+deinonychus_mount,Reconstrucción de Deinonychus,reconstrucción,dinosaur,"{""bone_short"": 8, ""fossil_feather_impression"": 2, ""fossil_hollow_bone"": 3}","{""fossil_fragment"": 26, ""fossil_track"": 2}",5.4
+oviraptor_mount,Reconstrucción de Oviraptor,reconstrucción,dinosaur,"{""bone_short"": 6, ""fossil_cranial_crest"": 1, ""fossil_feather_impression"": 2}","{""fossil_fragment"": 20, ""fossil_tooth"": 1, ""fossil_track"": 2}",5.4
+therizinosaurus_mount,Reconstrucción de Therizinosaurus,reconstrucción,dinosaur,"{""bone_long"": 7, ""fossil_claw"": 2, ""fossil_hollow_bone"": 4}","{""fossil_claw"": 2, ""fossil_fragment"": 36}",18.3
+styracosaurus_mount,Reconstrucción de Styracosaurus,reconstrucción,dinosaur,"{""bone_long"": 7, ""fossil_horn"": 3, ""fossil_rib"": 4}","{""fossil_fragment"": 52, ""fossil_tooth"": 6}",24.9
+pteranodon_mount,Reconstrucción de Pteranodon,reconstrucción,pterosaur,"{""bone_long"": 4, ""fossil_cranial_crest"": 2, ""fossil_hollow_bone"": 6}","{""fossil_fragment"": 36, ""fossil_tooth"": 2}",8.3
+quetzalcoatlus_mount,Reconstrucción de Quetzalcoatlus,reconstrucción,pterosaur,"{""bone_long"": 8, ""fossil_cranial_crest"": 1, ""fossil_hollow_bone"": 8}","{""fossil_fragment"": 52, ""fossil_tooth"": 1}",9.5
+pterodactylus_mount,Reconstrucción de Pterodactylus,reconstrucción,pterosaur,"{""bone_short"": 5, ""fossil_hollow_bone"": 4, ""fossil_tooth"": 1}","{""fossil_fragment"": 18, ""fossil_tooth"": 1}",4.1
+mosasaurus_mount,Reconstrucción de Mosasaurus,reconstrucción,marine,"{""fossil_bony_fin"": 4, ""fossil_tooth"": 4, ""fossil_vertebra"": 8}","{""fossil_fragment"": 40, ""fossil_tooth"": 4}",16.6
+plesiosaurus_mount,Reconstrucción de Plesiosaurus,reconstrucción,marine,"{""fossil_bony_fin"": 4, ""fossil_rib"": 4, ""fossil_vertebra"": 6}","{""fossil_fragment"": 46}",8.4
+elasmosaurus_mount,Reconstrucción de Elasmosaurus,reconstrucción,marine,"{""fossil_bony_fin"": 4, ""fossil_rib"": 3, ""fossil_vertebra"": 10}","{""fossil_fragment"": 55}",10.1
+ichthyosaurus_mount,Reconstrucción de Ichthyosaurus,reconstrucción,marine,"{""fossil_bony_fin"": 5, ""fossil_tooth"": 2, ""fossil_vertebra"": 4}","{""fossil_fragment"": 32, ""fossil_tooth"": 2}",8.3
