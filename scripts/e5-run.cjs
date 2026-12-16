@@ -14,7 +14,7 @@ const {options,exposure}=policy(h,mode);
 assert.equal(require('child_process').execSync('git rev-parse HEAD:www').toString().trim(),'bb48083b9eab24f946936ee74f481cff6979b026');
 const transitions=[],marks={},sessions=[],curve=[],file=dir+'/'+[id,profile,seed].join('-')+'.json';
 fs.mkdirSync(dir,{recursive:true});
-let durationNow=0,day=0,session=0,end=0,ops,spent,chosen,reserve=0,idle=0,capacity=0;
+let day=0,session=0,end=0,ops,spent,chosen,reserve=0,idle=0,capacity=0;
 const count=o=>Object.keys(o).length;
 function track(){
  for(const d of g.CARTOGRAPHY3400){
@@ -29,7 +29,7 @@ function advance(at){
   capacity+=slots;idle+=slots-s.voyages.reduce((n,j)=>n+Math.max(0,Math.min(j.endAt,at)-h.now)/1000,0);
  }
  for(const item of Object.values(s.equipment))if(item&&exposure[item])exposure[item].seconds=(exposure[item].seconds||0)+(at-h.now)/1000;
- if(variant)h.window.b.off=at===end-durationNow;h.now=at;audit.action='automático';g.tick();
+ h.now=at;audit.action='automático';g.tick();
 }
 function act(key,seconds,fn){
  if(h.now+seconds*1000>end-25000)return false;
@@ -97,7 +97,7 @@ for(day=1;day<=days;day++){
  while(hours.length>n)hours.splice(pick(0,hours.length-1),1);
  for(const minute of hours){
   const start=base+(day-1)*86400000+minute*60000,duration=pick(...p.minutes)*60000;
-  durationNow=duration;end=start+duration;ops=[];chosen=0;session++;audit.session=session;
+  if(variant)(h.window.b.windows??=[]).push([start,start+duration]);end=start+duration;ops=[];chosen=0;session++;audit.session=session;
   advance(start);act('consulta',35,()=>{});act('subvención',12,()=>g.requestGrant());
   launch();h.window.e5?.scan();track();
   const limit=decisions(duration);
