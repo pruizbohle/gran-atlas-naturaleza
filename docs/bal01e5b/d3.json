@@ -1,0 +1,3632 @@
+{
+ "version": "BAL-01D.3",
+ "nota": "Valores sugeridos, no aprobados. No modifica el motor.",
+ "nodos": [
+  {
+   "id": "metodo_1",
+   "nombre": "Método de rastreo I",
+   "familia": "Automatización",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 55,
+   "conocimiento": 40,
+   "efecto": "Intervalo (s) 3",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Intervalo (s) 3",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Intervalo (s) 3",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Intervalo (s) 3"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "capacitacion_1",
+   "nombre": "Capacitación profesional I",
+   "familia": "Ayudantes",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 65,
+   "conocimiento": 55,
+   "efecto": "+8 % relativo a probabilidad automática (se acumula con ayudantes hasta +45 %)",
+   "afect": "Probabilidad de encuentro automática",
+   "excl": "Búsqueda manual",
+   "acum": "Aditiva hasta +45 % relativo con capacitación",
+   "limite": "Tope de ayudantes por etapa",
+   "utilidad_txt": "+8 % relativo a probabilidad automática (se acumula con ayudantes hasta +45 %)",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Tope y bono combinado respetan los límites",
+   "indic": "Probabilidad efectiva y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad de encuentro automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "+8 % relativo a probabilidad automática (se acumula con ayudantes hasta +45 %)",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "+8 % relativo a probabilidad automática (se acumula con ayudantes hasta +45 %)"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "novato",
+   "nombre": "Contratar ayudante novato",
+   "familia": "Ayudantes",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 45,
+   "conocimiento": 10,
+   "efecto": "Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (máx. 10, bonificación combinada con capacitación limitada a +45 %)",
+   "afect": "Probabilidad de encuentro automática",
+   "excl": "Búsqueda manual",
+   "acum": "Aditiva hasta +45 % relativo con capacitación",
+   "limite": "Tope de ayudantes por etapa",
+   "utilidad_txt": "Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (máx. 1",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Tope y bono combinado respetan los límites",
+   "indic": "Probabilidad efectiva y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad de encuentro automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (máx. 10, bonificación combinada con capacitación limitada a +45 %)",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (máx. 10, bonificación combinada con capacitación limitada a +45 %)"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "astillero",
+   "nombre": "Astillero básico",
+   "familia": "Expediciones",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 150,
+   "conocimiento": 90,
+   "efecto": "Desbloquea expediciones",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Desbloquea expediciones",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Parcial: el nodo abre expediciones y Caravana; el nivel 1 de Astillero y de Caravana existen. Histórico: mantener",
+   "efecto_anterior": "Desbloquea expediciones",
+   "nota": "",
+   "deps": [
+    "capacitacion_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Desbloquea expediciones"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "cuaderno_1",
+   "nombre": "Cuaderno ilustrado",
+   "familia": "Métodos científicos",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 20,
+   "conocimiento": 20,
+   "efecto": "+25% conocimiento por observación",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "+25% conocimiento por observación",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "+25% conocimiento por observación",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "+25% conocimiento por observación"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "rutas_1",
+   "nombre": "Cartografía naval I",
+   "familia": "Navegación",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 180,
+   "conocimiento": 150,
+   "efecto": "Desbloquea nuevas rutas de expedición",
+   "afect": "Rutas de expedición",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Desbloquea nuevas rutas de expedición",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Rutas aparecen tras la compra",
+   "indic": "Rutas disponibles",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Rutas de expedición",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Desbloquea nuevas rutas de expedición",
+   "nota": "",
+   "deps": [
+    "astillero"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Desbloquea nuevas rutas de expedición"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "prismaticos_1",
+   "nombre": "Prismáticos de latón",
+   "familia": "Observación",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 25,
+   "conocimiento": 20,
+   "efecto": "+12 % relativo sobre probabilidad base manual (50 % → 56 %)",
+   "afect": "Probabilidad manual de encuentro",
+   "excl": "Automática",
+   "acum": "Aditiva hasta el tope",
+   "limite": "Tope 96 %",
+   "utilidad_txt": "+12 % relativo sobre probabilidad base manual (50 % → 56 %)",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "50 → 56 → 62 %",
+   "indic": "Probabilidad manual",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad manual de encuentro",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "+12 % relativo sobre probabilidad base manual (50 % → 56 %)",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "+12 % relativo sobre probabilidad base manual (50 % → 56 %)"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "fondos_x1",
+   "nombre": "Fondos científicos I · ×1",
+   "familia": "Sociedad",
+   "etapa": "Islas Británicas",
+   "visita": "Islas Británicas",
+   "libras": 0,
+   "conocimiento": 0,
+   "efecto": "Habilita el aporte básico £100 → 70 conocimiento en Sociedad",
+   "afect": "Conversión £ → conocimiento y subvenciones",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "Tamaño de lote",
+   "utilidad_txt": "Habilita el aporte básico £100 → 70 conocimiento en Sociedad",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Lote correcto; sin pérdida",
+   "indic": "£ y conocimiento por operación",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Conversión £ → conocimiento y subvenciones",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Habilita el aporte básico £100 → 70 conocimiento en Sociedad",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Habilita el aporte básico £100 → 70 conocimiento en Sociedad"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "metodo_2",
+   "nombre": "Método de rastreo II",
+   "familia": "Automatización",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 90,
+   "conocimiento": 70,
+   "efecto": "Intervalo (s) 2.5",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Intervalo (s) 2.5",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Intervalo (s) 2.5",
+   "nota": "",
+   "deps": [
+    "metodo_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Intervalo (s) 2.5"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_auxiliar_0",
+   "nombre": "Ayudantes de la Sociedad",
+   "familia": "Ayudantes",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 300,
+   "conocimiento": 230,
+   "efecto": "Sube el tope de ayudantes de 2 a 4",
+   "afect": "Probabilidad de encuentro automática",
+   "excl": "Búsqueda manual",
+   "acum": "Aditiva hasta +45 % relativo con capacitación",
+   "limite": "Tope de ayudantes por etapa",
+   "utilidad_txt": "Sube el tope de ayudantes de 2 a 4",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Mantener",
+   "prueba": "Tope y bono combinado respetan los límites",
+   "indic": "Probabilidad efectiva y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad de encuentro automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Sube el tope de ayudantes de 2 a 4",
+   "nota": "",
+   "deps": [
+    "novato",
+    "sociedad_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Sube el tope de ayudantes de 2 a 4"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "asia_1",
+   "nombre": "Cartografía de Asia",
+   "familia": "Cartografía",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 800,
+   "conocimiento": 650,
+   "efecto": "Desbloquea el acceso a Asia; cada región exige un prestigio mínimo acumulado, sin consumirlo",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Desbloquea el acceso a Asia; cada región exige un prestigio mínimo acumulado, si",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Desbloquea el acceso a Asia; cada región exige un prestigio mínimo acumulado, sin consumirlo",
+   "nota": "",
+   "deps": [
+    "rutas_2"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Desbloquea el acceso a Asia; cada región exige un prestigio mínimo acumulado, sin consumirlo"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_cart_as",
+   "nombre": "Informes de viajeros del Oriente",
+   "familia": "Cartografía",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 140,
+   "conocimiento": 105,
+   "efecto": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Ajustar coste",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "T1",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "nota": "",
+   "deps": [
+    "rutas_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Mejora opcional de ruta dirigida en 2 puntos porcentuales"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "censo_campo_1",
+   "nombre": "Censo poblacional I",
+   "familia": "Censos",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 180,
+   "conocimiento": 130,
+   "efecto": "×2 avistamientos de la misma especie en búsquedas manuales.",
+   "afect": "Avistamientos de la misma especie",
+   "excl": "—",
+   "acum": "Sustitutiva por nivel",
+   "limite": "Cupo por especie y hora",
+   "utilidad_txt": "×2 avistamientos de la misma especie en búsquedas manuales.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Cupo se respeta",
+   "indic": "Avistamientos por búsqueda",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Avistamientos de la misma especie",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "×2 avistamientos de la misma especie en búsquedas manuales.",
+   "nota": "",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "×2 avistamientos de la misma especie en búsquedas manuales."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_equip_1",
+   "nombre": "Sastrería de campo · chaleco",
+   "familia": "Equipamiento",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 345,
+   "conocimiento": 260,
+   "efecto": "Habilita la receta `naturalist_vest` (ranura Torso) en el Taller.",
+   "afect": "Fabricación de la prenda",
+   "excl": "Recetas de objetos clave y mapas",
+   "acum": "Una vez",
+   "limite": "Una prenda equipada en Torso",
+   "utilidad_txt": "Nueva receta y primera elección de Torso",
+   "just": "Sustituye una comparación de sombreros por una receta real; la prenda ya existe como pieza",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "La receta no aparece sin la compra; con ella es fabricable con ingredientes de Europa; la prenda es equipable",
+   "indic": "Fabricaciones del chaleco por jugador",
+   "tier": "T2",
+   "evento": "onCraft",
+   "predicado": "Fabricación de la prenda",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Comparar sombreros de campo",
+   "nota": "",
+   "deps": [
+    "n_taller_1"
+   ],
+   "magnitud": {
+    "op": "unlock",
+    "param": "recipe.naturalist_vest",
+    "value": true,
+    "recipeLevel": 1
+   },
+   "complejidad": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "id": "casco_1",
+   "nombre": "Casco aligerado",
+   "familia": "Logística",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 200,
+   "conocimiento": 170,
+   "efecto": "Reduce 15% el tiempo de viaje",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Reduce 15% el tiempo de viaje",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Parcial: el Astillero nivel 3 aplica ×0,9 de duración; se multiplican (0,9 × 0,85 = 0,765). Mantener y medir",
+   "efecto_anterior": "Reduce 15% el tiempo de viaje",
+   "nota": "",
+   "deps": [
+    "astillero"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Reduce 15% el tiempo de viaje"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_taller_1",
+   "nombre": "Aprovechamiento de recortes",
+   "familia": "Logística",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 345,
+   "conocimiento": 260,
+   "efecto": "Al fabricar una receta con 3 o más ingredientes comunes distintos se ahorra 1 unidad del ingrediente común de mayor cantidad (queda al menos 1).",
+   "afect": "Fabricaciones del Taller",
+   "excl": "Objetos clave, mapas, prendas de Torso, componentes",
+   "acum": "No acumulable",
+   "limite": "1 unidad por fabricación",
+   "utilidad_txt": "Reduce el gasto de materiales en cada fabricación",
+   "just": "Sustituye una comparación de ingredientes por un ahorro concreto",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Una receta de 3 ingredientes consume una unidad menos del mayor; una de 2 no cambia",
+   "indic": "Materiales ahorrados por fabricación",
+   "tier": "T2",
+   "evento": "onCraft",
+   "predicado": "Fabricaciones del Taller",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Comparar ingredientes de dos recetas",
+   "nota": "",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "add",
+    "param": "workshop.saveUnit",
+    "value": 1,
+    "scope": "recetas con ≥3 ingredientes comunes distintos",
+    "cap_per_craft": 1
+   },
+   "complejidad": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "masto_1",
+   "nombre": "Mastozoología básica",
+   "familia": "Mastozoología",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 85,
+   "conocimiento": 65,
+   "efecto": "Peso relativo de mamíferos: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de mamíferos: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de mamíferos: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "nota": "",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de mamíferos: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "gabinete_1",
+   "nombre": "Gabinete de especímenes",
+   "familia": "Museología",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 520,
+   "conocimiento": 460,
+   "efecto": "Habilita muestras de especies elegibles: 2 % por encuentro manual y 0,5 % por automático",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Habilita muestras de especies elegibles: 2 % por encuentro manual y 0,5 % por au",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Habilita muestras de especies elegibles: 2 % por encuentro manual y 0,5 % por automático",
+   "nota": "",
+   "deps": [
+    "sociedad_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Habilita muestras de especies elegibles: 2 % por encuentro manual y 0,5 % por automático"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_museo_1",
+   "nombre": "Catalogación de vitrinas",
+   "familia": "Museología",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 345,
+   "conocimiento": 260,
+   "efecto": "+10 % del ingreso periódico de exposición de los conjuntos regionales completos expuestos.",
+   "afect": "Ingreso periódico del Museo",
+   "excl": "Relictos, reconstrucciones, legendarios",
+   "acum": "No acumulable",
+   "limite": "Un bono por conjunto",
+   "utilidad_txt": "Hace útil completar una región",
+   "just": "Sustituye una ordenación de vitrinas; el Museo no tiene puertas de investigación equivalentes",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "VERIFICAR antes contra `museumCurationBonus` y `exhibitIncome`: si ya existe un bono equivalente, retirar el nodo",
+   "indic": "Ingreso del Museo por hora",
+   "tier": "T2",
+   "evento": "onMuseumIncomeTick",
+   "predicado": "Ingreso periódico del Museo",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Ordenar vitrinas por conjuntos incompletos",
+   "nota": "",
+   "deps": [
+    "gabinete_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "museum.exhibitIncome",
+    "value": 1.1,
+    "scope": "conjuntos regionales completos"
+   },
+   "complejidad": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "n_metodo_1",
+   "nombre": "Estudio comparado de campo",
+   "familia": "Métodos científicos",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 745,
+   "conocimiento": 560,
+   "efecto": "−15 % del coste en libras de las etapas II y III del Cuaderno.",
+   "afect": "Etapas II y III del Cuaderno",
+   "excl": "Etapas I, IV y V; conocimiento",
+   "acum": "Multiplicativo con la reducción uniforme de IV y V (no se solapan)",
+   "limite": "—",
+   "utilidad_txt": "Reduce moderadamente una etapa del Cuaderno",
+   "just": "Beneficio científico directo y frecuente; coordinar con E.5",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Etapa II cuesta £42,50; III £85 (con costes actuales de £50 y £100)",
+   "indic": "£ por monografía",
+   "tier": "T3",
+   "evento": "onNotebookAction",
+   "predicado": "Etapas II y III del Cuaderno",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "notebook.cost",
+    "value": 0.85,
+    "scope": [
+     "II",
+     "III"
+    ],
+    "currency": "money"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "rutas_2",
+   "nombre": "Cartografía naval II",
+   "familia": "Navegación",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 320,
+   "conocimiento": 260,
+   "efecto": "Desbloquea rutas avanzadas",
+   "afect": "Rutas de expedición",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Desbloquea rutas avanzadas",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Rutas aparecen tras la compra",
+   "indic": "Rutas disponibles",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Rutas de expedición",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Desbloquea rutas avanzadas",
+   "nota": "",
+   "deps": [
+    "rutas_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Desbloquea rutas avanzadas"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "prismaticos_2",
+   "nombre": "Lentes calibrados",
+   "familia": "Observación",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 50,
+   "conocimiento": 35,
+   "efecto": "+24 % relativo acumulado (50 % → 62 %, sin equipo)",
+   "afect": "Probabilidad manual de encuentro",
+   "excl": "Automática",
+   "acum": "Aditiva hasta el tope",
+   "limite": "Tope 96 %",
+   "utilidad_txt": "+24 % relativo acumulado (50 % → 62 %, sin equipo)",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "50 → 56 → 62 %",
+   "indic": "Probabilidad manual",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad manual de encuentro",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "+24 % relativo acumulado (50 % → 62 %, sin equipo)",
+   "nota": "",
+   "deps": [
+    "prismaticos_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "+24 % relativo acumulado (50 % → 62 %, sin equipo)"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "ornito_1",
+   "nombre": "Ornitología básica",
+   "familia": "Ornitología",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 85,
+   "conocimiento": 65,
+   "efecto": "Peso relativo de aves: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de aves: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de aves: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "nota": "",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de aves: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "paleontologia_1",
+   "nombre": "Paleontología básica",
+   "familia": "Paleontología",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 100,
+   "conocimiento": 70,
+   "efecto": "Por viaje, tirada extra: 6 % fragmento fósil o 0,5 % diente (antes 24 % y 2,5 %). Propietarios previos conservan el efecto anterior hasta su primera visita a Norteamérica.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Por viaje, tirada extra: 24 % fragmento fósil o 2,5 % diente (además del botín h",
+   "just": "Reducción considerable (−75 % / −80 %) del hallazgo fósil antes de Norteamérica (decisión aprobada). La tabla de botín de Alpes y reconocimientos africanos añade fragmentos aparte: medir en E.7",
+   "estado": "Histórico",
+   "clase": "Ajustar efecto",
+   "prueba": "Con un perfil previo, el efecto anterior persiste hasta la primera visita a Norteamérica; con perfil nuevo, tasas 6 % / 0,5 %",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Por viaje, tirada extra: 24 % fragmento fósil o 2,5 % diente (además del botín habitual).",
+   "nota": "Reducción considerable (−75 % / −80 %) del hallazgo fósil antes de Norteamérica (decisión aprobada). La tabla de botín de Alpes y reconocimientos africanos añade fragmentos aparte: medir en E.7",
+   "deps": [
+    "astillero"
+   ],
+   "magnitud": {
+    "op": "set",
+    "param": "voyage.fossilExtra",
+    "fragment": 0.06,
+    "tooth": 0.005,
+    "legacy": "efecto anterior hasta la primera visita a Norteamérica"
+   },
+   "complejidad": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "grupos_1",
+   "nombre": "Observación en grupo I",
+   "familia": "Precisión",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 90,
+   "conocimiento": 70,
+   "efecto": "10 % de registrar una segunda especie por búsqueda manual.",
+   "afect": "Búsqueda manual (segunda y tercera especie)",
+   "excl": "Búsqueda automática",
+   "acum": "Sustitutiva por nivel",
+   "limite": "—",
+   "utilidad_txt": "10 % de registrar una segunda especie por búsqueda manual.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Probabilidades por nivel",
+   "indic": "Especies por búsqueda",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda manual (segunda y tercera especie)",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "10 % de registrar una segunda especie por búsqueda manual.",
+   "nota": "",
+   "deps": [
+    "prismaticos_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "10 % de registrar una segunda especie por búsqueda manual."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "sociedad_1",
+   "nombre": "Gestión de subvenciones",
+   "familia": "Sociedad",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 130,
+   "conocimiento": 110,
+   "efecto": "+25% libras al solicitar subvención",
+   "afect": "Conversión £ → conocimiento y subvenciones",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "Tamaño de lote",
+   "utilidad_txt": "+25% libras al solicitar subvención",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Lote correcto; sin pérdida",
+   "indic": "£ y conocimiento por operación",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Conversión £ → conocimiento y subvenciones",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "+25% libras al solicitar subvención",
+   "nota": "",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "+25% libras al solicitar subvención"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "sociedad_2",
+   "nombre": "Catálogo de notas",
+   "familia": "Sociedad",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 220,
+   "conocimiento": 180,
+   "efecto": "+50% libras al canjear notas de campo",
+   "afect": "Conversión £ → conocimiento y subvenciones",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "Tamaño de lote",
+   "utilidad_txt": "+50% libras al canjear notas de campo",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Lote correcto; sin pérdida",
+   "indic": "£ y conocimiento por operación",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Conversión £ → conocimiento y subvenciones",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "+50% libras al canjear notas de campo",
+   "nota": "",
+   "deps": [
+    "sociedad_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "+50% libras al canjear notas de campo"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "metodo_3",
+   "nombre": "Método de rastreo III",
+   "familia": "Automatización",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 140,
+   "conocimiento": 120,
+   "efecto": "Intervalo (s) 1.5",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Intervalo (s) 1.5",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Intervalo (s) 1.5",
+   "nota": "",
+   "deps": [
+    "metodo_2"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Intervalo (s) 1.5"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "capacitacion_2",
+   "nombre": "Capacitación profesional II",
+   "familia": "Ayudantes",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 110,
+   "conocimiento": 90,
+   "efecto": "+16 % relativo total por capacitación; comparte límite +45 % con ayudantes",
+   "afect": "Probabilidad de encuentro automática",
+   "excl": "Búsqueda manual",
+   "acum": "Aditiva hasta +45 % relativo con capacitación",
+   "limite": "Tope de ayudantes por etapa",
+   "utilidad_txt": "+16 % relativo total por capacitación; comparte límite +45 % con ayudantes",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Tope y bono combinado respetan los límites",
+   "indic": "Probabilidad efectiva y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad de encuentro automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "+16 % relativo total por capacitación; comparte límite +45 % con ayudantes",
+   "nota": "",
+   "deps": [
+    "capacitacion_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "+16 % relativo total por capacitación; comparte límite +45 % con ayudantes"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_auxiliar_1",
+   "nombre": "Auxiliares regionales",
+   "familia": "Ayudantes",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 520,
+   "conocimiento": 380,
+   "efecto": "Sube el tope de ayudantes de 4 a 6",
+   "afect": "Probabilidad de encuentro automática",
+   "excl": "Búsqueda manual",
+   "acum": "Aditiva hasta +45 % relativo con capacitación",
+   "limite": "Tope de ayudantes por etapa",
+   "utilidad_txt": "Sube el tope de ayudantes de 4 a 6",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Mantener",
+   "prueba": "Tope y bono combinado respetan los límites",
+   "indic": "Probabilidad efectiva y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad de encuentro automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Sube el tope de ayudantes de 4 a 6",
+   "nota": "",
+   "deps": [
+    "capacitacion_2",
+    "n_auxiliar_0"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Sube el tope de ayudantes de 4 a 6"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "africa_1",
+   "nombre": "Estudios cartográficos de África",
+   "familia": "Cartografía",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 1200,
+   "conocimiento": 900,
+   "efecto": "Investiga África; requiere conservar el Mapa de África. Preparación acumulativa fabricada (no se consume): Brújula de latón.",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Investiga África; requiere conservar el Mapa de África. Preparación acumulativa ",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Investiga África; requiere conservar el Mapa de África. Preparación acumulativa fabricada (no se consume): Brújula de latón.",
+   "nota": "",
+   "deps": [
+    "asia_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Investiga África; requiere conservar el Mapa de África. Preparación acumulativa fabricada (no se consume): Brújula de latón."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_cart_af",
+   "nombre": "Informes de las rutas caravaneras",
+   "familia": "Cartografía",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 155,
+   "conocimiento": 115,
+   "efecto": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Ajustar coste",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "T1",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "nota": "",
+   "deps": [
+    "n_caravana_1",
+    "asia_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Mejora opcional de ruta dirigida en 2 puntos porcentuales"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_caravana_1",
+   "nombre": "Caravana regional",
+   "familia": "Comercio",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 390,
+   "conocimiento": 290,
+   "efecto": "−10 % del coste en libras de las rutas comerciales de 4 h y 8 h.",
+   "afect": "Rutas comerciales de 4 h y 8 h",
+   "excl": "Rutas de 12 h y 24 h; mercado; trueques",
+   "acum": "No acumulable",
+   "limite": "—",
+   "utilidad_txt": "Reduce el coste de rutas de uso frecuente",
+   "just": "Sustituye una comparación de rendimientos por un ahorro verificable",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Coste de ruta 4 h y 8 h = 0,9 × base; 12 h y 24 h sin cambio",
+   "indic": "Beneficio neto de la Caravana por hora",
+   "tier": "T2",
+   "evento": "onTradeStart",
+   "predicado": "Rutas comerciales de 4 h y 8 h",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Comparar rendimientos regionales",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "mul",
+    "param": "trade.routeCost",
+    "value": 0.9,
+    "scope": [
+     "4h",
+     "8h"
+    ]
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_equip_2",
+   "nombre": "Sastrería de viaje · chaqueta",
+   "familia": "Equipamiento",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 390,
+   "conocimiento": 290,
+   "efecto": "Habilita la receta `exploration_jacket`.",
+   "afect": "Fabricación de la prenda",
+   "excl": "Objetos clave",
+   "acum": "Una vez",
+   "limite": "Una prenda en Torso",
+   "utilidad_txt": "Nueva receta (−duración de expediciones propias)",
+   "just": "Reemplaza la comparación de prismáticos y brújula",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Receta presente tras la compra y la visita a Asia",
+   "indic": "Uso de la prenda por perfil",
+   "tier": "T2",
+   "evento": "onCraft",
+   "predicado": "Fabricación de la prenda",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Comparar prismáticos y brújula",
+   "nota": "",
+   "deps": [
+    "n_equip_1"
+   ],
+   "magnitud": {
+    "op": "unlock",
+    "param": "recipe.exploration_jacket",
+    "value": true,
+    "recipeLevel": 1
+   },
+   "complejidad": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "id": "etologia_1",
+   "nombre": "Etología básica",
+   "familia": "Etología",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 100,
+   "conocimiento": 75,
+   "efecto": "Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %.",
+   "nota": "",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_conducta_1",
+   "nombre": "Registro de conducta",
+   "familia": "Etología",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 845,
+   "conocimiento": 635,
+   "efecto": "+25 % relativo a la probabilidad de registrar una observación de alimentación en encuentros manuales.",
+   "afect": "Evidencia de alimentación (etapa IV)",
+   "excl": "Búsqueda automática; evidencias de ejemplar especial",
+   "acum": "No acumulable",
+   "limite": "Probabilidad ≤ 1",
+   "utilidad_txt": "Mejora el registro conductual",
+   "just": "Beneficio concreto sobre un requisito de etapa IV; VERIFICAR el parámetro actual",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "La probabilidad sube un 25 % relativo; el parámetro actual debe leerse del motor antes de fijarlo",
+   "indic": "Observaciones de alimentación por hora",
+   "tier": "T3",
+   "evento": "onNotebookAction",
+   "predicado": "Evidencia de alimentación (etapa IV)",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "etologia_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "notebook.feedingEvidenceProb",
+    "value": 1.25,
+    "scope": "búsqueda manual"
+   },
+   "complejidad": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "n_herbario_1",
+   "nombre": "Herbario de campo",
+   "familia": "Expediciones",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 390,
+   "conocimiento": 290,
+   "efecto": "+1 tirada de material vegetal en las expediciones de modo botánica.",
+   "afect": "Modo botánica",
+   "excl": "Otros modos",
+   "acum": "No acumulable",
+   "limite": "+1",
+   "utilidad_txt": "Mejor acceso a materiales",
+   "just": "Da identidad a un modo ya existente de nivel 2 de Astillero",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Una tirada más solo en botánica",
+   "indic": "Materiales vegetales por expedición",
+   "tier": "T2",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Modo botánica",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "astillero"
+   ],
+   "magnitud": {
+    "op": "add",
+    "param": "voyage.botanicRolls",
+    "value": 1,
+    "scope": "modo botanica"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "flota_1",
+   "nombre": "Segundo destacamento",
+   "familia": "Logística",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 260,
+   "conocimiento": 220,
+   "efecto": "Permite una expedición adicional simultánea",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Permite una expedición adicional simultánea",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Parcial: el nivel del Astillero ya concede +1 expedición simultánea (capacityBonus). Mantener por derecho adquirido y tratar al diseñar los niveles (D-D3-06)",
+   "efecto_anterior": "Permite una expedición adicional simultánea",
+   "nota": "",
+   "deps": [
+    "rutas_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite una expedición adicional simultánea"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_logistica_1",
+   "nombre": "Aprovisionamiento por mayor",
+   "familia": "Logística",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 845,
+   "conocimiento": 635,
+   "efecto": "−10 % del coste en libras de las expediciones en modo normal.",
+   "afect": "Expediciones normales",
+   "excl": "Modos botánica, reconocimiento, oceanográfica, arqueológica y extraordinaria; Caravana",
+   "acum": "No acumulable",
+   "limite": "—",
+   "utilidad_txt": "Reduce el gasto de una actividad muy frecuente",
+   "just": "Complementa a `casco_1` (tiempo) con coste; no toca premios",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Coste de Norte 90 → 81; premio igual",
+   "indic": "Beneficio neto de expedición",
+   "tier": "T3",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Expediciones normales",
+   "redundancia": "Interacción con `casco_1` y el nivel de Astillero: tiempo y coste son ejes distintos",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "astillero"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "voyage.cost",
+    "value": 0.9,
+    "scope": "modo normal"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "economia_museo_1",
+   "nombre": "Economía científica del Museo",
+   "familia": "Museología",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 260,
+   "conocimiento": 180,
+   "efecto": "Aumenta en 15 % el ingreso periódico de exposiciones.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Aumenta en 15 % el ingreso periódico de exposiciones.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Aumenta en 15 % el ingreso periódico de exposiciones.",
+   "nota": "",
+   "deps": [
+    "gabinete_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Aumenta en 15 % el ingreso periódico de exposiciones."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_paleo_cons",
+   "nombre": "Conservación de campo",
+   "familia": "Paleontología",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 390,
+   "conocimiento": 290,
+   "efecto": "Los fragmentos fósiles hallados antes de visitar Norteamérica se guardan en una reserva (hasta 20) y se entregan 1:1 en la primera excavación recogida.",
+   "afect": "Fragmentos de hallazgos de expedición",
+   "excl": "Dientes, huellas, garras, cráneos; no abre Excavaciones",
+   "acum": "No acumulable",
+   "limite": "Reserva ≤ 20",
+   "utilidad_txt": "Conserva materiales (Bloque I)",
+   "just": "Da sentido a conservar los hallazgos reducidos antes de Norteamérica",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "La reserva no supera 20; no se puede excavar antes de la visita; migración conserva fragmentos existentes",
+   "indic": "Fragmentos conservados por jugador",
+   "tier": "T2",
+   "evento": "onReconstruction",
+   "predicado": "Fragmentos de hallazgos de expedición",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "paleontologia_1"
+   ],
+   "magnitud": {
+    "op": "unlock",
+    "param": "paleo.fieldReserve",
+    "cap": 20,
+    "convertOn": "primera excavación recogida"
+   },
+   "complejidad": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "grupos_2",
+   "nombre": "Observación en grupo II",
+   "familia": "Precisión",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 170,
+   "conocimiento": 125,
+   "efecto": "20 % de registrar una segunda especie por búsqueda manual.",
+   "afect": "Búsqueda manual (segunda y tercera especie)",
+   "excl": "Búsqueda automática",
+   "acum": "Sustitutiva por nivel",
+   "limite": "—",
+   "utilidad_txt": "20 % de registrar una segunda especie por búsqueda manual.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Probabilidades por nivel",
+   "indic": "Especies por búsqueda",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda manual (segunda y tercera especie)",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "20 % de registrar una segunda especie por búsqueda manual.",
+   "nota": "",
+   "deps": [
+    "grupos_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "20 % de registrar una segunda especie por búsqueda manual."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "fondos_x10",
+   "nombre": "Fondos científicos II · ×10",
+   "familia": "Sociedad",
+   "etapa": "Asia",
+   "visita": "Asia",
+   "libras": 250,
+   "conocimiento": 150,
+   "efecto": "Permite aportes de £1.000 → 700 conocimiento en una operación",
+   "afect": "Conversión £ → conocimiento y subvenciones",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "Tamaño de lote",
+   "utilidad_txt": "Permite aportes de £1.000 → 700 conocimiento en una operación",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Lote correcto; sin pérdida",
+   "indic": "£ y conocimiento por operación",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Conversión £ → conocimiento y subvenciones",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Permite aportes de £1.000 → 700 conocimiento en una operación",
+   "nota": "",
+   "deps": [
+    "fondos_x1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite aportes de £1.000 → 700 conocimiento en una operación"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "metodo_4",
+   "nombre": "Método de rastreo IV",
+   "familia": "Automatización",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 220,
+   "conocimiento": 180,
+   "efecto": "Intervalo (s) 1",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Intervalo (s) 1",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Intervalo (s) 1",
+   "nota": "",
+   "deps": [
+    "metodo_3"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Intervalo (s) 1"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_auxiliar_2",
+   "nombre": "Ayudantes de campo africanos",
+   "familia": "Ayudantes",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 540,
+   "conocimiento": 405,
+   "efecto": "Sube el tope de ayudantes de 6 a 8",
+   "afect": "Probabilidad de encuentro automática",
+   "excl": "Búsqueda manual",
+   "acum": "Aditiva hasta +45 % relativo con capacitación",
+   "limite": "Tope de ayudantes por etapa",
+   "utilidad_txt": "Sube el tope de ayudantes de 6 a 8",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Mantener",
+   "prueba": "Tope y bono combinado respetan los límites",
+   "indic": "Probabilidad efectiva y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad de encuentro automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Sube el tope de ayudantes de 6 a 8",
+   "nota": "",
+   "deps": [
+    "n_auxiliar_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Sube el tope de ayudantes de 6 a 8"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "norteamerica_1",
+   "nombre": "Cartografía de Norteamérica",
+   "familia": "Cartografía",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 2800,
+   "conocimiento": 2400,
+   "efecto": "Habilita Norteamérica; requiere mapa completo y navegación atlántica. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico.",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Habilita Norteamérica; requiere mapa completo y navegación atlántica. Preparació",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Habilita Norteamérica; requiere mapa completo y navegación atlántica. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico.",
+   "nota": "",
+   "deps": [
+    "nuevo_mundo_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Habilita Norteamérica; requiere mapa completo y navegación atlántica. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "censo_campo_2",
+   "nombre": "Censo poblacional II",
+   "familia": "Censos",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 430,
+   "conocimiento": 340,
+   "efecto": "×3 avistamientos de la misma especie en búsquedas manuales.",
+   "afect": "Avistamientos de la misma especie",
+   "excl": "—",
+   "acum": "Sustitutiva por nivel",
+   "limite": "Cupo por especie y hora",
+   "utilidad_txt": "×3 avistamientos de la misma especie en búsquedas manuales.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Cupo se respeta",
+   "indic": "Avistamientos por búsqueda",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Avistamientos de la misma especie",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "×3 avistamientos de la misma especie en búsquedas manuales.",
+   "nota": "",
+   "deps": [
+    "censo_campo_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "×3 avistamientos de la misma especie en búsquedas manuales."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_equip_3",
+   "nombre": "Sastrería impermeable",
+   "familia": "Equipamiento",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 435,
+   "conocimiento": 325,
+   "efecto": "Habilita la receta `waterproof_coat`.",
+   "afect": "Fabricación de la prenda",
+   "excl": "Objetos clave",
+   "acum": "Una vez",
+   "limite": "Una prenda en Torso",
+   "utilidad_txt": "Nueva receta (+10 % premio de expedición)",
+   "just": "Reubicada de Sudamérica a África para que el Impermeable llegue antes del Atlántico",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Receta presente tras la compra y la visita a África",
+   "indic": "Premio de expedición por prenda",
+   "tier": "T2",
+   "evento": "onCraft",
+   "predicado": "Fabricación de la prenda",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Comparar capucha y morral",
+   "nota": "",
+   "deps": [
+    "n_equip_2"
+   ],
+   "magnitud": {
+    "op": "unlock",
+    "param": "recipe.waterproof_coat",
+    "value": true,
+    "recipeLevel": 1
+   },
+   "complejidad": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "id": "etologia_2",
+   "nombre": "Etología media",
+   "familia": "Etología",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 235,
+   "conocimiento": 185,
+   "efecto": "Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,5 %.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,5 %.",
+   "nota": "",
+   "deps": [
+    "etologia_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,5 %."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "herpeto_1",
+   "nombre": "Herpetología básica",
+   "familia": "Herpetología",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 85,
+   "conocimiento": 65,
+   "efecto": "Peso relativo de reptiles y anfibios: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de reptiles y anfibios: poco común ×1,12, raro ×1,30 y muy raro ×1",
+   "just": "Asia tiene 7 especies no comunes de reptiles y anfibios; África 26. Se compra tras visitar África",
+   "estado": "Histórico",
+   "clase": "Reubicar",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de reptiles y anfibios: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "nota": "Asia tiene 7 especies no comunes de reptiles y anfibios; África 26. Se compra tras visitar África",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de reptiles y anfibios: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "masto_2",
+   "nombre": "Mastozoología media",
+   "familia": "Mastozoología",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 185,
+   "conocimiento": 155,
+   "efecto": "Peso relativo de mamíferos: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de mamíferos: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de mamíferos: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "nota": "",
+   "deps": [
+    "masto_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de mamíferos: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "nuevo_mundo_1",
+   "nombre": "Navegación al Nuevo Mundo",
+   "familia": "Navegación",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 2200,
+   "conocimiento": 1800,
+   "efecto": "Permite viajes atlánticos, exige Cuadrante transatlántico.",
+   "afect": "Rutas de expedición",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Permite viajes atlánticos, exige Cuadrante transatlántico.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Rutas aparecen tras la compra",
+   "indic": "Rutas disponibles",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Rutas de expedición",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Permite viajes atlánticos, exige Cuadrante transatlántico.",
+   "nota": "",
+   "deps": [
+    "africa_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite viajes atlánticos, exige Cuadrante transatlántico."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_turnos_1",
+   "nombre": "Guardias nocturnas",
+   "familia": "Observación",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 940,
+   "conocimiento": 705,
+   "efecto": "+15 % relativo a la probabilidad de encuentro en búsquedas manuales del turno nocturno.",
+   "afect": "Búsqueda manual nocturna",
+   "excl": "Búsqueda automática; tiradas de relicto",
+   "acum": "No acumulable",
+   "limite": "Probabilidad ≤ 0,96",
+   "utilidad_txt": "Favorece un turno que hoy se juega poco",
+   "just": "Prepara la modalidad nocturna de E.6 sin multiplicar relictos",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "La probabilidad nocturna sube un 15 % relativo; los relictos no cambian",
+   "indic": "Encuentros nocturnos por sesión",
+   "tier": "T3",
+   "evento": "onManualSearch",
+   "predicado": "Búsqueda manual nocturna",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "prismaticos_2"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "encounter.manualProb",
+    "value": 1.15,
+    "scope": "turno nocturno",
+    "cap": 0.96
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "grupos_3",
+   "nombre": "Observación en grupo III",
+   "familia": "Precisión",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 300,
+   "conocimiento": 240,
+   "efecto": "25 % de dos especies y 5 % de tres especies por búsqueda manual.",
+   "afect": "Búsqueda manual (segunda y tercera especie)",
+   "excl": "Búsqueda automática",
+   "acum": "Sustitutiva por nivel",
+   "limite": "—",
+   "utilidad_txt": "25 % de dos especies y 5 % de tres especies por búsqueda manual.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Probabilidades por nivel",
+   "indic": "Especies por búsqueda",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda manual (segunda y tercera especie)",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "25 % de dos especies y 5 % de tres especies por búsqueda manual.",
+   "nota": "",
+   "deps": [
+    "grupos_2"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "25 % de dos especies y 5 % de tres especies por búsqueda manual."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_prosp_1",
+   "nombre": "Muestreo sistemático",
+   "familia": "Prospecciones",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 435,
+   "conocimiento": 325,
+   "efecto": "+1 tirada de material en las prospecciones regional y geológica.",
+   "afect": "Prospecciones regional y geológica",
+   "excl": "Especializada; pistas de relictos (se mantienen)",
+   "acum": "No acumulable",
+   "limite": "+1",
+   "utilidad_txt": "Mejor obtención de materiales",
+   "just": "Sustituye un filtro de familias por un beneficio de material",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Las dos prospecciones dan una tirada más; las pistas de relicto no cambian",
+   "indic": "Materiales por prospección",
+   "tier": "T2",
+   "evento": "onSurveyStart/onSurveySettle",
+   "predicado": "Prospecciones regional y geológica",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Filtrar familias regionales",
+   "nota": "",
+   "deps": [],
+   "magnitud": {
+    "op": "add",
+    "param": "survey.materialRolls",
+    "value": 1,
+    "scope": [
+     "regional",
+     "geologica"
+    ]
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_prosp_2",
+   "nombre": "Perfilado geológico",
+   "familia": "Prospecciones",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 940,
+   "conocimiento": 705,
+   "efecto": "−15 % de duración en prospecciones geológica y especializada.",
+   "afect": "Prospecciones geológica y especializada",
+   "excl": "Regional; prospecciones de relictos",
+   "acum": "Multiplicativo con el nivel de instalación; factor total no menor de 0,6",
+   "limite": "Factor total ≥ 0,6",
+   "utilidad_txt": "Reduce duración",
+   "just": "Sustituye un filtro de minerales",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Duración geológica 2.400 s → 2.040 s sin nivel; con L4 (0,8) → 1.632 s",
+   "indic": "Prospecciones por día",
+   "tier": "T3",
+   "evento": "onSurveyStart/onSurveySettle",
+   "predicado": "Prospecciones geológica y especializada",
+   "redundancia": "Interacción con el nivel de Prospecciones (×0,8): factor total no menor de 0,6",
+   "efecto_anterior": "Filtrar minerales pendientes",
+   "nota": "",
+   "deps": [
+    "n_prosp_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "survey.duration",
+    "value": 0.85,
+    "scope": [
+     "geologica",
+     "especializada"
+    ],
+    "floor_total_factor": 0.6
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "relictos_1",
+   "nombre": "Archivos de historia natural",
+   "familia": "Prospecciones",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 340,
+   "conocimiento": 250,
+   "efecto": "Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al investigar, registra un indicio si hay un expediente accesible.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al i",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Parcial: el nivel de Prospecciones ya da capacidad; el nodo añade el indicio. Mantener (no tocar relictos)",
+   "efecto_anterior": "Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al investigar, registra un indicio si hay un expediente accesible.",
+   "nota": "",
+   "deps": [
+    "gabinete_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al investigar, registra un indicio si hay un expediente accesible."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "relictos_2",
+   "nombre": "Rastreo de poblaciones singulares",
+   "familia": "Prospecciones",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 550,
+   "conocimiento": 420,
+   "efecto": "Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un ",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible.",
+   "nota": "",
+   "deps": [
+    "relictos_1",
+    "etologia_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "fondos_x100",
+   "nombre": "Fondos científicos III · ×100",
+   "familia": "Sociedad",
+   "etapa": "África",
+   "visita": "África",
+   "libras": 1200,
+   "conocimiento": 650,
+   "efecto": "Permite aportes de £10.000 → 7.000 conocimiento en una operación",
+   "afect": "Conversión £ → conocimiento y subvenciones",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "Tamaño de lote",
+   "utilidad_txt": "Permite aportes de £10.000 → 7.000 conocimiento en una operación",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Lote correcto; sin pérdida",
+   "indic": "£ y conocimiento por operación",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Conversión £ → conocimiento y subvenciones",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Permite aportes de £10.000 → 7.000 conocimiento en una operación",
+   "nota": "",
+   "deps": [
+    "fondos_x10"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite aportes de £10.000 → 7.000 conocimiento en una operación"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "grupos_auto_1",
+   "nombre": "Patrullas de observación",
+   "familia": "Automatización",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 640,
+   "conocimiento": 490,
+   "efecto": "Permite grupos automáticos: 12 % de dos especies y 2 % de tres (si hay suficientes).",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Permite grupos automáticos: 12 % de dos especies y 2 % de tres (si hay suficient",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Permite grupos automáticos: 12 % de dos especies y 2 % de tres (si hay suficientes).",
+   "nota": "",
+   "deps": [
+    "grupos_3",
+    "metodo_2"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite grupos automáticos: 12 % de dos especies y 2 % de tres (si hay suficientes)."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "metodo_5",
+   "nombre": "Método de rastreo 5",
+   "familia": "Automatización",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 480,
+   "conocimiento": 360,
+   "efecto": "Intervalo (s) 0.75",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Intervalo (s) 0.75",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Intervalo (s) 0.75",
+   "nota": "",
+   "deps": [
+    "metodo_4"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Intervalo (s) 0.75"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_auxiliar_3",
+   "nombre": "Naturalistas de la frontera",
+   "familia": "Ayudantes",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 945,
+   "conocimiento": 720,
+   "efecto": "Tope de ayudantes de 8 a 10",
+   "afect": "Probabilidad de encuentro automática",
+   "excl": "Búsqueda manual",
+   "acum": "Aditiva hasta +45 % relativo con capacitación",
+   "limite": "Tope de ayudantes por etapa",
+   "utilidad_txt": "Tope de ayudantes de 8 a 10",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Mantener",
+   "prueba": "Tope y bono combinado respetan los límites",
+   "indic": "Probabilidad efectiva y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Probabilidad de encuentro automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Tope de ayudantes de 8 a 10",
+   "nota": "",
+   "deps": [
+    "n_auxiliar_2"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Tope de ayudantes de 8 a 10"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_cart_sa",
+   "nombre": "Cartas del istmo",
+   "familia": "Cartografía",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 190,
+   "conocimiento": 140,
+   "efecto": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Ajustar coste",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "T1",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "nota": "",
+   "deps": [
+    "norteamerica_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Mejora opcional de ruta dirigida en 2 puntos porcentuales"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "sudamerica_1",
+   "nombre": "Cartografía de Sudamérica",
+   "familia": "Cartografía",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 3400,
+   "conocimiento": 3000,
+   "efecto": "Extiende la cartografía del Nuevo Mundo hacia el sur. Cada región exige prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión. Cartografía permanente: Mapa de Sudamérica. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Extiende la cartografía del Nuevo Mundo hacia el sur. Cada región exige prestigi",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Extiende la cartografía del Nuevo Mundo hacia el sur. Cada región exige prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión. Cartografía permanente: Mapa de Sudamérica. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "nota": "",
+   "deps": [
+    "norteamerica_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Extiende la cartografía del Nuevo Mundo hacia el sur. Cada región exige prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión. Cartografía permanente: Mapa de Sudamérica. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_equip_4",
+   "nombre": "Equipo de expedición avanzada",
+   "familia": "Equipamiento",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 1040,
+   "conocimiento": 780,
+   "efecto": "Habilita la receta `advanced_expedition_coat`.",
+   "afect": "Fabricación de la prenda",
+   "excl": "Objetos clave",
+   "acum": "Una vez",
+   "limite": "Una prenda en Torso",
+   "utilidad_txt": "Nueva receta (1 tirada ordinaria adicional)",
+   "just": "Reubicada de Oceanía a Norteamérica; sustituye una comparación de sombrero y telescopio",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Receta presente tras la compra y la visita a Norteamérica",
+   "indic": "Tiradas adicionales por expedición",
+   "tier": "T3",
+   "evento": "onCraft",
+   "predicado": "Fabricación de la prenda",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Comparar sombrero académico y telescopio",
+   "nota": "",
+   "deps": [
+    "n_equip_3"
+   ],
+   "magnitud": {
+    "op": "unlock",
+    "param": "recipe.advanced_expedition_coat",
+    "value": true,
+    "recipeLevel": 1
+   },
+   "complejidad": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "id": "n_series_1",
+   "nombre": "Series de observación",
+   "familia": "Métodos científicos",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 1040,
+   "conocimiento": 780,
+   "efecto": "Los avistamientos de especies ya publicadas (etapa V) otorgan +25 % de conocimiento.",
+   "afect": "Conocimiento por avistamiento",
+   "excl": "Especies no publicadas; evidencias",
+   "acum": "No acumulable",
+   "limite": "Respeta el cupo de 100 por especie y hora",
+   "utilidad_txt": "Mejora el tratamiento de observaciones repetidas",
+   "just": "Da valor a las observaciones tras la publicación; VERIFICAR con E.5 el efecto sobre el conocimiento",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Conocimiento por avistamiento de especie publicada ×1,25; cupo horario sin cambio",
+   "indic": "Conocimiento por hora",
+   "tier": "T3",
+   "evento": "onSighting",
+   "predicado": "Conocimiento por avistamiento",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "censo_campo_2"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "knowledge.perSighting",
+    "value": 1.25,
+    "scope": "especies con monografía publicada"
+   },
+   "complejidad": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "excavaciones_1",
+   "nombre": "Excavaciones coordinadas",
+   "familia": "Paleontología",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 255,
+   "conocimiento": 205,
+   "efecto": "Permite 2 yacimientos simultáneos y añade 1 fragmento fósil garantizado en cada excavación.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Permite 2 yacimientos simultáneos y añade 1 fragmento fósil garantizado en cada ",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Parcial: el nivel de Excavaciones ya da capacidad; el nodo añade el fragmento garantizado. Mantener",
+   "efecto_anterior": "Permite 2 yacimientos simultáneos y añade 1 fragmento fósil garantizado en cada excavación.",
+   "nota": "",
+   "deps": [
+    "paleontologia_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite 2 yacimientos simultáneos y añade 1 fragmento fósil garantizado en cada excavación."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_montaje_na",
+   "nombre": "Piezas compartidas",
+   "familia": "Paleontología",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 1040,
+   "conocimiento": 780,
+   "efecto": "−15 % de fragmentos fósiles necesarios por reconstrucción (redondeo hacia arriba, mínimo 1 por pieza).",
+   "afect": "Reconstrucciones",
+   "excl": "Cráneos, dientes, huellas y garras; reconstrucciones únicas",
+   "acum": "No acumulable",
+   "limite": "Mínimo 1 por pieza",
+   "utilidad_txt": "Reduce pérdidas de material",
+   "just": "Sustituye una planificación informativa; coordinar con BAL-01E.7",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Una reconstrucción de 20 fragmentos pide 17; cráneos sin cambio. No habilita reconstrucciones antes de Norteamérica",
+   "indic": "Excavaciones por reconstrucción",
+   "tier": "T3",
+   "evento": "onReconstruction",
+   "predicado": "Reconstrucciones",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Planificar montajes con piezas compartidas",
+   "nota": "",
+   "deps": [
+    "preparacion_fosiles_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "paleo.fragmentCost",
+    "value": 0.85,
+    "scope": "ingrediente fossil_fragment"
+   },
+   "complejidad": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "paleontologia_2",
+   "nombre": "Paleontología media",
+   "familia": "Paleontología",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 195,
+   "conocimiento": 145,
+   "efecto": "Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo.",
+   "nota": "",
+   "deps": [
+    "paleontologia_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "preparacion_fosiles_1",
+   "nombre": "Laboratorio de fósiles",
+   "familia": "Paleontología",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 430,
+   "conocimiento": 340,
+   "efecto": "Añade 10 puntos porcentuales a huellas fosilizadas y 5 puntos a garras fósiles en excavaciones.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Añade 10 puntos porcentuales a huellas fosilizadas y 5 puntos a garras fósiles e",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Añade 10 puntos porcentuales a huellas fosilizadas y 5 puntos a garras fósiles en excavaciones.",
+   "nota": "",
+   "deps": [
+    "excavaciones_1",
+    "paleontologia_2"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Añade 10 puntos porcentuales a huellas fosilizadas y 5 puntos a garras fósiles en excavaciones."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "censo_auto_1",
+   "nombre": "Censo automatizado",
+   "familia": "Automatización",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 780,
+   "conocimiento": 590,
+   "efecto": "Autoriza censos automáticos ×2, con límite por especie y hora.",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Autoriza censos automáticos ×2, con límite por especie y hora.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Autoriza censos automáticos ×2, con límite por especie y hora.",
+   "nota": "",
+   "deps": [
+    "censo_campo_2",
+    "metodo_3"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Autoriza censos automáticos ×2, con límite por especie y hora."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "metodo_6",
+   "nombre": "Método de rastreo 6",
+   "familia": "Automatización",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 850,
+   "conocimiento": 640,
+   "efecto": "Intervalo (s) 0.5",
+   "afect": "Búsqueda automática",
+   "excl": "Búsqueda manual; expediciones",
+   "acum": "Sustitutiva (el intervalo más rápido comprado)",
+   "limite": "Intervalo mínimo 0,5 s; cupo 100 por especie y hora; 8 h sin conexión",
+   "utilidad_txt": "Intervalo (s) 0.5",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Mantener",
+   "prueba": "Intervalo = valor; cupo y límite offline sin cambio",
+   "indic": "Intentos por hora y conocimiento por hora",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Búsqueda automática",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Intervalo (s) 0.5",
+   "nota": "",
+   "deps": [
+    "metodo_5"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Intervalo (s) 0.5"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_cart_oc",
+   "nombre": "Cartas del Pacífico",
+   "familia": "Cartografía",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 210,
+   "conocimiento": 160,
+   "efecto": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Ajustar coste",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "T1",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "nota": "",
+   "deps": [
+    "sudamerica_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Mejora opcional de ruta dirigida en 2 puntos porcentuales"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "oceania_1",
+   "nombre": "Cartografía de Oceanía",
+   "familia": "Cartografía",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 3800,
+   "conocimiento": 3400,
+   "efecto": "Rutas del Pacífico; prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión, Sombrero académico. Cartografía permanente: Mapa de Oceanía. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Rutas del Pacífico; prestigio acumulado, sin consumirlo. Preparación acumulativa",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Rutas del Pacífico; prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión, Sombrero académico. Cartografía permanente: Mapa de Oceanía. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "nota": "",
+   "deps": [
+    "sudamerica_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Rutas del Pacífico; prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión, Sombrero académico. Cartografía permanente: Mapa de Oceanía. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "herpeto_2",
+   "nombre": "Herpetología media",
+   "familia": "Herpetología",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 185,
+   "conocimiento": 155,
+   "efecto": "Peso relativo de reptiles y anfibios: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de reptiles y anfibios: poco común ×1,25, raro ×1,65 y muy raro ×1",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de reptiles y anfibios: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "nota": "",
+   "deps": [
+    "herpeto_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de reptiles y anfibios: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "ornito_2",
+   "nombre": "Ornitología media",
+   "familia": "Ornitología",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 185,
+   "conocimiento": 155,
+   "efecto": "Peso relativo de aves: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de aves: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de aves: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "nota": "",
+   "deps": [
+    "ornito_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de aves: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "paleontologia_3",
+   "nombre": "Paleontología avanzada",
+   "familia": "Paleontología",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 370,
+   "conocimiento": 280,
+   "efecto": "Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo.",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo.",
+   "nota": "",
+   "deps": [
+    "paleontologia_2"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_prosp_3",
+   "nombre": "Prospección dirigida",
+   "familia": "Prospecciones",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 1140,
+   "conocimiento": 855,
+   "efecto": "En la prospección especializada se elige una familia de coleccionables; la primera tirada usa peso ×2 para esa familia.",
+   "afect": "Prospección especializada",
+   "excl": "Pistas de relictos; tiradas adicionales",
+   "acum": "No acumulable",
+   "limite": "Una familia por operación",
+   "utilidad_txt": "Nueva decisión de especialización",
+   "just": "Sustituye la selección de una familia pendiente por un efecto real",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Con familia elegida, la primera tirada favorece la familia con peso 2; sin elegir, sin efecto",
+   "indic": "Familias completadas por prospección",
+   "tier": "T3",
+   "evento": "onSurveyStart/onSurveySettle",
+   "predicado": "Prospección especializada",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Seleccionar familia de colección pendiente",
+   "nota": "",
+   "deps": [
+    "n_prosp_2"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "survey.familyWeight",
+    "value": 2.0,
+    "scope": "primera tirada de especializada",
+    "requires": "elección de familia"
+   },
+   "complejidad": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "n_cart_po",
+   "nombre": "Cartas polares",
+   "familia": "Cartografía",
+   "etapa": "Oceanía",
+   "visita": "Oceanía",
+   "libras": 230,
+   "conocimiento": 170,
+   "efecto": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "afect": "Acceso y rutas dirigidas",
+   "excl": "Fragmentos extraordinarios; relictos",
+   "acum": "Una vez",
+   "limite": "Un permiso por continente",
+   "utilidad_txt": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "just": "Mantenido de E.4",
+   "estado": "Nuevo E.4",
+   "clase": "Ajustar coste",
+   "prueba": "Compra sin visita no abre funciones; visita sí",
+   "indic": "Días hasta la primera visita",
+   "tier": "T1",
+   "evento": "onPurchase",
+   "predicado": "Acceso y rutas dirigidas",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Mejora opcional de ruta dirigida en 2 puntos porcentuales",
+   "nota": "",
+   "deps": [
+    "oceania_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Mejora opcional de ruta dirigida en 2 puntos porcentuales"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_exp_oc",
+   "nombre": "Provisiones de largo recorrido",
+   "familia": "Expediciones",
+   "etapa": "Oceanía",
+   "visita": "Oceanía",
+   "libras": 1235,
+   "conocimiento": 925,
+   "efecto": "−20 % del coste en libras de las modalidades Nocturna y Largo recorrido (BAL-01E.6).",
+   "afect": "Modalidades Nocturna y Largo recorrido",
+   "excl": "Breve, intermedia y extendida; Caravana",
+   "acum": "No acumulable",
+   "limite": "—",
+   "utilidad_txt": "Reduce costes de operaciones extendidas",
+   "just": "La modalidad la gestiona la instalación; la investigación solo abarata",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Sin E.6 no tiene efecto: no se compra antes de que existan las modalidades",
+   "indic": "Beneficio neto de la modalidad nocturna",
+   "tier": "T3",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Modalidades Nocturna y Largo recorrido",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Planificar rutas de 12–24 h",
+   "nota": "",
+   "deps": [
+    "oceania_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "voyage.cost",
+    "value": 0.8,
+    "scope": [
+     "nocturna",
+     "largo_recorrido"
+    ],
+    "dependsOn": "BAL-01E.6"
+   },
+   "complejidad": [
+    1,
+    3,
+    6
+   ]
+  },
+  {
+   "id": "n_isla_1",
+   "nombre": "Estudio de islas",
+   "familia": "Expediciones",
+   "etapa": "Oceanía",
+   "visita": "Oceanía",
+   "libras": 1235,
+   "conocimiento": 925,
+   "efecto": "+1 tirada de material en las expediciones a las rutas del Pacífico.",
+   "afect": "Expediciones del Pacífico",
+   "excl": "Otras rutas; fragmentos de mapa",
+   "acum": "No acumulable",
+   "limite": "+1",
+   "utilidad_txt": "Mejora el acceso a materiales de la etapa",
+   "just": "Da a Oceanía una mejora propia; la etapa tenía solo cuatro nodos",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Una tirada más solo en `pacific`; los fragmentos de mapa no cambian",
+   "indic": "Materiales por expedición del Pacífico",
+   "tier": "T3",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Expediciones del Pacífico",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "oceania_1"
+   ],
+   "magnitud": {
+    "op": "add",
+    "param": "voyage.materialRolls",
+    "value": 1,
+    "scope": [
+     "pacific"
+    ]
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "polos_1",
+   "nombre": "Exploración de las regiones polares",
+   "familia": "Expediciones",
+   "etapa": "Oceanía",
+   "visita": "Oceanía",
+   "libras": 4500,
+   "conocimiento": 4000,
+   "efecto": "Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas. Cartografía permanente: Mapa de regiones polares. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabrica",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas. Cartografía permanente: Mapa de regiones polares. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "nota": "",
+   "deps": [
+    "oceania_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas. Cartografía permanente: Mapa de regiones polares. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "ictio_1",
+   "nombre": "Ictiología básica",
+   "familia": "Ictiología",
+   "etapa": "Oceanía",
+   "visita": "Oceanía",
+   "libras": 85,
+   "conocimiento": 65,
+   "efecto": "Peso relativo de peces: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de peces: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "just": "Solo 21 especies no comunes de peces en continentes terrestres; 29 aparecen primero en Océanos",
+   "estado": "Histórico",
+   "clase": "Reubicar",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de peces: poco común ×1,12, raro ×1,30 y muy raro ×1,10.",
+   "nota": "Solo 21 especies no comunes de peces en continentes terrestres; 29 aparecen primero en Océanos",
+   "deps": [
+    "cuaderno_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de peces: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_polo_equip",
+   "nombre": "Campamento polar",
+   "familia": "Equipamiento",
+   "etapa": "Polos",
+   "visita": "Polos",
+   "libras": 1330,
+   "conocimiento": 1000,
+   "efecto": "−15 % de duración en las expediciones polares (`polar`, `antarctic`).",
+   "afect": "Expediciones polares",
+   "excl": "Otras rutas; el Abrigo polar sigue siendo objeto clave",
+   "acum": "No acumulable",
+   "limite": "—",
+   "utilidad_txt": "Reducción de tiempo en las rutas de la etapa",
+   "just": "Sustituye una previsión de insumos informativa",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Duración polar 960 s → 816 s; el Abrigo sigue exigido",
+   "indic": "Expediciones polares por sesión",
+   "tier": "T3",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Expediciones polares",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Prever insumos conjuntos de abrigo y sondeo",
+   "nota": "",
+   "deps": [
+    "polos_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "voyage.duration",
+    "value": 0.85,
+    "scope": [
+     "polar",
+     "antarctic"
+    ]
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_hielo_1",
+   "nombre": "Provisiones polares",
+   "familia": "Logística",
+   "etapa": "Polos",
+   "visita": "Polos",
+   "libras": 1330,
+   "conocimiento": 1000,
+   "efecto": "−15 % del coste en libras de las expediciones polares (`polar`, `antarctic`).",
+   "afect": "Expediciones polares",
+   "excl": "Otras rutas",
+   "acum": "No acumulable",
+   "limite": "—",
+   "utilidad_txt": "Reduce el coste del tramo más caro",
+   "just": "Complementa `n_polo_equip` (tiempo) con coste; da a Polos una segunda mejora",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Coste polar −15 %; sin efecto en otras rutas",
+   "indic": "Beneficio neto de expedición polar",
+   "tier": "T3",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Expediciones polares",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "polos_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "voyage.cost",
+    "value": 0.85,
+    "scope": [
+     "polar",
+     "antarctic"
+    ]
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "mares_superficiales_1",
+   "nombre": "Navegación de mares superficiales",
+   "familia": "Oceanografía",
+   "etapa": "Polos",
+   "visita": "Polos",
+   "libras": 5200,
+   "conocimiento": 4600,
+   "efecto": "Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se re",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "nota": "",
+   "deps": [
+    "polos_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "ictio_2",
+   "nombre": "Ictiología media",
+   "familia": "Ictiología",
+   "etapa": "Océanos",
+   "visita": "Océanos",
+   "libras": 185,
+   "conocimiento": 155,
+   "efecto": "Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "just": "Se alinea con la ictiología básica reubicada",
+   "estado": "Histórico",
+   "clase": "Reubicar",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45.",
+   "nota": "Se alinea con la ictiología básica reubicada",
+   "deps": [
+    "ictio_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "exploracion_profunda_1",
+   "nombre": "Sondeo y muestreo de océanos profundos",
+   "familia": "Oceanografía",
+   "etapa": "Océanos",
+   "visita": "Océanos",
+   "libras": 6000,
+   "conocimiento": 5200,
+   "efecto": "Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Red vertical, cabo graduado y examen de muestras; no observación directa desde c",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "nota": "",
+   "deps": [
+    "mares_superficiales_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_ocean_1",
+   "nombre": "Muestreo de superficie",
+   "familia": "Oceanografía",
+   "etapa": "Océanos",
+   "visita": "Océanos",
+   "libras": 1430,
+   "conocimiento": 1070,
+   "efecto": "+1 tirada de muestra en las expediciones oceanográficas de superficie.",
+   "afect": "Expediciones oceanográficas de superficie",
+   "excl": "Sondeo profundo y hadal",
+   "acum": "No acumulable",
+   "limite": "+1",
+   "utilidad_txt": "Mejora la eficiencia marina",
+   "just": "Sustituye una comparación por profundidad",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Una tirada más en superficie; ninguna en profundidad",
+   "indic": "Muestras por expedición",
+   "tier": "T3",
+   "evento": "onVoyageStart/onVoyageSettle",
+   "predicado": "Expediciones oceanográficas de superficie",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Comparar especies registradas por profundidad",
+   "nota": "",
+   "deps": [
+    "mares_superficiales_1"
+   ],
+   "magnitud": {
+    "op": "add",
+    "param": "voyage.sampleRolls",
+    "value": 1,
+    "scope": "modo oceanografica, superficie"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "fondos_x1000",
+   "nombre": "Fondos científicos IV · ×1000",
+   "familia": "Sociedad",
+   "etapa": "Océanos",
+   "visita": "Océanos",
+   "libras": 6000,
+   "conocimiento": 3000,
+   "efecto": "Permite aportes de £100.000 → 70.000 conocimiento en una operación",
+   "afect": "Conversión £ → conocimiento y subvenciones",
+   "excl": "—",
+   "acum": "Una vez",
+   "limite": "Tamaño de lote",
+   "utilidad_txt": "Permite aportes de £100.000 → 70.000 conocimiento en una operación",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "Lote correcto; sin pérdida",
+   "indic": "£ y conocimiento por operación",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Conversión £ → conocimiento y subvenciones",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Permite aportes de £100.000 → 70.000 conocimiento en una operación",
+   "nota": "",
+   "deps": [
+    "fondos_x100"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Permite aportes de £100.000 → 70.000 conocimiento en una operación"
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "exploracion_abisal_1",
+   "nombre": "Sondeo extraordinario de fosas",
+   "familia": "Oceanografía",
+   "etapa": "Océanos profundos",
+   "visita": "Océanos profundos",
+   "libras": 6800,
+   "conocimiento": 5800,
+   "efecto": "Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las reconstrucciones hadales son una abstracción lúdica que excede las capacidades reales de 1842. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "afect": "Según el efecto",
+   "excl": "Relictos, legendarios, fragmentos de mapa",
+   "acum": "Una vez",
+   "limite": "—",
+   "utilidad_txt": "Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las",
+   "just": "Efecto histórico conservado",
+   "estado": "Histórico",
+   "clase": "Mantener",
+   "prueba": "El efecto se aplica una vez y respeta los límites",
+   "indic": "Utilidad del beneficio",
+   "tier": "histórico/E.4",
+   "evento": "onPurchase",
+   "predicado": "Según el efecto",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las reconstrucciones hadales son una abstracción lúdica que excede las capacidades reales de 1842. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.",
+   "nota": "",
+   "deps": [
+    "exploracion_profunda_1"
+   ],
+   "magnitud": {
+    "op": "conservar",
+    "param": "efecto histórico",
+    "value": "Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las reconstrucciones hadales son una abstracción lúdica que excede las capacidades reales de 1842. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+   },
+   "complejidad": [
+    1
+   ]
+  },
+  {
+   "id": "n_dragado_1",
+   "nombre": "Draga de muestreo",
+   "familia": "Oceanografía",
+   "etapa": "Océanos profundos",
+   "visita": "Océanos profundos",
+   "libras": 1525,
+   "conocimiento": 1145,
+   "efecto": "−20 % de duración en operaciones de sondeo profundo.",
+   "afect": "Sondeo profundo",
+   "excl": "Sondeo hadal; superficie",
+   "acum": "No acumulable",
+   "limite": "—",
+   "utilidad_txt": "Beneficio adecuado a la profundidad",
+   "just": "Da identidad al tramo de profundos",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Duración −20 %; sin efecto en hadal",
+   "indic": "Sondeos por día",
+   "tier": "T3",
+   "evento": "onDeepStart/onDeepSettle",
+   "predicado": "Sondeo profundo",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "exploracion_profunda_1"
+   ],
+   "magnitud": {
+    "op": "mul",
+    "param": "deep.duration",
+    "value": 0.8,
+    "scope": "sondeo profundo"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_hadal_1",
+   "nombre": "Cámara de presión",
+   "familia": "Oceanografía",
+   "etapa": "Fosas abisales",
+   "visita": "Fosas abisales",
+   "libras": 1625,
+   "conocimiento": 1220,
+   "efecto": "+1 tirada de muestra en los sondeos hadales.",
+   "afect": "Sondeos hadales",
+   "excl": "Reconstrucciones hadales; superficie",
+   "acum": "No acumulable",
+   "limite": "+1",
+   "utilidad_txt": "Beneficio de condiciones extremas",
+   "just": "Cierra el árbol con una mejora de uso y no solo un hito",
+   "estado": "Nuevo D.3",
+   "clase": "Nuevo",
+   "prueba": "Una tirada más solo en hadal",
+   "indic": "Muestras hadales por sondeo",
+   "tier": "T3",
+   "evento": "onDeepStart/onDeepSettle",
+   "predicado": "Sondeos hadales",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "",
+   "nota": "",
+   "deps": [
+    "exploracion_abisal_1"
+   ],
+   "magnitud": {
+    "op": "add",
+    "param": "deep.hadalSampleRolls",
+    "value": 1,
+    "scope": "sondeo hadal"
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "n_registro",
+   "nombre": "Registro científico final",
+   "familia": "Sociedad",
+   "etapa": "Fosas abisales",
+   "visita": "Fosas abisales",
+   "libras": 1625,
+   "conocimiento": 1220,
+   "efecto": "Hito único: publica el registro abisal; +2 de prestigio una sola vez.",
+   "afect": "Prestigio",
+   "excl": "Cualquier fuente repetible",
+   "acum": "Una vez",
+   "limite": "+2 una vez",
+   "utilidad_txt": "Hito exploratorio final",
+   "just": "Sustituye una exportación informativa por un hito único (prestigio científico y exploratorio); coordinar con E.5",
+   "estado": "Sustituido",
+   "clase": "Sustituir",
+   "prueba": "Una sola concesión de prestigio, también tras recarga",
+   "indic": "Prestigio por fuente",
+   "tier": "T3",
+   "evento": "onPurchase",
+   "predicado": "Prestigio",
+   "redundancia": "Ninguna conocida",
+   "efecto_anterior": "Exportar registro de expediciones abisales",
+   "nota": "",
+   "deps": [
+    "exploracion_abisal_1"
+   ],
+   "magnitud": {
+    "op": "add",
+    "param": "prestige.once",
+    "value": 2,
+    "oncePerSave": true
+   },
+   "complejidad": [
+    1,
+    6
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "n_conserv_1",
+   "motivo": "Listar duplicados es información que ya muestra el inventario",
+   "alternativa": "Función gratuita de interfaz: lista de duplicados por colección"
+  },
+  {
+   "id": "n_censo_as",
+   "motivo": "Solo muestra especies por bioma; ya está en el Cuaderno",
+   "alternativa": "Función gratuita: filtro por hábitat en el Cuaderno"
+  },
+  {
+   "id": "n_censo_af",
+   "motivo": "Solo muestra especies por horario; ya está en el Cuaderno",
+   "alternativa": "Función gratuita: filtro por turno"
+  },
+  {
+   "id": "n_censo_na",
+   "motivo": "Solo muestra especies por estación; ya está en el Cuaderno",
+   "alternativa": "Función gratuita: filtro por estación"
+  },
+  {
+   "id": "n_nav_af",
+   "motivo": "Compara costes de reconocimientos: información esencial; el Cuadrante lo regula la primera visita a África",
+   "alternativa": "Función gratuita: tabla de reconocimientos con coste y margen"
+  },
+  {
+   "id": "n_museo_2",
+   "motivo": "Muestra huecos de series fósiles; el motor ya tiene `museumFossilSetBonus` y `MUSEUM_FOSSIL_SETS`",
+   "alternativa": "Función gratuita: huecos de series en el Museo"
+  },
+  {
+   "id": "n_museo_3",
+   "motivo": "Agrupa series por procedencia: puramente informativo",
+   "alternativa": "Función gratuita: agrupación en el Museo"
+  },
+  {
+   "id": "n_cart_ma",
+   "motivo": "Localiza mapas pendientes del Mapamundi: información",
+   "alternativa": "Función gratuita: indicador de piezas pendientes"
+  },
+  {
+   "id": "n_cart_pr",
+   "motivo": "Localiza insumos de sondeo: información",
+   "alternativa": "Función gratuita: ingredientes pendientes en la receta"
+  },
+  {
+   "id": "n_ocean_2",
+   "motivo": "Compara cobertura marina por región: informativo",
+   "alternativa": "Función gratuita: cobertura en el Atlas"
+  },
+  {
+   "id": "n_ictio_ma",
+   "motivo": "Solo hay 51 especies no comunes de peces y las especialidades ya cubren los grupos; no aporta una función distinta",
+   "alternativa": "Cubierto por `ictio_1` (reubicada) e `ictio_2`"
+  }
+ ]
+}

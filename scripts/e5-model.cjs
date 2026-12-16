@@ -28,7 +28,7 @@ function ledger(s){
  }
  return log;
 }
-function game(id,seed,base,store){
+function game(id,seed,base,store,extension){
  const cfg=configurations[id];assert.ok(cfg,id);
  const model=require('./e4-cache.cjs')(cfg.prize?'P0':'GEO-INTEGRAL');
  const preludeTransform=(name,source)=>model.preludeTransform(name,source).replace('function occurrencesAround(now){','const byYear=new Map();function occurrencesAround(now){const y=new Date(now).getFullYear();if(!byYear.has(y))byYear.set(y,calculate(now));return byYear.get(y).slice()} function calculate(now){');
@@ -58,6 +58,7 @@ function game(id,seed,base,store){
  const fossilPlugin=cfg.fossils?'('+fossilAudit+')('+[rates,cfg.fossils,seed].map(x=>JSON.stringify(x)).join(',')+');':'';
  const plugin=cfg.prize?'('+install+')('+[cfg,awards,editions].map(x=>JSON.stringify(x)).join(',')+');':'';
  app=app.replace(/\n\}\)\(\);\s*$/,()=> '\n'+extra+'\nwindow.audit=('+ledger+')(state);'+plugin+fossilPlugin+'\n})();');
+ if(extension)app=extension(app);
  return make({full:true,headless:true,now:base,rng:()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296),preludeTransform,app,store});
 }
 function reconcile(s,log){

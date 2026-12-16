@@ -1,12 +1,13 @@
 'use strict';
 const tree=require('../docs/bal01e4/arbol.json');
-const info=new Set(require('../docs/bal01e4/consultas.json').map(r=>r.id));
+const excluded=new Set(require('../docs/bal01e4/consultas.json').map(r=>r.id));
 const {floors}=require('./e4-engine.cjs');
 const facilities=require('../docs/bal01e4/instalaciones.json');
 const gates=['asia_1','africa_1','nuevo_mundo_1','norteamerica_1','sudamerica_1','oceania_1','polos_1','mares_superficiales_1','exploracion_profunda_1','exploracion_abisal_1'];
 const boot=['capacitacion_1','novato','astillero','metodo_1','rutas_1','rutas_2'];
 const science=['cuaderno_1','sociedad_1','gabinete_1','metodo_2','casco_1','flota_1','economia_museo_1','capacitacion_2','metodo_3','n_auxiliar_0','n_auxiliar_1','prismaticos_1','prismaticos_2','censo_campo_1','grupos_1','grupos_2','etologia_1','etologia_2','paleontologia_1','excavaciones_1','paleontologia_2','preparacion_fosiles_1','grupos_3','grupos_auto_1'];
 function policy(h,mode){
+ const info=h.window.b?new Set():excluded;
  const {g,x}=h,s=g.state,camp=x.AtlasCampMEC02,soc=x.AtlasMEC04;
  const exposure={},equipment=Object.keys(g.ITEMS).filter(k=>g.ITEMS[k].slot&&g.RECIPES[k]);
  const book=(key,label,cost)=>exposure[key]={label,cost,reason:'bloqueado'};
@@ -40,6 +41,7 @@ function policy(h,mode){
    if(extra&&!early)score=s.helpers<Math.min(stage*2+1,6)?68-s.helpers:0;
    if(i.startsWith('n_cart_')&&next&&i==='n_cart_'+['as','af','','sa','oc','po'][g.CARTOGRAPHY3400.indexOf(next)]&&!saving)score=62;
    if(i==='excavaciones_1')score=95;
+   if(h.window.b&&!score&&["n_metodo_1","n_conducta_1","n_logistica_1","n_museo_1","n_paleo_cons","n_series_1","n_prosp_1","n_caravana_1","n_taller_1","n_equip_1"].includes(i))score=48;
    if(!score)continue;
    add(i,(extra?'ayudante:':'investigación:')+i,extra?16:gate?40:28,score,()=>g.buyNode(i),!gate&&!early,n.money);
   }
@@ -96,4 +98,4 @@ function policy(h,mode){
  }
  return {options,exposure};
 }
-module.exports={policy,info,tree};
+module.exports={policy,info:excluded,tree};

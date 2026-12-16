@@ -1,0 +1,13 @@
+# Integración aislada
+
+Referencia de diseño 75c7c7e3, catálogo JSON original en d3.json. Se cotejaron las columnas del CSV y los criterios de los documentos 16 y 21. La rama de partida es 01dd785b. El generador valida identificadores, dependencias acíclicas, visitas y suma. catalogo.csv concilia cada coste. Se usan los precios propuestos para cartografía opcional, automatización y efectos nuevos salvo Método III, Flota y Economía del Museo. Conservar sus pruebas de E.5 añade £910 y 3.980 K a £81.390 y 63.800 K. El primer nivel de fondos cuesta cero. Los importes cuentan una contratación de novato.
+
+## Cómo leer la matriz
+
+Unir por id catalogo.csv con d3.json para ver afectados, exclusiones, límite, acumulación y prueba de diseño. Cuando se indica sustitución prevalece exclusivamente la operación de catalogo.csv. Se excluye cualquier otra operación. Cada mejora nueva se aplica una vez por operación, sin apilar compras del mismo nodo. Las tasas relativas de equipo se multiplican antes del límite común. Los descuentos de viaje se redondean hacia arriba. La condición de acceso es la etapa máxima de visita efectiva de E.4 más requisitos, objetos y permisos del motor. Al volver se retiene la compra en purchases. Las consultas retiradas dejan de estar a la venta y no se borran de las partidas. Los identificadores reutilizados heredan la compra previa sin cobro ni pago retroactivo.
+
+Las cuatro prendas propuestas no existen. Se prueban bonificaciones sobre equipo existente para evitar crear objetos. Las rutas actuales sustituyen botánica, nocturna y largo recorrido. Las tiradas adicionales de material específico se aproximan con una entrega fija para poder medir su coste sin crear tablas nuevas. El montaje consume componentes ya fabricados, por lo que el ahorro se aplica al preparar piezas. El inventario conserva los fragmentos y no hay reserva. El Museo calcula el complemento sobre vitrinas individuales elegibles por región publicada. Conducta cambia la tirada manual de alimentación de 12 a 15 %. Series usa el contador histórico por especie y una marca de publicación. Una serie entrega un pergamino una vez. El piloto registra el contador al terminar la primera sesión con la obra publicada.
+
+## Alcance de pruebas
+
+Ejecutar python scripts/e5b-catalog.py y node scripts/e5b-test.cjs. El escenario sintético prepara visitas, fabricaciones y saldos, verifica las 94 compras con sus costes y su persistencia. Comprueba descuentos, Museo y serie. La compra por sí sola no prueba el resultado de cada actividad tardía. Las pruebas por efecto de diseño pendientes de observación se mantienen como criterios, no como resultados. Los contadores used incluyen consultas de requisitos y no cubren todos los efectos heredados.
