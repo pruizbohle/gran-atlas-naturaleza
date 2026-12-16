@@ -1,5 +1,7 @@
 # 07 · Propuesta cartográfica (BAL-01D-CART)
 
+> **Nota BAL-01D.2.** Se retira «espera máxima acotada»: la protección no acota el máximo. Ver 06. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Propuesta conceptual: **no se modifican probabilidades, recetas ni requisitos**. Etiquetas: [C] tablas de Codex (`mapSources.csv`, `objects.csv`) · [A] aritmética · [H] hipótesis · [P] propietario.
 
 ## 1. Situación actual [C]

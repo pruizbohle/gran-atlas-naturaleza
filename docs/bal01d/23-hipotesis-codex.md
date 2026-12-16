@@ -22,3 +22,4 @@ Se piden **nuevos resultados** (datos, código o simulaciones) para resolver cad
 | H-B16 | Efecto de las prendas de Torso sobre el reparto de uso | Reparto de prenda equipada por perfil | 3 perfiles | CH-34 | Baja |
 | H-B17 | Días hasta el mapa siguiente con las tasas dirigidas intermedias y la protección | Días y expediciones por transición | 3 perfiles | CH-07…CH-11 | Alta |
 | H-B18 | Hallazgos extraordinarios de mapa por cada 100 expediciones | Fragmentos avanzados | Regular | CH-09 | Media |
+| H-B19…H-B24 | Hipótesis nuevas de BAL-01D.2 | Ver `docs/bal01d2/13-dependencias-bal01e4-10.md` | | | | |

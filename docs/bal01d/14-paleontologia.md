@@ -1,5 +1,7 @@
 # 14 · Balance paleontológico (BAL-01D · F1)
 
+> **Nota BAL-01D.2.** La reducción del cráneo británico (CH-31) se anula y se comparan tres opciones. Ver 08. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Conceptual. Datos de `siteEconomics`, `fossils`, `fossilSets` y `yacimientos.csv` [C]. Aritmética [A]; hipótesis [H]; propietario [P]. **Se conservan las 30 reconstrucciones y sus ilustraciones; no se amplía ningún catálogo.**
 
 ## 1. Situación [C]

@@ -1,5 +1,7 @@
 # 16 · Legendarios y relictos (BAL-01D · F3)
 
+> **Nota BAL-01D.2.** La redistribución de pistas y la especulación sobre la distribución quedan **anuladas**; el diseño aprobado ya está implementado. Ver 09. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Conceptual. Existen 20 relictos y 30 legendarios en el inventario de Codex [C]. Las probabilidades efectivas de aparición, las pistas y los contadores **no se han leído en este análisis**; Codex marca H-27 («colas largas por azar») como evidencia insuficiente [C]. Todo lo que sigue es hipótesis de diseño [H] y no cambia probabilidades.
 
 ## 1. Principios

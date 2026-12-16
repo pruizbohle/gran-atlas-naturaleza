@@ -1,5 +1,7 @@
 # 17 · Coleccionables y Museo (BAL-01D · F4)
 
+> **Nota BAL-01D.2.** El beneficio de colección completa (CH-39) queda pendiente de verificar los efectos existentes. Ver 10. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Conceptual. Se conservan **431 coleccionables y 32 colecciones** [C: enunciado]; **no se amplía el catálogo**. Capacidad inicial del Museo: 3 piezas [C]. El rango 14 desbloquea patronazgo y maravillas del Museo; el rango 11, ampliaciones del Museo [C]. Lo demás es hipótesis [H].
 
 ## 1. Papel del Museo

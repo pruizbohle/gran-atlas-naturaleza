@@ -1,5 +1,7 @@
 # 05 · Catálogo propuesto de investigaciones (BAL-01D-INV)
 
+> **Nota BAL-01D.2.** Los nodos reubicados dependen de la **primera visita**, no de la acreditación; 12 nodos son candidatos a retirar y 16 a redefinir. Ver 04 y 03 de BAL-01D.2. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 **Estatus: propuesta conceptual. No se implementa ningún nodo.** Los costes, magnitudes y límites son hipótesis para BAL-01E. La fuente de los valores actuales es `docs/bal01b/inventario-motor.json` (Codex, tabla `research`). El mismo catálogo, con las 14 columnas solicitadas más el efecto actual, está en `catalogo-investigaciones.csv` y en la hoja `Catalogo` del Excel consolidado.
 
 Tipos de entrada: **histórica conservada** (mismo id y efecto, solo se mantiene o ajusta su ubicación), **histórica reubicada** (mismo id y efecto; se añade acreditación continental), **histórica dividida en niveles** y **investigación nueva propuesta**. Las reubicadas conservan su efecto para quien ya las posea (derechos adquiridos, ver doc. 19).

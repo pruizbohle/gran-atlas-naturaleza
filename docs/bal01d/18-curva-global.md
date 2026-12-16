@@ -1,5 +1,7 @@
 # 18 · Nueva curva global de progresión (BAL-01D · Fase G)
 
+> **Nota BAL-01D.2.** La entrada a Asia pasa a un rango de día 7 a 19, y el total de especies es 1.000. Ver 11. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 **Los valores de esta tabla son objetivos deseados de diseño, no resultados de simulación.** Referencia provisional del enunciado: progresión principal ≈ 5–6 meses, completismo ≈ 12–18 meses (no aprobada). Evidencia disponible: una cohorte de 30 partidas al día 1 (mediana 29,5 especies, 8 en la primera sesión) y una semilla de 7 días [E]. Perfil «regular» = sesiones de 8–12 min, tres al día [E: perfil de Codex]; «casual» ≈ una sesión corta al día; «intensivo» ≈ dos sesiones de 45 min más ausencias largas [H].
 
 ## 1. Revisión de los objetivos de BAL-01-DISEÑO

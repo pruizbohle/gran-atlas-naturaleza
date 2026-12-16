@@ -1,5 +1,7 @@
 # 13 · Duraciones y modalidades (BAL-01D-ECO · E4)
 
+> **Nota BAL-01D.2.** Las modalidades ×4 y ×12 se sustituyen por cinco modalidades. Ver 07. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Conceptual. Duraciones y modos actuales de `inventario-motor.json` [C]; el resto son hipótesis [H]. Decisiones del propietario [P]. **No se cambian duraciones ni costes.**
 
 ## 1. Lo que existe [C]

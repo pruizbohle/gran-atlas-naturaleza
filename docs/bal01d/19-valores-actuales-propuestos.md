@@ -1,5 +1,7 @@
 # 19 · Matriz de valores actuales y propuestos
 
+> **Nota BAL-01D.2.** CH-10, CH-17, CH-28, CH-29, CH-31 y CH-36 están afectados; ver la matriz 02 de BAL-01D.2. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Cada fila es un cambio individual (`CH-xx`) que el propietario puede aprobar, rechazar o modificar. Valores actuales: [C] código o tablas de Codex. Propuestos: hipótesis [H] para BAL-01E. «Evidencia»: [C] confirmado, [A] aritmética, [E] simulación preliminar, [H] hipótesis, [S] pendiente de simulación, [P] decisión del propietario. **Nada se implementa.**
 
 | Id | Paquete | Parámetro | Valor actual | Valor propuesto | Evidencia | Reversibilidad |

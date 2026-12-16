@@ -1,5 +1,7 @@
 # 10 · Propuesta de economía (BAL-01D-ECO)
 
+> **Nota BAL-01D.2.** Hay tres escalas de coste y el conocimiento puede ser escaso; CH-18 queda pendiente. Ver 05. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Conceptual. Cifras actuales [C] de `inventario-motor.json` y de código; aritmética [A]; hipótesis [H]; propietario [P]. **No se cambia ninguna recompensa, coste ni probabilidad.**
 
 ## 1. Diagnóstico

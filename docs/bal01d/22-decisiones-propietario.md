@@ -26,3 +26,4 @@ Todas son decisiones que **solo el propietario puede tomar**. La columna «Decis
 | D-20 | Objetivos de la curva global | 5–6 meses y 12–18 meses son referencias provisionales | — | Alta |  |
 | D-21 | Política de derechos adquiridos | Conservar todo lo adquirido; si hay conversión de excedentes (partes de mapa, prendas) | Todos | Alta |  |
 | D-22 | Intercambio de fragmentos de mapa en la Caravana | Aprobar o no el intercambio y su tope | CH-12 | Baja |  |
+| D-23…D-36 | Decisiones nuevas de BAL-01D.2 | Ver `docs/bal01d2/12-matriz-decisiones.md` | | Alta | |

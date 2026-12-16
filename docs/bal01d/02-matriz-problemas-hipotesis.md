@@ -1,5 +1,7 @@
 # 02 · Matriz de problemas confirmados e hipótesis
 
+> **Nota BAL-01D.2.** El total de especies es **1.000** en 125 regiones (H-B04 resuelta). Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Clases: **PC** problema confirmado · **RE** riesgo respaldado por evidencia preliminar · **LS** limitación del simulador · **HP** hipótesis pendiente · **DD** decisión de diseño. Evidencia: [C] código/tablas · [A] aritmética · [E] simulación preliminar (n pequeño) · [H] hipótesis. **Ninguna conclusión estadística se extrae de una única semilla.**
 
 | ID | Hallazgo | Evidencia y fuente | Clase | n / alcance | Acción en la propuesta |

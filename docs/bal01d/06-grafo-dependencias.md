@@ -1,5 +1,7 @@
 # 06 · Grafo de dependencias
 
+> **Nota BAL-01D.2.** Las dependencias de acreditación se sustituyen por requisitos de primera visita; ver 03 y 04. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Generado con `build_catalog.py` a partir del catálogo del documento 05. **Validaciones ejecutadas (todas superadas):**
 
 - 104 nodos, **sin ciclos**.

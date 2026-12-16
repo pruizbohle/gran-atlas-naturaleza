@@ -1,5 +1,7 @@
 # 11 · Propuesta del Cuaderno (BAL-01D-ECO · E2)
 
+> **Nota BAL-01D.2.** Las etapas suman **500** avistamientos acumulados, no 860; no hay continente de origen único (CH-17 anulado). Ver 05. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Conceptual. Datos actuales [C] de `knowledgeStages.csv` y `inventario-motor.json`; aritmética [A]; hipótesis [H].
 
 ## 1. Las cinco etapas actuales

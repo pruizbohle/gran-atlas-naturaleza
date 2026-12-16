@@ -1,5 +1,7 @@
 # 15 · Equipamiento (BAL-01D · F2)
 
+> **Nota BAL-01D.2.** Definición por prenda con operaciones incluidas y excluidas. Ver 10. Texto original conservado como historia; ver `docs/bal01d2/01-informe-correcciones.md`.
+
 Conceptual. Datos de `www/js/inventory-ux01f.js` y de `items`/`recipes` [C]. Efectos y recetas son **propuestas indicativas** [H]; no se implementa nada y no se altera ninguna ranura.
 
 ## 1. Situación [C]
