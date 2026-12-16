@@ -1,0 +1,6 @@
+﻿id,cambio,motivo
+n_logistica_1,Añade efecto: habilita Campaña extendida; el −10 % de libras se extiende a Estudio local y Campaña extendida. Dependencia adicional: `d4_campanas`. Coste sin cambios.,Reutilización: la investigación «Logística de campo» del encargo ya existe como Aprovisionamiento por mayor (Asia).
+n_turnos_1,Añade efecto: habilita Expedición nocturna. Sin dependencias nuevas. Coste sin cambios.,Reutilización: «Métodos de observación nocturna»; D.3 ya la justificaba como preparación de la modalidad nocturna.
+n_exp_oc,El −20 % de libras se extiende a Gran expedición (además de Nocturna y Largo recorrido). No se acumula con n_logistica_1 (ámbitos disjuntos).,El nodo ya dependía de E.6; Gran es la modalidad de mayor coste.
+n_auxiliar_1,Añade efecto: el límite de producción sin conexión sube de 8 h a 10 h (solo producción pasiva).,"Organización de ayudantes (Asia, ~día 8)."
+n_auxiliar_3,Añade efecto: el límite de producción sin conexión sube de 10 h a 12 h (solo producción pasiva).,"Administración avanzada de ayudantes (Norteamérica, ~día 55)."

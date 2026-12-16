@@ -1,0 +1,26 @@
+{
+ "nodos_total": 97,
+ "modalidades": 6,
+ "pruebas": 48,
+ "csv": [
+  "adenda-ajustes.csv",
+  "adenda-nodos-nuevos.csv",
+  "auditoria-actividades.csv",
+  "ausencias-actividades.csv",
+  "cartografia.csv",
+  "colas.csv",
+  "costes.csv",
+  "desbloqueos.csv",
+  "duraciones.csv",
+  "estados.csv",
+  "eventos.csv",
+  "integracion.csv",
+  "modalidades.csv",
+  "offline-ausencias.csv",
+  "offline.csv",
+  "perfiles.csv",
+  "pruebas.csv",
+  "recompensas.csv",
+  "transiciones.csv"
+ ]
+}

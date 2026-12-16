@@ -1,0 +1,1503 @@
+{
+ "version": "BAL-01D.4 configuración propuesta",
+ "aviso": "Valores propuestos [H]; no aprobados; no modifican el motor.",
+ "fuentes": [
+  "docs/bal01d3/catalogo-finalista.json",
+  "BAL-01E.5 (Codex)"
+ ],
+ "modalidades": {
+  "mod_breve": {
+   "nombre": "Salida breve",
+   "orden": 1,
+   "inv": "(módulo base)",
+   "inv_nombre": "Sin investigación: disponible desde el inicio",
+   "etapa": "Islas Británicas",
+   "inst": "Astillero (expediciones), Excavaciones, Prospecciones documentales, Sondeo",
+   "dur": [
+    120,
+    900,
+    null
+   ],
+   "costeL": null,
+   "costeK": null,
+   "mats": {},
+   "ret": null,
+   "k": null,
+   "rolls": null,
+   "slots": 1,
+   "objetivos": [
+    "Modos vigentes (normal, botánica, reconocimiento, oceanográfica, arqueológica, extraordinaria)"
+   ],
+   "cart_tiradas": 1,
+   "cond": "Requisitos vigentes de cada ruta (prestigio, mapas, investigación)",
+   "espec": "Sin especialización añadida",
+   "desc": "Lo que ya existe: dentro de una sesión y útil toda la partida. No cambia ningún valor.",
+   "esperado": null
+  },
+  "mod_intermedia": {
+   "nombre": "Estudio local",
+   "orden": 2,
+   "inv": "d4_campanas",
+   "inv_nombre": "Campañas regionales",
+   "etapa": "Europa",
+   "inst": "Astillero",
+   "dur": [
+    1800,
+    3600,
+    2700
+   ],
+   "costeL": 120,
+   "costeK": 0,
+   "mats": {
+    "parchment_scrap": 2
+   },
+   "ret": 100,
+   "k": 15,
+   "rolls": 3,
+   "slots": 1,
+   "cart_tiradas": 0,
+   "cond": "Región del objetivo ya visitada; una por tipo de objetivo no es obligatoria",
+   "espec": "Botánica · Zoología · Cartografía",
+   "desc": "Estudio de una región ya conocida de 30–60 min: un hallazgo especializado, sin tiempo de espera en sesión.",
+   "obj": {
+    "flora": {
+     "nombre": "Flora local",
+     "esp": "Botánica",
+     "w": {
+      "pressed_flower": 0.5,
+      "parchment_scrap": 0.2,
+      "river_pebble": 0.15,
+      "carved_wood": 0.15
+     }
+    },
+    "fauna": {
+     "nombre": "Fauna local",
+     "esp": "Zoología",
+     "w": {
+      "animal_trace": 0.5,
+      "pressed_flower": 0.15,
+      "river_pebble": 0.15,
+      "parchment_scrap": 0.2
+     }
+    },
+    "levantamiento": {
+     "nombre": "Levantamiento topográfico",
+     "esp": "Cartografía",
+     "w": {
+      "parchment_scrap": 0.35,
+      "river_pebble": 0.3,
+      "polished_lens": 0.15,
+      "carved_wood": 0.2
+     },
+     "cart": 1
+    }
+   },
+   "esperado": {
+    "flora": {
+     "valor_mats": 136,
+     "valor_total": 236,
+     "coste_total": 210,
+     "neto": 26,
+     "ratio": 1.13,
+     "neto_h": 35,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 0.75
+    },
+    "fauna": {
+     "valor_mats": 148,
+     "valor_total": 248,
+     "coste_total": 210,
+     "neto": 38,
+     "ratio": 1.18,
+     "neto_h": 51,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 0.75
+    },
+    "levantamiento": {
+     "valor_mats": 194,
+     "valor_total": 294,
+     "coste_total": 210,
+     "neto": 84,
+     "ratio": 1.4,
+     "neto_h": 112,
+     "cart_esp": 0.35,
+     "cart_max": 1,
+     "h": 0.75
+    }
+   }
+  },
+  "mod_extendida": {
+   "nombre": "Campaña extendida",
+   "orden": 3,
+   "inv": "n_logistica_1",
+   "inv_nombre": "Aprovisionamiento por mayor (reutilizado como «Logística de campo»)",
+   "etapa": "Asia",
+   "inst": "Astillero",
+   "dur": [
+    7200,
+    14400,
+    10800
+   ],
+   "costeL": 500,
+   "costeK": 0,
+   "mats": {
+    "parchment_scrap": 3,
+    "river_pebble": 2
+   },
+   "ret": 400,
+   "k": 30,
+   "rolls": 6,
+   "slots": 1,
+   "cart_tiradas": 2,
+   "cond": "Continente del objetivo visitado; requiere Campañas regionales (cadena de dependencias)",
+   "espec": "Exploración regional · Comercio · Geología",
+   "desc": "Campaña regional de 2–4 h: dirige un objetivo (mapa, abastecimiento o geología) y deja un informe al volver.",
+   "obj": {
+    "regional": {
+     "nombre": "Exploración regional",
+     "esp": "Exploración regional",
+     "w": {
+      "parchment_scrap": 0.3,
+      "river_pebble": 0.25,
+      "polished_lens": 0.2,
+      "carved_wood": 0.15,
+      "old_ink": 0.1
+     },
+     "cart": 2
+    },
+    "abastecimiento": {
+     "nombre": "Abastecimiento comercial",
+     "esp": "Comercio",
+     "w": {
+      "brass_shard": 0.15,
+      "old_ink": 0.15,
+      "polished_lens": 0.1,
+      "carved_wood": 0.3,
+      "parchment_scrap": 0.2,
+      "river_pebble": 0.1
+     }
+    },
+    "geologica": {
+     "nombre": "Campaña geológica",
+     "esp": "Geología",
+     "w": {
+      "river_pebble": 0.45,
+      "polished_lens": 0.25,
+      "brass_shard": 0.2,
+      "carved_wood": 0.1
+     }
+    }
+   },
+   "extra_fosil": 0.005,
+   "esperado": {
+    "regional": {
+     "valor_mats": 498,
+     "valor_total": 898,
+     "coste_total": 695,
+     "neto": 203,
+     "ratio": 1.29,
+     "neto_h": 68,
+     "cart_esp": 0.7,
+     "cart_max": 2,
+     "h": 3.0
+    },
+    "abastecimiento": {
+     "valor_mats": 654,
+     "valor_total": 1054,
+     "coste_total": 695,
+     "neto": 359,
+     "ratio": 1.52,
+     "neto_h": 120,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 3.0
+    },
+    "geologica": {
+     "valor_mats": 609,
+     "valor_total": 1009,
+     "coste_total": 695,
+     "neto": 314,
+     "ratio": 1.45,
+     "neto_h": 105,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 3.0
+    }
+   }
+  },
+  "mod_nocturna": {
+   "nombre": "Expedición nocturna",
+   "orden": 4,
+   "inv": "n_turnos_1",
+   "inv_nombre": "Guardias nocturnas (reutilizado como «Métodos de observación nocturna»)",
+   "etapa": "África",
+   "inst": "Astillero",
+   "dur": [
+    28800,
+    28800,
+    28800
+   ],
+   "costeL": 700,
+   "costeK": 0,
+   "mats": {
+    "polished_lens": 1,
+    "parchment_scrap": 2
+   },
+   "ret": 450,
+   "k": 40,
+   "rolls": 8,
+   "slots": 1,
+   "cart_tiradas": 0,
+   "cond": "Continente del objetivo visitado; nunca entrega relictos ni indicios",
+   "espec": "Zoología nocturna · Estudios de conducta",
+   "desc": "Ocho horas de observación de hábitats y fauna nocturnos: pensada para dejarla de noche; no sustituye la búsqueda de relictos en Campo.",
+   "garantizado": {
+    "animal_trace": 2
+   },
+   "obj": {
+    "censo": {
+     "nombre": "Censo nocturno",
+     "esp": "Zoología",
+     "w": {
+      "animal_trace": 0.45,
+      "pressed_flower": 0.1,
+      "polished_lens": 0.15,
+      "old_ink": 0.1,
+      "river_pebble": 0.2
+     }
+    },
+    "conducta": {
+     "nombre": "Estudio de conducta",
+     "esp": "Estudios de conducta",
+     "w": {
+      "animal_trace": 0.35,
+      "old_ink": 0.25,
+      "parchment_scrap": 0.25,
+      "polished_lens": 0.15
+     }
+    }
+   },
+   "extra_fosil": 0.005,
+   "esperado": {
+    "censo": {
+     "valor_mats": 752,
+     "valor_total": 1202,
+     "coste_total": 950,
+     "neto": 252,
+     "ratio": 1.27,
+     "neto_h": 32,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 8.0
+    },
+    "conducta": {
+     "valor_mats": 930,
+     "valor_total": 1380,
+     "coste_total": 950,
+     "neto": 430,
+     "ratio": 1.45,
+     "neto_h": 54,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 8.0
+    }
+   }
+  },
+  "mod_largo": {
+   "nombre": "Travesía de largo recorrido",
+   "orden": 5,
+   "inv": "d4_largo",
+   "inv_nombre": "Travesías de largo recorrido",
+   "etapa": "Norteamérica",
+   "inst": "Astillero",
+   "dur": [
+    43200,
+    43200,
+    43200
+   ],
+   "costeL": 1400,
+   "costeK": 40,
+   "mats": {
+    "brass_shard": 1,
+    "carved_wood": 2
+   },
+   "ret": 900,
+   "k": 60,
+   "rolls": 11,
+   "slots": 1,
+   "cart_tiradas": 0,
+   "cond": "Alta preparación: consume provisiones; requiere Norteamérica visitada",
+   "espec": "Oceanografía · Paleontología de superficie",
+   "desc": "Operación de 12 h con preparación alta (provisiones y libras). No es una expedición breve multiplicada: tiene tablas propias.",
+   "fosil_op": {
+    "fossil_tooth": 0.06,
+    "fossil_skull": 0.005,
+    "fossil_amber": 0.03
+   },
+   "obj": {
+    "oceano": {
+     "nombre": "Campaña oceanográfica",
+     "esp": "Oceanografía",
+     "w": {
+      "river_pebble": 0.2,
+      "polished_lens": 0.25,
+      "brass_shard": 0.2,
+      "old_ink": 0.2,
+      "carved_wood": 0.15
+     }
+    },
+    "paleo": {
+     "nombre": "Paleontología de superficie",
+     "esp": "Paleontología",
+     "w": {
+      "fossil_fragment": 0.5,
+      "river_pebble": 0.15,
+      "animal_trace": 0.15,
+      "brass_shard": 0.1,
+      "polished_lens": 0.1
+     },
+     "solo_fosil": true
+    }
+   },
+   "esperado": {
+    "oceano": {
+     "valor_mats": 1474,
+     "valor_total": 2374,
+     "coste_total": 1760,
+     "neto": 614,
+     "ratio": 1.35,
+     "neto_h": 51,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 12.0
+    },
+    "paleo": {
+     "valor_mats": 820,
+     "valor_total": 1749,
+     "coste_total": 1760,
+     "neto": -11,
+     "ratio": 0.99,
+     "neto_h": -1,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 12.0
+    }
+   }
+  },
+  "mod_gran": {
+   "nombre": "Gran expedición científica",
+   "orden": 6,
+   "inv": "d4_gran",
+   "inv_nombre": "Grandes expediciones científicas",
+   "etapa": "Sudamérica",
+   "inst": "Astillero",
+   "dur": [
+    86400,
+    86400,
+    86400
+   ],
+   "costeL": 2000,
+   "costeK": 100,
+   "mats": {
+    "polished_lens": 2,
+    "old_ink": 2,
+    "brass_shard": 1
+   },
+   "ret": 1300,
+   "k": 120,
+   "rolls": 14,
+   "slots": 1,
+   "cart_tiradas": 3,
+   "cond": "Proyecto: un único proyecto Gran por mapa pendiente; sin hallazgos extraordinarios garantizados",
+   "espec": "Cartografía · Proyecto científico",
+   "desc": "Proyecto de 24 h, cartográfico o científico. Aporta como máximo 3 de las 10 piezas de un mapa y evidencias para estudios especializados.",
+   "obj": {
+    "cartografico": {
+     "nombre": "Proyecto cartográfico",
+     "esp": "Cartografía",
+     "w": {
+      "parchment_scrap": 0.3,
+      "old_ink": 0.25,
+      "polished_lens": 0.25,
+      "river_pebble": 0.2
+     },
+     "cart": 3
+    },
+    "cientifico": {
+     "nombre": "Proyecto científico",
+     "esp": "Proyecto científico",
+     "w": {
+      "animal_trace": 0.25,
+      "pressed_flower": 0.2,
+      "polished_lens": 0.2,
+      "old_ink": 0.2,
+      "brass_shard": 0.15
+     },
+     "evid": 2
+    }
+   },
+   "esperado": {
+    "cartografico": {
+     "valor_mats": 1463,
+     "valor_total": 2763,
+     "coste_total": 2880,
+     "neto": -117,
+     "ratio": 0.96,
+     "neto_h": -5,
+     "cart_esp": 1.05,
+     "cart_max": 3,
+     "h": 24.0
+    },
+    "cientifico": {
+     "valor_mats": 1694,
+     "valor_total": 2994,
+     "coste_total": 2880,
+     "neto": 114,
+     "ratio": 1.04,
+     "neto_h": 5,
+     "cart_esp": 0.0,
+     "cart_max": 0,
+     "h": 24.0
+    }
+   }
+  }
+ },
+ "descuentos": {
+  "n_exp_oc": {
+   "mod_nocturna": 0.8,
+   "mod_largo": 0.8,
+   "mod_gran": 0.8
+  },
+  "n_logistica_1": {
+   "mod_intermedia": 0.9,
+   "mod_extendida": 0.9
+  }
+ },
+ "cartografia": {
+  "piezas_por_mapa": 10,
+  "tope": 10,
+  "p_directa": 0.35,
+  "p_extra": 0.002,
+  "presupuesto_dia": {
+   "breve+intermedia": 4,
+   "extendida": 4,
+   "gran": 3
+  },
+  "tabla": [
+   {
+    "modalidad": "Breve (existente, 1 tirada)",
+    "tiradas": 1,
+    "esperado": 0.35,
+    "maximo": 1,
+    "nota": "Presupuesto 4 tiradas/24 h compartido con Intermedia"
+   },
+   {
+    "modalidad": "Estudio local · Levantamiento",
+    "tiradas": 1,
+    "esperado": 0.35,
+    "maximo": 1,
+    "nota": "1 tirada"
+   },
+   {
+    "modalidad": "Campaña extendida · Regional",
+    "tiradas": 2,
+    "esperado": 0.7,
+    "maximo": 2,
+    "nota": "máx. 2 piezas"
+   },
+   {
+    "modalidad": "Expedición nocturna",
+    "tiradas": 0,
+    "esperado": 0.0,
+    "maximo": 0,
+    "nota": "ninguna"
+   },
+   {
+    "modalidad": "Largo recorrido",
+    "tiradas": 0,
+    "esperado": 0.0,
+    "maximo": 0,
+    "nota": "ninguna"
+   },
+   {
+    "modalidad": "Gran · Cartográfico",
+    "tiradas": 3,
+    "esperado": 1.05,
+    "maximo": 3,
+    "nota": "máx. 3 piezas"
+   }
+  ],
+  "regla": "Una tirada cartográfica solo se hace si el mapa objetivo no está completo; las piezas acreditadas son min(tiradas, 10 − poseídas)."
+ },
+ "extraordinarios_prenorteamerica": {
+  "modalidades": [
+   "mod_extendida",
+   "mod_nocturna"
+  ],
+  "probabilidad_por_operacion": 0.005,
+  "tabla": {
+   "fossil_skull": 0.5,
+   "fossil_amber": 0.5
+  },
+  "salta_filtro_e5": true,
+  "relictos": false
+ },
+ "colas": {
+  "por": "instalacion",
+  "niveles": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "V"
+  ],
+  "cola": [
+   0,
+   0,
+   1,
+   2,
+   3
+  ],
+  "capacidad": {
+   "Astillero": [
+    2,
+    3,
+    3,
+    4,
+    4
+   ],
+   "Caravana": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ],
+   "Prospecciones": [
+    1,
+    2,
+    2,
+    2,
+    3
+   ],
+   "Excavaciones": [
+    1,
+    2,
+    2,
+    3,
+    3
+   ]
+  },
+  "capacidad_nodos": {
+   "Astillero": [
+    "flota_1",
+    1
+   ],
+   "Prospecciones": [
+    "relictos_1",
+    1
+   ],
+   "Excavaciones": [
+    "excavaciones_1",
+    1
+   ],
+   "Caravana": [
+    null,
+    0
+   ]
+  },
+  "reserva": "anticipada",
+  "cancelacion": {
+   "programada": "reembolso 100 %",
+   "en_ejecucion": "proporcional al tiempo restante",
+   "liquidada": "no cancelable"
+  }
+ },
+ "offline": {
+  "niveles": [
+   {
+    "nombre": "Inicial",
+    "horas": 8,
+    "desbloqueo": "Módulo base"
+   },
+   {
+    "nombre": "Intermedia",
+    "horas": 10,
+    "desbloqueo": "n_auxiliar_1 · Auxiliares regionales (Asia)"
+   },
+   {
+    "nombre": "Avanzada",
+    "horas": 12,
+    "desbloqueo": "n_auxiliar_3 · Naturalistas de la frontera (Norteamérica)"
+   }
+  ],
+  "reloj_pasivo": "limitado",
+  "reloj_actividades": "sin límite; por marcas absolutas",
+  "sitios_motor": [
+   "app.js:4",
+   "app.js:5842",
+   "app.js:5862",
+   "app.js:5932",
+   "app.js:9896",
+   "app.js:10126"
+  ]
+ },
+ "estados": [
+  {
+   "n": 1,
+   "estado": "Programada",
+   "campo": "settlement=programada"
+  },
+  {
+   "n": 2,
+   "estado": "En ejecución",
+   "campo": "settlement=ejecucion"
+  },
+  {
+   "n": 3,
+   "estado": "Finalizada",
+   "campo": "settlement=finalizada"
+  },
+  {
+   "n": 4,
+   "estado": "Liquidada",
+   "campo": "settlement=liquidada"
+  },
+  {
+   "n": 5,
+   "estado": "Informe pendiente de lectura",
+   "campo": "report=pendiente"
+  },
+  {
+   "n": 6,
+   "estado": "Informe leído",
+   "campo": "report=leido"
+  },
+  {
+   "n": 7,
+   "estado": "Archivada",
+   "campo": "report=archivado"
+  }
+ ],
+ "transiciones": [
+  {
+   "id": "T1",
+   "desde": "—",
+   "hasta": "1 Programada",
+   "disparador": "El jugador programa",
+   "guardas": "Modalidad desbloqueada; cola con espacio; reserva suficiente",
+   "efectos": "Reserva anticipada de libras, conocimiento y materiales; id único; semilla"
+  },
+  {
+   "id": "T2",
+   "desde": "1 Programada",
+   "hasta": "2 En ejecución",
+   "disparador": "Hueco libre (inmediato o al liquidar la anterior)",
+   "guardas": "Hueco disponible; modalidad aún desbloqueada",
+   "efectos": "Reserva → coste comprometido; startedAt = max(programada, fin de la anterior)"
+  },
+  {
+   "id": "T3",
+   "desde": "—",
+   "hasta": "2 En ejecución",
+   "disparador": "El jugador lanza sin cola y hay hueco",
+   "guardas": "Idem T1 + hueco libre",
+   "efectos": "Atajo T1+T2 en una transacción"
+  },
+  {
+   "id": "T4",
+   "desde": "2 En ejecución",
+   "hasta": "3 Finalizada",
+   "disparador": "Reloj ≥ plannedEndAt (tick, carga, reapertura)",
+   "guardas": "now = min(Date.now(), …); reloj no retrocedido",
+   "efectos": "Ninguno todavía"
+  },
+  {
+   "id": "T5",
+   "desde": "3 Finalizada",
+   "hasta": "4 Liquidada",
+   "disparador": "Misma transacción que T4",
+   "guardas": "id ∉ ledger",
+   "efectos": "Acreditar, anotar ledger, crear/ampliar informe, liberar hueco, T2 del siguiente"
+  },
+  {
+   "id": "T6",
+   "desde": "4 Liquidada",
+   "hasta": "5 Informe pendiente",
+   "disparador": "Misma transacción",
+   "guardas": "Informe consolidado abierto o nuevo",
+   "efectos": "report=pendiente"
+  },
+  {
+   "id": "T7",
+   "desde": "5 Pendiente",
+   "hasta": "6 Leído",
+   "disparador": "El jugador abre el informe",
+   "guardas": "—",
+   "efectos": "report=leido; idempotente"
+  },
+  {
+   "id": "T8",
+   "desde": "6 Leído",
+   "hasta": "7 Archivada",
+   "disparador": "Cierre del informe o 7 días",
+   "guardas": "—",
+   "efectos": "Mover al historial; recortar a 30"
+  },
+  {
+   "id": "T9",
+   "desde": "1 Programada",
+   "hasta": "Cancelada",
+   "disparador": "El jugador cancela",
+   "guardas": "—",
+   "efectos": "Reembolso 100 % de la reserva; reordenar la cola"
+  },
+  {
+   "id": "T10",
+   "desde": "2 En ejecución",
+   "hasta": "Cancelada",
+   "disparador": "El jugador cancela y confirma",
+   "guardas": "—",
+   "efectos": "Reembolso proporcional al tiempo restante; sin recompensas"
+  }
+ ],
+ "eventos": [
+  {
+   "evento": "onActivitySchedule",
+   "parametros": "facility, modality, objective, queueOrder"
+  },
+  {
+   "evento": "onActivityStart",
+   "parametros": "id, startedAt, plannedEndAt"
+  },
+  {
+   "evento": "onActivitySettle",
+   "parametros": "id, rewards, rolls, seed"
+  },
+  {
+   "evento": "onActivityCancel",
+   "parametros": "id, refund, phase"
+  },
+  {
+   "evento": "onReportCreate",
+   "parametros": "reportId, entries"
+  },
+  {
+   "evento": "onReportRead",
+   "parametros": "reportId"
+  },
+  {
+   "evento": "onOfflineReturn",
+   "parametros": "absenceMs, passiveCreditedMs, settledCount"
+  },
+  {
+   "evento": "onClockAnomaly",
+   "parametros": "lastSeenAt, now"
+  },
+  {
+   "evento": "onMigrate",
+   "parametros": "legacyKind, legacyId, outcome"
+  }
+ ],
+ "registro_actividad": [
+  "id",
+  "facility",
+  "modality",
+  "objective",
+  "scheduledAt",
+  "plannedStartAt",
+  "startedAt",
+  "plannedEndAt",
+  "endedAt",
+  "settledAt",
+  "committed",
+  "reservationId",
+  "seed",
+  "rewards",
+  "settlementState",
+  "reportState",
+  "queueOrder",
+  "source",
+  "reportId"
+ ],
+ "persistencia": {
+  "ledger": "activityLedger.settledIds (unión de excavationSettled, relictSurveySettled, prospections.settled, voyageSettled, commerce receipts)",
+  "informes_max": 30,
+  "entradas_max": 200
+ },
+ "dependencias": {
+  "n_logistica_1": [
+   "d4_campanas"
+  ]
+ },
+ "pruebas": [
+  {
+   "id": "AT-01",
+   "area": "Compra de investigación",
+   "dado": "Europa visitada y £≥coste",
+   "cuando": "Comprar d4_campanas",
+   "entonces": "Se descuenta una vez; Estudio local pasa a disponible; no cambia ningún valor histórico",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-02",
+   "area": "Compra de investigación",
+   "dado": "Asia visitada",
+   "cuando": "Comprar n_logistica_1 sin d4_campanas",
+   "entonces": "Compra rechazada: dependencia no cumplida",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-03",
+   "area": "Modalidad bloqueada",
+   "dado": "Sin d4_campanas",
+   "cuando": "Programar Estudio local",
+   "entonces": "Rechazado con motivo «investigación pendiente»; sin cargo",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-04",
+   "area": "Modalidad bloqueada",
+   "dado": "Investigación comprada, continente del objetivo sin visitar",
+   "cuando": "Programar Campaña extendida",
+   "entonces": "Rechazado: «continente no visitado»; el mero hecho de visitar no la habilita sola",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-05",
+   "area": "Modalidad disponible",
+   "dado": "d4_campanas + región visitada",
+   "cuando": "Programar Estudio local · Flora",
+   "entonces": "Aceptado; ocupa un hueco del Astillero",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-06",
+   "area": "Modalidad disponible",
+   "dado": "n_turnos_1 comprada",
+   "cuando": "Programar Expedición nocturna",
+   "entonces": "Aceptado; su tabla no contiene relictos ni indicios",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-07",
+   "area": "Capacidad",
+   "dado": "Astillero II con 3 huecos ocupados",
+   "cuando": "Lanzar una cuarta salida",
+   "entonces": "Rechazada; con cola 0 no admite programada",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-08",
+   "area": "Capacidad",
+   "dado": "Hueco ocupado y cola III con 1 plaza libre",
+   "cuando": "Programar",
+   "entonces": "Queda Programada con reserva",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-09",
+   "area": "Reserva",
+   "dado": "£ justo para una actividad",
+   "cuando": "Programar dos",
+   "entonces": "La segunda se rechaza: la reserva no se financia con recompensas futuras",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-10",
+   "area": "Reserva",
+   "dado": "Programada con reserva",
+   "cuando": "Iniciar al liquidar la anterior",
+   "entonces": "No se cobra por segunda vez; costes pasan de reservados a comprometidos",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-11",
+   "area": "Cola llena",
+   "dado": "Cola del nivel III llena",
+   "cuando": "Programar otra",
+   "entonces": "Rechazada con «cola completa»",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-12",
+   "area": "Cancelación",
+   "dado": "Programada",
+   "cuando": "Cancelar",
+   "entonces": "Reembolso íntegro de libras, conocimiento y materiales; cola reordenada",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-13",
+   "area": "Cancelación",
+   "dado": "En ejecución al 25 %",
+   "cuando": "Cancelar y confirmar",
+   "entonces": "Reembolso del 75 % de libras y conocimiento y floor(75 %·n) de materiales; sin recompensas",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-14",
+   "area": "Cancelación",
+   "dado": "Liquidada",
+   "cuando": "Intentar cancelar",
+   "entonces": "Rechazado",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-15",
+   "area": "Fin automático",
+   "dado": "En ejecución y app abierta",
+   "cuando": "Llegar a plannedEndAt",
+   "entonces": "Liquidada sin pulsar nada; informe pendiente",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-16",
+   "area": "Liquidación única",
+   "dado": "Liquidada",
+   "cuando": "Disparar tick/carga 3 veces",
+   "entonces": "Un solo abono; ledger contiene el id una vez",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-17",
+   "area": "Informe pendiente",
+   "dado": "Dos actividades liquidadas con app cerrada",
+   "cuando": "Abrir la app",
+   "entonces": "Un único informe con las dos; recompensas ya en inventario",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-18",
+   "area": "Informe leído",
+   "dado": "Informe pendiente",
+   "cuando": "Abrir y cerrar",
+   "entonces": "report=leido; el inventario no cambia",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-19",
+   "area": "Informe no condiciona",
+   "dado": "Liquidada sin leer",
+   "cuando": "Cerrar el juego una semana",
+   "entonces": "Recompensas acreditadas; el informe sigue pendiente hasta leerlo",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-20",
+   "area": "Recarga",
+   "dado": "En ejecución",
+   "cuando": "Recargar a mitad",
+   "entonces": "Mismos startedAt/plannedEndAt; mismo resultado final (misma semilla)",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-21",
+   "area": "Cierre inesperado",
+   "dado": "Transacción de liquidación",
+   "cuando": "Cerrar justo antes de guardar",
+   "entonces": "O todo (abono+ledger+informe) o nada; no hay abono sin ledger",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-22",
+   "area": "Exportar/importar",
+   "dado": "Liquidada y ledger",
+   "cuando": "Exportar e importar",
+   "entonces": "El ledger viaja; no se duplica al reimportar",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-23",
+   "area": "Ausencia 8 h",
+   "dado": "Nocturna lanzada al cerrar",
+   "cuando": "Volver a las 8 h",
+   "entonces": "Liquidada; producción pasiva acreditada 8 h",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-24",
+   "area": "Ausencia 10 h",
+   "dado": "Límite 8 h",
+   "cuando": "Volver a las 10 h",
+   "entonces": "Pasiva = 8 h; Nocturna liquidada; cola avanzada 2 h",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-25",
+   "area": "Ausencia 12 h",
+   "dado": "Límite 10 h (n_auxiliar_1)",
+   "cuando": "Volver a las 12 h",
+   "entonces": "Pasiva = 10 h; Largo liquidada si partió a t=0",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-26",
+   "area": "Ausencia 24 h",
+   "dado": "Gran lanzada",
+   "cuando": "Volver a las 24 h",
+   "entonces": "Gran liquidada aunque el límite pasivo sea 8 h",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-27",
+   "area": "Ausencia 72 h",
+   "dado": "Cola con 3 actividades de 12 h",
+   "cuando": "Volver a las 72 h",
+   "entonces": "Las tres liquidadas en orden con tiempos reales; pasiva = límite",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-28",
+   "area": "Actividades heredadas",
+   "dado": "Excavación terminada sin cobrar",
+   "cuando": "Migrar y cargar",
+   "entonces": "Liquidada una vez (migrada=true); excavationSettled respetado",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-29",
+   "area": "Actividades heredadas",
+   "dado": "Prospección en curso",
+   "cuando": "Migrar",
+   "entonces": "Conserva endAt y costes ya pagados; no se vuelve a cobrar",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-30",
+   "area": "Actividades heredadas",
+   "dado": "Expedición con cartografía fijada al zarpar",
+   "cuando": "Migrar",
+   "entonces": "job.cartography se conserva y se consume una vez",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-31",
+   "area": "Actividades heredadas",
+   "dado": "Mismo id en settled y en jobs",
+   "cuando": "Migrar",
+   "entonces": "Prevalece settled: se elimina el trabajo, no se acredita",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-32",
+   "area": "Regreso a continentes",
+   "dado": "Norteamérica visitada, volver a Europa",
+   "cuando": "Programar Largo",
+   "entonces": "Sigue disponible: la investigación es permanente",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-33",
+   "area": "Cartografía",
+   "dado": "Mapa con 9 piezas",
+   "cuando": "Gran cartográfico entrega 3",
+   "entonces": "Se acreditan 1; tope de 10 respetado",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-34",
+   "area": "Cartografía",
+   "dado": "Mapa completo",
+   "cuando": "Estudio local · Levantamiento",
+   "entonces": "No hay tirada cartográfica; la tirada de material se mantiene",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-35",
+   "area": "Cartografía",
+   "dado": "Muchas salidas breves en 24 h",
+   "cuando": "Superar el presupuesto de 4 tiradas",
+   "entonces": "Las siguientes no tiran cartografía; sí el resto de la recompensa",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-36",
+   "area": "Cartografía",
+   "dado": "Gran cartográfico",
+   "cuando": "Liquidar",
+   "entonces": "Máximo 3 piezas por operación; nunca 10",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-37",
+   "area": "Extraordinarios",
+   "dado": "Extendida o Nocturna pre-Norteamérica",
+   "cuando": "Tirada extraordinaria 0,5 %",
+   "entonces": "Con éxito entrega cráneo o ámbar, saltando el filtro de E.5, y se destaca en el informe",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-38",
+   "area": "Extraordinarios",
+   "dado": "Cualquier modalidad nueva",
+   "cuando": "Revisar tablas",
+   "entonces": "Ninguna contiene relictos, indicios ni legendarios garantizados",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-39",
+   "area": "Límite offline",
+   "dado": "n_auxiliar_1 comprado",
+   "cuando": "Guardar y recargar",
+   "entonces": "Límite 10 h derivado de compras, no almacenado como valor suelto",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-40",
+   "area": "Límite offline",
+   "dado": "n_auxiliar_3 comprado",
+   "cuando": "Exportar/importar",
+   "entonces": "Límite 12 h tras importar",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-41",
+   "area": "Cola",
+   "dado": "Gran en ejecución y siguiente programada",
+   "cuando": "Liquidar la Gran estando cerrado",
+   "entonces": "La siguiente empieza en el instante exacto de fin; tiempos reales registrados",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-42",
+   "area": "Reloj",
+   "dado": "Date.now() retrocede",
+   "cuando": "Tick",
+   "entonces": "No avanza ni liquida antes de tiempo (onClockAnomaly)",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-43",
+   "area": "Reloj",
+   "dado": "Cierre y reapertura repetidos",
+   "cuando": "Reabrir cada minuto",
+   "entonces": "Sin aceleración: todo se mide con marcas absolutas",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-44",
+   "area": "Equipo",
+   "dado": "Collar +5 % libras",
+   "cuando": "Liquidar Extendida",
+   "entonces": "Retorno de libras ×1,05 aplicado una sola vez; gorra/mochila sin efecto",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-45",
+   "area": "Informe",
+   "dado": "Cinco liquidaciones en una ausencia",
+   "cuando": "Abrir informe",
+   "entonces": "Agrupa por instalación, destaca ≤3 hallazgos y sin ventanas emergentes en serie",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-46",
+   "area": "Descuentos",
+   "dado": "n_exp_oc y n_logistica_1",
+   "cuando": "Comprar ambos",
+   "entonces": "Ámbitos disjuntos: no se multiplican sobre la misma modalidad",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-47",
+   "area": "Valores históricos",
+   "dado": "Sin modalidades nuevas compradas",
+   "cuando": "Jugar con expediciones breves",
+   "entonces": "Resultado idéntico al motor actual (regresión)",
+   "tipo": "Unidad"
+  },
+  {
+   "id": "AT-48",
+   "area": "Guardados reales",
+   "dado": "—",
+   "cuando": "Ejecutar pruebas",
+   "entonces": "Usan guardados sintéticos; nunca se modifica un guardado real",
+   "tipo": "Unidad"
+  }
+ ],
+ "integracion": [
+  {
+   "elemento": "n_logistica_1",
+   "origen": "D.3 · Asia",
+   "estado": "Ajustado",
+   "relacion": "Habilita Campaña extendida; −10 % de libras en normal, Estudio local y Campaña extendida"
+  },
+  {
+   "elemento": "n_turnos_1",
+   "origen": "D.3 · África",
+   "estado": "Ajustado",
+   "relacion": "Habilita Expedición nocturna"
+  },
+  {
+   "elemento": "n_exp_oc",
+   "origen": "D.3 · Oceanía",
+   "estado": "Ajustado",
+   "relacion": "−20 % libras en Nocturna, Largo y Gran"
+  },
+  {
+   "elemento": "n_auxiliar_1",
+   "origen": "D.3 · Asia",
+   "estado": "Ajustado",
+   "relacion": "Límite offline 10 h"
+  },
+  {
+   "elemento": "n_auxiliar_3",
+   "origen": "D.3 · Norteamérica",
+   "estado": "Ajustado",
+   "relacion": "Límite offline 12 h"
+  },
+  {
+   "elemento": "n_herbario_1",
+   "origen": "D.3 · Asia",
+   "estado": "Sin cambio",
+   "relacion": "+1 tirada solo en modo botánica de la expedición breve"
+  },
+  {
+   "elemento": "n_prosp_1 / 2 / 3",
+   "origen": "D.3 · África–Sudamérica",
+   "estado": "Sin cambio",
+   "relacion": "Actúan sobre prospecciones de colección; Intermedia no es una prospección"
+  },
+  {
+   "elemento": "n_paleo_cons",
+   "origen": "D.3 · Asia",
+   "estado": "Sin cambio",
+   "relacion": "Reserva de fragmentos pre-Norteamérica; los extraordinarios no pasan por la reserva"
+  },
+  {
+   "elemento": "n_polo_equip / n_hielo_1",
+   "origen": "D.3 · Polos",
+   "estado": "Sin cambio",
+   "relacion": "Aplican a expediciones polares breves"
+  },
+  {
+   "elemento": "n_isla_1",
+   "origen": "D.3 · Oceanía",
+   "estado": "Sin cambio",
+   "relacion": "Rutas del Pacífico breves"
+  },
+  {
+   "elemento": "n_caravana_1",
+   "origen": "D.3 · Asia",
+   "estado": "Sin cambio",
+   "relacion": "Rutas comerciales de 4 y 8 h; Caravana no se mezcla con modalidades"
+  },
+  {
+   "elemento": "n_cart_*",
+   "origen": "D.3 · varias",
+   "estado": "Sin cambio",
+   "relacion": "Mejora de rutas dirigidas en puntos; el presupuesto diario las limita"
+  },
+  {
+   "elemento": "metodo_1..6, grupos_auto_1, capacitacion_*",
+   "origen": "D.3 · histórico",
+   "estado": "Sin cambio",
+   "relacion": "Producción pasiva; ligada al límite offline"
+  },
+  {
+   "elemento": "flota_1 / excavaciones_1 / relictos_1",
+   "origen": "D.3 · histórico",
+   "estado": "Sin cambio",
+   "relacion": "Capacidad histórica + bonus de nivel (aditivos)"
+  },
+  {
+   "elemento": "n_museo_1 / gabinete_1",
+   "origen": "D.3 · Europa",
+   "estado": "Sin cambio",
+   "relacion": "Museo pasivo con tope de 8 h (+2/+4 h con las dos investigaciones)"
+  },
+  {
+   "elemento": "E.5 · ECO-P2",
+   "origen": "Codex",
+   "estado": "Compatible",
+   "relacion": "Una oportunidad preferente por sesión; las actividades temporizadas reducen decisiones"
+  },
+  {
+   "elemento": "E.5 · conocimiento automático",
+   "origen": "Codex",
+   "estado": "Pendiente E.5B",
+   "relacion": "Rendimientos decrecientes por especie; estudios especializados lo restituyen"
+  },
+  {
+   "elemento": "E.5 · fósiles diferenciados",
+   "origen": "Codex",
+   "estado": "Compatible",
+   "relacion": "Extraordinarios previos a Norteamérica se anotan aparte"
+  }
+ ],
+ "perfiles": [
+  {
+   "perfil": "Casual (1,5 sesiones)",
+   "sesiones": 1.5,
+   "ops_dia": 3.5,
+   "neto_breve": 320,
+   "neto_largas": 341,
+   "neto_total": 661,
+   "horas_hueco": 6.2,
+   "seg_interaccion": 102,
+   "neto_por_min": 389,
+   "pct_largas": 52,
+   "pct_vs_intensivo": 20
+  },
+  {
+   "perfil": "Regular (3,5 sesiones)",
+   "sesiones": 3.5,
+   "ops_dia": 9.3,
+   "neto_breve": 960,
+   "neto_largas": 639,
+   "neto_total": 1599,
+   "horas_hueco": 11.4,
+   "seg_interaccion": 265,
+   "neto_por_min": 362,
+   "pct_largas": 40,
+   "pct_vs_intensivo": 48
+  },
+  {
+   "perfil": "Intensivo (6 sesiones)",
+   "sesiones": 6,
+   "ops_dia": 20,
+   "neto_breve": 2240,
+   "neto_largas": 1073,
+   "neto_total": 3313,
+   "horas_hueco": 18.3,
+   "seg_interaccion": 552,
+   "neto_por_min": 360,
+   "pct_largas": 32,
+   "pct_vs_intensivo": 100
+  },
+  {
+   "perfil": "Completista",
+   "sesiones": 5,
+   "ops_dia": 12.5,
+   "neto_breve": 1280,
+   "neto_largas": 878,
+   "neto_total": 2158,
+   "horas_hueco": 15.2,
+   "seg_interaccion": 360,
+   "neto_por_min": 360,
+   "pct_largas": 41,
+   "pct_vs_intensivo": 65
+  },
+  {
+   "perfil": "Fauna",
+   "sesiones": 4,
+   "ops_dia": 7.5,
+   "neto_breve": 640,
+   "neto_largas": 586,
+   "neto_total": 1226,
+   "horas_hueco": 11.6,
+   "seg_interaccion": 228,
+   "neto_por_min": 323,
+   "pct_largas": 48,
+   "pct_vs_intensivo": 37
+  },
+  {
+   "perfil": "Museo",
+   "sesiones": 3.5,
+   "ops_dia": 6.5,
+   "neto_breve": 640,
+   "neto_largas": 512,
+   "neto_total": 1152,
+   "horas_hueco": 8.3,
+   "seg_interaccion": 198,
+   "neto_por_min": 349,
+   "pct_largas": 44,
+   "pct_vs_intensivo": 35
+  }
+ ],
+ "ausencias": [
+  {
+   "ausencia_h": 8,
+   "modalidad": "Nocturna 8 h",
+   "astillero_III": 3,
+   "astillero_V": 4
+  },
+  {
+   "ausencia_h": 8,
+   "modalidad": "Largo 12 h",
+   "astillero_III": 0,
+   "astillero_V": 0
+  },
+  {
+   "ausencia_h": 8,
+   "modalidad": "Gran 24 h",
+   "astillero_III": 0,
+   "astillero_V": 0
+  },
+  {
+   "ausencia_h": 10,
+   "modalidad": "Nocturna 8 h",
+   "astillero_III": 3,
+   "astillero_V": 4
+  },
+  {
+   "ausencia_h": 10,
+   "modalidad": "Largo 12 h",
+   "astillero_III": 0,
+   "astillero_V": 0
+  },
+  {
+   "ausencia_h": 10,
+   "modalidad": "Gran 24 h",
+   "astillero_III": 0,
+   "astillero_V": 0
+  },
+  {
+   "ausencia_h": 12,
+   "modalidad": "Nocturna 8 h",
+   "astillero_III": 3,
+   "astillero_V": 4
+  },
+  {
+   "ausencia_h": 12,
+   "modalidad": "Largo 12 h",
+   "astillero_III": 3,
+   "astillero_V": 4
+  },
+  {
+   "ausencia_h": 12,
+   "modalidad": "Gran 24 h",
+   "astillero_III": 0,
+   "astillero_V": 0
+  },
+  {
+   "ausencia_h": 24,
+   "modalidad": "Nocturna 8 h",
+   "astillero_III": 4,
+   "astillero_V": 7
+  },
+  {
+   "ausencia_h": 24,
+   "modalidad": "Largo 12 h",
+   "astillero_III": 4,
+   "astillero_V": 7
+  },
+  {
+   "ausencia_h": 24,
+   "modalidad": "Gran 24 h",
+   "astillero_III": 3,
+   "astillero_V": 4
+  },
+  {
+   "ausencia_h": 72,
+   "modalidad": "Nocturna 8 h",
+   "astillero_III": 4,
+   "astillero_V": 7
+  },
+  {
+   "ausencia_h": 72,
+   "modalidad": "Largo 12 h",
+   "astillero_III": 4,
+   "astillero_V": 7
+  },
+  {
+   "ausencia_h": 72,
+   "modalidad": "Gran 24 h",
+   "astillero_III": 4,
+   "astillero_V": 7
+  }
+ ]
+}

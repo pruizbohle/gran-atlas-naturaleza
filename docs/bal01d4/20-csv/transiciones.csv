@@ -1,0 +1,11 @@
+﻿id,desde,hasta,disparador,guardas,efectos
+T1,—,1 Programada,El jugador programa,Modalidad desbloqueada; cola con espacio; reserva suficiente,"Reserva anticipada de libras, conocimiento y materiales; id único; semilla"
+T2,1 Programada,2 En ejecución,Hueco libre (inmediato o al liquidar la anterior),Hueco disponible; modalidad aún desbloqueada,"Reserva → coste comprometido; startedAt = max(programada, fin de la anterior)"
+T3,—,2 En ejecución,El jugador lanza sin cola y hay hueco,Idem T1 + hueco libre,Atajo T1+T2 en una transacción
+T4,2 En ejecución,3 Finalizada,"Reloj ≥ plannedEndAt (tick, carga, reapertura)","now = min(Date.now(), …); reloj no retrocedido",Ninguno todavía
+T5,3 Finalizada,4 Liquidada,Misma transacción que T4,id ∉ ledger,"Acreditar, anotar ledger, crear/ampliar informe, liberar hueco, T2 del siguiente"
+T6,4 Liquidada,5 Informe pendiente,Misma transacción,Informe consolidado abierto o nuevo,report=pendiente
+T7,5 Pendiente,6 Leído,El jugador abre el informe,—,report=leido; idempotente
+T8,6 Leído,7 Archivada,Cierre del informe o 7 días,—,Mover al historial; recortar a 30
+T9,1 Programada,Cancelada,El jugador cancela,—,Reembolso 100 % de la reserva; reordenar la cola
+T10,2 En ejecución,Cancelada,El jugador cancela y confirma,—,Reembolso proporcional al tiempo restante; sin recompensas

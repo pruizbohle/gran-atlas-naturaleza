@@ -1,0 +1,8 @@
+﻿n,estado,campo,descripcion,cancelable
+1,Programada,settlement=programada,En cola con costes reservados; todavía no ocupa hueco.,Sí: cancelación sin penalización.
+2,En ejecución,settlement=ejecucion,Ocupa un hueco; costes comprometidos; reloj corriendo.,Sí: reembolso proporcional.
+3,Finalizada,settlement=finalizada,plannedEndAt ≤ ahora; recompensas aún no acreditadas. Estado transitorio dentro de una transacción.,No.
+4,Liquidada,settlement=liquidada,Recompensas acreditadas exactamente una vez; hueco libre; siguiente de la cola iniciada.,No.
+5,Informe pendiente de lectura,report=pendiente,Liquidada con entrada en el informe consolidado sin leer.,No aplica.
+6,Informe leído,report=leido,El jugador abrió el informe. No altera nada acreditado.,No aplica.
+7,Archivada,report=archivado,Sale del informe activo y pasa al historial (máx. 30 informes).,No aplica.

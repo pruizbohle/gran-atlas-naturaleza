@@ -1,0 +1,13 @@
+﻿modalidad,objetivo,duracion_h,libras,libras_con_descuento,conocimiento,materiales,valor_materiales_coste,coste_total,retorno_libras,valor_materiales_recompensa,valor_total,neto,ratio,neto_por_hora,cart_esperada,cart_max
+mod_intermedia,flora,0.75,120,108,0,"{""parchment_scrap"": 2}",90,210,100,136,236,26,1.13,35,0.0,0
+mod_intermedia,fauna,0.75,120,108,0,"{""parchment_scrap"": 2}",90,210,100,148,248,38,1.18,51,0.0,0
+mod_intermedia,levantamiento,0.75,120,108,0,"{""parchment_scrap"": 2}",90,210,100,194,294,84,1.4,112,0.35,1
+mod_extendida,regional,3.0,500,450,0,"{""parchment_scrap"": 3, ""river_pebble"": 2}",195,695,400,498,898,203,1.29,68,0.7,2
+mod_extendida,abastecimiento,3.0,500,450,0,"{""parchment_scrap"": 3, ""river_pebble"": 2}",195,695,400,654,1054,359,1.52,120,0.0,0
+mod_extendida,geologica,3.0,500,450,0,"{""parchment_scrap"": 3, ""river_pebble"": 2}",195,695,400,609,1009,314,1.45,105,0.0,0
+mod_nocturna,censo,8.0,700,560,0,"{""polished_lens"": 1, ""parchment_scrap"": 2}",250,950,450,752,1202,252,1.27,32,0.0,0
+mod_nocturna,conducta,8.0,700,560,0,"{""polished_lens"": 1, ""parchment_scrap"": 2}",250,950,450,930,1380,430,1.45,54,0.0,0
+mod_largo,oceano,12.0,1400,1120,40,"{""brass_shard"": 1, ""carved_wood"": 2}",360,1760,900,1474,2374,614,1.35,51,0.0,0
+mod_largo,paleo,12.0,1400,1120,40,"{""brass_shard"": 1, ""carved_wood"": 2}",360,1760,900,820,1749,-11,0.99,-1,0.0,0
+mod_gran,cartografico,24.0,2000,1600,100,"{""polished_lens"": 2, ""old_ink"": 2, ""brass_shard"": 1}",880,2880,1300,1463,2763,-117,0.96,-5,1.05,3
+mod_gran,cientifico,24.0,2000,1600,100,"{""polished_lens"": 2, ""old_ink"": 2, ""brass_shard"": 1}",880,2880,1300,1694,2994,114,1.04,5,0.0,0

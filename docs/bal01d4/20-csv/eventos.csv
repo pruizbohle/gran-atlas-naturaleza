@@ -1,0 +1,10 @@
+﻿evento,descripcion,parametros
+onActivitySchedule,Programar,"facility, modality, objective, queueOrder"
+onActivityStart,Empezar,"id, startedAt, plannedEndAt"
+onActivitySettle,Liquidar,"id, rewards, rolls, seed"
+onActivityCancel,Cancelar,"id, refund, phase"
+onReportCreate,Crear o ampliar informe,"reportId, entries"
+onReportRead,Leer informe,reportId
+onOfflineReturn,Volver tras ausencia,"absenceMs, passiveCreditedMs, settledCount"
+onClockAnomaly,Reloj retrocedido o inválido,"lastSeenAt, now"
+onMigrate,Migrar actividad heredada,"legacyKind, legacyId, outcome"

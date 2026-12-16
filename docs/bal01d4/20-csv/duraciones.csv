@@ -1,0 +1,7 @@
+﻿modalidad,nombre,min_s,max_s,ref_s,min,max
+mod_breve,Salida breve,120,900,,2 min,15 min
+mod_intermedia,Estudio local,1800,3600,2700,30 min,60 min
+mod_extendida,Campaña extendida,7200,14400,10800,2 h,4 h
+mod_nocturna,Expedición nocturna,28800,28800,28800,8 h,8 h
+mod_largo,Travesía de largo recorrido,43200,43200,43200,12 h,12 h
+mod_gran,Gran expedición científica,86400,86400,86400,24 h,24 h

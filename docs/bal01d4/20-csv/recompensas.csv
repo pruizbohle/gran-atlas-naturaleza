@@ -1,0 +1,56 @@
+﻿modalidad,objetivo,objetivo_nombre,especializacion,objeto,nombre,probabilidad_por_tirada,tiradas,esperado_unidades,precio_ref,valor_esperado
+mod_intermedia,flora,Flora local,Botánica,pressed_flower,Flor prensada,0.5,3,1.5,40,60.0
+mod_intermedia,flora,Flora local,Botánica,parchment_scrap,Fragmento de pergamino,0.2,3,0.6,45,27.0
+mod_intermedia,flora,Flora local,Botánica,river_pebble,Guijarro de río,0.15,3,0.45,30,13.5
+mod_intermedia,flora,Flora local,Botánica,carved_wood,Madera tallada,0.15,3,0.45,80,36.0
+mod_intermedia,fauna,Fauna local,Zoología,animal_trace,Huella animal,0.5,3,1.5,60,90.0
+mod_intermedia,fauna,Fauna local,Zoología,pressed_flower,Flor prensada,0.15,3,0.45,40,18.0
+mod_intermedia,fauna,Fauna local,Zoología,river_pebble,Guijarro de río,0.15,3,0.45,30,13.5
+mod_intermedia,fauna,Fauna local,Zoología,parchment_scrap,Fragmento de pergamino,0.2,3,0.6,45,27.0
+mod_intermedia,levantamiento,Levantamiento topográfico,Cartografía,parchment_scrap,Fragmento de pergamino,0.35,3,1.05,45,47.2
+mod_intermedia,levantamiento,Levantamiento topográfico,Cartografía,river_pebble,Guijarro de río,0.3,3,0.9,30,27.0
+mod_intermedia,levantamiento,Levantamiento topográfico,Cartografía,polished_lens,Lente pulida,0.15,3,0.45,160,72.0
+mod_intermedia,levantamiento,Levantamiento topográfico,Cartografía,carved_wood,Madera tallada,0.2,3,0.6,80,48.0
+mod_extendida,regional,Exploración regional,Exploración regional,parchment_scrap,Fragmento de pergamino,0.3,6,1.8,45,81.0
+mod_extendida,regional,Exploración regional,Exploración regional,river_pebble,Guijarro de río,0.25,6,1.5,30,45.0
+mod_extendida,regional,Exploración regional,Exploración regional,polished_lens,Lente pulida,0.2,6,1.2,160,192.0
+mod_extendida,regional,Exploración regional,Exploración regional,carved_wood,Madera tallada,0.15,6,0.9,80,72.0
+mod_extendida,regional,Exploración regional,Exploración regional,old_ink,Tinta antigua,0.1,6,0.6,180,108.0
+mod_extendida,abastecimiento,Abastecimiento comercial,Comercio,brass_shard,Esquirla de latón,0.15,6,0.9,200,180.0
+mod_extendida,abastecimiento,Abastecimiento comercial,Comercio,old_ink,Tinta antigua,0.15,6,0.9,180,162.0
+mod_extendida,abastecimiento,Abastecimiento comercial,Comercio,polished_lens,Lente pulida,0.1,6,0.6,160,96.0
+mod_extendida,abastecimiento,Abastecimiento comercial,Comercio,carved_wood,Madera tallada,0.3,6,1.8,80,144.0
+mod_extendida,abastecimiento,Abastecimiento comercial,Comercio,parchment_scrap,Fragmento de pergamino,0.2,6,1.2,45,54.0
+mod_extendida,abastecimiento,Abastecimiento comercial,Comercio,river_pebble,Guijarro de río,0.1,6,0.6,30,18.0
+mod_extendida,geologica,Campaña geológica,Geología,river_pebble,Guijarro de río,0.45,6,2.7,30,81.0
+mod_extendida,geologica,Campaña geológica,Geología,polished_lens,Lente pulida,0.25,6,1.5,160,240.0
+mod_extendida,geologica,Campaña geológica,Geología,brass_shard,Esquirla de latón,0.2,6,1.2,200,240.0
+mod_extendida,geologica,Campaña geológica,Geología,carved_wood,Madera tallada,0.1,6,0.6,80,48.0
+mod_nocturna,censo,Censo nocturno,Zoología,animal_trace,Huella animal,0.45,8,3.6,60,216.0
+mod_nocturna,censo,Censo nocturno,Zoología,pressed_flower,Flor prensada,0.1,8,0.8,40,32.0
+mod_nocturna,censo,Censo nocturno,Zoología,polished_lens,Lente pulida,0.15,8,1.2,160,192.0
+mod_nocturna,censo,Censo nocturno,Zoología,old_ink,Tinta antigua,0.1,8,0.8,180,144.0
+mod_nocturna,censo,Censo nocturno,Zoología,river_pebble,Guijarro de río,0.2,8,1.6,30,48.0
+mod_nocturna,conducta,Estudio de conducta,Estudios de conducta,animal_trace,Huella animal,0.35,8,2.8,60,168.0
+mod_nocturna,conducta,Estudio de conducta,Estudios de conducta,old_ink,Tinta antigua,0.25,8,2.0,180,360.0
+mod_nocturna,conducta,Estudio de conducta,Estudios de conducta,parchment_scrap,Fragmento de pergamino,0.25,8,2.0,45,90.0
+mod_nocturna,conducta,Estudio de conducta,Estudios de conducta,polished_lens,Lente pulida,0.15,8,1.2,160,192.0
+mod_largo,oceano,Campaña oceanográfica,Oceanografía,river_pebble,Guijarro de río,0.2,11,2.2,30,66.0
+mod_largo,oceano,Campaña oceanográfica,Oceanografía,polished_lens,Lente pulida,0.25,11,2.75,160,440.0
+mod_largo,oceano,Campaña oceanográfica,Oceanografía,brass_shard,Esquirla de latón,0.2,11,2.2,200,440.0
+mod_largo,oceano,Campaña oceanográfica,Oceanografía,old_ink,Tinta antigua,0.2,11,2.2,180,396.0
+mod_largo,oceano,Campaña oceanográfica,Oceanografía,carved_wood,Madera tallada,0.15,11,1.65,80,132.0
+mod_largo,paleo,Paleontología de superficie,Paleontología,fossil_fragment,Fragmento fósil,0.5,11,5.5,50,275.0
+mod_largo,paleo,Paleontología de superficie,Paleontología,river_pebble,Guijarro de río,0.15,11,1.65,30,49.5
+mod_largo,paleo,Paleontología de superficie,Paleontología,animal_trace,Huella animal,0.15,11,1.65,60,99.0
+mod_largo,paleo,Paleontología de superficie,Paleontología,brass_shard,Esquirla de latón,0.1,11,1.1,200,220.0
+mod_largo,paleo,Paleontología de superficie,Paleontología,polished_lens,Lente pulida,0.1,11,1.1,160,176.0
+mod_gran,cartografico,Proyecto cartográfico,Cartografía,parchment_scrap,Fragmento de pergamino,0.3,14,4.2,45,189.0
+mod_gran,cartografico,Proyecto cartográfico,Cartografía,old_ink,Tinta antigua,0.25,14,3.5,180,630.0
+mod_gran,cartografico,Proyecto cartográfico,Cartografía,polished_lens,Lente pulida,0.25,14,3.5,160,560.0
+mod_gran,cartografico,Proyecto cartográfico,Cartografía,river_pebble,Guijarro de río,0.2,14,2.8,30,84.0
+mod_gran,cientifico,Proyecto científico,Proyecto científico,animal_trace,Huella animal,0.25,14,3.5,60,210.0
+mod_gran,cientifico,Proyecto científico,Proyecto científico,pressed_flower,Flor prensada,0.2,14,2.8,40,112.0
+mod_gran,cientifico,Proyecto científico,Proyecto científico,polished_lens,Lente pulida,0.2,14,2.8,160,448.0
+mod_gran,cientifico,Proyecto científico,Proyecto científico,old_ink,Tinta antigua,0.2,14,2.8,180,504.0
+mod_gran,cientifico,Proyecto científico,Proyecto científico,brass_shard,Esquirla de latón,0.15,14,2.1,200,420.0

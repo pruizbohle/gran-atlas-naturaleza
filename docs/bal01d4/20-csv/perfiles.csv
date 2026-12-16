@@ -1,0 +1,7 @@
+﻿perfil,sesiones,ops_dia,neto_breve,neto_largas,neto_total,horas_hueco,seg_interaccion,neto_por_min,pct_largas,pct_vs_intensivo
+"Casual (1,5 sesiones)",1.5,3.5,320,341,661,6.2,102,389,52,20
+"Regular (3,5 sesiones)",3.5,9.3,960,639,1599,11.4,265,362,40,48
+Intensivo (6 sesiones),6,20,2240,1073,3313,18.3,552,360,32,100
+Completista,5,12.5,1280,878,2158,15.2,360,360,41,65
+Fauna,4,7.5,640,586,1226,11.6,228,323,48,37
+Museo,3.5,6.5,640,512,1152,8.3,198,349,44,35

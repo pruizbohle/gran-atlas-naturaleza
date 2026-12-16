@@ -1,0 +1,109 @@
+{
+ "version": "BAL-01D.4 adenda",
+ "nota": "Adenda al catálogo D.3; no sobrescribe docs/bal01d3.",
+ "nodos_base": 94,
+ "nodos_nuevos": [
+  {
+   "id": "d4_campanas",
+   "nombre": "Campañas regionales",
+   "familia": "Expediciones",
+   "etapa": "Europa",
+   "visita": "Europa",
+   "libras": 345,
+   "conocimiento": 260,
+   "tier": "T2",
+   "efecto": "Habilita la modalidad Estudio local (30–60 min) en el Astillero.",
+   "deps": [
+    "astillero"
+   ],
+   "just": "No existe ningún nodo europeo que habilite estudios de duración media; la modalidad necesita su investigación (decisión D4-02).",
+   "evento": "onPurchase",
+   "magnitud": {
+    "op": "habilita",
+    "param": "modalidad",
+    "value": "mod_intermedia"
+   },
+   "estado": "Nuevo D.4",
+   "clase": "Nuevo"
+  },
+  {
+   "id": "d4_largo",
+   "nombre": "Travesías de largo recorrido",
+   "familia": "Expediciones",
+   "etapa": "Norteamérica",
+   "visita": "Norteamérica",
+   "libras": 1040,
+   "conocimiento": 780,
+   "tier": "T3",
+   "efecto": "Habilita la modalidad Travesía de largo recorrido (12 h) en el Astillero.",
+   "deps": [
+    "n_logistica_1"
+   ],
+   "just": "Ningún nodo norteamericano de D.3 habilita operaciones de 12 h; reutilizar `n_exp_oc` (Oceanía) lo retrasaría al menos 40 días.",
+   "evento": "onPurchase",
+   "magnitud": {
+    "op": "habilita",
+    "param": "modalidad",
+    "value": "mod_largo"
+   },
+   "estado": "Nuevo D.4",
+   "clase": "Nuevo"
+  },
+  {
+   "id": "d4_gran",
+   "nombre": "Grandes expediciones científicas",
+   "familia": "Expediciones",
+   "etapa": "Sudamérica",
+   "visita": "Sudamérica",
+   "libras": 2100,
+   "conocimiento": 1575,
+   "tier": "T4",
+   "efecto": "Habilita la modalidad Gran expedición científica (24 h) en el Astillero.",
+   "deps": [
+    "d4_largo"
+   ],
+   "just": "Cierra la cadena de modalidades; coste T4 por ser la modalidad de mayor alcance.",
+   "evento": "onPurchase",
+   "magnitud": {
+    "op": "habilita",
+    "param": "modalidad",
+    "value": "mod_gran"
+   },
+   "estado": "Nuevo D.4",
+   "clase": "Nuevo"
+  }
+ ],
+ "ajustes": [
+  {
+   "id": "n_logistica_1",
+   "cambio": "Añade efecto: habilita Campaña extendida; el −10 % de libras se extiende a Estudio local y Campaña extendida. Dependencia adicional: `d4_campanas`. Coste sin cambios.",
+   "motivo": "Reutilización: la investigación «Logística de campo» del encargo ya existe como Aprovisionamiento por mayor (Asia)."
+  },
+  {
+   "id": "n_turnos_1",
+   "cambio": "Añade efecto: habilita Expedición nocturna. Sin dependencias nuevas. Coste sin cambios.",
+   "motivo": "Reutilización: «Métodos de observación nocturna»; D.3 ya la justificaba como preparación de la modalidad nocturna."
+  },
+  {
+   "id": "n_exp_oc",
+   "cambio": "El −20 % de libras se extiende a Gran expedición (además de Nocturna y Largo recorrido). No se acumula con n_logistica_1 (ámbitos disjuntos).",
+   "motivo": "El nodo ya dependía de E.6; Gran es la modalidad de mayor coste."
+  },
+  {
+   "id": "n_auxiliar_1",
+   "cambio": "Añade efecto: el límite de producción sin conexión sube de 8 h a 10 h (solo producción pasiva).",
+   "motivo": "Organización de ayudantes (Asia, ~día 8)."
+  },
+  {
+   "id": "n_auxiliar_3",
+   "cambio": "Añade efecto: el límite de producción sin conexión sube de 10 h a 12 h (solo producción pasiva).",
+   "motivo": "Administración avanzada de ayudantes (Norteamérica, ~día 55)."
+  }
+ ],
+ "dependencias_añadidas": {
+  "n_logistica_1": [
+   "d4_campanas"
+  ]
+ },
+ "total": 97
+}
