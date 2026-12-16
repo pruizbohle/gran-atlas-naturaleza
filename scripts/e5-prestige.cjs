@@ -12,11 +12,11 @@ const editions=[20,50,100,150,225,300].map((books,i)=>({
 }));
 function install(cfg,awards,editions){
  const s=state,weights=awards[cfg.prize],legacy=!s.e5Paid;
- const paid=s.e5Paid??={};
+ s.e5Paid??={};
  const count=o=>Object.values(o).filter(Boolean).length;
  function grant(key,value,history=false){
-  if(Object.hasOwn(paid,key))return false;
-  paid[key]=history?0:value;
+  if(Object.hasOwn(s.e5Paid,key))return false;
+  s.e5Paid[key]=history?0:value;
   if(!history&&value){window.audit.source=key.split(':')[0];s.prestige+=value;window.audit.source=null}
   return true;
  }
@@ -29,7 +29,7 @@ function install(cfg,awards,editions){
    if(c.ids.every(k=>globalThis.AtlasMEC01.discovered(s,k)))grant('collection:'+id,weights.collection,history);
  }
  function next(){
-  const ed=editions.find(r=>!Object.hasOwn(paid,r.id));
+  const ed=editions.find(r=>!Object.hasOwn(s.e5Paid,r.id));
   if(ed&&count(s.published)>=ed.books&&count(s.regionsVisited)>=ed.regions&&count(s.purchases)>=ed.research&&s.knowledge>=ed.cost)return ed;
  }
  scan(true);

@@ -46,3 +46,8 @@ const read=v=>[v.prestige,v.e4Edition,v.money,v.knowledge,v.purchases.metodo_1,v
 assert.deepEqual(read(a),read(s));assert.equal(s.e5Paid['atlas-2'],0);assert.equal(s.e5Paid['visit:Asia'],0);
 save('compatibilidad',{before:read(a),after:read(s),paid:s.e5Paid});
 save('unicidad',results);save('configuraciones',{configurations,awards,editions});
+const tx=game('FINAL',29,now);
+tx.g.mec02Action('mec04-ascend','');
+tx.g.state.craftedItems.asia_map=true;
+tx.window.e5.scan();
+assert.equal(tx.g.state.e5Paid['map:asia_map'],2);

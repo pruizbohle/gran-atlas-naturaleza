@@ -1,0 +1,41 @@
+{
+  "rates": {
+    "historica": {
+      "other": 1
+    },
+    "moderada": {
+      "other": 0.5
+    },
+    "considerable": {
+      "other": 0.1
+    },
+    "diferenciada": {
+      "other": 0.1,
+      "fossil_skull": 0.2,
+      "fossil_tooth": 0.035,
+      "fossil_fragment": 0.04,
+      "fossil_amber": 0.5
+    }
+  },
+  "site": "british_cliffs",
+  "rewards": {
+    "después|excavación|fossil_fragment": {
+      "historica": 3,
+      "moderada": 3,
+      "considerable": 3,
+      "diferenciada": 3,
+      "paid": 3
+    },
+    "después|inicio|carnivore_skull": {
+      "historica": 1,
+      "moderada": 1,
+      "considerable": 1,
+      "diferenciada": 1,
+      "paid": 1
+    }
+  },
+  "retainedTeeth": 385,
+  "afterComponent": 375,
+  "sites": 10,
+  "mounts": 30
+}

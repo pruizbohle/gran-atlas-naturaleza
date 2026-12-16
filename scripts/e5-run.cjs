@@ -6,10 +6,11 @@ const random=z=>()=>((z=(Math.imul(z,1664525)+1013904223)>>>0)/4294967296);
 const clock=random(seed^0x97ed011),pick=(a,b)=>a+Math.floor(clock()*(b-a+1));
 const p=require('../docs/bal01b/perfiles.json')[profile],base=Date.UTC(2027,2,1);
 const {game,reconcile}=require('./e5-model.cjs');
-const h=game(id,seed,base),audit=h.window.audit;
+const h=require('./e5-fast.cjs')(()=>game(id,seed,base)),audit=h.window.audit;
 h.window.confirm=()=>true;
 const {g,x}=h,s=g.state,e=h.window.e4,mode=id==='P1'||id==='P3'?id:'P2';
 const {options,exposure}=policy(h,mode);
+assert.equal(require('child_process').execSync('git rev-parse HEAD:www').toString().trim(),'bb48083b9eab24f946936ee74f481cff6979b026');
 const transitions=[],marks={},sessions=[],curve=[],file=dir+'/'+[id,profile,seed].join('-')+'.json';
 fs.mkdirSync(dir,{recursive:true});
 let day=0,session=0,end=0,ops,spent,chosen,reserve=0,idle=0,capacity=0;
@@ -26,6 +27,7 @@ function advance(at){
   const slots=(at-h.now)*g.maxVoyages()/1000;
   capacity+=slots;idle+=slots-s.voyages.reduce((n,j)=>n+Math.max(0,Math.min(j.endAt,at)-h.now)/1000,0);
  }
+ for(const item of Object.values(s.equipment))if(item&&exposure[item])exposure[item].seconds=(exposure[item].seconds||0)+(at-h.now)/1000;
  h.now=at;audit.action='automático';g.tick();
 }
 function act(key,seconds,fn){
@@ -105,7 +107,7 @@ for(day=1;day<=days;day++){
  }
  if([1,3,7,10,14,21,30,40,45,60,90].includes(day)||day===days){
   reconcile(s,audit);
-  const v={paid:{...s.e5Paid},ledger:{...audit.totals},day,money:s.money,knowledge:s.knowledge,prestige:s.prestige,rank:x.AtlasMEC04.rank(s),books:count(s.published),species:count(s.discovered),research:count(s.purchases),helpers:s.helpers,levels:{...s.camp.levels},gear:{...s.equipment},exhibits:count(s.museum.exhibits),reserve,idle,capacity,marks:{...marks},pending:s.autoPending.length};
+  const v={fossils:JSON.parse(JSON.stringify(h.window.e5Fossils||{})),voyages:s.museum.voyagesCompleted,identified:Object.values(s.stages).filter(n=>n>=1).length,regions:count(s.regionsVisited),paid:{...s.e5Paid},ledger:{...audit.totals},day,money:s.money,knowledge:s.knowledge,prestige:s.prestige,rank:x.AtlasMEC04.rank(s),books:count(s.published),species:count(s.discovered),research:count(s.purchases),helpers:s.helpers,levels:{...s.camp.levels},gear:{...s.equipment},exhibits:count(s.museum.exhibits),reserve,idle,capacity,marks:{...marks},pending:s.autoPending.length};
   curve.push(v);console.log(id,seed,day,v.prestige,v.research,v.exhibits,v.pending,marks.Asia,marks['África'],marks.Norteamérica);
   if(day===days)fs.writeFileSync(file+'.gz',require('zlib').gzipSync(JSON.stringify(audit.records)));
   fs.writeFileSync(file,JSON.stringify({id,profile,seed,day,marks,curve,sessions,transitions,exposure})+'\n');

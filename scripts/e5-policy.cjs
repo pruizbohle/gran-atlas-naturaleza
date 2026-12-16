@@ -76,8 +76,8 @@ function policy(h,mode){
   if(ed)add(null,'edición:'+ed.id,55,125,()=>h.window.e4.compile());
   const books=Object.keys(s.published);
   const specimen=books.filter(i=>!s.museum.exhibits[i]&&g.exhibitPrice(i)+buffer<=s.money).sort((a,b)=>g.exhibitPrice(b)-g.exhibitPrice(a))[0];
-  if(stage&&specimen&&Object.keys(s.museum.exhibits).length<Math.min(12,stage*3))add(null,'museo:'+specimen,36,82,()=>g.exhibitAnimal(specimen),true,g.exhibitPrice(specimen));
-  if(soc.rank(s)<soc.RANKS.length)add(null,'ascenso',36,119,()=>g.mec02Action('mec04-ascend',''));
+  if(stage&&specimen&&Object.keys(s.museum.exhibits).length<Math.min([0,3,7,12,18,24][s.museum.wing],stage*3))add(null,'museo:'+specimen,36,82,()=>g.exhibitAnimal(specimen),true,g.exhibitPrice(specimen));
+  if(x.AtlasMEC04Actions.eligibility().ok)add(null,'ascenso',36,119,()=>g.mec02Action('mec04-ascend',''));
   const ids=Object.keys(s.discovered).filter(i=>!s.published[i]).sort((a,b)=>(s.stages[b]||0)-(s.stages[a]||0)||s.sightings[b]-s.sightings[a]);
   for(const i of ids){
    const n=s.stages[i]||0;

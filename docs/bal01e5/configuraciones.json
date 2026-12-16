@@ -33,7 +33,8 @@
     "FINAL": {
       "prize": "P-DIVERSIFICADO",
       "editions": true,
-      "economy": true
+      "economy": true,
+      "fossils": "diferenciada"
     }
   },
   "awards": {

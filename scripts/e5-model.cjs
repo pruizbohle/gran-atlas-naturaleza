@@ -7,6 +7,8 @@ for(const prize of Object.keys(awards))configurations[prize]={prize,editions:tru
 configurations.DIVERSO={prize:'P-DIVERSIFICADO'};
 configurations.EDICIONES={prize:'E4',editions:true};
 configurations.FINAL={prize:'P-DIVERSIFICADO',editions:true,economy:true};
+const {rates,fossilAudit}=require('./e5-fossils.cjs');
+configurations.FINAL.fossils='diferenciada';
 function ledger(s){
  const opening={},totals={},records=[];
  const log={session:0,action:'inicio',opening,totals,records,source:null};
@@ -53,8 +55,9 @@ function game(id,seed,base,store){
  const extra=cfg.economy?`for(const [id,money,knowledge] of [['flota_1',500,900],['metodo_3',650,2400],['economia_museo_1',420,1200]]){
   Object.assign(RESEARCH_NODES.find(n=>n.id===id),{money,knowledge});
  }`:'';
+ const fossilPlugin=cfg.fossils?'('+fossilAudit+')('+[rates,cfg.fossils,seed].map(x=>JSON.stringify(x)).join(',')+');':'';
  const plugin=cfg.prize?'('+install+')('+[cfg,awards,editions].map(x=>JSON.stringify(x)).join(',')+');':'';
- app=app.replace(/\n\}\)\(\);\s*$/,()=> '\n'+extra+'\nwindow.audit=('+ledger+')(state);'+plugin+'\n})();');
+ app=app.replace(/\n\}\)\(\);\s*$/,()=> '\n'+extra+'\nwindow.audit=('+ledger+')(state);'+plugin+fossilPlugin+'\n})();');
  return make({full:true,headless:true,now:base,rng:()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296),preludeTransform,app,store});
 }
 function reconcile(s,log){
