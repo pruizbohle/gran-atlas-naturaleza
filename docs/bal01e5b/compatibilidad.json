@@ -1,0 +1,122 @@
+{
+  "before": [
+    {
+      "metodo_1": 1,
+      "n_conserv_1": 1,
+      "n_museo_1": 1
+    },
+    0.25,
+    789634.875,
+    10047186,
+    215,
+    55,
+    {
+      "map:asia_map": 2,
+      "visit:Asia": 2,
+      "atlas-2": 3
+    },
+    {
+      "asia_map": 1,
+      "asia_map_piece": 7,
+      "field_hat": 1,
+      "fossil_tooth": 385,
+      "fossil_skull": 15
+    },
+    {
+      "asia_map": true
+    },
+    {
+      "shipyard": 2,
+      "caravan": 1,
+      "workshop": 1,
+      "excavations": 1,
+      "surveys": 1
+    },
+    {
+      "instrument": null,
+      "hat": "field_hat",
+      "necklace": null,
+      "torso": null
+    },
+    [
+      [
+        1,
+        "coast",
+        1803859200000,
+        1803859290000
+      ]
+    ],
+    {
+      "HX-01-09": true,
+      "HX-03-13": true
+    },
+    {
+      "HX-01-09": true,
+      "HX-03-13": true,
+      "HX-02-09": true
+    }
+  ],
+  "after": [
+    {
+      "metodo_1": 1,
+      "n_conserv_1": 1,
+      "n_museo_1": 1
+    },
+    0.25,
+    789634.875,
+    10047186,
+    215,
+    55,
+    {
+      "map:asia_map": 2,
+      "visit:Asia": 2,
+      "atlas-2": 3
+    },
+    {
+      "asia_map": 1,
+      "asia_map_piece": 7,
+      "field_hat": 1,
+      "fossil_tooth": 385,
+      "fossil_skull": 15
+    },
+    {
+      "asia_map": true
+    },
+    {
+      "shipyard": 2,
+      "caravan": 1,
+      "workshop": 1,
+      "excavations": 1,
+      "surveys": 1
+    },
+    {
+      "instrument": null,
+      "hat": "field_hat",
+      "necklace": null,
+      "torso": null
+    },
+    [
+      [
+        1,
+        "coast",
+        1803859200000,
+        1803859290000
+      ]
+    ],
+    {
+      "HX-01-09": true,
+      "HX-03-13": true
+    },
+    {
+      "HX-01-09": true,
+      "HX-03-13": true,
+      "HX-02-09": true
+    }
+  ],
+  "fed": [
+    0,
+    0,
+    1
+  ],
+  "fraction": 888888
+}

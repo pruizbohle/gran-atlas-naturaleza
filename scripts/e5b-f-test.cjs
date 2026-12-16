@@ -17,8 +17,11 @@ function field(){
  return (s.inventory.fossil_fragment||0)-before;
 }
 assert.equal(field(),0);assert.equal(messages[0].length,0);
+const rng=b.math.random;let rolls=[1,1,0.0000002,1];b.math.random=()=>rolls.shift();
+const skull=[...b.find("auto")];b.math.random=rng;
+assert.equal(s.inventory.fossil_skull,16);assert.equal(skull.length,1);
 g.setRegion(na.id);g.setRegion(site.region);
 assert(!b.fieldEarly());assert(g.canStartExcavation(site.id));
 assert.equal(field(),1);assert.equal(messages[1].length,1);
-assert.equal(s.inventory.fossil_skull,15);assert.equal(s.inventory.fossil_tooth,385);
-fs.writeFileSync('docs/bal01e5b/entregas.json',JSON.stringify({mismaTirada:.0005,messages,sites:10,mounts:30})+'\n');
+assert.equal(s.inventory.fossil_skull,16);assert.equal(s.inventory.fossil_tooth,385);
+fs.writeFileSync('docs/bal01e5b/entregas.json',JSON.stringify({skull,mismaTirada:.0005,messages,sites:10,mounts:30})+'\n');

@@ -1,0 +1,19 @@
+config,perfil,continente,objetivo,n,evaluables,censura,en_plazo,mediana,visitas
+FINAL,regular,Asia,7–10,7,7,0,6,8,"[8, 7, 6, 8, 8, 8, 7]"
+FINAL,regular,África,21–30,7,7,0,7,26,"[27, 25, 27, 27, 26, 26, 24]"
+FINAL,regular,Norteamérica,40–60,7,7,0,7,55,"[57, 53, 55, 55, 54, 58, 54]"
+FINAL,casual,Asia,7–10,2,0,2,0,,[]
+FINAL,casual,África,21–30,2,0,2,0,,[]
+FINAL,casual,Norteamérica,40–60,2,0,2,0,,[]
+FINAL,intensivo,Asia,7–10,2,2,0,0,3.5,"[3, 4]"
+FINAL,intensivo,África,21–30,2,0,2,0,,[]
+FINAL,intensivo,Norteamérica,40–60,2,0,2,0,,[]
+B-INT,regular,Asia,7–10,7,7,0,7,8,"[7, 7, 8, 8, 8, 8, 7]"
+B-INT,regular,África,21–30,7,7,0,7,26,"[27, 26, 27, 26, 26, 27, 26]"
+B-INT,regular,Norteamérica,40–60,7,7,0,7,55,"[55, 54, 56, 55, 54, 58, 55]"
+B-INT,casual,Asia,7–10,2,0,2,0,,[]
+B-INT,casual,África,21–30,2,0,2,0,,[]
+B-INT,casual,Norteamérica,40–60,2,0,2,0,,[]
+B-INT,intensivo,Asia,7–10,2,0,2,0,,[]
+B-INT,intensivo,África,21–30,2,0,2,0,,[]
+B-INT,intensivo,Norteamérica,40–60,2,0,2,0,,[]

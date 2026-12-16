@@ -61,16 +61,17 @@ function installB(rows){
    }
   }
  }
- window.b={use,used,study,rate,recipes:MUSEUM_FOSSIL_RECIPES,manual,stageRequirements};
+ window.b={fund:spendMoneyForKnowledge,census:researchCensusCount,targets:researchEncounterTargets,manualNow:()=>manualEncounterBonus(),use,used,study,rate,recipes:MUSEUM_FOSSIL_RECIPES,manual,stageRequirements};
 }
 function transform(app){
  function sub(a,b){if(!app.includes(a))throw Error(a);app=app.replace(a,()=>b)}
  sub("const {money,knowledge}=experimentalStageCosts(id,nextIndex);", "let {money,knowledge}=experimentalStageCosts(id,nextIndex); if([1,2].includes(nextIndex)&&window.b?.use('n_metodo_1'))money=Math.ceil(money*.85);");
+ sub('function spendMoneyForKnowledge(multiplier=1){','function spendMoneyForKnowledge(multiplier=1){if(!state.purchases.fondos_x1&&!(state.upgrades.fundingTier>1))return;');
  sub('if(Math.random()<0.12){state.feedObs','if(Math.random()<(manual&&window.b?.use("n_conducta_1")?0.15:0.12)){state.feedObs');
  sub('chanceBase=Math.min(0.96,chanceBase);','if(manual&&state.time==="noche"&&window.b?.use("n_turnos_1"))chanceBase*=1.15;chanceBase=Math.min(0.96,chanceBase);');
  sub('endAt:now+t.seconds*1000,mec:{surveysLevel','endAt:now+t.seconds*(type!=="regional"&&window.b.use("n_prosp_2")?850:1000),mec:{surveysLevel');
  sub('rolls:t.rolls,chance:t.chance','rolls:t.rolls+Number(window.b.use(type==="especializada"?"n_prosp_3":"n_prosp_1")),chance:t.chance');
- sub('endAt:at+m.seconds*1000','endAt:at+m.seconds*(window.b.use("n_dragado_1")?800:1000)');
+ sub('endAt:at+m.seconds*1000','endAt:at+m.seconds*(!abyssalRegionIndex3340.has(state.currentRegion)&&window.b.use("n_dragado_1")?800:1000)');
  sub('const records=Object.fromEntries(deepRegionIndex3330','if(abyssalRegionIndex3340.has(j.region)&&window.b.use("n_hadal_1"))addInventory("parchment_scrap",1);const records=Object.fromEntries(deepRegionIndex3330');
  return app.replace(/\n\}\)\(\);\s*$/,()=> '\n('+installB+')('+JSON.stringify(nodes)+');\n})();');
 }

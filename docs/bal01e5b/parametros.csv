@@ -1,0 +1,19 @@
+Variable,Candidato,Dictamen,Motivo
+Automático,K2 · 35 %,Aprobar para siguiente experimentación,Referencia regular. Evitar su aplicación universal al inicio
+Automático,K1 · 60 %,Ajustar,Probar durante el arranque por el retraso intensivo a 35 %
+Automático,K3 · 20 %,Descartar como tasa inicial,Retrasa la primera expansión en la semilla 29
+Especie,A,Apartar,Retrasar una publicación retiene demasiada producción
+Especie,B,Mantener en reserva,Control sin incentivo a retrasar la publicación
+Especie,C · 97 % al publicar y suelo de 40 %,Aprobar para siguiente experimentación,Pequeña diferencia frente a B y ventaja limitada del retraso
+Precisión,Millonésimas,Aprobar para siguiente experimentación,Conserva el resto al guardar
+Series,100 o 60 individuos,Ajustar,Comprobar uso del pergamino y acceso al requisito de censo
+Subvención,S1,Mantener en reserva,Tiene el mismo tramo inicial que S2
+Subvención,S2 · 700 y 2000,Aprobar para siguiente experimentación,Conserva liquidez inicial y reduce el crecimiento posterior
+Subvención,S3,Mantener en reserva,Curva suave sin límite rígido
+Museo,Tarifa por minuto,Ajustar,Validar alas ampliadas y la elegibilidad regional
+Fondos,70 K por £100,Conservar,Acumular lotes no mejora el rendimiento
+Cartografía,10 piezas y 35 % dirigido,Conservar,Comparar perfiles antes de modificar
+Prestigio,10 / 53 / 116 / 125,Conservar,Sin espera artificial
+Fósiles,Matriz previa,Ajustar,Medir utilidad por receta y disponibilidad de cráneos
+Investigación,94 nodos,Ajustar,Validar las sustituciones y el uso de efectos tardíos
+Ausencia,8 horas,Conservar,Separar de cualquier sensibilidad futura de duración

@@ -39,3 +39,10 @@ with open(D/'catalogo.csv','w') as f:
  w=csv.DictWriter(f,rows[0],lineterminator='\n');w.writeheader();w.writerows(rows)
 (D/'catalogo.json').write_text(json.dumps(rows,ensure_ascii=False,indent=1)+'\n')
 print([sum(r[k] for r in rows) for k in ['D3_L','D3_K','money','knowledge']])
+matrix=[]
+for n,r in zip(nodes,rows):
+ i=r['id'];custom=r['contrato']!='D.3'
+ tested=i in ['n_museo_1','n_conducta_1','n_series_1','n_paleo_cons','n_logistica_1','n_metodo_1','n_caravana_1','n_polo_equip','n_hielo_1','n_exp_oc','n_taller_1','n_registro','fondos_x1','metodo_6','censo_auto_1','censo_campo_2'] or i.startswith('n_equip_')
+ matrix.append(dict(id=i,operación=r['efecto'],incluye='Solo el supuesto descrito en operación' if custom else n['afect'],excluye='Las demás operaciones y el efecto original' if custom else n['excl'],acumulación='Una aplicación por operación elegible' if custom else n['acum'],límite='Una vez por especie' if i=='n_series_1' else 'Una vez por compra única' if i=='n_registro' else '96 % final' if i.startswith('n_equip_') else 'Una vez por operación' if custom else n['limite'],persistencia='purchases y bStudies por especie' if i=='n_series_1' else 'purchases',compatibilidad='Mantiene compra y no repite el pago',ensayo='Compra, recarga y contraste dirigido' if tested else 'Compra y recarga. Validación de operación pendiente o parcial',aceptación=r['prueba']))
+with open(D/'efectos.csv','w') as f:
+ w=csv.DictWriter(f,matrix[0],lineterminator='\n');w.writeheader();w.writerows(matrix)
