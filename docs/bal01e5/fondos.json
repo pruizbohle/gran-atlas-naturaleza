@@ -1,0 +1,46 @@
+[
+  {
+    "id": "fondos_x1",
+    "stage": "Islas Británicas",
+    "req": "—",
+    "unlockGBP": 0,
+    "unlockK": 0,
+    "beforeUnlock": 100,
+    "cost": 100,
+    "gain": 70,
+    "repetitions": 2
+  },
+  {
+    "id": "fondos_x10",
+    "stage": "Asia",
+    "req": "fondos_x1",
+    "unlockGBP": 250,
+    "unlockK": 150,
+    "beforeUnlock": 0,
+    "cost": 1000,
+    "gain": 700,
+    "repetitions": 2
+  },
+  {
+    "id": "fondos_x100",
+    "stage": "África",
+    "req": "fondos_x10",
+    "unlockGBP": 1200,
+    "unlockK": 650,
+    "beforeUnlock": 0,
+    "cost": 10000,
+    "gain": 7000,
+    "repetitions": 2
+  },
+  {
+    "id": "fondos_x1000",
+    "stage": "Océanos",
+    "req": "fondos_x100",
+    "unlockGBP": 6000,
+    "unlockK": 3000,
+    "beforeUnlock": 0,
+    "cost": 100000,
+    "gain": 70000,
+    "repetitions": 2
+  }
+]

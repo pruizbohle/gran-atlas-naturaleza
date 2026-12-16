@@ -5,10 +5,8 @@ const seed=+seedStr,days=+daysStr;
 const random=z=>()=>((z=(Math.imul(z,1664525)+1013904223)>>>0)/4294967296);
 const clock=random(seed^0x97ed011),pick=(a,b)=>a+Math.floor(clock()*(b-a+1));
 const p=require('../docs/bal01b/perfiles.json')[profile],base=Date.UTC(2027,2,1);
-const model=require('./e4-cache.cjs')('GEO-INTEGRAL');
-const pre=model.preludeTransform;
-model.preludeTransform=(name,source)=>pre(name,source).replace('function occurrencesAround(now){','const byYear=new Map();function occurrencesAround(now){const y=new Date(now).getFullYear();if(!byYear.has(y))byYear.set(y,calculate(y,now));return byYear.get(y).slice()} function calculate(year,now){');
-const h=require('../tests/helpers/mec01-game.cjs').make({full:true,headless:true,now:base,rng:random(seed),preludeTransform:model.preludeTransform,app:model.transform(fs.readFileSync('www/js/app.js','utf8'))});
+const {game,reconcile}=require('./e5-model.cjs');
+const h=game(id,seed,base),audit=h.window.audit;
 h.window.confirm=()=>true;
 const {g,x}=h,s=g.state,e=h.window.e4,mode=id==='P1'||id==='P3'?id:'P2';
 const {options,exposure}=policy(h,mode);
@@ -28,12 +26,12 @@ function advance(at){
   const slots=(at-h.now)*g.maxVoyages()/1000;
   capacity+=slots;idle+=slots-s.voyages.reduce((n,j)=>n+Math.max(0,Math.min(j.endAt,at)-h.now)/1000,0);
  }
- h.now=at;g.tick();
+ h.now=at;audit.action='automático';g.tick();
 }
 function act(key,seconds,fn){
  if(h.now+seconds*1000>end-25000)return false;
  const before=[s.money,s.knowledge,s.prestige,x.AtlasMEC04.rank(s),s.currentRegion,count(s.regionUnlocked),JSON.stringify(s.equipment),count(s.published),key.startsWith('fabricar:')?s.inventory[key.slice(9)]:0].join();
- fn();
+ audit.action=key;fn();
  const ok=key==='campo'||key==='consulta'||before!==[s.money,s.knowledge,s.prestige,x.AtlasMEC04.rank(s),s.currentRegion,count(s.regionUnlocked),JSON.stringify(s.equipment),count(s.published),key.startsWith('fabricar:')?s.inventory[key.slice(9)]:0].join();
  if(!ok)return false;
  if(key!=='campo')ops.push(key);
@@ -90,7 +88,7 @@ for(day=1;day<=days;day++){
  while(hours.length>n)hours.splice(pick(0,hours.length-1),1);
  for(const minute of hours){
   const start=base+(day-1)*86400000+minute*60000,duration=pick(...p.minutes)*60000;
-  end=start+duration;ops=[];chosen=0;session++;
+  end=start+duration;ops=[];chosen=0;session++;audit.session=session;
   advance(start);act('consulta',35,()=>{});act('subvención',12,()=>g.requestGrant());
   launch();track();
   const limit=decisions(duration);
@@ -100,8 +98,10 @@ for(day=1;day<=days;day++){
   sessions.push({day,session,limit,chosen,ops});
  }
  if([1,3,7,10,14,21,30,40,45,60,90].includes(day)||day===days){
-  const v={day,money:s.money,knowledge:s.knowledge,prestige:s.prestige,rank:x.AtlasMEC04.rank(s),books:count(s.published),species:count(s.discovered),research:count(s.purchases),helpers:s.helpers,levels:{...s.camp.levels},gear:{...s.equipment},exhibits:count(s.museum.exhibits),reserve,idle,capacity,marks:{...marks},pending:s.autoPending.length};
+  reconcile(s,audit);
+  const v={ledger:{...audit.totals},day,money:s.money,knowledge:s.knowledge,prestige:s.prestige,rank:x.AtlasMEC04.rank(s),books:count(s.published),species:count(s.discovered),research:count(s.purchases),helpers:s.helpers,levels:{...s.camp.levels},gear:{...s.equipment},exhibits:count(s.museum.exhibits),reserve,idle,capacity,marks:{...marks},pending:s.autoPending.length};
   curve.push(v);console.log(id,seed,day,v.prestige,v.research,v.exhibits,v.pending,marks.Asia,marks['África'],marks.Norteamérica);
+  if(day===days)fs.writeFileSync(file+'.gz',require('zlib').gzipSync(JSON.stringify(audit.records)));
   fs.writeFileSync(file,JSON.stringify({id,profile,seed,day,marks,curve,sessions,exposure})+'\n');
  }
 }
