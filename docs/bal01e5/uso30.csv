@@ -1,0 +1,132 @@
+id,tipo,n,disponible,posible,consulta,adquirido,día_mediano,coste,beneficio
+africa_1,investigación,7,7,7,7,7,11,"[1200, 900]",Investiga África; requiere conservar el Mapa de África. Preparación acumulativa fabricada (no se consume): Brújula de latón.
+amber_charm,equipo,7,7,7,0,0,,"{""pressed_flower"": 1, ""wolf_tooth"": 1}",+5 % relativo sobre la subvención base
+amulet,equipo,7,7,7,7,7,15,"{""ancient_coin"": 1, ""otter_whisker"": 1}",+8 % relativo de probabilidad de encuentro automático
+asia_1,investigación,7,7,7,7,7,6,"[800, 650]","Desbloquea el acceso a Asia; cada región exige un prestigio mínimo acumulado, sin consumirlo"
+astillero,investigación,7,7,7,7,7,1,"[150, 90]",Desbloquea expediciones
+binoculars,equipo,7,7,7,6,6,9.0,"{""polished_lens"": 2, ""map_fragment"": 1}",+12 % relativo de probabilidad de encuentro manual
+brass_compass,equipo,7,7,7,7,7,7,"{""ancient_coin"": 1, ""map_fragment"": 1}",+4 % de conocimiento de expediciones (redondeado)
+capacitacion_1,investigación,7,7,7,7,7,1,"[65, 55]",+8 % relativo a probabilidad automática (se acumula con ayudantes hasta +45 %)
+capacitacion_2,investigación,7,7,7,7,7,10,"[110, 90]",+16 % relativo total por capacitación; comparte límite +45 % con ayudantes
+caravan1,instalación,7,7,7,0,7,3,"[0, 0]","1 ruta comercial simultánea, mercado, trueques, contratos de suministro y manifiestos (sin cambios). / Las mercancías regionales conservan sus condiciones de acceso."
+caravan2,instalación,7,7,7,7,7,11,"[500, 300]",2 rutas comerciales simultáneas. / MEC-03: comercio e intercambio de coleccionables comunes.
+caravan3,instalación,7,7,7,7,7,12,"[2000, 1200]","Capacidad logística: compra por lotes de 5 unidades en el mercado, con una sola confirmación. / MEC-03: comerciantes regionales y piezas poco comunes."
+caravan4,instalación,7,7,1,1,1,29,"[8000, 4000]",3 rutas comerciales simultáneas. / MEC-03: piezas raras y solicitudes especializadas.
+caravan5,instalación,7,0,0,0,0,,"[25000, 12000]",4 rutas comerciales simultáneas. / MEC-03: coleccionistas especializados y piezas muy raras.
+casco_1,investigación,7,7,7,7,7,5,"[200, 170]",Reduce 15% el tiempo de viaje
+censo_auto_1,investigación,7,0,0,0,0,,"[780, 590]","Autoriza censos automáticos ×2, con límite por especie y hora."
+censo_campo_1,investigación,7,7,7,7,7,14,"[180, 130]",×2 avistamientos de la misma especie en búsquedas manuales.
+censo_campo_2,investigación,7,7,7,0,0,,"[430, 340]",×3 avistamientos de la misma especie en búsquedas manuales.
+cuaderno_1,investigación,7,7,7,7,7,1,"[20, 20]",+25% conocimiento por observación
+economia_museo_1,investigación,7,7,7,7,7,8,"[420, 1200]",Aumenta en 15 % el ingreso periódico de exposiciones.
+etologia_1,investigación,7,7,7,7,7,15,"[100, 75]",Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %.
+etologia_2,investigación,7,7,7,7,7,27,"[235, 185]","Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,5 %."
+excavaciones_1,investigación,7,0,0,0,0,,"[255, 205]",Permite 2 yacimientos simultáneos y añade 1 fragmento fósil garantizado en cada excavación.
+excavations1,instalación,7,0,0,0,0,,"[0, 0]","Yacimientos existentes del Museo con su capacidad histórica (1, o 2 con «Excavaciones coordinadas»)."
+excavations2,instalación,7,0,0,0,0,,"[500, 300]",+1 excavación simultánea.
+excavations3,instalación,7,0,0,0,0,,"[2000, 1200]",Excavación profunda: doble duración y doble costo; +2 fragmentos y una segunda tirada de diente fósil (provisional).
+excavations4,instalación,7,0,0,0,0,,"[8000, 4000]",+1 excavación simultánea (+2 en total). / Recoger de una vez todas las excavaciones terminadas.
+excavations5,instalación,7,0,0,0,0,,"[25000, 12000]","Excavación especial: 1,5 × duración y costo; garantiza una huella fosilizada (provisional). / MEC-03: incluye las siete maravillas y las piezas muy raras de yacimiento."
+exploracion_abisal_1,investigación,7,0,0,0,0,,"[6800, 5800]",Planicie abisal y sectores hadales separados. Reutiliza el equipo de sondeo. Las reconstrucciones hadales son una abstracción lúdica que excede las capacidades reales de 1842. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.
+exploracion_profunda_1,investigación,7,0,0,0,0,,"[6000, 5200]","Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+feather_cap,equipo,7,7,7,7,7,9,"{""owl_feather"": 2, ""pressed_flower"": 1}",+6 puntos porcentuales de probabilidad de botín de expedición
+field_hat,equipo,7,7,7,7,7,5,"{""pressed_flower"": 2, ""parchment_scrap"": 2}",+10 % de conocimiento por búsquedas
+field_telescope,equipo,7,7,6,5,5,14,"{""binoculars"": 1, ""polished_lens"": 2, ""brass_shard"": 2, ""parchment_scrap"": 2}",+24 % relativo de encuentro manual (sustituye el bono de prismáticos)
+flota_1,investigación,7,7,7,7,7,8,"[500, 900]",Permite una expedición adicional simultánea
+fondos_x1,investigación,7,7,7,0,0,,"[0, 0]",Habilita el aporte básico £100 → 70 conocimiento en Sociedad
+fondos_x10,investigación,7,0,0,0,0,,"[250, 150]",Permite aportes de £1.000 → 700 conocimiento en una operación
+fondos_x100,investigación,7,0,0,0,0,,"[1200, 650]",Permite aportes de £10.000 → 7.000 conocimiento en una operación
+fondos_x1000,investigación,7,0,0,0,0,,"[6000, 3000]",Permite aportes de £100.000 → 70.000 conocimiento en una operación
+gabinete_1,investigación,7,7,7,7,7,4,"[520, 460]","Habilita muestras de especies elegibles: 2 % por encuentro manual y 0,5 % por automático"
+grupos_1,investigación,7,7,7,7,7,14,"[90, 70]",10 % de registrar una segunda especie por búsqueda manual.
+grupos_2,investigación,7,7,7,7,7,15,"[170, 125]",20 % de registrar una segunda especie por búsqueda manual.
+grupos_3,investigación,7,7,7,7,7,27,"[300, 240]",25 % de dos especies y 5 % de tres especies por búsqueda manual.
+grupos_auto_1,investigación,7,0,0,0,0,,"[640, 490]",Permite grupos automáticos: 12 % de dos especies y 2 % de tres (si hay suficientes).
+herpeto_1,investigación,7,7,7,0,0,,"[85, 65]","Peso relativo de reptiles y anfibios: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+herpeto_2,investigación,7,0,0,0,0,,"[185, 155]","Peso relativo de reptiles y anfibios: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+ictio_1,investigación,7,0,0,0,0,,"[85, 65]","Peso relativo de peces: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+ictio_2,investigación,7,0,0,0,0,,"[185, 155]","Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+mares_superficiales_1,investigación,7,0,0,0,0,,"[5200, 4600]",Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas.
+masto_1,investigación,7,7,7,0,0,,"[85, 65]","Peso relativo de mamíferos: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+masto_2,investigación,7,0,0,0,0,,"[185, 155]","Peso relativo de mamíferos: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+metodo_1,investigación,7,7,7,7,7,1,"[55, 40]",Intervalo (s) 3
+metodo_2,investigación,7,7,7,7,7,5,"[90, 70]",Intervalo (s) 2.5
+metodo_3,investigación,7,7,7,7,7,10,"[650, 2400]",Intervalo (s) 1.5
+metodo_4,investigación,7,7,7,0,0,,"[220, 180]",Intervalo (s) 1
+metodo_5,investigación,7,0,0,0,0,,"[480, 360]",Intervalo (s) 0.75
+metodo_6,investigación,7,0,0,0,0,,"[850, 640]",Intervalo (s) 0.5
+museum_medallion,equipo,7,7,4,0,0,,"{""amulet"": 1, ""fossil_amber"": 1, ""river_pearl"": 1, ""brass_shard"": 1}",+10 % de ingresos de las muestras expuestas en el Museo
+n_auxiliar_0,investigación,7,7,7,7,7,7,"[300, 230]",Sube el tope de ayudantes de 2 a 4
+n_auxiliar_1,investigación,7,7,7,7,7,11,"[520, 380]",Sube el tope de ayudantes de 4 a 6
+n_auxiliar_2,investigación,7,7,7,0,0,,"[540, 405]",Sube el tope de ayudantes de 6 a 8
+n_auxiliar_3,investigación,7,0,0,0,0,,"[945, 720]",Tope de ayudantes de 8 a 10
+n_caravana_1,consulta excluida,7,7,7,0,0,,"[420, 300]",Comparar rendimientos regionales
+n_cart_af,investigación,7,0,0,0,0,,"[480, 360]",Mejora opcional de ruta dirigida en 2 puntos porcentuales
+n_cart_as,investigación,7,7,7,0,0,,"[260, 200]",Mejora opcional de ruta dirigida en 2 puntos porcentuales
+n_cart_ma,consulta excluida,7,0,0,0,0,,"[2250, 1980]",Localizar mapas físicos pendientes del Mapamundi
+n_cart_oc,investigación,7,0,0,0,0,,"[1575, 1215]",Mejora opcional de ruta dirigida en 2 puntos porcentuales
+n_cart_po,investigación,7,0,0,0,0,,"[1890, 1485]",Mejora opcional de ruta dirigida en 2 puntos porcentuales
+n_cart_pr,consulta excluida,7,0,0,0,0,,"[2520, 2205]",Localizar insumos de sondeo
+n_cart_sa,investigación,7,0,0,0,0,,"[1080, 855]",Mejora opcional de ruta dirigida en 2 puntos porcentuales
+n_censo_af,consulta excluida,7,0,0,0,0,,"[585, 440]",Especies observadas en África por horario compatible
+n_censo_as,consulta excluida,7,7,7,0,0,,"[560, 420]",Especies observadas en Asia por bioma compatible
+n_censo_na,consulta excluida,7,0,0,0,0,,"[1035, 810]",Especies observadas en Norteamérica por estación compatible
+n_conserv_1,consulta excluida,7,7,7,0,0,,"[300, 220]",Listar duplicados por colección
+n_equip_1,consulta excluida,7,0,0,0,0,,"[240, 180]",Comparar sombreros de campo
+n_equip_2,consulta excluida,7,0,0,0,0,,"[650, 480]",Comparar prismáticos y brújula
+n_equip_3,consulta excluida,7,0,0,0,0,,"[1440, 1125]",Comparar capucha y morral
+n_equip_4,consulta excluida,7,0,0,0,0,,"[1935, 1530]",Comparar sombrero académico y telescopio
+n_exp_oc,consulta excluida,7,0,0,0,0,,"[1800, 1440]",Planificar rutas de 12–24 h
+n_ictio_ma,consulta excluida,7,0,0,0,0,,"[2430, 2140]",Consultar pesos de observación en superficie
+n_montaje_na,consulta excluida,7,0,0,0,0,,"[1170, 900]",Planificar montajes con piezas compartidas
+n_museo_1,consulta excluida,7,7,7,0,0,,"[150, 110]",Ordenar vitrinas por conjuntos incompletos
+n_museo_2,consulta excluida,7,0,0,0,0,,"[1125, 855]",Mostrar huecos de series fósiles
+n_museo_3,consulta excluida,7,0,0,0,0,,"[1800, 1395]",Agrupar series completas por procedencia
+n_nav_af,consulta excluida,7,7,7,0,0,,"[585, 450]",Comparar costes y margen de reconocimientos
+n_ocean_1,consulta excluida,7,0,0,0,0,,"[2385, 2115]",Comparar especies registradas por profundidad
+n_ocean_2,consulta excluida,7,0,0,0,0,,"[2475, 2160]",Comparar hábitats y cobertura del inventario marino por región
+n_polo_equip,consulta excluida,7,0,0,0,0,,"[2160, 1890]",Prever insumos conjuntos de abrigo y sondeo
+n_prosp_1,consulta excluida,7,7,7,0,0,,"[495, 380]",Filtrar familias regionales
+n_prosp_2,consulta excluida,7,0,0,0,0,,"[675, 520]",Filtrar minerales pendientes
+n_prosp_3,consulta excluida,7,0,0,0,0,,"[1530, 1190]",Seleccionar familia de colección pendiente
+n_registro,consulta excluida,7,0,0,0,0,,"[3240, 2790]",Exportar registro de expediciones abisales
+n_taller_1,consulta excluida,7,7,7,0,0,,"[110, 80]",Comparar ingredientes de dos recetas
+norteamerica_1,investigación,7,7,0,0,0,,"[2800, 2400]","Habilita Norteamérica; requiere mapa completo y navegación atlántica. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico."
+novato,investigación,7,7,7,7,7,1,"[45, 10]","Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (máx. 10, bonificación combinada con capacitación limitada a +45 %)"
+nuevo_mundo_1,investigación,7,7,7,7,7,27,"[2200, 1800]","Permite viajes atlánticos, exige Cuadrante transatlántico."
+oceania_1,investigación,7,0,0,0,0,,"[3800, 3400]","Rutas del Pacífico; prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión, Sombrero académico. Cartografía permanente: Mapa de Oceanía. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+ornito_1,investigación,7,7,7,0,0,,"[85, 65]","Peso relativo de aves: poco común ×1,12, raro ×1,30 y muy raro ×1,10."
+ornito_2,investigación,7,0,0,0,0,,"[185, 155]","Peso relativo de aves: poco común ×1,25, raro ×1,65 y muy raro ×1,45."
+paleontologia_1,investigación,7,7,7,7,7,16,"[100, 70]","Por viaje, tirada extra: 24 % fragmento fósil o 2,5 % diente (además del botín habitual)."
+paleontologia_2,investigación,7,0,0,0,0,,"[195, 145]","Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo."
+paleontologia_3,investigación,7,0,0,0,0,,"[370, 280]","Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo."
+polos_1,investigación,7,0,0,0,0,,"[4500, 4000]","Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas. Cartografía permanente: Mapa de regiones polares. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+preparacion_fosiles_1,investigación,7,0,0,0,0,,"[430, 340]",Añade 10 puntos porcentuales a huellas fosilizadas y 5 puntos a garras fósiles en excavaciones.
+prismaticos_1,investigación,7,7,7,7,7,1,"[25, 20]",+12 % relativo sobre probabilidad base manual (50 % → 56 %)
+prismaticos_2,investigación,7,7,7,7,7,8,"[50, 35]","+24 % relativo acumulado (50 % → 62 %, sin equipo)"
+rain_hood,equipo,7,7,7,7,7,9,"{""pressed_flower"": 1, ""animal_trace"": 1}",+5 % relativo de probabilidad de encuentro automático
+relictos_1,investigación,7,7,7,0,0,,"[340, 250]","Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al investigar, registra un indicio si hay un expediente accesible."
+relictos_2,investigación,7,0,0,0,0,,"[550, 420]","Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible."
+rutas_1,investigación,7,7,7,7,7,1,"[180, 150]",Desbloquea nuevas rutas de expedición
+rutas_2,investigación,7,7,7,7,7,3,"[320, 260]",Desbloquea rutas avanzadas
+scholar_hat,equipo,7,7,7,7,7,9,"{""field_hat"": 1, ""feather_cap"": 1, ""old_ink"": 1, ""pressed_flower"": 3}",+20 % de conocimiento por búsqueda
+shell_necklace,equipo,7,7,7,0,0,,"{""ancient_coin"": 1, ""fossil_fragment"": 1}",+5 % de libras recibidas en expediciones
+shipyard1,instalación,7,7,7,0,7,1,"[0, 0]","Gestiona las expediciones científicas existentes con su capacidad histórica (2 + «Segundo destacamento»). / Los viajes conservan sus requisitos de prestigio, cartografía, investigación y mapas."
+shipyard2,instalación,7,7,7,7,7,6,"[500, 300]",+1 expedición simultánea. / MEC-03: expediciones botánicas y reconocimientos naturalistas.
+shipyard3,instalación,7,7,7,7,7,12,"[2000, 1200]",Preparación de expediciones: −10 % de duración en las nuevas salidas (provisional). / MEC-03: expediciones oceanográficas.
+shipyard4,instalación,7,7,7,7,7,26,"[8000, 4000]",+1 expedición simultánea (+2 en total). / MEC-03: expediciones arqueológicas.
+shipyard5,instalación,7,0,0,0,0,,"[25000, 12000]","Modalidad especial «Expedición ampliada»: misma ruta, doble duración y doble costo, con una tirada adicional de hallazgos (provisional). / MEC-03: exploración extraordinaria."
+sociedad_1,investigación,7,7,7,7,7,4,"[130, 110]",+25% libras al solicitar subvención
+sociedad_2,investigación,7,7,7,0,0,,"[220, 180]",+50% libras al canjear notas de campo
+sturdy_pack,equipo,7,7,7,7,7,9,"{""animal_trace"": 2, ""beaver_tail_scale"": 1}",+3 puntos porcentuales de probabilidad de botín de expedición
+sudamerica_1,investigación,7,0,0,0,0,,"[3400, 3000]","Extiende la cartografía del Nuevo Mundo hacia el sur. Cada región exige prestigio acumulado, sin consumirlo. Preparación acumulativa fabricada (no se consume): Brújula de latón, Cuadrante transatlántico, Catalejo de precisión. Cartografía permanente: Mapa de Sudamérica. Los accesos históricos reconocidos se conservan; no se consumen mapas."
+surveys1,instalación,7,7,7,0,7,26,"[0, 0]","Prospección documental de indicios de relictos con su capacidad histórica (1, o 2 con «Archivos de historia natural»). / Los relictos siguen siendo hallazgos de campo. / MEC-03: reconocimientos regionales (muestras botánicas y ambientales)."
+surveys2,instalación,7,7,7,7,7,27,"[500, 300]",+1 prospección simultánea. / MEC-03: prospecciones geológicas.
+surveys3,instalación,7,0,0,0,0,,"[2000, 1200]",+1 indicio al completar una prospección (sin superar el máximo de 3; nunca entrega un relicto).
+surveys4,instalación,7,0,0,0,0,,"[8000, 4000]",−20 % de duración en las nuevas prospecciones documentales (provisional). / Recoger de una vez todas las prospecciones terminadas. / MEC-03: prospecciones especializadas (todas las rarezas geológicas).
+surveys5,instalación,7,0,0,0,0,,"[25000, 12000]",+1 prospección simultánea (+2 en total). / Hallazgos científicos extraordinarios (preparado).
+workshop1,instalación,7,7,7,0,7,3,"[0, 0]","Todas las recetas existentes, con fabricación inmediata. / Estudios de materiales ×1 y ×5."
+workshop2,instalación,7,7,7,7,7,6,"[500, 300]",Procesamiento de materiales animales: estudios ×10. / Recetas de nivel 2 (preparado).
+workshop3,instalación,7,7,7,7,7,13,"[2000, 1200]",Fabricación múltiple: ×5 con una sola confirmación. / Recetas de nivel 3 (preparado).
+workshop4,instalación,7,0,0,0,0,,"[8000, 4000]",Fabricación con subcomponentes: fabrica primero los componentes intermedios que falten. / Recetas de nivel 4 (preparado).
+workshop5,instalación,7,0,0,0,0,,"[25000, 12000]","Fabricación ×10 y estudios ×25. / Recetas de laboratorio (nivel 5, preparado)."
