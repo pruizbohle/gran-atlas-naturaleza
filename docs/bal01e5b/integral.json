@@ -1,0 +1,12 @@
+{
+  "id": "B-INT",
+  "control": "FINAL",
+  "catalogo": "catalogo.json",
+  "politica": "ECO-P2",
+  "automatico": 0.35,
+  "especies": "C",
+  "subvenciones": "S2",
+  "fosiles": "probabilidades.csv",
+  "horasPasivas": 8,
+  "semillas": [29,31,37,41,43,47,53]
+}

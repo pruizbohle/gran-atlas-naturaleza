@@ -1,0 +1,24 @@
+fuente,material,original,efectiva_previa,unidades,oportunidad
+manual,fragmento,0.008,0.00032,1,avistamiento
+manual,diente,0.0015,0.0000525,1,avistamiento
+manual,cráneo,0.00008,0.000002,1,avistamiento
+automático,fragmento,0.0015,0.00006,1,avistamiento
+automático,diente,0.00035,0.00001225,1,avistamiento
+automático,cráneo,0.000015,0.000000375,1,avistamiento
+viaje base,diente,0.205,0.007175,1,viaje
+viaje base,cráneo,0.025,0.00025,1,viaje
+viaje base,huella,0,0.002,1,viaje
+viaje base,garra,0,0.001,1,viaje
+ámbar ordinario,ámbar,0.014,0.0014,1,viaje salvo costa y Namib
+ámbar especial,ámbar,0.035,0.0035,1,costa o Namib
+Namib,fragmento,1,0.04,1,muestra
+Paleo I,fragmento,0.24,0.0096,1,viaje con I
+Paleo I,diente,0.025,0.000875,1,viaje con I
+Paleo I,cráneo,0,0,1,viaje con I
+Paleo II heredada,fragmento,0.38,0.0152,1,viaje con II
+Paleo II heredada,diente,0.08,0.0028,1,viaje con II
+Paleo II heredada,cráneo,0.012,0.0001,1,viaje con II
+Paleo III heredada,fragmento,0.52,0.0208,1,viaje con III
+Paleo III heredada,diente,0.12,0.0042,1,viaje con III
+Paleo III heredada,cráneo,0.025,0.0001,1,viaje con III
+botín,fragmento,peso × tasa / suma,0.04 × original,1,por tirada de ruta
