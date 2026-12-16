@@ -6,7 +6,7 @@ const random=z=>()=>((z=(Math.imul(z,1664525)+1013904223)>>>0)/4294967296);
 const clock=random(seed^0x97ed011),pick=(a,b)=>a+Math.floor(clock()*(b-a+1));
 const p=require('../docs/bal01b/perfiles.json')[profile],base=Date.UTC(2027,2,1);
 const {game,reconcile}=require('./e5-model.cjs');
-const variant=id.startsWith('B-')?require('./e5b-plan.cjs')(id,seed):null;
+const variant=id.startsWith('E6-')?require('./e6-plan.cjs')(id,seed):id.startsWith('B-')?require('./e5b-plan.cjs')(id,seed):null;
 const h=require('./e5-fast.cjs')(()=>variant?variant.game(base):game(id,seed,base)),audit=h.window.audit;
 h.window.confirm=()=>true;
 const {g,x}=h,s=g.state,e=h.window.e4,mode=id==='P1'||id==='P3'?id:'P2';

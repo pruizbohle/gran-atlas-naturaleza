@@ -1,0 +1,170 @@
+[
+ {
+  "count": 1,
+  "profile": "regular",
+  "interval": 1,
+  "requests": 40,
+  "paid": 1600
+ },
+ {
+  "count": 1,
+  "profile": "regular",
+  "interval": 5,
+  "requests": 8,
+  "paid": 320
+ },
+ {
+  "count": 1,
+  "profile": "regular",
+  "interval": 15,
+  "requests": 4,
+  "paid": 160
+ },
+ {
+  "count": 1,
+  "profile": "regular",
+  "interval": 60,
+  "requests": 4,
+  "paid": 160
+ },
+ {
+  "count": 1,
+  "profile": "intensivo",
+  "interval": 1,
+  "requests": 150,
+  "paid": 6000
+ },
+ {
+  "count": 1,
+  "profile": "intensivo",
+  "interval": 5,
+  "requests": 30,
+  "paid": 1200
+ },
+ {
+  "count": 1,
+  "profile": "intensivo",
+  "interval": 15,
+  "requests": 10,
+  "paid": 400
+ },
+ {
+  "count": 1,
+  "profile": "intensivo",
+  "interval": 60,
+  "requests": 10,
+  "paid": 400
+ },
+ {
+  "count": 80,
+  "profile": "regular",
+  "interval": 1,
+  "requests": 40,
+  "paid": 17400
+ },
+ {
+  "count": 80,
+  "profile": "regular",
+  "interval": 5,
+  "requests": 8,
+  "paid": 3480
+ },
+ {
+  "count": 80,
+  "profile": "regular",
+  "interval": 15,
+  "requests": 4,
+  "paid": 1740
+ },
+ {
+  "count": 80,
+  "profile": "regular",
+  "interval": 60,
+  "requests": 4,
+  "paid": 1740
+ },
+ {
+  "count": 80,
+  "profile": "intensivo",
+  "interval": 1,
+  "requests": 150,
+  "paid": 65250
+ },
+ {
+  "count": 80,
+  "profile": "intensivo",
+  "interval": 5,
+  "requests": 30,
+  "paid": 13050
+ },
+ {
+  "count": 80,
+  "profile": "intensivo",
+  "interval": 15,
+  "requests": 10,
+  "paid": 4350
+ },
+ {
+  "count": 80,
+  "profile": "intensivo",
+  "interval": 60,
+  "requests": 10,
+  "paid": 4350
+ },
+ {
+  "count": 500,
+  "profile": "regular",
+  "interval": 1,
+  "requests": 40,
+  "paid": 59350
+ },
+ {
+  "count": 500,
+  "profile": "regular",
+  "interval": 5,
+  "requests": 8,
+  "paid": 11870
+ },
+ {
+  "count": 500,
+  "profile": "regular",
+  "interval": 15,
+  "requests": 4,
+  "paid": 5935
+ },
+ {
+  "count": 500,
+  "profile": "regular",
+  "interval": 60,
+  "requests": 4,
+  "paid": 5935
+ },
+ {
+  "count": 500,
+  "profile": "intensivo",
+  "interval": 1,
+  "requests": 150,
+  "paid": 222562.5
+ },
+ {
+  "count": 500,
+  "profile": "intensivo",
+  "interval": 5,
+  "requests": 30,
+  "paid": 44512.5
+ },
+ {
+  "count": 500,
+  "profile": "intensivo",
+  "interval": 15,
+  "requests": 10,
+  "paid": 14837.5
+ },
+ {
+  "count": 500,
+  "profile": "intensivo",
+  "interval": 60,
+  "requests": 10,
+  "paid": 14837.5
+ }
+]

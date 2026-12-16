@@ -1,0 +1,72 @@
+[
+ {
+  "slots": 3,
+  "bonus": false,
+  "perMinute": 1.5,
+  "absence8": 720,
+  "fullDay": 2160
+ },
+ {
+  "slots": 3,
+  "bonus": true,
+  "perMinute": 2.025,
+  "absence8": 972,
+  "fullDay": 2916
+ },
+ {
+  "slots": 7,
+  "bonus": false,
+  "perMinute": 3.5,
+  "absence8": 1680,
+  "fullDay": 5040
+ },
+ {
+  "slots": 7,
+  "bonus": true,
+  "perMinute": 4.725,
+  "absence8": 2268,
+  "fullDay": 6803.999999999999
+ },
+ {
+  "slots": 12,
+  "bonus": false,
+  "perMinute": 6,
+  "absence8": 2880,
+  "fullDay": 8640
+ },
+ {
+  "slots": 12,
+  "bonus": true,
+  "perMinute": 8.1,
+  "absence8": 3888,
+  "fullDay": 11664
+ },
+ {
+  "slots": 18,
+  "bonus": false,
+  "perMinute": 9,
+  "absence8": 4320,
+  "fullDay": 12960
+ },
+ {
+  "slots": 18,
+  "bonus": true,
+  "perMinute": 12.15,
+  "absence8": 5832,
+  "fullDay": 17496
+ },
+ {
+  "slots": 25,
+  "bonus": false,
+  "perMinute": 12.5,
+  "absence8": 6000,
+  "fullDay": 18000
+ },
+ {
+  "slots": 25,
+  "bonus": true,
+  "perMinute": 16.875,
+  "absence8": 8100,
+  "fullDay": 24300
+ }
+]
