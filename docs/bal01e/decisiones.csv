@@ -1,0 +1,32 @@
+config,decision,fundamento
+base,Aprobar para siguiente experimentación,Control común con 30 semillas al día 1 y una trayectoria histórica a 30 días.
+C1,Aprobar para siguiente experimentación,Mitad de coste en tres ejemplares. Dos semillas ganan una monografía al día 7.
+C2,Mantener en reserva,Mayor subsidio y una sola trayectoria de siete días. Comparar con C1 si persistiera el bloqueo monetario.
+C3,Ajustar,Probar otra vez la reducción uniforme del 20 % en IV y V con más semillas y medir el gasto después de las tres primeras publicaciones.
+C4L,Aprobar para siguiente experimentación,Las dos semillas ganan una monografía al día 7 con un cambio exclusivamente monetario.
+C4K,Mantener en reserva,El aumento aislado de 6000 de conocimiento puede interactuar con intervalos más largos.
+C4,Mantener en reserva,Comparar primero los dos componentes y el efecto sobre compras con la automatización expuesta.
+R4,Aprobar para siguiente experimentación,Acelera el ascenso en la semilla 29 con cuatro publicaciones. Medir si adelanta la visita continental.
+PMapa,Ajustar,Funciona una vez por mapa. Medir si el orden de mapa y ascenso vacía de sentido el prestigio temprano.
+PColeccion,Mantener en reserva,Unicidad verificada. Falta medir su incidencia ordinaria.
+PMontaje,Mantener en reserva,Unicidad verificada. Falta medir su incidencia ordinaria.
+PRelicto,Mantener en reserva,Unicidad verificada. Falta medir su incidencia ordinaria.
+PLegendario,Mantener en reserva,Unicidad verificada. Falta medir su incidencia ordinaria.
+Compilar Atlas,Ajustar,En la referencia cada ejecución pagada entrega prestigio. Evaluar recompensa única y consecuencias sobre rangos altos.
+Coste continental,Mantener en reserva,Una especie presente en varios continentes exige una regla estable. Comparar rareza y dificultad antes de tocar costes.
+A1,Aprobar para siguiente experimentación,Las compras avanzadas se escalonan y los derechos adquiridos mantienen su producción. Medir exposición tras Europa temprana.
+A2,Aprobar para siguiente experimentación,El intervalo explica la caída británica en la sensibilidad. Es el control para aislar los cupos.
+A3,Mantener en reserva,El cupo de 80 limita adicionalmente en África. Medir el efecto sobre publicaciones antes de promoverlo.
+A4,Aprobar para siguiente experimentación,La prueba británica queda bajo el cupo y la africana mantiene 100. Comparar con A2 cuando un cupo de A4 sea vinculante.
+M1,Aprobar para siguiente experimentación,Comparador conservador de 25 % y cantidad intacta.
+M2,Mantener en reserva,Comparador de 30 % si la mejora de M3 resulta demasiado grande.
+M3,Aprobar para siguiente experimentación,El p95 modelado en Norte pasa de 227 a 30. Una partida ya compró acreditación en siete días.
+M4,Mantener en reserva,Límite de aceleración con p95 17 en Norte.
+M3Todas,Descartar,Costa domina a Norte por horas de ranura si ambas reciben tirada dirigida.
+M3Dirigida,Ajustar,Norte y Cárpatos son aproximaciones con rutas vigentes. Requiere estimar recompensas y coste de una ruta específica.
+M3Ad010,Mantener en reserva,Apéndice cuantificado de hallazgos adelantados sin efecto sobre la tirada prioritaria.
+M3Ad020,Mantener en reserva,Apéndice cuantificado de hallazgos adelantados sin efecto sobre la tirada prioritaria.
+M3Ad050,Mantener en reserva,Mayor frecuencia adelantada. Comparar con la tasa ordinaria de Balcanes.
+M3Proteccion,Mantener en reserva,La configuración propuesta no distingue p50 y p95 en Norte y carece de espera máxima garantizada.
+Cuadrante,Aprobar para siguiente experimentación,El ensayo dirigido confirma persistencia del permiso tras visitar África y regresar.
+Combinado,Ajustar,Separar efecto monetario del de aceleración cartográfica y verificar exposición al límite de automatización.

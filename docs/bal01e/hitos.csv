@@ -1,0 +1,610 @@
+config,profile,seed,event,observed,elapsedDays,censoredAt
+A1,regular,31,primera identificación,False,,0.5604166666666667
+A1,regular,31,primera monografía,False,,0.5604166666666667
+A1,regular,31,rango 2,False,,0.5604166666666667
+A1,regular,31,rango 3,False,,0.5604166666666667
+A1,regular,31,mapa de Asia,False,,0.5604166666666667
+A1,regular,31,acreditación de Asia,False,,0.5604166666666667
+A1,regular,31,entrada a Asia,False,,0.5604166666666667
+A2,regular,31,primera identificación,False,,0.5604166666666667
+A2,regular,31,primera monografía,False,,0.5604166666666667
+A2,regular,31,rango 2,False,,0.5604166666666667
+A2,regular,31,rango 3,False,,0.5604166666666667
+A2,regular,31,mapa de Asia,False,,0.5604166666666667
+A2,regular,31,acreditación de Asia,False,,0.5604166666666667
+A2,regular,31,entrada a Asia,False,,0.5604166666666667
+A3,regular,31,primera identificación,False,,0.5604166666666667
+A3,regular,31,primera monografía,False,,0.5604166666666667
+A3,regular,31,rango 2,False,,0.5604166666666667
+A3,regular,31,rango 3,False,,0.5604166666666667
+A3,regular,31,mapa de Asia,False,,0.5604166666666667
+A3,regular,31,acreditación de Asia,False,,0.5604166666666667
+A3,regular,31,entrada a Asia,False,,0.5604166666666667
+A4,regular,29,primera identificación,True,1.0171875,
+A4,regular,29,primera monografía,True,3.5884375,
+A4,regular,29,rango 2,False,,6.567361111111111
+A4,regular,29,rango 3,False,,6.567361111111111
+A4,regular,29,mapa de Asia,False,,6.567361111111111
+A4,regular,29,acreditación de Asia,False,,6.567361111111111
+A4,regular,29,entrada a Asia,False,,6.567361111111111
+A4,regular,31,primera identificación,False,,0.5604166666666667
+A4,regular,31,primera monografía,False,,0.5604166666666667
+A4,regular,31,rango 2,False,,0.5604166666666667
+A4,regular,31,rango 3,False,,0.5604166666666667
+A4,regular,31,mapa de Asia,False,,0.5604166666666667
+A4,regular,31,acreditación de Asia,False,,0.5604166666666667
+A4,regular,31,entrada a Asia,False,,0.5604166666666667
+C1,casual,29,primera identificación,False,,0.6159722222222223
+C1,casual,29,primera monografía,False,,0.6159722222222223
+C1,casual,29,rango 2,False,,0.6159722222222223
+C1,casual,29,rango 3,False,,0.6159722222222223
+C1,casual,29,mapa de Asia,False,,0.6159722222222223
+C1,casual,29,acreditación de Asia,False,,0.6159722222222223
+C1,casual,29,entrada a Asia,False,,0.6159722222222223
+C1,intensivo,29,primera identificación,True,0.2618402777777778,
+C1,intensivo,29,primera monografía,False,,0.6020833333333333
+C1,intensivo,29,rango 2,False,,0.6020833333333333
+C1,intensivo,29,rango 3,False,,0.6020833333333333
+C1,intensivo,29,mapa de Asia,False,,0.6020833333333333
+C1,intensivo,29,acreditación de Asia,False,,0.6020833333333333
+C1,intensivo,29,entrada a Asia,False,,0.6020833333333333
+C1,regular,29,primera identificación,True,1.0171875,
+C1,regular,29,primera monografía,True,3.0155208333333334,
+C1,regular,29,rango 2,True,4.444826388888889,
+C1,regular,29,rango 3,False,,6.567361111111111
+C1,regular,29,mapa de Asia,False,,6.567361111111111
+C1,regular,29,acreditación de Asia,False,,6.567361111111111
+C1,regular,29,entrada a Asia,False,,6.567361111111111
+C1,regular,31,primera identificación,True,1.1894097222222222,
+C1,regular,31,primera monografía,True,2.5953819444444446,
+C1,regular,31,rango 2,True,5.198159722222222,
+C1,regular,31,rango 3,False,,6.595138888888889
+C1,regular,31,mapa de Asia,False,,6.595138888888889
+C1,regular,31,acreditación de Asia,False,,6.595138888888889
+C1,regular,31,entrada a Asia,False,,6.595138888888889
+C2,regular,29,primera identificación,True,1.0171875,
+C2,regular,29,primera monografía,True,3.0155208333333334,
+C2,regular,29,rango 2,True,4.444826388888889,
+C2,regular,29,rango 3,False,,6.567361111111111
+C2,regular,29,mapa de Asia,False,,6.567361111111111
+C2,regular,29,acreditación de Asia,False,,6.567361111111111
+C2,regular,29,entrada a Asia,False,,6.567361111111111
+C3,regular,29,primera identificación,True,1.0171875,
+C3,regular,29,primera monografía,True,3.0155208333333334,
+C3,regular,29,rango 2,True,6.4621875,
+C3,regular,29,rango 3,False,,6.567361111111111
+C3,regular,29,mapa de Asia,False,,6.567361111111111
+C3,regular,29,acreditación de Asia,False,,6.567361111111111
+C3,regular,29,entrada a Asia,False,,6.567361111111111
+C4,regular,29,primera identificación,True,1.0171875,
+C4,regular,29,primera monografía,True,3.0155208333333334,
+C4,regular,29,rango 2,True,4.444826388888889,
+C4,regular,29,rango 3,False,,6.567361111111111
+C4,regular,29,mapa de Asia,False,,6.567361111111111
+C4,regular,29,acreditación de Asia,False,,6.567361111111111
+C4,regular,29,entrada a Asia,False,,6.567361111111111
+C4K,regular,29,primera identificación,True,1.0171875,
+C4K,regular,29,primera monografía,True,3.5884375,
+C4K,regular,29,rango 2,False,,6.567361111111111
+C4K,regular,29,rango 3,False,,6.567361111111111
+C4K,regular,29,mapa de Asia,False,,6.567361111111111
+C4K,regular,29,acreditación de Asia,False,,6.567361111111111
+C4K,regular,29,entrada a Asia,False,,6.567361111111111
+C4L,regular,29,primera identificación,True,1.0171875,
+C4L,regular,29,primera monografía,True,3.0155208333333334,
+C4L,regular,29,rango 2,True,4.444826388888889,
+C4L,regular,29,rango 3,False,,6.567361111111111
+C4L,regular,29,mapa de Asia,False,,6.567361111111111
+C4L,regular,29,acreditación de Asia,False,,6.567361111111111
+C4L,regular,29,entrada a Asia,False,,6.567361111111111
+C4L,regular,31,primera identificación,True,1.1894097222222222,
+C4L,regular,31,primera monografía,True,2.5953819444444446,
+C4L,regular,31,rango 2,True,5.198159722222222,
+C4L,regular,31,rango 3,False,,6.595138888888889
+C4L,regular,31,mapa de Asia,False,,6.595138888888889
+C4L,regular,31,acreditación de Asia,False,,6.595138888888889
+C4L,regular,31,entrada a Asia,False,,6.595138888888889
+Combinado,casual,29,primera identificación,False,,0.6159722222222223
+Combinado,casual,29,primera monografía,False,,0.6159722222222223
+Combinado,casual,29,rango 2,False,,0.6159722222222223
+Combinado,casual,29,rango 3,False,,0.6159722222222223
+Combinado,casual,29,mapa de Asia,False,,0.6159722222222223
+Combinado,casual,29,acreditación de Asia,False,,0.6159722222222223
+Combinado,casual,29,entrada a Asia,False,,0.6159722222222223
+Combinado,intensivo,29,primera identificación,True,0.2618402777777778,
+Combinado,intensivo,29,primera monografía,False,,0.6020833333333333
+Combinado,intensivo,29,rango 2,False,,0.6020833333333333
+Combinado,intensivo,29,rango 3,False,,0.6020833333333333
+Combinado,intensivo,29,mapa de Asia,False,,0.6020833333333333
+Combinado,intensivo,29,acreditación de Asia,False,,0.6020833333333333
+Combinado,intensivo,29,entrada a Asia,False,,0.6020833333333333
+Combinado,regular,29,primera identificación,True,1.0171875,
+Combinado,regular,29,primera monografía,True,3.0155208333333334,
+Combinado,regular,29,rango 2,True,5.178159722222222,
+Combinado,regular,29,rango 3,False,,6.567361111111111
+Combinado,regular,29,mapa de Asia,True,6.562881944444444,
+Combinado,regular,29,acreditación de Asia,False,,6.567361111111111
+Combinado,regular,29,entrada a Asia,False,,6.567361111111111
+Combinado,regular,31,primera identificación,True,1.1894097222222222,
+Combinado,regular,31,primera monografía,True,2.5953819444444446,
+Combinado,regular,31,rango 2,True,4.3746875,
+Combinado,regular,31,rango 3,False,,6.595138888888889
+Combinado,regular,31,mapa de Asia,True,5.406493055555556,
+Combinado,regular,31,acreditación de Asia,False,,6.595138888888889
+Combinado,regular,31,entrada a Asia,False,,6.595138888888889
+Cuadrante,regular,29,primera identificación,False,,0.6138888888888889
+Cuadrante,regular,29,primera monografía,False,,0.6138888888888889
+Cuadrante,regular,29,rango 2,False,,0.6138888888888889
+Cuadrante,regular,29,rango 3,False,,0.6138888888888889
+Cuadrante,regular,29,mapa de Asia,False,,0.6138888888888889
+Cuadrante,regular,29,acreditación de Asia,False,,0.6138888888888889
+Cuadrante,regular,29,entrada a Asia,False,,0.6138888888888889
+Cuadrante,regular,31,primera identificación,False,,0.5604166666666667
+Cuadrante,regular,31,primera monografía,False,,0.5604166666666667
+Cuadrante,regular,31,rango 2,False,,0.5604166666666667
+Cuadrante,regular,31,rango 3,False,,0.5604166666666667
+Cuadrante,regular,31,mapa de Asia,False,,0.5604166666666667
+Cuadrante,regular,31,acreditación de Asia,False,,0.5604166666666667
+Cuadrante,regular,31,entrada a Asia,False,,0.5604166666666667
+M1,regular,29,primera identificación,False,,0.6138888888888889
+M1,regular,29,primera monografía,False,,0.6138888888888889
+M1,regular,29,rango 2,False,,0.6138888888888889
+M1,regular,29,rango 3,False,,0.6138888888888889
+M1,regular,29,mapa de Asia,False,,0.6138888888888889
+M1,regular,29,acreditación de Asia,False,,0.6138888888888889
+M1,regular,29,entrada a Asia,False,,0.6138888888888889
+M1,regular,31,primera identificación,False,,0.5604166666666667
+M1,regular,31,primera monografía,False,,0.5604166666666667
+M1,regular,31,rango 2,False,,0.5604166666666667
+M1,regular,31,rango 3,False,,0.5604166666666667
+M1,regular,31,mapa de Asia,False,,0.5604166666666667
+M1,regular,31,acreditación de Asia,False,,0.5604166666666667
+M1,regular,31,entrada a Asia,False,,0.5604166666666667
+M2,regular,29,primera identificación,False,,0.6138888888888889
+M2,regular,29,primera monografía,False,,0.6138888888888889
+M2,regular,29,rango 2,False,,0.6138888888888889
+M2,regular,29,rango 3,False,,0.6138888888888889
+M2,regular,29,mapa de Asia,False,,0.6138888888888889
+M2,regular,29,acreditación de Asia,False,,0.6138888888888889
+M2,regular,29,entrada a Asia,False,,0.6138888888888889
+M2,regular,31,primera identificación,False,,0.5604166666666667
+M2,regular,31,primera monografía,False,,0.5604166666666667
+M2,regular,31,rango 2,False,,0.5604166666666667
+M2,regular,31,rango 3,False,,0.5604166666666667
+M2,regular,31,mapa de Asia,False,,0.5604166666666667
+M2,regular,31,acreditación de Asia,False,,0.5604166666666667
+M2,regular,31,entrada a Asia,False,,0.5604166666666667
+M3,casual,29,primera identificación,False,,0.6159722222222223
+M3,casual,29,primera monografía,False,,0.6159722222222223
+M3,casual,29,rango 2,False,,0.6159722222222223
+M3,casual,29,rango 3,False,,0.6159722222222223
+M3,casual,29,mapa de Asia,False,,0.6159722222222223
+M3,casual,29,acreditación de Asia,False,,0.6159722222222223
+M3,casual,29,entrada a Asia,False,,0.6159722222222223
+M3,intensivo,29,primera identificación,True,0.2618402777777778,
+M3,intensivo,29,primera monografía,False,,0.6020833333333333
+M3,intensivo,29,rango 2,False,,0.6020833333333333
+M3,intensivo,29,rango 3,False,,0.6020833333333333
+M3,intensivo,29,mapa de Asia,False,,0.6020833333333333
+M3,intensivo,29,acreditación de Asia,False,,0.6020833333333333
+M3,intensivo,29,entrada a Asia,False,,0.6020833333333333
+M3,regular,29,primera identificación,True,1.0171875,
+M3,regular,29,primera monografía,True,3.5884375,
+M3,regular,29,rango 2,False,,6.567361111111111
+M3,regular,29,rango 3,False,,6.567361111111111
+M3,regular,29,mapa de Asia,True,6.562881944444444,
+M3,regular,29,acreditación de Asia,True,6.5634375,
+M3,regular,29,entrada a Asia,False,,6.567361111111111
+M3,regular,31,primera identificación,True,1.1894097222222222,
+M3,regular,31,primera monografía,True,3.2169097222222223,
+M3,regular,31,rango 2,True,6.377465277777778,
+M3,regular,31,rango 3,False,,6.595138888888889
+M3,regular,31,mapa de Asia,True,5.9913541666666665,
+M3,regular,31,acreditación de Asia,True,5.991909722222222,
+M3,regular,31,entrada a Asia,False,,6.595138888888889
+M3Ad010,regular,29,primera identificación,False,,0.6138888888888889
+M3Ad010,regular,29,primera monografía,False,,0.6138888888888889
+M3Ad010,regular,29,rango 2,False,,0.6138888888888889
+M3Ad010,regular,29,rango 3,False,,0.6138888888888889
+M3Ad010,regular,29,mapa de Asia,False,,0.6138888888888889
+M3Ad010,regular,29,acreditación de Asia,False,,0.6138888888888889
+M3Ad010,regular,29,entrada a Asia,False,,0.6138888888888889
+M3Ad010,regular,31,primera identificación,False,,0.5604166666666667
+M3Ad010,regular,31,primera monografía,False,,0.5604166666666667
+M3Ad010,regular,31,rango 2,False,,0.5604166666666667
+M3Ad010,regular,31,rango 3,False,,0.5604166666666667
+M3Ad010,regular,31,mapa de Asia,False,,0.5604166666666667
+M3Ad010,regular,31,acreditación de Asia,False,,0.5604166666666667
+M3Ad010,regular,31,entrada a Asia,False,,0.5604166666666667
+M3Ad020,regular,29,primera identificación,False,,0.6138888888888889
+M3Ad020,regular,29,primera monografía,False,,0.6138888888888889
+M3Ad020,regular,29,rango 2,False,,0.6138888888888889
+M3Ad020,regular,29,rango 3,False,,0.6138888888888889
+M3Ad020,regular,29,mapa de Asia,False,,0.6138888888888889
+M3Ad020,regular,29,acreditación de Asia,False,,0.6138888888888889
+M3Ad020,regular,29,entrada a Asia,False,,0.6138888888888889
+M3Ad020,regular,31,primera identificación,False,,0.5604166666666667
+M3Ad020,regular,31,primera monografía,False,,0.5604166666666667
+M3Ad020,regular,31,rango 2,False,,0.5604166666666667
+M3Ad020,regular,31,rango 3,False,,0.5604166666666667
+M3Ad020,regular,31,mapa de Asia,False,,0.5604166666666667
+M3Ad020,regular,31,acreditación de Asia,False,,0.5604166666666667
+M3Ad020,regular,31,entrada a Asia,False,,0.5604166666666667
+M3Ad050,regular,29,primera identificación,False,,0.6138888888888889
+M3Ad050,regular,29,primera monografía,False,,0.6138888888888889
+M3Ad050,regular,29,rango 2,False,,0.6138888888888889
+M3Ad050,regular,29,rango 3,False,,0.6138888888888889
+M3Ad050,regular,29,mapa de Asia,False,,0.6138888888888889
+M3Ad050,regular,29,acreditación de Asia,False,,0.6138888888888889
+M3Ad050,regular,29,entrada a Asia,False,,0.6138888888888889
+M3Ad050,regular,31,primera identificación,False,,0.5604166666666667
+M3Ad050,regular,31,primera monografía,False,,0.5604166666666667
+M3Ad050,regular,31,rango 2,False,,0.5604166666666667
+M3Ad050,regular,31,rango 3,False,,0.5604166666666667
+M3Ad050,regular,31,mapa de Asia,False,,0.5604166666666667
+M3Ad050,regular,31,acreditación de Asia,False,,0.5604166666666667
+M3Ad050,regular,31,entrada a Asia,False,,0.5604166666666667
+M3Dirigida,regular,29,primera identificación,False,,0.6138888888888889
+M3Dirigida,regular,29,primera monografía,False,,0.6138888888888889
+M3Dirigida,regular,29,rango 2,False,,0.6138888888888889
+M3Dirigida,regular,29,rango 3,False,,0.6138888888888889
+M3Dirigida,regular,29,mapa de Asia,False,,0.6138888888888889
+M3Dirigida,regular,29,acreditación de Asia,False,,0.6138888888888889
+M3Dirigida,regular,29,entrada a Asia,False,,0.6138888888888889
+M3Dirigida,regular,31,primera identificación,False,,0.5604166666666667
+M3Dirigida,regular,31,primera monografía,False,,0.5604166666666667
+M3Dirigida,regular,31,rango 2,False,,0.5604166666666667
+M3Dirigida,regular,31,rango 3,False,,0.5604166666666667
+M3Dirigida,regular,31,mapa de Asia,False,,0.5604166666666667
+M3Dirigida,regular,31,acreditación de Asia,False,,0.5604166666666667
+M3Dirigida,regular,31,entrada a Asia,False,,0.5604166666666667
+M3Proteccion,regular,29,primera identificación,False,,0.6138888888888889
+M3Proteccion,regular,29,primera monografía,False,,0.6138888888888889
+M3Proteccion,regular,29,rango 2,False,,0.6138888888888889
+M3Proteccion,regular,29,rango 3,False,,0.6138888888888889
+M3Proteccion,regular,29,mapa de Asia,False,,0.6138888888888889
+M3Proteccion,regular,29,acreditación de Asia,False,,0.6138888888888889
+M3Proteccion,regular,29,entrada a Asia,False,,0.6138888888888889
+M3Proteccion,regular,31,primera identificación,False,,0.5604166666666667
+M3Proteccion,regular,31,primera monografía,False,,0.5604166666666667
+M3Proteccion,regular,31,rango 2,False,,0.5604166666666667
+M3Proteccion,regular,31,rango 3,False,,0.5604166666666667
+M3Proteccion,regular,31,mapa de Asia,False,,0.5604166666666667
+M3Proteccion,regular,31,acreditación de Asia,False,,0.5604166666666667
+M3Proteccion,regular,31,entrada a Asia,False,,0.5604166666666667
+M3Todas,regular,29,primera identificación,False,,0.6138888888888889
+M3Todas,regular,29,primera monografía,False,,0.6138888888888889
+M3Todas,regular,29,rango 2,False,,0.6138888888888889
+M3Todas,regular,29,rango 3,False,,0.6138888888888889
+M3Todas,regular,29,mapa de Asia,False,,0.6138888888888889
+M3Todas,regular,29,acreditación de Asia,False,,0.6138888888888889
+M3Todas,regular,29,entrada a Asia,False,,0.6138888888888889
+M3Todas,regular,31,primera identificación,False,,0.5604166666666667
+M3Todas,regular,31,primera monografía,False,,0.5604166666666667
+M3Todas,regular,31,rango 2,False,,0.5604166666666667
+M3Todas,regular,31,rango 3,False,,0.5604166666666667
+M3Todas,regular,31,mapa de Asia,False,,0.5604166666666667
+M3Todas,regular,31,acreditación de Asia,False,,0.5604166666666667
+M3Todas,regular,31,entrada a Asia,False,,0.5604166666666667
+M4,regular,29,primera identificación,False,,0.6138888888888889
+M4,regular,29,primera monografía,False,,0.6138888888888889
+M4,regular,29,rango 2,False,,0.6138888888888889
+M4,regular,29,rango 3,False,,0.6138888888888889
+M4,regular,29,mapa de Asia,False,,0.6138888888888889
+M4,regular,29,acreditación de Asia,False,,0.6138888888888889
+M4,regular,29,entrada a Asia,False,,0.6138888888888889
+M4,regular,31,primera identificación,False,,0.5604166666666667
+M4,regular,31,primera monografía,False,,0.5604166666666667
+M4,regular,31,rango 2,False,,0.5604166666666667
+M4,regular,31,rango 3,False,,0.5604166666666667
+M4,regular,31,mapa de Asia,False,,0.5604166666666667
+M4,regular,31,acreditación de Asia,False,,0.5604166666666667
+M4,regular,31,entrada a Asia,False,,0.5604166666666667
+PColeccion,regular,29,primera identificación,False,,0.6138888888888889
+PColeccion,regular,29,primera monografía,False,,0.6138888888888889
+PColeccion,regular,29,rango 2,False,,0.6138888888888889
+PColeccion,regular,29,rango 3,False,,0.6138888888888889
+PColeccion,regular,29,mapa de Asia,False,,0.6138888888888889
+PColeccion,regular,29,acreditación de Asia,False,,0.6138888888888889
+PColeccion,regular,29,entrada a Asia,False,,0.6138888888888889
+PColeccion,regular,31,primera identificación,False,,0.5604166666666667
+PColeccion,regular,31,primera monografía,False,,0.5604166666666667
+PColeccion,regular,31,rango 2,False,,0.5604166666666667
+PColeccion,regular,31,rango 3,False,,0.5604166666666667
+PColeccion,regular,31,mapa de Asia,False,,0.5604166666666667
+PColeccion,regular,31,acreditación de Asia,False,,0.5604166666666667
+PColeccion,regular,31,entrada a Asia,False,,0.5604166666666667
+PLegendario,regular,29,primera identificación,False,,0.6138888888888889
+PLegendario,regular,29,primera monografía,False,,0.6138888888888889
+PLegendario,regular,29,rango 2,False,,0.6138888888888889
+PLegendario,regular,29,rango 3,False,,0.6138888888888889
+PLegendario,regular,29,mapa de Asia,False,,0.6138888888888889
+PLegendario,regular,29,acreditación de Asia,False,,0.6138888888888889
+PLegendario,regular,29,entrada a Asia,False,,0.6138888888888889
+PLegendario,regular,31,primera identificación,False,,0.5604166666666667
+PLegendario,regular,31,primera monografía,False,,0.5604166666666667
+PLegendario,regular,31,rango 2,False,,0.5604166666666667
+PLegendario,regular,31,rango 3,False,,0.5604166666666667
+PLegendario,regular,31,mapa de Asia,False,,0.5604166666666667
+PLegendario,regular,31,acreditación de Asia,False,,0.5604166666666667
+PLegendario,regular,31,entrada a Asia,False,,0.5604166666666667
+PMapa,regular,29,primera identificación,False,,0.6138888888888889
+PMapa,regular,29,primera monografía,False,,0.6138888888888889
+PMapa,regular,29,rango 2,False,,0.6138888888888889
+PMapa,regular,29,rango 3,False,,0.6138888888888889
+PMapa,regular,29,mapa de Asia,False,,0.6138888888888889
+PMapa,regular,29,acreditación de Asia,False,,0.6138888888888889
+PMapa,regular,29,entrada a Asia,False,,0.6138888888888889
+PMapa,regular,31,primera identificación,False,,0.5604166666666667
+PMapa,regular,31,primera monografía,False,,0.5604166666666667
+PMapa,regular,31,rango 2,False,,0.5604166666666667
+PMapa,regular,31,rango 3,False,,0.5604166666666667
+PMapa,regular,31,mapa de Asia,False,,0.5604166666666667
+PMapa,regular,31,acreditación de Asia,False,,0.5604166666666667
+PMapa,regular,31,entrada a Asia,False,,0.5604166666666667
+PMontaje,regular,29,primera identificación,False,,0.6138888888888889
+PMontaje,regular,29,primera monografía,False,,0.6138888888888889
+PMontaje,regular,29,rango 2,False,,0.6138888888888889
+PMontaje,regular,29,rango 3,False,,0.6138888888888889
+PMontaje,regular,29,mapa de Asia,False,,0.6138888888888889
+PMontaje,regular,29,acreditación de Asia,False,,0.6138888888888889
+PMontaje,regular,29,entrada a Asia,False,,0.6138888888888889
+PMontaje,regular,31,primera identificación,False,,0.5604166666666667
+PMontaje,regular,31,primera monografía,False,,0.5604166666666667
+PMontaje,regular,31,rango 2,False,,0.5604166666666667
+PMontaje,regular,31,rango 3,False,,0.5604166666666667
+PMontaje,regular,31,mapa de Asia,False,,0.5604166666666667
+PMontaje,regular,31,acreditación de Asia,False,,0.5604166666666667
+PMontaje,regular,31,entrada a Asia,False,,0.5604166666666667
+PRelicto,regular,29,primera identificación,False,,0.6138888888888889
+PRelicto,regular,29,primera monografía,False,,0.6138888888888889
+PRelicto,regular,29,rango 2,False,,0.6138888888888889
+PRelicto,regular,29,rango 3,False,,0.6138888888888889
+PRelicto,regular,29,mapa de Asia,False,,0.6138888888888889
+PRelicto,regular,29,acreditación de Asia,False,,0.6138888888888889
+PRelicto,regular,29,entrada a Asia,False,,0.6138888888888889
+PRelicto,regular,31,primera identificación,False,,0.5604166666666667
+PRelicto,regular,31,primera monografía,False,,0.5604166666666667
+PRelicto,regular,31,rango 2,False,,0.5604166666666667
+PRelicto,regular,31,rango 3,False,,0.5604166666666667
+PRelicto,regular,31,mapa de Asia,False,,0.5604166666666667
+PRelicto,regular,31,acreditación de Asia,False,,0.5604166666666667
+PRelicto,regular,31,entrada a Asia,False,,0.5604166666666667
+R4,regular,29,primera identificación,True,1.0171875,
+R4,regular,29,primera monografía,True,3.5884375,
+R4,regular,29,rango 2,True,6.168993055555555,
+R4,regular,29,rango 3,False,,6.567361111111111
+R4,regular,29,mapa de Asia,False,,6.567361111111111
+R4,regular,29,acreditación de Asia,False,,6.567361111111111
+R4,regular,29,entrada a Asia,False,,6.567361111111111
+R4,regular,31,primera identificación,False,,0.5604166666666667
+R4,regular,31,primera monografía,False,,0.5604166666666667
+R4,regular,31,rango 2,False,,0.5604166666666667
+R4,regular,31,rango 3,False,,0.5604166666666667
+R4,regular,31,mapa de Asia,False,,0.5604166666666667
+R4,regular,31,acreditación de Asia,False,,0.5604166666666667
+R4,regular,31,entrada a Asia,False,,0.5604166666666667
+base,casual,29,primera identificación,False,,0.6159722222222223
+base,casual,29,primera monografía,False,,0.6159722222222223
+base,casual,29,rango 2,False,,0.6159722222222223
+base,casual,29,rango 3,False,,0.6159722222222223
+base,casual,29,mapa de Asia,False,,0.6159722222222223
+base,casual,29,acreditación de Asia,False,,0.6159722222222223
+base,casual,29,entrada a Asia,False,,0.6159722222222223
+base,intensivo,29,primera identificación,True,0.2618402777777778,
+base,intensivo,29,primera monografía,False,,0.6020833333333333
+base,intensivo,29,rango 2,False,,0.6020833333333333
+base,intensivo,29,rango 3,False,,0.6020833333333333
+base,intensivo,29,mapa de Asia,False,,0.6020833333333333
+base,intensivo,29,acreditación de Asia,False,,0.6020833333333333
+base,intensivo,29,entrada a Asia,False,,0.6020833333333333
+base,regular,29,primera identificación,True,1.0171875,
+base,regular,29,primera monografía,True,3.5884375,
+base,regular,29,rango 2,True,7.192048611111111,
+base,regular,29,rango 3,True,12.428854166666667,
+base,regular,29,mapa de Asia,True,18.59552083333333,
+base,regular,29,acreditación de Asia,True,18.59607638888889,
+base,regular,29,entrada a Asia,True,19.006354166666668,
+base,regular,30,primera identificación,False,,0.5986111111111111
+base,regular,30,primera monografía,False,,0.5986111111111111
+base,regular,30,rango 2,False,,0.5986111111111111
+base,regular,30,rango 3,False,,0.5986111111111111
+base,regular,30,mapa de Asia,False,,0.5986111111111111
+base,regular,30,acreditación de Asia,False,,0.5986111111111111
+base,regular,30,entrada a Asia,False,,0.5986111111111111
+base,regular,31,primera identificación,True,1.1894097222222222,
+base,regular,31,primera monografía,True,3.2169097222222223,
+base,regular,31,rango 2,True,6.216354166666667,
+base,regular,31,rango 3,True,11.395381944444445,
+base,regular,31,mapa de Asia,False,,13.602083333333333
+base,regular,31,acreditación de Asia,False,,13.602083333333333
+base,regular,31,entrada a Asia,False,,13.602083333333333
+base,regular,32,primera identificación,False,,0.6326388888888889
+base,regular,32,primera monografía,False,,0.6326388888888889
+base,regular,32,rango 2,False,,0.6326388888888889
+base,regular,32,rango 3,False,,0.6326388888888889
+base,regular,32,mapa de Asia,False,,0.6326388888888889
+base,regular,32,acreditación de Asia,False,,0.6326388888888889
+base,regular,32,entrada a Asia,False,,0.6326388888888889
+base,regular,33,primera identificación,False,,0.5972222222222222
+base,regular,33,primera monografía,False,,0.5972222222222222
+base,regular,33,rango 2,False,,0.5972222222222222
+base,regular,33,rango 3,False,,0.5972222222222222
+base,regular,33,mapa de Asia,False,,0.5972222222222222
+base,regular,33,acreditación de Asia,False,,0.5972222222222222
+base,regular,33,entrada a Asia,False,,0.5972222222222222
+base,regular,34,primera identificación,False,,0.6416666666666667
+base,regular,34,primera monografía,False,,0.6416666666666667
+base,regular,34,rango 2,False,,0.6416666666666667
+base,regular,34,rango 3,False,,0.6416666666666667
+base,regular,34,mapa de Asia,False,,0.6416666666666667
+base,regular,34,acreditación de Asia,False,,0.6416666666666667
+base,regular,34,entrada a Asia,False,,0.6416666666666667
+base,regular,35,primera identificación,False,,0.6076388888888888
+base,regular,35,primera monografía,False,,0.6076388888888888
+base,regular,35,rango 2,False,,0.6076388888888888
+base,regular,35,rango 3,False,,0.6076388888888888
+base,regular,35,mapa de Asia,False,,0.6076388888888888
+base,regular,35,acreditación de Asia,False,,0.6076388888888888
+base,regular,35,entrada a Asia,False,,0.6076388888888888
+base,regular,36,primera identificación,False,,0.5888888888888889
+base,regular,36,primera monografía,False,,0.5888888888888889
+base,regular,36,rango 2,False,,0.5888888888888889
+base,regular,36,rango 3,False,,0.5888888888888889
+base,regular,36,mapa de Asia,False,,0.5888888888888889
+base,regular,36,acreditación de Asia,False,,0.5888888888888889
+base,regular,36,entrada a Asia,False,,0.5888888888888889
+base,regular,37,primera identificación,False,,0.6173611111111111
+base,regular,37,primera monografía,False,,0.6173611111111111
+base,regular,37,rango 2,False,,0.6173611111111111
+base,regular,37,rango 3,False,,0.6173611111111111
+base,regular,37,mapa de Asia,False,,0.6173611111111111
+base,regular,37,acreditación de Asia,False,,0.6173611111111111
+base,regular,37,entrada a Asia,False,,0.6173611111111111
+base,regular,38,primera identificación,False,,0.5979166666666667
+base,regular,38,primera monografía,False,,0.5979166666666667
+base,regular,38,rango 2,False,,0.5979166666666667
+base,regular,38,rango 3,False,,0.5979166666666667
+base,regular,38,mapa de Asia,False,,0.5979166666666667
+base,regular,38,acreditación de Asia,False,,0.5979166666666667
+base,regular,38,entrada a Asia,False,,0.5979166666666667
+base,regular,39,primera identificación,False,,0.6263888888888889
+base,regular,39,primera monografía,False,,0.6263888888888889
+base,regular,39,rango 2,False,,0.6263888888888889
+base,regular,39,rango 3,False,,0.6263888888888889
+base,regular,39,mapa de Asia,False,,0.6263888888888889
+base,regular,39,acreditación de Asia,False,,0.6263888888888889
+base,regular,39,entrada a Asia,False,,0.6263888888888889
+base,regular,40,primera identificación,False,,0.6076388888888888
+base,regular,40,primera monografía,False,,0.6076388888888888
+base,regular,40,rango 2,False,,0.6076388888888888
+base,regular,40,rango 3,False,,0.6076388888888888
+base,regular,40,mapa de Asia,False,,0.6076388888888888
+base,regular,40,acreditación de Asia,False,,0.6076388888888888
+base,regular,40,entrada a Asia,False,,0.6076388888888888
+base,regular,41,primera identificación,False,,0.5729166666666666
+base,regular,41,primera monografía,False,,0.5729166666666666
+base,regular,41,rango 2,False,,0.5729166666666666
+base,regular,41,rango 3,False,,0.5729166666666666
+base,regular,41,mapa de Asia,False,,0.5729166666666666
+base,regular,41,acreditación de Asia,False,,0.5729166666666666
+base,regular,41,entrada a Asia,False,,0.5729166666666666
+base,regular,42,primera identificación,True,0.5491319444444445,
+base,regular,42,primera monografía,False,,0.5534722222222223
+base,regular,42,rango 2,False,,0.5534722222222223
+base,regular,42,rango 3,False,,0.5534722222222223
+base,regular,42,mapa de Asia,False,,0.5534722222222223
+base,regular,42,acreditación de Asia,False,,0.5534722222222223
+base,regular,42,entrada a Asia,False,,0.5534722222222223
+base,regular,43,primera identificación,False,,0.5826388888888889
+base,regular,43,primera monografía,False,,0.5826388888888889
+base,regular,43,rango 2,False,,0.5826388888888889
+base,regular,43,rango 3,False,,0.5826388888888889
+base,regular,43,mapa de Asia,False,,0.5826388888888889
+base,regular,43,acreditación de Asia,False,,0.5826388888888889
+base,regular,43,entrada a Asia,False,,0.5826388888888889
+base,regular,44,primera identificación,False,,0.6277777777777778
+base,regular,44,primera monografía,False,,0.6277777777777778
+base,regular,44,rango 2,False,,0.6277777777777778
+base,regular,44,rango 3,False,,0.6277777777777778
+base,regular,44,mapa de Asia,False,,0.6277777777777778
+base,regular,44,acreditación de Asia,False,,0.6277777777777778
+base,regular,44,entrada a Asia,False,,0.6277777777777778
+base,regular,45,primera identificación,False,,0.6555555555555556
+base,regular,45,primera monografía,False,,0.6555555555555556
+base,regular,45,rango 2,False,,0.6555555555555556
+base,regular,45,rango 3,False,,0.6555555555555556
+base,regular,45,mapa de Asia,False,,0.6555555555555556
+base,regular,45,acreditación de Asia,False,,0.6555555555555556
+base,regular,45,entrada a Asia,False,,0.6555555555555556
+base,regular,46,primera identificación,False,,0.6368055555555555
+base,regular,46,primera monografía,False,,0.6368055555555555
+base,regular,46,rango 2,False,,0.6368055555555555
+base,regular,46,rango 3,False,,0.6368055555555555
+base,regular,46,mapa de Asia,False,,0.6368055555555555
+base,regular,46,acreditación de Asia,False,,0.6368055555555555
+base,regular,46,entrada a Asia,False,,0.6368055555555555
+base,regular,47,primera identificación,False,,0.6013888888888889
+base,regular,47,primera monografía,False,,0.6013888888888889
+base,regular,47,rango 2,False,,0.6013888888888889
+base,regular,47,rango 3,False,,0.6013888888888889
+base,regular,47,mapa de Asia,False,,0.6013888888888889
+base,regular,47,acreditación de Asia,False,,0.6013888888888889
+base,regular,47,entrada a Asia,False,,0.6013888888888889
+base,regular,48,primera identificación,False,,0.6222222222222222
+base,regular,48,primera monografía,False,,0.6222222222222222
+base,regular,48,rango 2,False,,0.6222222222222222
+base,regular,48,rango 3,False,,0.6222222222222222
+base,regular,48,mapa de Asia,False,,0.6222222222222222
+base,regular,48,acreditación de Asia,False,,0.6222222222222222
+base,regular,48,entrada a Asia,False,,0.6222222222222222
+base,regular,49,primera identificación,False,,0.5840277777777778
+base,regular,49,primera monografía,False,,0.5840277777777778
+base,regular,49,rango 2,False,,0.5840277777777778
+base,regular,49,rango 3,False,,0.5840277777777778
+base,regular,49,mapa de Asia,False,,0.5840277777777778
+base,regular,49,acreditación de Asia,False,,0.5840277777777778
+base,regular,49,entrada a Asia,False,,0.5840277777777778
+base,regular,50,primera identificación,True,0.5609375,
+base,regular,50,primera monografía,False,,0.5680555555555555
+base,regular,50,rango 2,False,,0.5680555555555555
+base,regular,50,rango 3,False,,0.5680555555555555
+base,regular,50,mapa de Asia,False,,0.5680555555555555
+base,regular,50,acreditación de Asia,False,,0.5680555555555555
+base,regular,50,entrada a Asia,False,,0.5680555555555555
+base,regular,51,primera identificación,False,,0.5930555555555556
+base,regular,51,primera monografía,False,,0.5930555555555556
+base,regular,51,rango 2,False,,0.5930555555555556
+base,regular,51,rango 3,False,,0.5930555555555556
+base,regular,51,mapa de Asia,False,,0.5930555555555556
+base,regular,51,acreditación de Asia,False,,0.5930555555555556
+base,regular,51,entrada a Asia,False,,0.5930555555555556
+base,regular,52,primera identificación,False,,0.575
+base,regular,52,primera monografía,False,,0.575
+base,regular,52,rango 2,False,,0.575
+base,regular,52,rango 3,False,,0.575
+base,regular,52,mapa de Asia,False,,0.575
+base,regular,52,acreditación de Asia,False,,0.575
+base,regular,52,entrada a Asia,False,,0.575
+base,regular,53,primera identificación,False,,0.6027777777777777
+base,regular,53,primera monografía,False,,0.6027777777777777
+base,regular,53,rango 2,False,,0.6027777777777777
+base,regular,53,rango 3,False,,0.6027777777777777
+base,regular,53,mapa de Asia,False,,0.6027777777777777
+base,regular,53,acreditación de Asia,False,,0.6027777777777777
+base,regular,53,entrada a Asia,False,,0.6027777777777777
+base,regular,54,primera identificación,False,,0.6472222222222223
+base,regular,54,primera monografía,False,,0.6472222222222223
+base,regular,54,rango 2,False,,0.6472222222222223
+base,regular,54,rango 3,False,,0.6472222222222223
+base,regular,54,mapa de Asia,False,,0.6472222222222223
+base,regular,54,acreditación de Asia,False,,0.6472222222222223
+base,regular,54,entrada a Asia,False,,0.6472222222222223
+base,regular,55,primera identificación,False,,0.6125
+base,regular,55,primera monografía,False,,0.6125
+base,regular,55,rango 2,False,,0.6125
+base,regular,55,rango 3,False,,0.6125
+base,regular,55,mapa de Asia,False,,0.6125
+base,regular,55,acreditación de Asia,False,,0.6125
+base,regular,55,entrada a Asia,False,,0.6125
+base,regular,56,primera identificación,False,,0.5944444444444444
+base,regular,56,primera monografía,False,,0.5944444444444444
+base,regular,56,rango 2,False,,0.5944444444444444
+base,regular,56,rango 3,False,,0.5944444444444444
+base,regular,56,mapa de Asia,False,,0.5944444444444444
+base,regular,56,acreditación de Asia,False,,0.5944444444444444
+base,regular,56,entrada a Asia,False,,0.5944444444444444
+base,regular,57,primera identificación,False,,0.6222222222222222
+base,regular,57,primera monografía,False,,0.6222222222222222
+base,regular,57,rango 2,False,,0.6222222222222222
+base,regular,57,rango 3,False,,0.6222222222222222
+base,regular,57,mapa de Asia,False,,0.6222222222222222
+base,regular,57,acreditación de Asia,False,,0.6222222222222222
+base,regular,57,entrada a Asia,False,,0.6222222222222222
+base,regular,58,primera identificación,False,,0.6034722222222222
+base,regular,58,primera monografía,False,,0.6034722222222222
+base,regular,58,rango 2,False,,0.6034722222222222
+base,regular,58,rango 3,False,,0.6034722222222222
+base,regular,58,mapa de Asia,False,,0.6034722222222222
+base,regular,58,acreditación de Asia,False,,0.6034722222222222
+base,regular,58,entrada a Asia,False,,0.6034722222222222
