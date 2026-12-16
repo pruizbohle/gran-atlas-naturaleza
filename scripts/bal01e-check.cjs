@@ -74,7 +74,7 @@ for(const id of ['base','A1','A2','A3','A4']){
    s.regionsVisited[region.id]=true;
   }
   // Load the same full upgrade exposure independently of purchase policy.
-  s.helpers=1;s.upgrades.autoTier=4;s.upgrades.training=2;
+  s.helpers=0;s.upgrades.autoTier=4;s.upgrades.training=2;
   delete s.purchases.novato;
   let hires=0;
   const novato=g.RESEARCH_NODES.find(n=>n.id==='novato');

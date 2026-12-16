@@ -293,7 +293,7 @@
     {
       "id": "base",
       "stage": "Islas Británicas",
-      "helpersAtCap": 11,
+      "helpersAtCap": 10,
       "intervalSeconds": 0.5,
       "hourlySpeciesCap": 100,
       "advancedResearchAvailable": true
@@ -301,7 +301,7 @@
     {
       "id": "base",
       "stage": "Europa",
-      "helpersAtCap": 11,
+      "helpersAtCap": 10,
       "intervalSeconds": 0.5,
       "hourlySpeciesCap": 100,
       "advancedResearchAvailable": true
@@ -309,7 +309,7 @@
     {
       "id": "base",
       "stage": "Asia",
-      "helpersAtCap": 11,
+      "helpersAtCap": 10,
       "intervalSeconds": 0.5,
       "hourlySpeciesCap": 100,
       "advancedResearchAvailable": true
@@ -317,7 +317,7 @@
     {
       "id": "base",
       "stage": "África",
-      "helpersAtCap": 11,
+      "helpersAtCap": 10,
       "intervalSeconds": 0.5,
       "hourlySpeciesCap": 100,
       "advancedResearchAvailable": true
@@ -325,7 +325,7 @@
     {
       "id": "base",
       "stage": "Norteamérica",
-      "helpersAtCap": 11,
+      "helpersAtCap": 10,
       "intervalSeconds": 0.5,
       "hourlySpeciesCap": 100,
       "advancedResearchAvailable": true
@@ -333,7 +333,7 @@
     {
       "id": "base",
       "stage": "Sudamérica",
-      "helpersAtCap": 11,
+      "helpersAtCap": 10,
       "intervalSeconds": 0.5,
       "hourlySpeciesCap": 100,
       "advancedResearchAvailable": true
