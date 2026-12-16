@@ -98,16 +98,17 @@ if(experimentalSpec.quadrant){
 }
 if(experimentalSpec.prestige){
  const experimentalTick=tick;
+ const collectionIds=()=>[...(globalThis.AtlasBeta560Actions?.catalog?.collections??[])].filter(([,c])=>
+  c.ids.every(id=>globalThis.AtlasMEC01.discovered(state,id))).map(([id])=>id);
  const seen={
   map:new Set(CARTOGRAPHY3400.filter(d=>state.craftedItems?.[d.map]).map(d=>d.map)),
   mount:new Set(Object.keys(state.museum.collections||{})),
   relict:new Set(Object.keys(state.museum.relicts||{})),
   legendary:new Set(Object.keys(state.legendaryFound||{})),
-  collection:new Set()
+  collection:new Set(collectionIds())
  };
  tick=function(){
   const testing=experimentalTick();
-  const catalog=globalThis.AtlasBeta560Actions?.catalog;
   const pay=(kind,ids)=>{
    if(!experimentalSpec.prestige[kind])return;
    const paid=state.experimentalPrestige??={};
@@ -122,8 +123,7 @@ if(experimentalSpec.prestige){
   pay('mount',MUSEUM_FOSSIL_RECIPES.filter(d=>d.unique&&state.museum.collections[d.id]).map(d=>d.id));
   pay('relict',Object.keys(state.museum.relicts||{}));
   pay('legendary',Object.keys(state.legendaryFound||{}));
-  if(catalog&&experimentalSpec.prestige.collection)pay('collection',[...catalog.collections].filter(([,c])=>
-   c.ids.every(id=>globalThis.AtlasMEC01.discovered(state,id))).map(([id])=>id));
+  if(experimentalSpec.prestige.collection)pay('collection',collectionIds());
   if(state.experimentalPrestige)persist({skipUnchanged:true});
   return testing;
  };

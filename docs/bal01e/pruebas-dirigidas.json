@@ -1,0 +1,539 @@
+{
+  "notebook": [
+    {
+      "id": "base",
+      "money": 1660,
+      "knowledge": 16600,
+      "fourthSpeciesStage1": 10,
+      "terms": [
+        {
+          "money": 10,
+          "knowledge": 100,
+          "needSight": 10
+        },
+        {
+          "money": 50,
+          "knowledge": 500,
+          "needSight": 50
+        },
+        {
+          "money": 100,
+          "knowledge": 1000,
+          "needSight": 100
+        },
+        {
+          "money": 500,
+          "knowledge": 5000,
+          "needSight": 200
+        },
+        {
+          "money": 1000,
+          "knowledge": 10000,
+          "needSight": 500
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "money": 830,
+      "knowledge": 8300,
+      "fourthSpeciesStage1": 10,
+      "terms": [
+        {
+          "money": 5,
+          "knowledge": 50,
+          "needSight": 10
+        },
+        {
+          "money": 25,
+          "knowledge": 250,
+          "needSight": 50
+        },
+        {
+          "money": 50,
+          "knowledge": 500,
+          "needSight": 100
+        },
+        {
+          "money": 250,
+          "knowledge": 2500,
+          "needSight": 200
+        },
+        {
+          "money": 500,
+          "knowledge": 5000,
+          "needSight": 500
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "money": 416,
+      "knowledge": 4150,
+      "fourthSpeciesStage1": 10,
+      "terms": [
+        {
+          "money": 3,
+          "knowledge": 25,
+          "needSight": 10
+        },
+        {
+          "money": 13,
+          "knowledge": 125,
+          "needSight": 50
+        },
+        {
+          "money": 25,
+          "knowledge": 250,
+          "needSight": 100
+        },
+        {
+          "money": 125,
+          "knowledge": 1250,
+          "needSight": 200
+        },
+        {
+          "money": 250,
+          "knowledge": 2500,
+          "needSight": 500
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "money": 1360,
+      "knowledge": 16600,
+      "fourthSpeciesStage1": 10,
+      "terms": [
+        {
+          "money": 10,
+          "knowledge": 100,
+          "needSight": 10
+        },
+        {
+          "money": 50,
+          "knowledge": 500,
+          "needSight": 50
+        },
+        {
+          "money": 100,
+          "knowledge": 1000,
+          "needSight": 100
+        },
+        {
+          "money": 400,
+          "knowledge": 5000,
+          "needSight": 200
+        },
+        {
+          "money": 800,
+          "knowledge": 10000,
+          "needSight": 500
+        }
+      ]
+    },
+    {
+      "id": "C4L",
+      "money": 1210,
+      "knowledge": 16600,
+      "fourthSpeciesStage1": 10,
+      "terms": [
+        {
+          "money": 10,
+          "knowledge": 100,
+          "needSight": 10
+        },
+        {
+          "money": 50,
+          "knowledge": 500,
+          "needSight": 50
+        },
+        {
+          "money": 100,
+          "knowledge": 1000,
+          "needSight": 100
+        },
+        {
+          "money": 350,
+          "knowledge": 5000,
+          "needSight": 200
+        },
+        {
+          "money": 700,
+          "knowledge": 10000,
+          "needSight": 500
+        }
+      ]
+    },
+    {
+      "id": "C4K",
+      "money": 1660,
+      "knowledge": 22600,
+      "fourthSpeciesStage1": 10,
+      "terms": [
+        {
+          "money": 10,
+          "knowledge": 100,
+          "needSight": 10
+        },
+        {
+          "money": 50,
+          "knowledge": 500,
+          "needSight": 50
+        },
+        {
+          "money": 100,
+          "knowledge": 1000,
+          "needSight": 100
+        },
+        {
+          "money": 500,
+          "knowledge": 7000,
+          "needSight": 200
+        },
+        {
+          "money": 1000,
+          "knowledge": 14000,
+          "needSight": 500
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "money": 1210,
+      "knowledge": 22600,
+      "fourthSpeciesStage1": 10,
+      "terms": [
+        {
+          "money": 10,
+          "knowledge": 100,
+          "needSight": 10
+        },
+        {
+          "money": 50,
+          "knowledge": 500,
+          "needSight": 50
+        },
+        {
+          "money": 100,
+          "knowledge": 1000,
+          "needSight": 100
+        },
+        {
+          "money": 350,
+          "knowledge": 7000,
+          "needSight": 200
+        },
+        {
+          "money": 700,
+          "knowledge": 14000,
+          "needSight": 500
+        }
+      ]
+    }
+  ],
+  "eligibility": [
+    {
+      "id": "base",
+      "rank": 1
+    },
+    {
+      "id": "R4",
+      "rank": 2
+    }
+  ],
+  "uniqueness": [
+    {
+      "id": "PMapa",
+      "kind": "map",
+      "points": 2,
+      "repeatedTicks": 2,
+      "reloads": 1,
+      "creditedOnce": true,
+      "test": "synthetic ownership"
+    },
+    {
+      "id": "PColeccion",
+      "kind": "collection",
+      "points": 1,
+      "repeatedTicks": 2,
+      "reloads": 1,
+      "creditedOnce": true,
+      "test": "synthetic ownership"
+    },
+    {
+      "id": "PMontaje",
+      "kind": "mount",
+      "points": 1,
+      "repeatedTicks": 2,
+      "reloads": 1,
+      "creditedOnce": true,
+      "test": "synthetic ownership"
+    },
+    {
+      "id": "PRelicto",
+      "kind": "relict",
+      "points": 2,
+      "repeatedTicks": 2,
+      "reloads": 1,
+      "creditedOnce": true,
+      "test": "synthetic ownership"
+    },
+    {
+      "id": "PLegendario",
+      "kind": "legendary",
+      "points": 1,
+      "repeatedTicks": 2,
+      "reloads": 1,
+      "creditedOnce": true,
+      "test": "synthetic ownership"
+    }
+  ],
+  "automation": [
+    {
+      "id": "base",
+      "stage": "Islas Británicas",
+      "helpersAtCap": 11,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "base",
+      "stage": "Europa",
+      "helpersAtCap": 11,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "base",
+      "stage": "Asia",
+      "helpersAtCap": 11,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "base",
+      "stage": "África",
+      "helpersAtCap": 11,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "base",
+      "stage": "Norteamérica",
+      "helpersAtCap": 11,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "base",
+      "stage": "Sudamérica",
+      "helpersAtCap": 11,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A1",
+      "stage": "Islas Británicas",
+      "helpersAtCap": 2,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": false
+    },
+    {
+      "id": "A1",
+      "stage": "Europa",
+      "helpersAtCap": 4,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": false
+    },
+    {
+      "id": "A1",
+      "stage": "Asia",
+      "helpersAtCap": 6,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": false
+    },
+    {
+      "id": "A1",
+      "stage": "África",
+      "helpersAtCap": 8,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A1",
+      "stage": "Norteamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A1",
+      "stage": "Sudamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A2",
+      "stage": "Islas Británicas",
+      "helpersAtCap": 2,
+      "intervalSeconds": 3,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A2",
+      "stage": "Europa",
+      "helpersAtCap": 4,
+      "intervalSeconds": 2.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A2",
+      "stage": "Asia",
+      "helpersAtCap": 6,
+      "intervalSeconds": 1.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A2",
+      "stage": "África",
+      "helpersAtCap": 8,
+      "intervalSeconds": 1,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A2",
+      "stage": "Norteamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.75,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A2",
+      "stage": "Sudamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A3",
+      "stage": "Islas Británicas",
+      "helpersAtCap": 2,
+      "intervalSeconds": 3,
+      "hourlySpeciesCap": 40,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A3",
+      "stage": "Europa",
+      "helpersAtCap": 4,
+      "intervalSeconds": 2.5,
+      "hourlySpeciesCap": 40,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A3",
+      "stage": "Asia",
+      "helpersAtCap": 6,
+      "intervalSeconds": 1.5,
+      "hourlySpeciesCap": 60,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A3",
+      "stage": "África",
+      "helpersAtCap": 8,
+      "intervalSeconds": 1,
+      "hourlySpeciesCap": 80,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A3",
+      "stage": "Norteamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.75,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A3",
+      "stage": "Sudamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A4",
+      "stage": "Islas Británicas",
+      "helpersAtCap": 2,
+      "intervalSeconds": 3,
+      "hourlySpeciesCap": 60,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A4",
+      "stage": "Europa",
+      "helpersAtCap": 4,
+      "intervalSeconds": 2.5,
+      "hourlySpeciesCap": 60,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A4",
+      "stage": "Asia",
+      "helpersAtCap": 6,
+      "intervalSeconds": 1.5,
+      "hourlySpeciesCap": 80,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A4",
+      "stage": "África",
+      "helpersAtCap": 8,
+      "intervalSeconds": 1,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A4",
+      "stage": "Norteamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.75,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    },
+    {
+      "id": "A4",
+      "stage": "Sudamérica",
+      "helpersAtCap": 10,
+      "intervalSeconds": 0.5,
+      "hourlySpeciesCap": 100,
+      "advancedResearchAvailable": true
+    }
+  ],
+  "quadrant": {
+    "gate": "first effective visit",
+    "isolatedSynthetic": true,
+    "requiresQuadrantForEntry": false
+  }
+}
