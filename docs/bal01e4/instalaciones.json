@@ -1,0 +1,719 @@
+[
+  {
+    "id": "shipyard",
+    "stage": 0,
+    "level": 1,
+    "name": "Embarcadero",
+    "cost": {
+      "money": 0,
+      "knowledge": 0
+    },
+    "requires": {
+      "prestige": 0,
+      "previousLevel": 0,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 0,
+      "durationFactor": 1,
+      "modalities": [
+        "normal"
+      ]
+    },
+    "functions": [
+      "Gestiona las expediciones científicas existentes con su capacidad histórica (2 + «Segundo destacamento»).",
+      "Los viajes conservan sus requisitos de prestigio, cartografía, investigación y mapas."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "shipyard",
+    "stage": 1,
+    "level": 2,
+    "name": "Muelle",
+    "cost": {
+      "money": 500,
+      "knowledge": 300
+    },
+    "requires": {
+      "prestige": 2,
+      "previousLevel": 1,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 1,
+      "durationFactor": 1,
+      "modalities": [
+        "normal"
+      ]
+    },
+    "functions": [
+      "+1 expedición simultánea.",
+      "MEC-03: expediciones botánicas y reconocimientos naturalistas."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "shipyard",
+    "stage": 2,
+    "level": 3,
+    "name": "Astillero",
+    "cost": {
+      "money": 2000,
+      "knowledge": 1200
+    },
+    "requires": {
+      "prestige": 5,
+      "previousLevel": 2,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 1,
+      "durationFactor": 0.9,
+      "modalities": [
+        "normal"
+      ]
+    },
+    "functions": [
+      "Preparación de expediciones: −10 % de duración en las nuevas salidas (provisional).",
+      "MEC-03: expediciones oceanográficas."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "shipyard",
+    "stage": 3,
+    "level": 4,
+    "name": "Dársena",
+    "cost": {
+      "money": 8000,
+      "knowledge": 4000
+    },
+    "requires": {
+      "prestige": 10,
+      "previousLevel": 3,
+      "societyRank": 5,
+      "societyRankActive": true
+    },
+    "effects": {
+      "capacityBonus": 2,
+      "durationFactor": 0.9,
+      "modalities": [
+        "normal"
+      ]
+    },
+    "functions": [
+      "+1 expedición simultánea (+2 en total).",
+      "MEC-03: expediciones arqueológicas."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "shipyard",
+    "stage": 4,
+    "level": 5,
+    "name": "Puerto científico",
+    "cost": {
+      "money": 25000,
+      "knowledge": 12000
+    },
+    "requires": {
+      "prestige": 20,
+      "previousLevel": 4,
+      "societyRank": 9,
+      "societyRankActive": true
+    },
+    "effects": {
+      "capacityBonus": 2,
+      "durationFactor": 0.9,
+      "modalities": [
+        "normal",
+        "ampliada"
+      ]
+    },
+    "functions": [
+      "Modalidad especial «Expedición ampliada»: misma ruta, doble duración y doble costo, con una tirada adicional de hallazgos (provisional).",
+      "MEC-03: exploración extraordinaria."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "caravan",
+    "stage": 1,
+    "level": 1,
+    "name": "Carreta",
+    "cost": {
+      "money": 0,
+      "knowledge": 0
+    },
+    "requires": {
+      "prestige": 0,
+      "previousLevel": 0,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "routeCapacity": 1,
+      "marketLot": 1,
+      "collectibleExchange": false
+    },
+    "functions": [
+      "1 ruta comercial simultánea, mercado, trueques, contratos de suministro y manifiestos (sin cambios).",
+      "Las mercancías regionales conservan sus condiciones de acceso."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "caravan",
+    "stage": 2,
+    "level": 2,
+    "name": "Caravana equipada",
+    "cost": {
+      "money": 500,
+      "knowledge": 300
+    },
+    "requires": {
+      "prestige": 2,
+      "previousLevel": 1,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "routeCapacity": 2,
+      "marketLot": 1,
+      "collectibleExchange": "comunes"
+    },
+    "functions": [
+      "2 rutas comerciales simultáneas.",
+      "MEC-03: comercio e intercambio de coleccionables comunes."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "caravan",
+    "stage": 2,
+    "level": 3,
+    "name": "Convoy",
+    "cost": {
+      "money": 2000,
+      "knowledge": 1200
+    },
+    "requires": {
+      "prestige": 5,
+      "previousLevel": 2,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "routeCapacity": 2,
+      "marketLot": 5,
+      "collectibleExchange": "regionales"
+    },
+    "functions": [
+      "Capacidad logística: compra por lotes de 5 unidades en el mercado, con una sola confirmación.",
+      "MEC-03: comerciantes regionales y piezas poco comunes."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "caravan",
+    "stage": 3,
+    "level": 4,
+    "name": "Estación comercial",
+    "cost": {
+      "money": 8000,
+      "knowledge": 4000
+    },
+    "requires": {
+      "prestige": 10,
+      "previousLevel": 3,
+      "societyRank": 6,
+      "societyRankActive": true
+    },
+    "effects": {
+      "routeCapacity": 3,
+      "marketLot": 5,
+      "collectibleExchange": "raras"
+    },
+    "functions": [
+      "3 rutas comerciales simultáneas.",
+      "MEC-03: piezas raras y solicitudes especializadas."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "caravan",
+    "stage": 6,
+    "level": 5,
+    "name": "Central comercial",
+    "cost": {
+      "money": 25000,
+      "knowledge": 12000
+    },
+    "requires": {
+      "prestige": 20,
+      "previousLevel": 4,
+      "societyRank": 9,
+      "societyRankActive": true
+    },
+    "effects": {
+      "routeCapacity": 4,
+      "marketLot": 5,
+      "collectibleExchange": "especializados"
+    },
+    "functions": [
+      "4 rutas comerciales simultáneas.",
+      "MEC-03: coleccionistas especializados y piezas muy raras."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "workshop",
+    "stage": 1,
+    "level": 1,
+    "name": "Mesa de trabajo",
+    "cost": {
+      "money": 0,
+      "knowledge": 0
+    },
+    "requires": {
+      "prestige": 0,
+      "previousLevel": 0,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "recipeLevel": 1,
+      "craftBatches": [
+        1
+      ],
+      "studyBatches": [
+        1,
+        5
+      ],
+      "componentCrafting": false
+    },
+    "functions": [
+      "Todas las recetas existentes, con fabricación inmediata.",
+      "Estudios de materiales ×1 y ×5."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "workshop",
+    "stage": 1,
+    "level": 2,
+    "name": "Taller artesanal",
+    "cost": {
+      "money": 500,
+      "knowledge": 300
+    },
+    "requires": {
+      "prestige": 2,
+      "previousLevel": 1,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "recipeLevel": 2,
+      "craftBatches": [
+        1
+      ],
+      "studyBatches": [
+        1,
+        5,
+        10
+      ],
+      "componentCrafting": false
+    },
+    "functions": [
+      "Procesamiento de materiales animales: estudios ×10.",
+      "Recetas de nivel 2 (preparado)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "workshop",
+    "stage": 2,
+    "level": 3,
+    "name": "Taller científico",
+    "cost": {
+      "money": 2000,
+      "knowledge": 1200
+    },
+    "requires": {
+      "prestige": 5,
+      "previousLevel": 2,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "recipeLevel": 3,
+      "craftBatches": [
+        1,
+        5
+      ],
+      "studyBatches": [
+        1,
+        5,
+        10
+      ],
+      "componentCrafting": false
+    },
+    "functions": [
+      "Fabricación múltiple: ×5 con una sola confirmación.",
+      "Recetas de nivel 3 (preparado)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "workshop",
+    "stage": 4,
+    "level": 4,
+    "name": "Taller especializado",
+    "cost": {
+      "money": 8000,
+      "knowledge": 4000
+    },
+    "requires": {
+      "prestige": 10,
+      "previousLevel": 3,
+      "societyRank": 5,
+      "societyRankActive": true
+    },
+    "effects": {
+      "recipeLevel": 4,
+      "craftBatches": [
+        1,
+        5
+      ],
+      "studyBatches": [
+        1,
+        5,
+        10
+      ],
+      "componentCrafting": true
+    },
+    "functions": [
+      "Fabricación con subcomponentes: fabrica primero los componentes intermedios que falten.",
+      "Recetas de nivel 4 (preparado)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "workshop",
+    "stage": 5,
+    "level": 5,
+    "name": "Laboratorio",
+    "cost": {
+      "money": 25000,
+      "knowledge": 12000
+    },
+    "requires": {
+      "prestige": 20,
+      "previousLevel": 4,
+      "societyRank": 9,
+      "societyRankActive": true
+    },
+    "effects": {
+      "recipeLevel": 5,
+      "craftBatches": [
+        1,
+        5,
+        10
+      ],
+      "studyBatches": [
+        1,
+        5,
+        10,
+        25
+      ],
+      "componentCrafting": true
+    },
+    "functions": [
+      "Fabricación ×10 y estudios ×25.",
+      "Recetas de laboratorio (nivel 5, preparado)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "surveys",
+    "stage": 3,
+    "level": 1,
+    "name": "Reconocimiento",
+    "cost": {
+      "money": 0,
+      "knowledge": 0
+    },
+    "requires": {
+      "prestige": 0,
+      "previousLevel": 0,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 0,
+      "extraLead": 0,
+      "durationFactor": 1,
+      "collectAll": false
+    },
+    "functions": [
+      "Prospección documental de indicios de relictos con su capacidad histórica (1, o 2 con «Archivos de historia natural»).",
+      "Los relictos siguen siendo hallazgos de campo.",
+      "MEC-03: reconocimientos regionales (muestras botánicas y ambientales)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "surveys",
+    "stage": 3,
+    "level": 2,
+    "name": "Estación de reconocimiento",
+    "cost": {
+      "money": 500,
+      "knowledge": 300
+    },
+    "requires": {
+      "prestige": 2,
+      "previousLevel": 1,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 1,
+      "extraLead": 0,
+      "durationFactor": 1,
+      "collectAll": false
+    },
+    "functions": [
+      "+1 prospección simultánea.",
+      "MEC-03: prospecciones geológicas."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "surveys",
+    "stage": 4,
+    "level": 3,
+    "name": "Estación topográfica",
+    "cost": {
+      "money": 2000,
+      "knowledge": 1200
+    },
+    "requires": {
+      "prestige": 5,
+      "previousLevel": 2,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 1,
+      "extraLead": 1,
+      "durationFactor": 1,
+      "collectAll": false
+    },
+    "functions": [
+      "+1 indicio al completar una prospección (sin superar el máximo de 3; nunca entrega un relicto)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "surveys",
+    "stage": 5,
+    "level": 4,
+    "name": "Centro de estudios",
+    "cost": {
+      "money": 8000,
+      "knowledge": 4000
+    },
+    "requires": {
+      "prestige": 10,
+      "previousLevel": 3,
+      "societyRank": 6,
+      "societyRankActive": true
+    },
+    "effects": {
+      "capacityBonus": 1,
+      "extraLead": 1,
+      "durationFactor": 0.8,
+      "collectAll": true
+    },
+    "functions": [
+      "−20 % de duración en las nuevas prospecciones documentales (provisional).",
+      "Recoger de una vez todas las prospecciones terminadas.",
+      "MEC-03: prospecciones especializadas (todas las rarezas geológicas)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "surveys",
+    "stage": 6,
+    "level": 5,
+    "name": "Centro de prospección",
+    "cost": {
+      "money": 25000,
+      "knowledge": 12000
+    },
+    "requires": {
+      "prestige": 20,
+      "previousLevel": 4,
+      "societyRank": 10,
+      "societyRankActive": true
+    },
+    "effects": {
+      "capacityBonus": 2,
+      "extraLead": 1,
+      "durationFactor": 0.8,
+      "collectAll": true
+    },
+    "functions": [
+      "+1 prospección simultánea (+2 en total).",
+      "Hallazgos científicos extraordinarios (preparado)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "excavations",
+    "stage": 4,
+    "level": 1,
+    "name": "Pozo exploratorio",
+    "cost": {
+      "money": 0,
+      "knowledge": 0
+    },
+    "requires": {
+      "prestige": 0,
+      "previousLevel": 0,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 0,
+      "modes": [
+        "normal"
+      ],
+      "collectAll": false
+    },
+    "functions": [
+      "Yacimientos existentes del Museo con su capacidad histórica (1, o 2 con «Excavaciones coordinadas»)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "excavations",
+    "stage": 4,
+    "level": 2,
+    "name": "Excavación",
+    "cost": {
+      "money": 500,
+      "knowledge": 300
+    },
+    "requires": {
+      "prestige": 2,
+      "previousLevel": 1,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 1,
+      "modes": [
+        "normal"
+      ],
+      "collectAll": false
+    },
+    "functions": [
+      "+1 excavación simultánea."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "excavations",
+    "stage": 5,
+    "level": 3,
+    "name": "Yacimiento",
+    "cost": {
+      "money": 2000,
+      "knowledge": 1200
+    },
+    "requires": {
+      "prestige": 5,
+      "previousLevel": 2,
+      "societyRank": null,
+      "societyRankActive": false
+    },
+    "effects": {
+      "capacityBonus": 1,
+      "modes": [
+        "normal",
+        "profunda"
+      ],
+      "collectAll": false
+    },
+    "functions": [
+      "Excavación profunda: doble duración y doble costo; +2 fragmentos y una segunda tirada de diente fósil (provisional)."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "excavations",
+    "stage": 6,
+    "level": 4,
+    "name": "Complejo paleontológico",
+    "cost": {
+      "money": 8000,
+      "knowledge": 4000
+    },
+    "requires": {
+      "prestige": 10,
+      "previousLevel": 3,
+      "societyRank": 6,
+      "societyRankActive": true
+    },
+    "effects": {
+      "capacityBonus": 2,
+      "modes": [
+        "normal",
+        "profunda"
+      ],
+      "collectAll": true
+    },
+    "functions": [
+      "+1 excavación simultánea (+2 en total).",
+      "Recoger de una vez todas las excavaciones terminadas."
+    ],
+    "provisional": true
+  },
+  {
+    "id": "excavations",
+    "stage": 7,
+    "level": 5,
+    "name": "Instituto paleontológico",
+    "cost": {
+      "money": 25000,
+      "knowledge": 12000
+    },
+    "requires": {
+      "prestige": 20,
+      "previousLevel": 4,
+      "societyRank": 10,
+      "societyRankActive": true
+    },
+    "effects": {
+      "capacityBonus": 2,
+      "modes": [
+        "normal",
+        "profunda",
+        "especial"
+      ],
+      "collectAll": true
+    },
+    "functions": [
+      "Excavación especial: 1,5 × duración y costo; garantiza una huella fosilizada (provisional).",
+      "MEC-03: incluye las siete maravillas y las piezas muy raras de yacimiento."
+    ],
+    "provisional": true
+  }
+]

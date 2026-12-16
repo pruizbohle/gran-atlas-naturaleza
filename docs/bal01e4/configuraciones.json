@@ -1,0 +1,169 @@
+{
+  "BASE": {},
+  "GEO-CORE": {
+    "geo": true
+  },
+  "GEO-CART": {
+    "cart": {
+      "rate": 0.35,
+      "ahead": 0.002
+    }
+  },
+  "GEO-AUTO": {
+    "auto": true
+  },
+  "GEO-CUAD": {
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    }
+  },
+  "GEO-INTEGRAL": {
+    "cart": {
+      "rate": 0.35,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 4,
+    "prestige": {
+      "map": 2
+    },
+    "atlas": "edition"
+  },
+  "R5": {
+    "cart": {
+      "rate": 0.35,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 5,
+    "prestige": {
+      "map": 2
+    },
+    "atlas": "edition"
+  },
+  "P0": {
+    "cart": {
+      "rate": 0.35,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 4,
+    "prestige": null,
+    "atlas": "edition"
+  },
+  "FIRST": {
+    "cart": {
+      "rate": 0.35,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 4,
+    "prestige": {
+      "map": 2
+    },
+    "atlas": "first"
+  },
+  "ALL": {
+    "cart": {
+      "rate": 0.35,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 4,
+    "prestige": {
+      "map": 2,
+      "mount": 1,
+      "legendary": 1,
+      "relict": 1,
+      "collection": 1
+    },
+    "atlas": "edition"
+  },
+  "M25": {
+    "cart": {
+      "rate": 0.25,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 4,
+    "prestige": {
+      "map": 2
+    },
+    "atlas": "edition"
+  },
+  "M30": {
+    "cart": {
+      "rate": 0.3,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 4,
+    "prestige": {
+      "map": 2
+    },
+    "atlas": "edition"
+  },
+  "M40": {
+    "cart": {
+      "rate": 0.4,
+      "ahead": 0.002
+    },
+    "auto": true,
+    "notebook": {
+      "lateMoney": [
+        350,
+        700
+      ]
+    },
+    "rank2": 4,
+    "prestige": {
+      "map": 2
+    },
+    "atlas": "edition"
+  }
+}
