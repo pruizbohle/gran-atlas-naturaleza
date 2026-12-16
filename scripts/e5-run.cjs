@@ -10,7 +10,7 @@ const h=game(id,seed,base),audit=h.window.audit;
 h.window.confirm=()=>true;
 const {g,x}=h,s=g.state,e=h.window.e4,mode=id==='P1'||id==='P3'?id:'P2';
 const {options,exposure}=policy(h,mode);
-const marks={},sessions=[],curve=[],file=dir+'/'+[id,profile,seed].join('-')+'.json';
+const transitions=[],marks={},sessions=[],curve=[],file=dir+'/'+[id,profile,seed].join('-')+'.json';
 fs.mkdirSync(dir,{recursive:true});
 let day=0,session=0,end=0,ops,spent,chosen,reserve=0,idle=0,capacity=0;
 const count=o=>Object.keys(o).length;
@@ -34,7 +34,7 @@ function act(key,seconds,fn){
  audit.action=key;fn();
  const ok=key==='campo'||key==='consulta'||before!==[s.money,s.knowledge,s.prestige,x.AtlasMEC04.rank(s),s.currentRegion,count(s.regionUnlocked),JSON.stringify(s.equipment),count(s.published),key.startsWith('fabricar:')?s.inventory[key.slice(9)]:0].join();
  if(!ok)return false;
- if(key!=='campo')ops.push(key);
+ if(key!=='campo'){ops.push(key);if(key.startsWith('fabricar:'))h.window.e5?.scan()}
  advance(h.now+seconds*1000);return true;
 }
 function launch(){
@@ -79,7 +79,13 @@ function decisions(duration){
  const seen=new Set(g.REGIONS.filter(r=>s.regionsVisited[r.id]).map(e.continent));
  const destinations=g.REGIONS.filter(r=>r.id!==s.currentRegion&&g.regionAccessible(r));
  const next=destinations.find(r=>!seen.has(e.continent(r)))||destinations.find(r=>!s.regionsVisited[r.id])||destinations.find(r=>r.species.some(k=>!s.discovered[k]));
- if(next)act('campo:'+next.id,22,()=>g.setRegion(next.id));
+ if(next){
+  const first=!seen.has(e.continent(next)),before=s.prestige;
+  if(act('campo:'+next.id,22,()=>g.setRegion(next.id))){
+   h.window.e5?.scan();
+   if(first)transitions.push({day,destination:e.continent(next),before,after:s.prestige});
+  }
+ }
  return limit;
 }
 for(day=1;day<=days;day++){
@@ -90,18 +96,18 @@ for(day=1;day<=days;day++){
   const start=base+(day-1)*86400000+minute*60000,duration=pick(...p.minutes)*60000;
   end=start+duration;ops=[];chosen=0;session++;audit.session=session;
   advance(start);act('consulta',35,()=>{});act('subvención',12,()=>g.requestGrant());
-  launch();track();
+  launch();h.window.e5?.scan();track();
   const limit=decisions(duration);
   const field=Math.min(end-25000,h.now+duration*.4);
   while(h.now+12000<=field)act('campo',12,()=>g.encounter('manual',h.now,false));
-  advance(end);track();
+  advance(end);h.window.e5?.scan();track();
   sessions.push({day,session,limit,chosen,ops});
  }
  if([1,3,7,10,14,21,30,40,45,60,90].includes(day)||day===days){
   reconcile(s,audit);
-  const v={ledger:{...audit.totals},day,money:s.money,knowledge:s.knowledge,prestige:s.prestige,rank:x.AtlasMEC04.rank(s),books:count(s.published),species:count(s.discovered),research:count(s.purchases),helpers:s.helpers,levels:{...s.camp.levels},gear:{...s.equipment},exhibits:count(s.museum.exhibits),reserve,idle,capacity,marks:{...marks},pending:s.autoPending.length};
+  const v={paid:{...s.e5Paid},ledger:{...audit.totals},day,money:s.money,knowledge:s.knowledge,prestige:s.prestige,rank:x.AtlasMEC04.rank(s),books:count(s.published),species:count(s.discovered),research:count(s.purchases),helpers:s.helpers,levels:{...s.camp.levels},gear:{...s.equipment},exhibits:count(s.museum.exhibits),reserve,idle,capacity,marks:{...marks},pending:s.autoPending.length};
   curve.push(v);console.log(id,seed,day,v.prestige,v.research,v.exhibits,v.pending,marks.Asia,marks['África'],marks.Norteamérica);
   if(day===days)fs.writeFileSync(file+'.gz',require('zlib').gzipSync(JSON.stringify(audit.records)));
-  fs.writeFileSync(file,JSON.stringify({id,profile,seed,day,marks,curve,sessions,exposure})+'\n');
+  fs.writeFileSync(file,JSON.stringify({id,profile,seed,day,marks,curve,sessions,transitions,exposure})+'\n');
  }
 }

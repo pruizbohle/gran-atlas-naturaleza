@@ -72,6 +72,8 @@ function policy(h,mode){
   const routes=g.REGIONS.filter(r=>!s.regionUnlocked[r.id]&&g.regionRequirementsMet(r));
   const target=routes.find(r=>!visited.has(region(r)))||routes[0];
   if(target)add(null,'abrir:'+target.id,32,!visited.has(region(target))||stage===0?180:session%3===0?88:44,()=>g.unlockRegion(target.id));
+  const ed=h.window.e5?.next();
+  if(ed)add(null,'edición:'+ed.id,55,125,()=>h.window.e4.compile());
   const books=Object.keys(s.published);
   const specimen=books.filter(i=>!s.museum.exhibits[i]&&g.exhibitPrice(i)+buffer<=s.money).sort((a,b)=>g.exhibitPrice(b)-g.exhibitPrice(a))[0];
   if(stage&&specimen&&Object.keys(s.museum.exhibits).length<Math.min(12,stage*3))add(null,'museo:'+specimen,36,82,()=>g.exhibitAnimal(specimen),true,g.exhibitPrice(specimen));

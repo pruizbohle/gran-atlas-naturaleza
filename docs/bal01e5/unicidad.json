@@ -1,0 +1,290 @@
+[
+  {
+    "prize": "P-BASE",
+    "kind": "map",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "visit",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "collection",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "mount",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "relict",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "legendary",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "atlas-1",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "atlas-2",
+    "first": 3,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "atlas-3",
+    "first": 4,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "atlas-4",
+    "first": 5,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "atlas-5",
+    "first": 6,
+    "repeat": 0
+  },
+  {
+    "prize": "P-BASE",
+    "kind": "atlas-6",
+    "first": 7,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "map",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "visit",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "collection",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "mount",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "relict",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "legendary",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "atlas-1",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "atlas-2",
+    "first": 3,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "atlas-3",
+    "first": 4,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "atlas-4",
+    "first": 5,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "atlas-5",
+    "first": 6,
+    "repeat": 0
+  },
+  {
+    "prize": "P-CONSERVADOR",
+    "kind": "atlas-6",
+    "first": 7,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "map",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "visit",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "collection",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "mount",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "relict",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "legendary",
+    "first": 1,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "atlas-1",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "atlas-2",
+    "first": 3,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "atlas-3",
+    "first": 4,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "atlas-4",
+    "first": 5,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "atlas-5",
+    "first": 6,
+    "repeat": 0
+  },
+  {
+    "prize": "P-DIVERSIFICADO",
+    "kind": "atlas-6",
+    "first": 7,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "map",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "visit",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "collection",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "mount",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "relict",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "legendary",
+    "first": 0,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "atlas-1",
+    "first": 2,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "atlas-2",
+    "first": 3,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "atlas-3",
+    "first": 4,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "atlas-4",
+    "first": 5,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "atlas-5",
+    "first": 6,
+    "repeat": 0
+  },
+  {
+    "prize": "E4",
+    "kind": "atlas-6",
+    "first": 7,
+    "repeat": 0
+  }
+]

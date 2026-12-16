@@ -1,0 +1,129 @@
+{
+  "configurations": {
+    "P1": {},
+    "P2": {},
+    "P3": {},
+    "DOS": {},
+    "COSTE": {
+      "economy": true
+    },
+    "P-BASE": {
+      "prize": "P-BASE",
+      "editions": true
+    },
+    "P-CONSERVADOR": {
+      "prize": "P-CONSERVADOR",
+      "editions": true
+    },
+    "P-DIVERSIFICADO": {
+      "prize": "P-DIVERSIFICADO",
+      "editions": true
+    },
+    "E4": {
+      "prize": "E4",
+      "editions": true
+    },
+    "DIVERSO": {
+      "prize": "P-DIVERSIFICADO"
+    },
+    "EDICIONES": {
+      "prize": "E4",
+      "editions": true
+    },
+    "FINAL": {
+      "prize": "P-DIVERSIFICADO",
+      "editions": true,
+      "economy": true
+    }
+  },
+  "awards": {
+    "P-BASE": {
+      "map": 0,
+      "visit": 0,
+      "collection": 0,
+      "mount": 0,
+      "relict": 0,
+      "legendary": 0
+    },
+    "P-CONSERVADOR": {
+      "map": 1,
+      "visit": 1,
+      "collection": 1,
+      "mount": 1,
+      "relict": 1,
+      "legendary": 1
+    },
+    "P-DIVERSIFICADO": {
+      "map": 2,
+      "visit": 2,
+      "collection": 2,
+      "mount": 2,
+      "relict": 1,
+      "legendary": 1
+    },
+    "E4": {
+      "map": 2,
+      "visit": 0,
+      "collection": 0,
+      "mount": 0,
+      "relict": 0,
+      "legendary": 0
+    }
+  },
+  "editions": [
+    {
+      "id": "atlas-1",
+      "name": "Primer Atlas regional",
+      "books": 20,
+      "regions": 4,
+      "research": 6,
+      "cost": 500,
+      "points": 2
+    },
+    {
+      "id": "atlas-2",
+      "name": "Atlas ampliado",
+      "books": 50,
+      "regions": 8,
+      "research": 10,
+      "cost": 1500,
+      "points": 3
+    },
+    {
+      "id": "atlas-3",
+      "name": "Compendio continental",
+      "books": 100,
+      "regions": 14,
+      "research": 14,
+      "cost": 4000,
+      "points": 4
+    },
+    {
+      "id": "atlas-4",
+      "name": "Atlas comparado",
+      "books": 150,
+      "regions": 20,
+      "research": 18,
+      "cost": 8000,
+      "points": 5
+    },
+    {
+      "id": "atlas-5",
+      "name": "Gran síntesis naturalista",
+      "books": 225,
+      "regions": 28,
+      "research": 22,
+      "cost": 14000,
+      "points": 6
+    },
+    {
+      "id": "atlas-6",
+      "name": "Edición mayor",
+      "books": 300,
+      "regions": 36,
+      "research": 26,
+      "cost": 22000,
+      "points": 7
+    }
+  ]
+}
