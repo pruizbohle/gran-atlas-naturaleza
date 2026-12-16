@@ -1,0 +1,73 @@
+{
+ "nodos": 94,
+ "retirados": 11,
+ "historicos": 57,
+ "clases": {
+  "Mantener": 59,
+  "Ajustar coste": 5,
+  "Sustituir": 15,
+  "Ajustar efecto": 1,
+  "Reubicar": 3,
+  "Nuevo": 11
+ },
+ "distribucion": {
+  "Islas Británicas": 8,
+  "Europa": 19,
+  "Asia": 16,
+  "África": 16,
+  "Norteamérica": 11,
+  "Oceanía": 5,
+  "Sudamérica": 8,
+  "Océanos": 4,
+  "Polos": 3,
+  "Océanos profundos": 2,
+  "Fosas abisales": 2
+ },
+ "distribucion_e4": {
+  "Islas Británicas": 8,
+  "Europa": 19,
+  "Asia": 14,
+  "África": 15,
+  "Norteamérica": 12,
+  "Sudamérica": 9,
+  "Oceanía": 6,
+  "Polos": 3,
+  "Océanos": 6,
+  "Océanos profundos": 1,
+  "Fosas abisales": 1
+ },
+ "totales": [
+  81390,
+  63800
+ ],
+ "totales_e4": [
+  96440,
+  77800
+ ],
+ "totales_hist": [
+  53455,
+  42845
+ ],
+ "obligatorios": [
+  "africa_1",
+  "asia_1",
+  "astillero",
+  "capacitacion_1",
+  "exploracion_abisal_1",
+  "exploracion_profunda_1",
+  "mares_superficiales_1",
+  "norteamerica_1",
+  "nuevo_mundo_1",
+  "oceania_1",
+  "polos_1",
+  "rutas_1",
+  "rutas_2",
+  "sudamerica_1"
+ ],
+ "cadena_coste": [
+  37415,
+  32305
+ ],
+ "aristas": 93,
+ "ciclos": 0
+}

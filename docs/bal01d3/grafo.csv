@@ -1,0 +1,94 @@
+﻿origen,destino,etapa_origen,etapa_destino
+capacitacion_1,astillero,Islas Británicas,Islas Británicas
+astillero,rutas_1,Islas Británicas,Islas Británicas
+metodo_1,metodo_2,Islas Británicas,Europa
+novato,n_auxiliar_0,Islas Británicas,Europa
+sociedad_1,n_auxiliar_0,Europa,Europa
+rutas_2,asia_1,Europa,Europa
+rutas_1,n_cart_as,Islas Británicas,Europa
+cuaderno_1,censo_campo_1,Islas Británicas,Europa
+n_taller_1,n_equip_1,Europa,Europa
+astillero,casco_1,Islas Británicas,Europa
+cuaderno_1,n_taller_1,Islas Británicas,Europa
+cuaderno_1,masto_1,Islas Británicas,Europa
+sociedad_1,gabinete_1,Europa,Europa
+gabinete_1,n_museo_1,Europa,Europa
+cuaderno_1,n_metodo_1,Islas Británicas,Europa
+rutas_1,rutas_2,Islas Británicas,Europa
+prismaticos_1,prismaticos_2,Islas Británicas,Europa
+cuaderno_1,ornito_1,Islas Británicas,Europa
+astillero,paleontologia_1,Islas Británicas,Europa
+prismaticos_1,grupos_1,Islas Británicas,Europa
+cuaderno_1,sociedad_1,Islas Británicas,Europa
+sociedad_1,sociedad_2,Europa,Europa
+metodo_2,metodo_3,Europa,Asia
+capacitacion_1,capacitacion_2,Islas Británicas,Asia
+capacitacion_2,n_auxiliar_1,Asia,Asia
+n_auxiliar_0,n_auxiliar_1,Europa,Asia
+asia_1,africa_1,Europa,Asia
+n_caravana_1,n_cart_af,Asia,Asia
+asia_1,n_cart_af,Europa,Asia
+n_equip_1,n_equip_2,Europa,Asia
+cuaderno_1,etologia_1,Islas Británicas,Asia
+etologia_1,n_conducta_1,Asia,Asia
+astillero,n_herbario_1,Islas Británicas,Asia
+rutas_1,flota_1,Islas Británicas,Asia
+astillero,n_logistica_1,Islas Británicas,Asia
+gabinete_1,economia_museo_1,Europa,Asia
+paleontologia_1,n_paleo_cons,Europa,Asia
+grupos_1,grupos_2,Europa,Asia
+fondos_x1,fondos_x10,Islas Británicas,Asia
+metodo_3,metodo_4,Asia,África
+n_auxiliar_1,n_auxiliar_2,Asia,África
+nuevo_mundo_1,norteamerica_1,África,África
+censo_campo_1,censo_campo_2,Europa,África
+n_equip_2,n_equip_3,Asia,África
+etologia_1,etologia_2,Asia,África
+cuaderno_1,herpeto_1,Islas Británicas,África
+masto_1,masto_2,Europa,África
+africa_1,nuevo_mundo_1,Asia,África
+prismaticos_2,n_turnos_1,Europa,África
+grupos_2,grupos_3,Asia,África
+n_prosp_1,n_prosp_2,África,África
+gabinete_1,relictos_1,Europa,África
+relictos_1,relictos_2,África,África
+etologia_1,relictos_2,Asia,África
+fondos_x10,fondos_x100,Asia,África
+grupos_3,grupos_auto_1,África,Norteamérica
+metodo_2,grupos_auto_1,Europa,Norteamérica
+metodo_4,metodo_5,África,Norteamérica
+n_auxiliar_2,n_auxiliar_3,África,Norteamérica
+norteamerica_1,n_cart_sa,África,Norteamérica
+norteamerica_1,sudamerica_1,África,Norteamérica
+n_equip_3,n_equip_4,África,Norteamérica
+censo_campo_2,n_series_1,África,Norteamérica
+paleontologia_1,excavaciones_1,Europa,Norteamérica
+preparacion_fosiles_1,n_montaje_na,Norteamérica,Norteamérica
+paleontologia_1,paleontologia_2,Europa,Norteamérica
+excavaciones_1,preparacion_fosiles_1,Norteamérica,Norteamérica
+paleontologia_2,preparacion_fosiles_1,Norteamérica,Norteamérica
+censo_campo_2,censo_auto_1,África,Sudamérica
+metodo_3,censo_auto_1,Asia,Sudamérica
+metodo_5,metodo_6,Norteamérica,Sudamérica
+sudamerica_1,n_cart_oc,Norteamérica,Sudamérica
+sudamerica_1,oceania_1,Norteamérica,Sudamérica
+herpeto_1,herpeto_2,África,Sudamérica
+ornito_1,ornito_2,Europa,Sudamérica
+paleontologia_2,paleontologia_3,Norteamérica,Sudamérica
+n_prosp_2,n_prosp_3,África,Sudamérica
+oceania_1,n_cart_po,Sudamérica,Oceanía
+oceania_1,n_exp_oc,Sudamérica,Oceanía
+oceania_1,n_isla_1,Sudamérica,Oceanía
+oceania_1,polos_1,Sudamérica,Oceanía
+cuaderno_1,ictio_1,Islas Británicas,Oceanía
+polos_1,n_polo_equip,Oceanía,Polos
+polos_1,n_hielo_1,Oceanía,Polos
+polos_1,mares_superficiales_1,Oceanía,Polos
+ictio_1,ictio_2,Oceanía,Océanos
+mares_superficiales_1,exploracion_profunda_1,Polos,Océanos
+mares_superficiales_1,n_ocean_1,Polos,Océanos
+fondos_x100,fondos_x1000,África,Océanos
+exploracion_profunda_1,exploracion_abisal_1,Océanos,Océanos profundos
+exploracion_profunda_1,n_dragado_1,Océanos,Océanos profundos
+exploracion_abisal_1,n_hadal_1,Océanos profundos,Fosas abisales
+exploracion_abisal_1,n_registro,Océanos profundos,Fosas abisales

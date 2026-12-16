@@ -1,0 +1,24 @@
+Parámetro,Actual,Experimental,Resultado observado,Justificación,Dependencias,Riesgo,Recomendación
+Árbol,57,94,57 históricos y 26 consultas probadas en estados preparados,Distribuir la oferta,Visita y compra,No hay compras ordinarias de todo el árbol,Ajustar
+Fragmentos,8 o 10,10 para seis mapas,Seis fabricados en el recorrido,Regla común,Taller y ruta,Mapas históricos consumidos,Aprobar para siguiente fase
+Inventario,Sin tope propio,10 y legado,14 se convierten en 10 más 4,Derechos adquiridos,Registro persistente,Importaciones antiguas heterogéneas,Aprobar para siguiente fase
+Mapa Asia Norte,6.82 % sin equipo,35 %,28 viajes de mediana y 42 p95 en modelo,Aproxima la ventana,Visita europea y P1,El ritmo real depende del calendario,Aprobar para siguiente fase
+Alternativas Norte,6.82 %,25 y 30 %,Medianas de 38 y 32.5 salidas,Separar espera y coste,10 aciertos,Cola más larga,Mantener en reserva
+Norte alto,6.82 %,40 %,23 salidas de mediana,Control rápido,Mismo umbral,Sin ventaja temporal sobre 35 % en semilla 29,Mantener en reserva
+Adelantado,3.04 y 5.68 % en Cárpatos y Balcanes,0.2 % independiente,5 extras en 30 esperas a 35 %,Anticipar sin sustituir,Ruta válida y etapa,Evento infrecuente con alta incertidumbre,Ajustar
+Protección,Sin contador,Sin contador,Racha máxima de 16 fallos a 35 %,Evitar garantía,Cola de tiempos,30 ensayos no acotan el máximo,Mantener en reserva
+Atlántico,Muestra fija más botín,Una tirada principal,Recorrido alcanza Norteamérica,Evitar duplicación,P116 y Nuevo Mundo,Espera adicional al final,Ajustar
+Cuaderno IV y V,500 y 1000,350 y 700,8 publicaciones en CORE y CUAD al día 10 semilla 29,Conservar liquidez,5000 y 10000 de conocimiento,Excedentes en la integral,Ajustar
+Prestigio de Asia,10,10,7 de 7 visitas en días 7 a 9,El umbral resulta alcanzable,Mapa y acreditación,Muestra pequeña,Aprobar para siguiente fase
+Primer ascenso,5,4,Visita día 7 en ambas variantes semilla 29,Separar Sociedad de territorio,10 especies,Efecto pequeño,Mantener en reserva
+Mapa único,0,2,Semilla 29 visita día 7 frente a 9 con P0,Alinear recompensa con expansión,Primer mapa fabricado,Bonificación acumulada hasta 12,Ajustar
+Otros hitos,Fuentes históricas,1 por colección o montaje o relicto o legendario,Control E.1–3 de pago único sin cohorte larga ALL,Premiar diversidad,Registro por identificador,Acumulación tardía,Mantener en reserva
+Atlas,Repetible,Primera compilación,1 punto en cuatro llamadas,Control de repetición,20 publicaciones,Escaso incentivo para revisar,Mantener en reserva
+Atlas revisado,Repetible,Cada 5 publicaciones nuevas,2 puntos en cuatro llamadas,Recompensar hitos,20 iniciales y 500 de conocimiento,Política regular no compila,Aprobar para siguiente fase
+Atlas sin cambios,Repetible,Repetible,475 de prestigio con solo 20 monografías en estrés,Control de explotación económica,Conocimiento abundante,Anula el ritmo geográfico,Descartar
+Ayudantes,10,2 4 6 8 10,Escasa contratación regular,Conservar una probabilidad conjunta,Compras auxiliares,Exposición insuficiente,Ajustar
+Intervalos tras compra,3 2 1 0.5,3 2.5 1.5 1 0.75 0.5,111661 avistamientos con AUTO frente a 132725 CORE al día 10 semilla 29,Escalonar productividad,5 s inicial y ayudante contratado,Pocas compras de niveles altos,Ajustar
+Cupo y ausencia,100 por especie y hora y 8 h,Sin cambios,El registro separa generación y procesamiento,Aislar efectos,Horas y colas,Retrasos en el procesamiento,Aprobar para siguiente fase
+Cuadrante,Ingredientes,Visita a África,Semilla 41 fabrica día 44,Evitar fabricación temprana,Materiales europeos,Posible acumulación previa,Aprobar para siguiente fase
+Fósiles,Expediciones y excavaciones tempranas,Excavaciones en Norteamérica,385 dientes al día 60 en semilla 41,Anticipación sin abrir instalación,Expediciones y fuentes de Campo,Exceso antes del uso,Ajustar
+Visibilidad,Módulos simultáneos,Una pista,Prueba de estado y permisos,Reducir ruido,Historial de visitas,Falta auditoría visual,Ajustar
