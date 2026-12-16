@@ -1,0 +1,9 @@
+# Controlador de inversión
+
+P1 ordena oportunidades por utilidad inmediata. P2 ofrece una oportunidad preferente de inversión dentro de cada sesión, reutilizable para Cuaderno si falta una opción útil. P3 añade ahorro para la próxima mejora y prioriza capacidad en sesiones alternas. DOS conserva el límite anterior de dos decisiones bajo P2. El controlador heredado completo permanece en E.4.
+
+Las opciones compiten con gastos de lanzamiento, acreditaciones y un margen de £150 para decisiones. Al llegar a siete piezas se reserva la próxima acreditación. P3 protege además £500 en Europa y £2.000 después para decisiones opcionales. El controlador termina antes si faltan tiempo o recursos. Las investigaciones informativas no reciben puntuación de compra. No se mira ninguna tirada futura.
+
+El calendario conserva el generador de E.4. El presupuesto regular es de tres decisiones en sesiones de 8–9 minutos y cuatro en las de 10–12. Se protegen 35 % para Campo y 25 segundos para cierre. Una consulta general consume 35 segundos, un lanzamiento 18, equipar 12, contratar 16, adquirir ciencia 28, fabricar 30, exhibir 36, acreditar 40 y mejorar instalaciones 52. Los tiempos son hipótesis de interacción. El piloto de dos decisiones mide sensibilidad. Los perfiles casual e intensivo disponen de dos y seis decisiones máximas respectivamente.
+
+La exposición registra disponibilidad en el árbol, elegibilidad real al consultar el motor, revisión de la opción concreta al intentar comprarla, adquisición y alternativa desplazada. El primer nivel de una instalación es un permiso de base. El mero cálculo de elegibilidad no acredita una consulta humana. Los costes expresan libras y conocimiento o ingredientes. La primera compra de un ayudante queda en exposición y las sucesivas en sesiones. Las políticas no agotan el catálogo a propósito.

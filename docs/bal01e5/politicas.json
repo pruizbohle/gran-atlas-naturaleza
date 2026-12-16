@@ -1,0 +1,167 @@
+[
+  {
+    "id": "P1",
+    "available": 58,
+    "possible": 56,
+    "consult": 37,
+    "decisions": 119,
+    "day": 10,
+    "money": 244233.38400000177,
+    "knowledge": 716945,
+    "prestige": 12,
+    "rank": 3,
+    "books": 8,
+    "species": 122,
+    "research": 22,
+    "helpers": 5,
+    "levels": {
+      "shipyard": 3,
+      "caravan": 3,
+      "workshop": 3,
+      "excavations": 1,
+      "surveys": 1
+    },
+    "gear": {
+      "instrument": "brass_compass",
+      "hat": "rain_hood",
+      "necklace": "amulet",
+      "torso": null
+    },
+    "exhibits": 3,
+    "reserve": 150,
+    "idle": 2192790,
+    "capacity": 2210124,
+    "marks": {
+      "asia_map_piece": 6,
+      "asia_map": 6,
+      "asia_1": 6,
+      "Asia": 8,
+      "P10": 8
+    },
+    "pending": 0
+  },
+  {
+    "id": "P2",
+    "available": 56,
+    "possible": 49,
+    "consult": 27,
+    "decisions": 119,
+    "day": 10,
+    "money": 257325.84000000177,
+    "knowledge": 641281,
+    "prestige": 19,
+    "rank": 3,
+    "books": 10,
+    "species": 132,
+    "research": 19,
+    "helpers": 2,
+    "levels": {
+      "shipyard": 2,
+      "caravan": 2,
+      "workshop": 2,
+      "excavations": 1,
+      "surveys": 1
+    },
+    "gear": {
+      "instrument": "sturdy_pack",
+      "hat": "rain_hood",
+      "necklace": null,
+      "torso": null
+    },
+    "exhibits": 3,
+    "reserve": 1350,
+    "idle": 2141069,
+    "capacity": 2160122,
+    "marks": {
+      "asia_map_piece": 6,
+      "asia_map": 6,
+      "asia_1": 6,
+      "P10": 7,
+      "Asia": 7,
+      "africa_map_piece": 10,
+      "africa_map": 10
+    },
+    "pending": 0
+  },
+  {
+    "id": "P3",
+    "available": 56,
+    "possible": 50,
+    "consult": 30,
+    "decisions": 119,
+    "day": 10,
+    "money": 226350.0480000013,
+    "knowledge": 578235,
+    "prestige": 16,
+    "rank": 3,
+    "books": 9,
+    "species": 131,
+    "research": 18,
+    "helpers": 1,
+    "levels": {
+      "shipyard": 3,
+      "caravan": 3,
+      "workshop": 3,
+      "excavations": 1,
+      "surveys": 1
+    },
+    "gear": {
+      "instrument": "field_telescope",
+      "hat": "rain_hood",
+      "necklace": null,
+      "torso": null
+    },
+    "exhibits": 3,
+    "reserve": 1350,
+    "idle": 2276739,
+    "capacity": 2296206,
+    "marks": {
+      "asia_map_piece": 6,
+      "asia_map": 6,
+      "asia_1": 6,
+      "P10": 7,
+      "Asia": 7,
+      "africa_map_piece": 10
+    },
+    "pending": 0
+  },
+  {
+    "id": "DOS",
+    "available": 43,
+    "possible": 40,
+    "consult": 24,
+    "decisions": 68,
+    "day": 10,
+    "money": 202301.68000000087,
+    "knowledge": 666127,
+    "prestige": 9,
+    "rank": 2,
+    "books": 5,
+    "species": 110,
+    "research": 18,
+    "helpers": 3,
+    "levels": {
+      "shipyard": 2,
+      "caravan": 1,
+      "workshop": 2,
+      "excavations": 1,
+      "surveys": 1
+    },
+    "gear": {
+      "instrument": "brass_compass",
+      "hat": "field_hat",
+      "necklace": null,
+      "torso": null
+    },
+    "exhibits": 3,
+    "reserve": 150,
+    "idle": 1922712,
+    "capacity": 1934547,
+    "marks": {
+      "asia_map_piece": 6,
+      "asia_map": 6,
+      "asia_1": 6
+    },
+    "pending": 0
+  }
+]
