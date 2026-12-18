@@ -29,9 +29,9 @@ function card(s,id,model='M1'){
  const q=quote(s,id),v=levels(s);
  return {...q,current:benefit(v,model).bonus,future:q.next?benefit({...v,[id]:q.next},model).bonus:null};
 }
-function game(seed,saved,model='M1'){
+function game(seed,saved,model='M1',transform=x=>x){
  const {attach,patch}=require('./e7-digs.cjs');
- const h=attach(require('./e7-base.cjs').load(seed,saved,15,app=>patch(app).replace('function museumFossilSetBonus(){','function museumFossilSetBonus(){if(state.museum.e7?.benefit)return state.museum.e7.benefit.bonus;')));
+ const h=attach(require('./e7-base.cjs').load(seed,saved,15,app=>transform(patch(app)).replace('function museumFossilSetBonus(){','function museumFossilSetBonus(){if(state.museum.e7?.benefit)return state.museum.e7.benefit.bonus;')));
  const s=h.g.state;settle(s,model);
  h.build=id=>{if(!upgrade(s,id))return false;settle(s,model);return true};
  return h;

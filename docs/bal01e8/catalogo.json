@@ -1,0 +1,353 @@
+[
+ {
+  "id": "binoculars",
+  "nombre": "Prismáticos de viaje",
+  "ranura": "instrument",
+  "original": "+12 % relativo de probabilidad de encuentro manual",
+  "propuesta": "+12 % relativo de probabilidad de encuentro manual",
+  "receta": {
+   "polished_lens": 2,
+   "map_fragment": 1
+  },
+  "expandido": {
+   "polished_lens": 2,
+   "map_fragment": 1
+  },
+  "limitante": "polished_lens",
+  "tiradasD6": 74,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "field_telescope",
+  "nombre": "Catalejo de precisión",
+  "ranura": "instrument",
+  "original": "+24 % relativo de encuentro manual (sustituye el bono de prismáticos)",
+  "propuesta": "+24 % relativo de encuentro manual (sustituye el bono de prismáticos)",
+  "receta": {
+   "binoculars": 1,
+   "polished_lens": 2,
+   "brass_shard": 2,
+   "parchment_scrap": 2
+  },
+  "expandido": {
+   "polished_lens": 4,
+   "map_fragment": 1,
+   "brass_shard": 2,
+   "parchment_scrap": 2
+  },
+  "limitante": "polished_lens",
+  "tiradasD6": 149,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "brass_compass",
+  "nombre": "Brújula de latón",
+  "ranura": "instrument",
+  "original": "+4 % de conocimiento de expediciones (redondeado)",
+  "propuesta": "+4 % de notas clásicas, redondeado",
+  "receta": {
+   "ancient_coin": 1,
+   "map_fragment": 1
+  },
+  "expandido": {
+   "ancient_coin": 1,
+   "map_fragment": 1
+  },
+  "limitante": "ancient_coin",
+  "tiradasD6": 50,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "sturdy_pack",
+  "nombre": "Morral reforzado",
+  "ranura": "instrument",
+  "original": "+3 puntos porcentuales de probabilidad de botín de expedición",
+  "propuesta": "+3 pp de botín clásico",
+  "receta": {
+   "animal_trace": 2,
+   "beaver_tail_scale": 1
+  },
+  "expandido": {
+   "animal_trace": 2,
+   "beaver_tail_scale": 1
+  },
+  "limitante": "animal_trace",
+  "tiradasD6": 50,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "field_hat",
+  "nombre": "Sombrero de naturalista",
+  "ranura": "hat",
+  "original": "+10 % de conocimiento por búsquedas",
+  "propuesta": "+0,10 al factor de conocimiento de campo",
+  "receta": {
+   "pressed_flower": 2,
+   "parchment_scrap": 2
+  },
+  "expandido": {
+   "pressed_flower": 2,
+   "parchment_scrap": 2
+  },
+  "limitante": "pressed_flower",
+  "tiradasD6": 42,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "scholar_hat",
+  "nombre": "Sombrero académico",
+  "ranura": "hat",
+  "original": "+20 % de conocimiento por búsqueda",
+  "propuesta": "+0,20 al factor de conocimiento de campo",
+  "receta": {
+   "field_hat": 1,
+   "feather_cap": 1,
+   "old_ink": 1,
+   "pressed_flower": 3
+  },
+  "expandido": {
+   "pressed_flower": 6,
+   "parchment_scrap": 2,
+   "owl_feather": 2,
+   "old_ink": 1
+  },
+  "limitante": "pressed_flower",
+  "tiradasD6": 127,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "feather_cap",
+  "nombre": "Gorro emplumado",
+  "ranura": "hat",
+  "original": "+6 puntos porcentuales de probabilidad de botín de expedición",
+  "propuesta": "+6 pp de botín clásico",
+  "receta": {
+   "owl_feather": 2,
+   "pressed_flower": 1
+  },
+  "expandido": {
+   "owl_feather": 2,
+   "pressed_flower": 1
+  },
+  "limitante": "pressed_flower",
+  "tiradasD6": 21,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "rain_hood",
+  "nombre": "Capucha impermeable",
+  "ranura": "hat",
+  "original": "+5 % relativo de probabilidad de encuentro automático",
+  "propuesta": "+0,05 al factor automático con ayudantes",
+  "receta": {
+   "pressed_flower": 1,
+   "animal_trace": 1
+  },
+  "expandido": {
+   "pressed_flower": 1,
+   "animal_trace": 1
+  },
+  "limitante": "animal_trace",
+  "tiradasD6": 25,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "amulet",
+  "nombre": "Colgante del explorador",
+  "ranura": "necklace",
+  "original": "+8 % relativo de probabilidad de encuentro automático",
+  "propuesta": "+0,08 al factor automático con ayudantes",
+  "receta": {
+   "ancient_coin": 1,
+   "otter_whisker": 1
+  },
+  "expandido": {
+   "ancient_coin": 1,
+   "otter_whisker": 1
+  },
+  "limitante": "ancient_coin",
+  "tiradasD6": 50,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "amber_charm",
+  "nombre": "Amuleto de ámbar",
+  "ranura": "necklace",
+  "original": "+5 % relativo sobre la subvención base",
+  "propuesta": "+5 % sobre subvención base antes de S2",
+  "receta": {
+   "pressed_flower": 1,
+   "wolf_tooth": 1
+  },
+  "expandido": {
+   "pressed_flower": 1,
+   "wolf_tooth": 1
+  },
+  "limitante": "pressed_flower",
+  "tiradasD6": 21,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "shell_necklace",
+  "nombre": "Collar de conchas",
+  "ranura": "necklace",
+  "original": "+5 % de libras recibidas en expediciones",
+  "propuesta": "+5 % al premio clásico y retorno de modalidades E.6",
+  "receta": {
+   "ancient_coin": 1,
+   "fossil_fragment": 1
+  },
+  "expandido": {
+   "ancient_coin": 1,
+   "fossil_fragment": 1
+  },
+  "limitante": "ancient_coin",
+  "tiradasD6": 50,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "museum_medallion",
+  "nombre": "Medallón de ámbar",
+  "ranura": "necklace",
+  "original": "+10 % de ingresos de las muestras expuestas en el Museo",
+  "propuesta": "+10 % de ingresos de las muestras expuestas en el Museo",
+  "receta": {
+   "amulet": 1,
+   "fossil_amber": 1,
+   "river_pearl": 1,
+   "brass_shard": 1
+  },
+  "expandido": {
+   "ancient_coin": 1,
+   "otter_whisker": 1,
+   "fossil_amber": 1,
+   "river_pearl": 1,
+   "brass_shard": 1
+  },
+  "limitante": "brass_shard",
+  "tiradasD6": 74,
+  "arte": "Placa vectorial (item-art-v3198.js)"
+ },
+ {
+  "id": "naturalist_vest",
+  "nombre": "Chaleco de campo",
+  "ranura": "torso",
+  "original": "Marcador",
+  "propuesta": "Hallazgo ambiental manual +1 pp · Registro de alimentación manual +2 pp",
+  "receta": {
+   "pressed_flower": 4,
+   "parchment_scrap": 3,
+   "river_pebble": 2,
+   "heron_feather": 1
+  },
+  "expandido": {
+   "pressed_flower": 4,
+   "parchment_scrap": 3,
+   "river_pebble": 2,
+   "heron_feather": 1
+  },
+  "etapa": 1,
+  "nodo": "n_equip_1",
+  "libras": 345,
+  "K": 260,
+  "dependencias": [
+   "n_taller_1"
+  ],
+  "limitante": "pressed_flower",
+  "tiradasD6": 85,
+  "arte": "Existe: naturalist_vest.webp (280×243, RGBA)"
+ },
+ {
+  "id": "exploration_jacket",
+  "nombre": "Chaqueta de expedición",
+  "ranura": "torso",
+  "original": "Marcador",
+  "propuesta": "−10 % del coste en libras de modalidades prolongadas",
+  "receta": {
+   "carved_wood": 3,
+   "parchment_scrap": 3,
+   "animal_trace": 3,
+   "engranaje": 1
+  },
+  "expandido": {
+   "carved_wood": 3,
+   "parchment_scrap": 3,
+   "animal_trace": 3,
+   "brass_shard": 2
+  },
+  "etapa": 2,
+  "nodo": "n_equip_2",
+  "libras": 390,
+  "K": 290,
+  "dependencias": [
+   "n_equip_1"
+  ],
+  "limitante": "carved_wood",
+  "tiradasD6": 149,
+  "arte": "Existe: exploration_jacket.webp (280×252, RGBA)"
+ },
+ {
+  "id": "advanced_expedition_coat",
+  "nombre": "Casaca de investigador",
+  "ranura": "torso",
+  "original": "Marcador",
+  "propuesta": "+10 pp en la tirada de evidencia de modalidades científicas",
+  "receta": {
+   "carta_estelar": 1,
+   "espejo": 1,
+   "old_ink": 1,
+   "parchment_scrap": 3,
+   "pressed_flower": 2
+  },
+  "expandido": {
+   "parchment_scrap": 4,
+   "old_ink": 2,
+   "polished_lens": 1,
+   "brass_shard": 1,
+   "pressed_flower": 2
+  },
+  "etapa": 3,
+  "nodo": "n_equip_3",
+  "libras": 435,
+  "K": 325,
+  "dependencias": [
+   "n_equip_2"
+  ],
+  "limitante": "old_ink",
+  "tiradasD6": 149,
+  "arte": "Existe: advanced_expedition_coat.webp (270×320); el cuello de piel sugiere clima frío y choca con el abrigo polar"
+ },
+ {
+  "id": "waterproof_coat",
+  "nombre": "Abrigo de explorador",
+  "ranura": "torso",
+  "original": "Marcador",
+  "propuesta": "−5 % de libras de excavación",
+  "receta": {
+   "carved_wood": 3,
+   "parchment_scrap": 3,
+   "animal_trace": 3,
+   "fossil_fragment": 6,
+   "engranaje": 1,
+   "polished_lens": 1
+  },
+  "expandido": {
+   "carved_wood": 3,
+   "parchment_scrap": 3,
+   "animal_trace": 3,
+   "fossil_fragment": 6,
+   "brass_shard": 2,
+   "polished_lens": 1
+  },
+  "etapa": 4,
+  "nodo": "n_equip_4",
+  "libras": 1040,
+  "K": 780,
+  "dependencias": [
+   "n_equip_3"
+  ],
+  "limitante": "carved_wood",
+  "tiradasD6": 149,
+  "arte": "Existe: waterproof_coat.webp (274×320, RGBA)"
+ }
+]

@@ -1,0 +1,1691 @@
+{
+ "version": "BAL-01D.6 configuración propuesta",
+ "aviso": "Valores propuestos [H]. No modifica el motor.",
+ "referencias": {
+  "d6": "docs/bal01d6",
+  "e6": "9bc4eb61d97f1214d0998bedf891eb4e8ff9e91d",
+  "d5": "docs/bal01d5"
+ },
+ "slots": [
+  {
+   "id": "hat",
+   "nombre": "Cabeza"
+  },
+  {
+   "id": "torso",
+   "nombre": "Torso"
+  },
+  {
+   "id": "instrument",
+   "nombre": "Instrumento"
+  },
+  {
+   "id": "necklace",
+   "nombre": "Colgante"
+  }
+ ],
+ "equipment": [
+  {
+   "id": "binoculars",
+   "nombre": "Prismáticos de viaje",
+   "origen": "histórico [C]",
+   "ranura": "instrument",
+   "ranura_nombre": "Instrumento",
+   "especializacion": "D1",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "polished_lens": 2,
+    "map_fragment": 1
+   },
+   "expandido": {
+    "polished_lens": 2,
+    "map_fragment": 1
+   },
+   "tiradas_limitantes": 74,
+   "material_limitante": "polished_lens",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+12 % relativo de probabilidad de encuentro manual",
+   "efecto_motor": "manualEncounterBonus(): +0,12 al multiplicador (se suma a prism×0,12)",
+   "funcion": "app.js:2628",
+   "aplicacion": "Búsqueda manual",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "funcional",
+   "contexto": "Solo búsqueda manual; manualSearchChance = mín(0,96; 0,50×bono)",
+   "acumulacion": "Aditivo con la mejora «Prismáticos»; sustituido por el catalejo (no suman)",
+   "nota": "Funcionalmente duplicado por el catalejo (mismo ámbito, doble magnitud)"
+  },
+  {
+   "id": "field_telescope",
+   "nombre": "Catalejo de precisión",
+   "origen": "histórico [C]",
+   "ranura": "instrument",
+   "ranura_nombre": "Instrumento",
+   "especializacion": "D1",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Poco común",
+   "receta": {
+    "binoculars": 1,
+    "polished_lens": 2,
+    "brass_shard": 2,
+    "parchment_scrap": 2
+   },
+   "expandido": {
+    "polished_lens": 4,
+    "map_fragment": 1,
+    "brass_shard": 2,
+    "parchment_scrap": 2
+   },
+   "tiradas_limitantes": 149,
+   "material_limitante": "polished_lens",
+   "consume_equipo": [
+    "binoculars"
+   ],
+   "objeto_clave": "Sudamérica",
+   "bono_declarado": "+24 % relativo de encuentro manual (sustituye el bono de prismáticos)",
+   "efecto_motor": "manualEncounterBonus(): +0,24 (sustituye a prismáticos)",
+   "funcion": "app.js:2628",
+   "aplicacion": "Búsqueda manual",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "dominante en su ranura",
+   "contexto": "Solo búsqueda manual",
+   "acumulacion": "No suma con prismáticos",
+   "nota": "Objeto clave: se exige fabricarlo para abrir Sudamérica (CONTINENT_RULES3300); equiparlo no es obligatorio"
+  },
+  {
+   "id": "brass_compass",
+   "nombre": "Brújula de latón",
+   "origen": "histórico [C]",
+   "ranura": "instrument",
+   "ranura_nombre": "Instrumento",
+   "especializacion": "D2",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "ancient_coin": 1,
+    "map_fragment": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "map_fragment": 1
+   },
+   "tiradas_limitantes": 50,
+   "material_limitante": "ancient_coin",
+   "consume_equipo": [],
+   "objeto_clave": "África",
+   "bono_declarado": "+4 % de conocimiento de expediciones (redondeado)",
+   "efecto_motor": "voyageKnowledgeReward(): +round(notas×0,04)",
+   "funcion": "app.js:5130",
+   "aplicacion": "Recompensa de conocimiento de expediciones clásicas",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "débil",
+   "contexto": "Con notas de 10–40 K el redondeo da +0 a +2 K",
+   "acumulacion": "Aditivo no existe: bono único",
+   "nota": "Objeto clave para África (fabricar). Efecto casi nulo"
+  },
+  {
+   "id": "sturdy_pack",
+   "nombre": "Morral reforzado",
+   "origen": "histórico [C]",
+   "ranura": "instrument",
+   "ranura_nombre": "Instrumento",
+   "especializacion": "D2",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "animal_trace": 2,
+    "beaver_tail_scale": 1
+   },
+   "expandido": {
+    "animal_trace": 2,
+    "beaver_tail_scale": 1
+   },
+   "tiradas_limitantes": 50,
+   "material_limitante": "animal_trace",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+3 puntos porcentuales de probabilidad de botín de expedición",
+   "efecto_motor": "rollLoot(): +0,03 a la probabilidad de botín (0,35→0,38)",
+   "funcion": "app.js:4816",
+   "aplicacion": "Botín de expediciones clásicas",
+   "estado_efecto": "Aplicado en rollLoot [C]; no consultado por las recompensas de E.6 [E: AT-44]",
+   "diagnostico": "débil; declarado y parcialmente aplicado",
+   "contexto": "Expediciones cortas y ampliadas; no modalidades de E.6",
+   "acumulacion": "Suma con el gorro emplumado (0,41 en total)",
+   "nota": "Ingrediente del Abrigo polar (se consume al fabricarlo)"
+  },
+  {
+   "id": "field_hat",
+   "nombre": "Sombrero de naturalista",
+   "origen": "histórico [C]",
+   "ranura": "hat",
+   "ranura_nombre": "Cabeza",
+   "especializacion": "D4",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "pressed_flower": 2,
+    "parchment_scrap": 2
+   },
+   "expandido": {
+    "pressed_flower": 2,
+    "parchment_scrap": 2
+   },
+   "tiradas_limitantes": 42,
+   "material_limitante": "pressed_flower",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+10 % de conocimiento por búsquedas",
+   "efecto_motor": "knowledgeBonus(): +0,10",
+   "funcion": "app.js:2629",
+   "aplicacion": "Conocimiento por búsqueda (manual y automática)",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "intermedio",
+   "contexto": "Todas las búsquedas",
+   "acumulacion": "Aditivo con diario (+0,25/nivel) y relictos; el sombrero académico lo sustituye",
+   "nota": "Se consume al fabricar el sombrero académico"
+  },
+  {
+   "id": "scholar_hat",
+   "nombre": "Sombrero académico",
+   "origen": "histórico [C]",
+   "ranura": "hat",
+   "ranura_nombre": "Cabeza",
+   "especializacion": "D4",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Poco común",
+   "receta": {
+    "field_hat": 1,
+    "feather_cap": 1,
+    "old_ink": 1,
+    "pressed_flower": 3
+   },
+   "expandido": {
+    "pressed_flower": 6,
+    "parchment_scrap": 2,
+    "owl_feather": 2,
+    "old_ink": 1
+   },
+   "tiradas_limitantes": 127,
+   "material_limitante": "pressed_flower",
+   "consume_equipo": [
+    "field_hat",
+    "feather_cap"
+   ],
+   "objeto_clave": "Oceanía",
+   "bono_declarado": "+20 % de conocimiento por búsqueda",
+   "efecto_motor": "knowledgeBonus(): +0,20 (sustituye a field_hat)",
+   "funcion": "app.js:2629",
+   "aplicacion": "Conocimiento por búsqueda",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "dominante en su ranura",
+   "contexto": "Todas las búsquedas",
+   "acumulacion": "Aditivo con diario y relictos",
+   "nota": "Objeto clave para Oceanía; consume sombrero de campo y gorro emplumado"
+  },
+  {
+   "id": "feather_cap",
+   "nombre": "Gorro emplumado",
+   "origen": "histórico [C]",
+   "ranura": "hat",
+   "ranura_nombre": "Cabeza",
+   "especializacion": "D2",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "owl_feather": 2,
+    "pressed_flower": 1
+   },
+   "expandido": {
+    "owl_feather": 2,
+    "pressed_flower": 1
+   },
+   "tiradas_limitantes": 21,
+   "material_limitante": "pressed_flower",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+6 puntos porcentuales de probabilidad de botín de expedición",
+   "efecto_motor": "rollLoot(): +0,06 a la probabilidad de botín",
+   "funcion": "app.js:4816",
+   "aplicacion": "Botín de expediciones clásicas",
+   "estado_efecto": "Aplicado en rollLoot [C]; no consultado por E.6 [E: AT-44]",
+   "diagnostico": "débil",
+   "contexto": "Expediciones clásicas",
+   "acumulacion": "Suma con el morral",
+   "nota": "Se consume al fabricar el sombrero académico (coste de oportunidad)"
+  },
+  {
+   "id": "rain_hood",
+   "nombre": "Capucha impermeable",
+   "origen": "histórico [C]",
+   "ranura": "hat",
+   "ranura_nombre": "Cabeza",
+   "especializacion": "D1",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "pressed_flower": 1,
+    "animal_trace": 1
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "animal_trace": 1
+   },
+   "tiradas_limitantes": 25,
+   "material_limitante": "animal_trace",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+5 % relativo de probabilidad de encuentro automático",
+   "efecto_motor": "helperBonus(): +0,05",
+   "funcion": "app.js:2630",
+   "aplicacion": "Probabilidad de encuentro automático",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "débil",
+   "contexto": "Solo búsqueda automática con naturalistas",
+   "acumulacion": "Aditivo con ayudantes y colgante",
+   "nota": "Se consume en el Abrigo polar"
+  },
+  {
+   "id": "amulet",
+   "nombre": "Colgante del explorador",
+   "origen": "histórico [C]",
+   "ranura": "necklace",
+   "ranura_nombre": "Colgante",
+   "especializacion": "D1",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "ancient_coin": 1,
+    "otter_whisker": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "otter_whisker": 1
+   },
+   "tiradas_limitantes": 50,
+   "material_limitante": "ancient_coin",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+8 % relativo de probabilidad de encuentro automático",
+   "efecto_motor": "helperBonus(): +0,08",
+   "funcion": "app.js:2630",
+   "aplicacion": "Probabilidad de encuentro automático",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "intermedio",
+   "contexto": "Búsqueda automática; tope 0,96",
+   "acumulacion": "Aditivo con la capucha: +13 % relativo",
+   "nota": "Se consume al fabricar el medallón"
+  },
+  {
+   "id": "amber_charm",
+   "nombre": "Amuleto de ámbar",
+   "origen": "histórico [C]",
+   "ranura": "necklace",
+   "ranura_nombre": "Colgante",
+   "especializacion": "D4",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "pressed_flower": 1,
+    "wolf_tooth": 1
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "wolf_tooth": 1
+   },
+   "tiradas_limitantes": 21,
+   "material_limitante": "pressed_flower",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+5 % relativo sobre la subvención base",
+   "efecto_motor": "requestGrant(): +0,05 sobre la subvención base",
+   "funcion": "app.js:2996",
+   "aplicacion": "Subvención manual de la Sociedad",
+   "estado_efecto": "Aplicado [C]; interacción con los tramos S2 de E.5B por verificar [E]",
+   "diagnostico": "débil",
+   "contexto": "Subvención base (mín. 60 s)",
+   "acumulacion": "Aditivo con grantBonus",
+   "nota": "Ingrediente barato (flor + colmillo)"
+  },
+  {
+   "id": "shell_necklace",
+   "nombre": "Collar de conchas",
+   "origen": "histórico [C]",
+   "ranura": "necklace",
+   "ranura_nombre": "Colgante",
+   "especializacion": "D2",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "ancient_coin": 1,
+    "fossil_fragment": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "fossil_fragment": 1
+   },
+   "tiradas_limitantes": 50,
+   "material_limitante": "ancient_coin",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "+5 % de libras recibidas en expediciones",
+   "efecto_motor": "voyageMoneyReward(): +5 % del premio en libras",
+   "funcion": "app.js:5129",
+   "aplicacion": "Premio de expediciones clásicas; E.6 aplica ×1,05 una vez [E: AT-44]",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "débil/útil",
+   "contexto": "Premio en libras",
+   "acumulacion": "No acumula con otros descuentos o premios (bono único)",
+   "nota": "—"
+  },
+  {
+   "id": "museum_medallion",
+   "nombre": "Medallón de ámbar",
+   "origen": "histórico [C]",
+   "ranura": "necklace",
+   "ranura_nombre": "Colgante",
+   "especializacion": "D5",
+   "ilustracion": "Placa vectorial (item-art-v3198.js)",
+   "rareza_propuesta": "Muy rara",
+   "receta": {
+    "amulet": 1,
+    "fossil_amber": 1,
+    "river_pearl": 1,
+    "brass_shard": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "otter_whisker": 1,
+    "fossil_amber": 1,
+    "river_pearl": 1,
+    "brass_shard": 1
+   },
+   "tiradas_limitantes": 74,
+   "material_limitante": "brass_shard",
+   "consume_equipo": [
+    "amulet"
+   ],
+   "objeto_clave": "",
+   "bono_declarado": "+10 % de ingresos de las muestras expuestas en el Museo",
+   "efecto_motor": "museumRate(): +0,10 dentro del multiplicador del Museo",
+   "funcion": "app.js:4462, 9605",
+   "aplicacion": "Ingresos del Museo por animales expuestos",
+   "estado_efecto": "Aplicado [C]",
+   "diagnostico": "intermedio",
+   "contexto": "Ingreso pasivo del Museo",
+   "acumulacion": "Aditivo con economía, conjuntos fósiles, curaduría (tope 20 pts) [C]",
+   "nota": "Consume amuleto, ámbar fósil, perla fluvial y latón"
+  },
+  {
+   "id": "naturalist_vest",
+   "nombre": "Chaleco de campo",
+   "origen": "marcador en el motor; diseño propuesto [H]",
+   "ranura": "torso",
+   "ranura_nombre": "Torso",
+   "especializacion": "D1",
+   "ilustracion": "Existe: naturalist_vest.webp (280×243, RGBA)",
+   "rareza_propuesta": "Común",
+   "receta": {
+    "pressed_flower": 4,
+    "parchment_scrap": 3,
+    "river_pebble": 2,
+    "heron_feather": 1
+   },
+   "expandido": {
+    "pressed_flower": 4,
+    "parchment_scrap": 3,
+    "river_pebble": 2,
+    "heron_feather": 1
+   },
+   "tiradas_limitantes": 85,
+   "material_limitante": "pressed_flower",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "«Efectos pendientes de BAL-01.» (marcador)",
+   "efecto_motor": "Ninguno: sin receta ni efecto",
+   "funcion": "inventory-ux01f.js:73–76",
+   "aplicacion": "—",
+   "estado_efecto": "Declarado, no aplicado [C]",
+   "diagnostico": "pendiente",
+   "contexto": "—",
+   "acumulacion": "—",
+   "nota": "Nombre de motor: Chaleco de naturalista"
+  },
+  {
+   "id": "exploration_jacket",
+   "nombre": "Chaqueta de expedición",
+   "origen": "marcador en el motor; diseño propuesto [H]",
+   "ranura": "torso",
+   "ranura_nombre": "Torso",
+   "especializacion": "D2",
+   "ilustracion": "Existe: exploration_jacket.webp (280×252, RGBA)",
+   "rareza_propuesta": "Poco común",
+   "receta": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "engranaje": 1
+   },
+   "expandido": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "brass_shard": 2
+   },
+   "tiradas_limitantes": 149,
+   "material_limitante": "carved_wood",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "«Efectos pendientes de BAL-01.» (marcador)",
+   "efecto_motor": "Ninguno: sin receta ni efecto",
+   "funcion": "inventory-ux01f.js:73–76",
+   "aplicacion": "—",
+   "estado_efecto": "Declarado, no aplicado [C]",
+   "diagnostico": "pendiente",
+   "contexto": "—",
+   "acumulacion": "—",
+   "nota": "Nombre de motor: Chaqueta de exploración"
+  },
+  {
+   "id": "advanced_expedition_coat",
+   "nombre": "Casaca de investigador",
+   "origen": "marcador en el motor; diseño propuesto [H]",
+   "ranura": "torso",
+   "ranura_nombre": "Torso",
+   "especializacion": "D4",
+   "ilustracion": "Existe: advanced_expedition_coat.webp (270×320); el cuello de piel sugiere clima frío y choca con el abrigo polar",
+   "rareza_propuesta": "Poco común",
+   "receta": {
+    "carta_estelar": 1,
+    "espejo": 1,
+    "old_ink": 1,
+    "parchment_scrap": 3,
+    "pressed_flower": 2
+   },
+   "expandido": {
+    "parchment_scrap": 4,
+    "old_ink": 2,
+    "polished_lens": 1,
+    "brass_shard": 1,
+    "pressed_flower": 2
+   },
+   "tiradas_limitantes": 149,
+   "material_limitante": "old_ink",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "«Efectos pendientes de BAL-01.» (marcador)",
+   "efecto_motor": "Ninguno: sin receta ni efecto",
+   "funcion": "inventory-ux01f.js:73–76",
+   "aplicacion": "—",
+   "estado_efecto": "Declarado, no aplicado [C]",
+   "diagnostico": "pendiente",
+   "contexto": "—",
+   "acumulacion": "—",
+   "nota": "Nombre de motor: Abrigo de expedición avanzado"
+  },
+  {
+   "id": "waterproof_coat",
+   "nombre": "Abrigo de explorador",
+   "origen": "marcador en el motor; diseño propuesto [H]",
+   "ranura": "torso",
+   "ranura_nombre": "Torso",
+   "especializacion": "D3",
+   "ilustracion": "Existe: waterproof_coat.webp (274×320, RGBA)",
+   "rareza_propuesta": "Poco común",
+   "receta": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "fossil_fragment": 6,
+    "engranaje": 1,
+    "polished_lens": 1
+   },
+   "expandido": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "fossil_fragment": 6,
+    "brass_shard": 2,
+    "polished_lens": 1
+   },
+   "tiradas_limitantes": 149,
+   "material_limitante": "carved_wood",
+   "consume_equipo": [],
+   "objeto_clave": "",
+   "bono_declarado": "«Efectos pendientes de BAL-01.» (marcador)",
+   "efecto_motor": "Ninguno: sin receta ni efecto",
+   "funcion": "inventory-ux01f.js:73–76",
+   "aplicacion": "—",
+   "estado_efecto": "Declarado, no aplicado [C]",
+   "diagnostico": "pendiente",
+   "contexto": "—",
+   "acumulacion": "—",
+   "nota": "Nombre de motor: Abrigo impermeable"
+  },
+  {
+   "id": "polar_coat",
+   "nombre": "Abrigo de expedición polar",
+   "origen": "histórico [C]",
+   "ranura": "—",
+   "ranura_nombre": "Objeto clave (no equipable)",
+   "especializacion": "—",
+   "ilustracion": "Placa vectorial",
+   "rareza_propuesta": "Poco común",
+   "receta": {
+    "rain_hood": 1,
+    "sturdy_pack": 1,
+    "carved_wood": 3,
+    "parchment_scrap": 2
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "animal_trace": 3,
+    "beaver_tail_scale": 1,
+    "carved_wood": 3,
+    "parchment_scrap": 2
+   },
+   "tiradas_limitantes": 149,
+   "material_limitante": "carved_wood",
+   "consume_equipo": [
+    "rain_hood",
+    "sturdy_pack"
+   ],
+   "objeto_clave": "Polos",
+   "bono_declarado": "Preparación permanente para expediciones frías",
+   "efecto_motor": "Preparación exigida por polos_1 (no se consume al investigar)",
+   "funcion": "app.js:7407–7409, 2198",
+   "aplicacion": "Acceso a regiones polares",
+   "estado_efecto": "Aplicado como requisito [C]",
+   "diagnostico": "clave",
+   "contexto": "—",
+   "acumulacion": "—",
+   "nota": "Se conserva; no ocupa Torso"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "binoculars",
+   "receta": {
+    "polished_lens": 2,
+    "map_fragment": 1
+   },
+   "expandido": {
+    "polished_lens": 2,
+    "map_fragment": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "field_telescope",
+   "receta": {
+    "binoculars": 1,
+    "polished_lens": 2,
+    "brass_shard": 2,
+    "parchment_scrap": 2
+   },
+   "expandido": {
+    "polished_lens": 4,
+    "map_fragment": 1,
+    "brass_shard": 2,
+    "parchment_scrap": 2
+   },
+   "consume_equipo": [
+    "binoculars"
+   ]
+  },
+  {
+   "id": "brass_compass",
+   "receta": {
+    "ancient_coin": 1,
+    "map_fragment": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "map_fragment": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "sturdy_pack",
+   "receta": {
+    "animal_trace": 2,
+    "beaver_tail_scale": 1
+   },
+   "expandido": {
+    "animal_trace": 2,
+    "beaver_tail_scale": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "field_hat",
+   "receta": {
+    "pressed_flower": 2,
+    "parchment_scrap": 2
+   },
+   "expandido": {
+    "pressed_flower": 2,
+    "parchment_scrap": 2
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "scholar_hat",
+   "receta": {
+    "field_hat": 1,
+    "feather_cap": 1,
+    "old_ink": 1,
+    "pressed_flower": 3
+   },
+   "expandido": {
+    "pressed_flower": 6,
+    "parchment_scrap": 2,
+    "owl_feather": 2,
+    "old_ink": 1
+   },
+   "consume_equipo": [
+    "field_hat",
+    "feather_cap"
+   ]
+  },
+  {
+   "id": "feather_cap",
+   "receta": {
+    "owl_feather": 2,
+    "pressed_flower": 1
+   },
+   "expandido": {
+    "owl_feather": 2,
+    "pressed_flower": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "rain_hood",
+   "receta": {
+    "pressed_flower": 1,
+    "animal_trace": 1
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "animal_trace": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "amulet",
+   "receta": {
+    "ancient_coin": 1,
+    "otter_whisker": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "otter_whisker": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "amber_charm",
+   "receta": {
+    "pressed_flower": 1,
+    "wolf_tooth": 1
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "wolf_tooth": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "shell_necklace",
+   "receta": {
+    "ancient_coin": 1,
+    "fossil_fragment": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "fossil_fragment": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "museum_medallion",
+   "receta": {
+    "amulet": 1,
+    "fossil_amber": 1,
+    "river_pearl": 1,
+    "brass_shard": 1
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "otter_whisker": 1,
+    "fossil_amber": 1,
+    "river_pearl": 1,
+    "brass_shard": 1
+   },
+   "consume_equipo": [
+    "amulet"
+   ]
+  },
+  {
+   "id": "naturalist_vest",
+   "receta": {
+    "pressed_flower": 4,
+    "parchment_scrap": 3,
+    "river_pebble": 2,
+    "heron_feather": 1
+   },
+   "expandido": {
+    "pressed_flower": 4,
+    "parchment_scrap": 3,
+    "river_pebble": 2,
+    "heron_feather": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "exploration_jacket",
+   "receta": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "engranaje": 1
+   },
+   "expandido": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "brass_shard": 2
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "advanced_expedition_coat",
+   "receta": {
+    "carta_estelar": 1,
+    "espejo": 1,
+    "old_ink": 1,
+    "parchment_scrap": 3,
+    "pressed_flower": 2
+   },
+   "expandido": {
+    "parchment_scrap": 4,
+    "old_ink": 2,
+    "polished_lens": 1,
+    "brass_shard": 1,
+    "pressed_flower": 2
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "waterproof_coat",
+   "receta": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "fossil_fragment": 6,
+    "engranaje": 1,
+    "polished_lens": 1
+   },
+   "expandido": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "fossil_fragment": 6,
+    "brass_shard": 2,
+    "polished_lens": 1
+   },
+   "consume_equipo": []
+  },
+  {
+   "id": "polar_coat",
+   "receta": {
+    "rain_hood": 1,
+    "sturdy_pack": 1,
+    "carved_wood": 3,
+    "parchment_scrap": 2
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "animal_trace": 3,
+    "beaver_tail_scale": 1,
+    "carved_wood": 3,
+    "parchment_scrap": 2
+   },
+   "consume_equipo": [
+    "rain_hood",
+    "sturdy_pack"
+   ]
+  }
+ ],
+ "unlockConditions": [
+  {
+   "prenda": "naturalist_vest",
+   "nodo": "n_equip_1",
+   "etapa": "Europa",
+   "op": "unlock",
+   "param": "recipe.naturalist_vest",
+   "recipeLevel": 1,
+   "coste": "£345 / 260 K"
+  },
+  {
+   "prenda": "exploration_jacket",
+   "nodo": "n_equip_2",
+   "etapa": "Asia",
+   "op": "unlock",
+   "param": "recipe.exploration_jacket",
+   "recipeLevel": 1,
+   "coste": "£390 / 290 K"
+  },
+  {
+   "prenda": "advanced_expedition_coat",
+   "nodo": "n_equip_3",
+   "etapa": "África",
+   "op": "unlock",
+   "param": "recipe.advanced_expedition_coat",
+   "recipeLevel": 1,
+   "coste": "£435 / 325 K"
+  },
+  {
+   "prenda": "waterproof_coat",
+   "nodo": "n_equip_4",
+   "etapa": "Norteamérica",
+   "op": "unlock",
+   "param": "recipe.waterproof_coat",
+   "recipeLevel": 1,
+   "coste": "£1.040 / 780 K"
+  }
+ ],
+ "effects": [
+  {
+   "pieza": "naturalist_vest",
+   "efecto": "Hallazgo ambiental manual +1 pp",
+   "magnitud": 0.01,
+   "unidad": "puntos porcentuales",
+   "accion": "Búsqueda manual: tirada de hallazgo ambiental (0,03 → 0,04)",
+   "excl": "Búsqueda automática; relictos; coleccionables extraordinarios; hallazgos de expedición",
+   "momento": "En cada búsqueda manual, al calcular la probabilidad",
+   "acum": "Suma en pp con otros bonos del mismo parámetro",
+   "tope": "Probabilidad ambiental ≤ 0,08",
+   "red": "Ninguno (probabilidad)",
+   "dep": "Ninguna",
+   "hook": "mec03-collect.js:19 (ambiental.manual) [C]",
+   "prueba": "AT6-01",
+   "comp": "Coleccionables ambientales de campo",
+   "res": "+33 % relativo sobre 0,03; ≈ +0,3 hallazgos por 100 búsquedas",
+   "id": "EF-01"
+  },
+  {
+   "pieza": "naturalist_vest",
+   "efecto": "Registro de alimentación manual +2 pp",
+   "magnitud": 0.02,
+   "unidad": "puntos porcentuales",
+   "accion": "Tirada manual de alimentación (12 → 14 %; con «Conducta» de E.5B 15 → 17 %)",
+   "excl": "Búsqueda automática; evidencias ya registradas",
+   "momento": "En cada búsqueda manual",
+   "acum": "Suma en pp con la investigación Conducta",
+   "tope": "≤ 20 %",
+   "red": "Ninguno",
+   "dep": "Especie con registro de alimentación pendiente",
+   "hook": "Tirada de alimentación de E.5B [E]; localizar en E.8 (parametrizada en integracion.md)",
+   "prueba": "AT6-02",
+   "comp": "Evidencias de alimentación",
+   "res": "+2 pp; sin efecto fuera de la búsqueda manual",
+   "id": "EF-02"
+  },
+  {
+   "pieza": "exploration_jacket",
+   "efecto": "−10 % del coste en libras de modalidades prolongadas",
+   "magnitud": -0.1,
+   "unidad": "descuento relativo",
+   "accion": "Reserva de Campaña extendida, Expedición nocturna, Travesía de largo recorrido y Gran expedición científica",
+   "excl": "Salida breve; Estudio local; costes en conocimiento; materiales; Caravana; excavaciones",
+   "momento": "Al reservar recursos (se fija; no se reajusta)",
+   "acum": "Los descuentos de coste se suman entre sí (equipo + investigación) y no se multiplican",
+   "tope": "Descuento total de coste ≤ 30 %",
+   "red": "Hacia arriba al penique",
+   "dep": "Modalidad habilitada",
+   "hook": "Coste de reserva de modalidades E.6 (mod_extendida…mod_gran en modalidades.json) [E]",
+   "prueba": "AT6-03",
+   "comp": "Libras",
+   "res": "£500→450, £700→630, £1.400→1.260, £2.000→1.800",
+   "id": "EF-03"
+  },
+  {
+   "pieza": "waterproof_coat",
+   "efecto": "−10 % de duración de excavaciones y prospecciones",
+   "magnitud": -0.1,
+   "unidad": "reducción de duración",
+   "accion": "startExcavation(): duración en cualquier modalidad y orientación; prospecciones documentales",
+   "excl": "Expediciones; Estudio local; Caravana; Taller; la duración ya fijada de actividades en curso",
+   "momento": "Al iniciar o programar la actividad (instantánea)",
+   "acum": "Las reducciones de duración se suman; las ya existentes del juego no se tocan",
+   "tope": "Reducción total de duración ≤ 30 %",
+   "red": "Hacia arriba al segundo, mínimo 30 s",
+   "dep": "Excavaciones habilitadas (Norteamérica)",
+   "hook": "app.js:3908 startExcavation; mec02-camp.js (modalidades) [C]",
+   "prueba": "AT6-04",
+   "comp": "Tiempo",
+   "res": "Profunda 2×: 1 h → 54 min; sin efecto en probabilidades",
+   "id": "EF-04"
+  },
+  {
+   "pieza": "waterproof_coat",
+   "efecto": "Huella +2 pp y garra +1 pp en excavaciones",
+   "magnitud": 0.02,
+   "unidad": "puntos porcentuales",
+   "accion": "Probabilidad de huella y de garra en collectExcavation() antes de la orientación",
+   "excl": "Cráneo (nunca); diente; ámbar; hallazgos previos a Norteamérica; expediciones y búsquedas",
+   "momento": "Al liquidar la excavación, sobre la instantánea tomada al iniciarla",
+   "acum": "Suma en pp con preparacion_fosiles_1 (+10/+5 pp) antes de multiplicar por la orientación",
+   "tope": "Huella ≤ 0,85; garra ≤ 0,35 tras la orientación",
+   "red": "Ninguno (probabilidad)",
+   "dep": "Excavación",
+   "hook": "app.js:3923 collectExcavation (`track`, `claw`) [C]",
+   "prueba": "AT6-05",
+   "comp": "Fragmentos: no; huellas y garras: sí",
+   "res": "Huella 0,40 → 0,42; garra 0,145 → 0,155 en Columbia Británica",
+   "id": "EF-05"
+  },
+  {
+   "pieza": "advanced_expedition_coat",
+   "efecto": "+10 pp en la tirada de evidencia de modalidades científicas",
+   "magnitud": 0.1,
+   "unidad": "puntos porcentuales",
+   "accion": "Tirada de evidencia de Estudio local y Gran expedición (60 → 70 % en la variante L3 de E.6)",
+   "excl": "Máximo de evidencias por especie; relictos; hallazgos extraordinarios",
+   "momento": "Instantánea al programar la actividad",
+   "acum": "Suma en pp con investigaciones de evidencia",
+   "tope": "Tirada ≤ 80 %",
+   "red": "Ninguno",
+   "dep": "Modalidad científica; la variante L3 no está decidida",
+   "hook": "recompensas de E.6 (recompensas.md, variante L3) [E]",
+   "prueba": "AT6-06",
+   "comp": "Evidencias",
+   "res": "+10 pp de oferta; la realizada nunca supera el máximo por especie",
+   "id": "EF-06"
+  },
+  {
+   "pieza": "museum_medallion",
+   "efecto": "Sin cambio: +10 % ingreso del Museo (conserva)",
+   "magnitud": 0.1,
+   "unidad": "relativo aditivo",
+   "accion": "museumRate()",
+   "excl": "—",
+   "momento": "Continuo",
+   "acum": "Aditivo dentro del multiplicador del Museo",
+   "tope": "El del Museo",
+   "red": "—",
+   "dep": "—",
+   "hook": "app.js:4462 [C]",
+   "prueba": "AT6-07",
+   "comp": "—",
+   "res": "Conserva el valor actual",
+   "id": "EF-07"
+  }
+ ],
+ "effectScope": [
+  {
+   "efecto": "EF-01",
+   "afecta": "Búsqueda manual: tirada de hallazgo ambiental (0,03 → 0,04)",
+   "excluye": "Búsqueda automática; relictos; coleccionables extraordinarios; hallazgos de expedición",
+   "momento": "En cada búsqueda manual, al calcular la probabilidad",
+   "funcion": "mec03-collect.js:19 (ambiental.manual) [C]",
+   "componentes": "Coleccionables ambientales de campo"
+  },
+  {
+   "efecto": "EF-02",
+   "afecta": "Tirada manual de alimentación (12 → 14 %; con «Conducta» de E.5B 15 → 17 %)",
+   "excluye": "Búsqueda automática; evidencias ya registradas",
+   "momento": "En cada búsqueda manual",
+   "funcion": "Tirada de alimentación de E.5B [E]; localizar en E.8 (parametrizada en integracion.md)",
+   "componentes": "Evidencias de alimentación"
+  },
+  {
+   "efecto": "EF-03",
+   "afecta": "Reserva de Campaña extendida, Expedición nocturna, Travesía de largo recorrido y Gran expedición científica",
+   "excluye": "Salida breve; Estudio local; costes en conocimiento; materiales; Caravana; excavaciones",
+   "momento": "Al reservar recursos (se fija; no se reajusta)",
+   "funcion": "Coste de reserva de modalidades E.6 (mod_extendida…mod_gran en modalidades.json) [E]",
+   "componentes": "Libras"
+  },
+  {
+   "efecto": "EF-04",
+   "afecta": "startExcavation(): duración en cualquier modalidad y orientación; prospecciones documentales",
+   "excluye": "Expediciones; Estudio local; Caravana; Taller; la duración ya fijada de actividades en curso",
+   "momento": "Al iniciar o programar la actividad (instantánea)",
+   "funcion": "app.js:3908 startExcavation; mec02-camp.js (modalidades) [C]",
+   "componentes": "Tiempo"
+  },
+  {
+   "efecto": "EF-05",
+   "afecta": "Probabilidad de huella y de garra en collectExcavation() antes de la orientación",
+   "excluye": "Cráneo (nunca); diente; ámbar; hallazgos previos a Norteamérica; expediciones y búsquedas",
+   "momento": "Al liquidar la excavación, sobre la instantánea tomada al iniciarla",
+   "funcion": "app.js:3923 collectExcavation (`track`, `claw`) [C]",
+   "componentes": "Fragmentos: no; huellas y garras: sí"
+  },
+  {
+   "efecto": "EF-06",
+   "afecta": "Tirada de evidencia de Estudio local y Gran expedición (60 → 70 % en la variante L3 de E.6)",
+   "excluye": "Máximo de evidencias por especie; relictos; hallazgos extraordinarios",
+   "momento": "Instantánea al programar la actividad",
+   "funcion": "recompensas de E.6 (recompensas.md, variante L3) [E]",
+   "componentes": "Evidencias"
+  },
+  {
+   "efecto": "EF-07",
+   "afecta": "museumRate()",
+   "excluye": "—",
+   "momento": "Continuo",
+   "funcion": "app.js:4462 [C]",
+   "componentes": "—"
+  }
+ ],
+ "stackingRules": {
+  "prendas": "Una sola prenda en Torso",
+  "mismo_parametro": "Los bonos del mismo parámetro y ámbito se suman dentro de su grupo (equipo; investigación; artefactos)",
+  "entre_ambitos": "Nunca se suman porcentajes de ámbitos distintos",
+  "grupos": "Tres grupos como máximo se combinan por producto: equipo, investigación, artefactos; cada grupo se limita antes",
+  "instantanea": "Descuentos al reservar; beneficios de resultado en instantánea al iniciar o programar"
+ },
+ "limits": [
+  {
+   "id": "prob_encuentro",
+   "parametro": "Probabilidad de encuentro",
+   "limite": "≤ 0,96 (histórico)",
+   "origen": "Existente [C]"
+  },
+  {
+   "id": "desc_coste",
+   "parametro": "Descuento total de coste en libras",
+   "limite": "≤ 30 %",
+   "origen": "Evita costes triviales; propuesta [H]"
+  },
+  {
+   "id": "red_duracion",
+   "parametro": "Reducción total de duración",
+   "limite": "≤ 30 % (el globo celeste suma −10 % propio)",
+   "origen": "Propuesta [H]"
+  },
+  {
+   "id": "huella",
+   "parametro": "Probabilidad de huella tras orientación",
+   "limite": "≤ 0,85",
+   "origen": "Propuesta [H]"
+  },
+  {
+   "id": "garra",
+   "parametro": "Probabilidad de garra tras orientación",
+   "limite": "≤ 0,35",
+   "origen": "Propuesta [H]"
+  },
+  {
+   "id": "craneo",
+   "parametro": "Probabilidad de cráneo por excavación",
+   "limite": "≤ 0,08 y sin ningún bono de equipo",
+   "origen": "Garantía de no determinismo [H]"
+  },
+  {
+   "id": "evidencia",
+   "parametro": "Tirada de evidencia",
+   "limite": "≤ 80 %",
+   "origen": "Propuesta [H]"
+  },
+  {
+   "id": "ambiental",
+   "parametro": "Hallazgo ambiental manual",
+   "limite": "≤ 0,08",
+   "origen": "Propuesta [H]"
+  },
+  {
+   "id": "museo",
+   "parametro": "Bono de ingreso del Museo",
+   "limite": "Aditivo dentro del multiplicador del Museo; el de D.5 ≤ +10 %",
+   "origen": "D.5 [H]"
+  }
+ ],
+ "migrationRules": [
+  {
+   "caso": "Partidas sin prendas",
+   "estado_actual": "`state.equipment.torso` = null y ninguna prenda en `inventory`",
+   "tratamiento": "No hay nada que migrar: los marcadores no son fabricables hoy"
+  },
+  {
+   "caso": "Objetos históricos fabricados",
+   "estado_actual": "12 equipables conservan id, receta, efecto",
+   "tratamiento": "Sin cambio"
+  },
+  {
+   "caso": "Equipo ya equipado",
+   "estado_actual": "`state.equipment[slot]`",
+   "tratamiento": "Se conserva; ninguna ranura cambia de nombre ni de orden"
+  },
+  {
+   "caso": "Objetos clave",
+   "estado_actual": "brass_compass, oceanic_quadrant, field_telescope, scholar_hat, polar_coat",
+   "tratamiento": "Sin cambio; no se añaden prendas a `CONTINENT_RULES3300`"
+  },
+  {
+   "caso": "Nodos n_equip_1…4 comprados en la rama experimental",
+   "estado_actual": "Compra con la semántica de E.5B (bonos a objetos existentes)",
+   "tratamiento": "El id se reutiliza: hereda la compra sin cobro ni pago retroactivo (regla de E.5B); el bono sustituto se retira y se concede la receta; ninguna partida de producción lo tiene"
+  },
+  {
+   "caso": "Intercambio de etapa de dos prendas",
+   "estado_actual": "n_equip_3 abre la casaca y n_equip_4 el abrigo (antes al revés en D.3)",
+   "tratamiento": "Solo configuración; sin efecto en partidas porque no se implementó"
+  },
+  {
+   "caso": "Efectos al cargar partida",
+   "estado_actual": "Los descuentos y las instantáneas están en la actividad",
+   "tratamiento": "Una actividad reservada antes de la actualización conserva su coste y su resultado"
+  },
+  {
+   "caso": "Pieza retirada",
+   "estado_actual": "`equipItem` y 7803 ya desequipan si la cantidad llega a 0",
+   "tratamiento": "Se conserva"
+  },
+  {
+   "caso": "Apariencias",
+   "estado_actual": "Futuras",
+   "tratamiento": "Una apariencia es un campo aparte (`skin`) sin efectos"
+  }
+ ],
+ "activities": [
+  "Expedición breve",
+  "Estudio local",
+  "Campaña extendida",
+  "Expedición nocturna",
+  "Travesía de largo recorrido",
+  "Gran expedición científica",
+  "Caravana",
+  "Excavaciones",
+  "Prospecciones",
+  "Taller"
+ ],
+ "matrizActividades": {
+  "binoculars": {},
+  "field_telescope": {},
+  "brass_compass": {
+   "Expedición breve": "K +4 % (clásicas)"
+  },
+  "sturdy_pack": {
+   "Expedición breve": "Botín +3 pp"
+  },
+  "field_hat": {},
+  "scholar_hat": {},
+  "feather_cap": {
+   "Expedición breve": "Botín +6 pp"
+  },
+  "rain_hood": {},
+  "amulet": {},
+  "amber_charm": {},
+  "shell_necklace": {
+   "Expedición breve": "Premio +5 %",
+   "Estudio local": "Retorno £ ×1,05 (E.6)",
+   "Campaña extendida": "Retorno £ ×1,05 (E.6)",
+   "Expedición nocturna": "Retorno £ ×1,05 (E.6)",
+   "Travesía de largo recorrido": "Retorno £ ×1,05 (E.6)",
+   "Gran expedición científica": "Retorno £ ×1,05 (E.6)"
+  },
+  "museum_medallion": {},
+  "naturalist_vest": {},
+  "exploration_jacket": {
+   "Campaña extendida": "Coste £ −10 %",
+   "Expedición nocturna": "Coste £ −10 %",
+   "Travesía de largo recorrido": "Coste £ −10 %",
+   "Gran expedición científica": "Coste £ −10 %"
+  },
+  "advanced_expedition_coat": {
+   "Estudio local": "Evidencia +10 pp",
+   "Gran expedición científica": "Evidencia +10 pp"
+  },
+  "waterproof_coat": {
+   "Excavaciones": "Duración −10 %; huella +2 pp, garra +1 pp",
+   "Prospecciones": "Duración −10 %"
+  }
+ },
+ "paleontologia": [
+  {
+   "yacimiento": "canadian_rocks",
+   "combinacion": "Sin ayudas",
+   "huella": 0.402,
+   "garra": 0.145,
+   "craneo": 0.035,
+   "excavaciones_por_craneo": 29
+  },
+  {
+   "yacimiento": "canadian_rocks",
+   "combinacion": "Laboratorio de fósiles",
+   "huella": 0.502,
+   "garra": 0.195,
+   "craneo": 0.035,
+   "excavaciones_por_craneo": 29
+  },
+  {
+   "yacimiento": "canadian_rocks",
+   "combinacion": "Laboratorio + Abrigo",
+   "huella": 0.522,
+   "garra": 0.205,
+   "craneo": 0.035,
+   "excavaciones_por_craneo": 29
+  },
+  {
+   "yacimiento": "canadian_rocks",
+   "combinacion": "Laboratorio + Abrigo + Levantamiento de huellas",
+   "huella": 0.85,
+   "garra": 0.164,
+   "craneo": 0.035,
+   "excavaciones_por_craneo": 29
+  },
+  {
+   "yacimiento": "canadian_rocks",
+   "combinacion": "Laboratorio + Abrigo + Extracción de garras",
+   "huella": 0.522,
+   "garra": 0.35,
+   "craneo": 0.035,
+   "excavaciones_por_craneo": 29
+  },
+  {
+   "yacimiento": "canadian_rocks",
+   "combinacion": "Laboratorio + Abrigo + Prospección craneal",
+   "huella": 0.417,
+   "garra": 0.164,
+   "craneo": 0.07,
+   "excavaciones_por_craneo": 14
+  },
+  {
+   "yacimiento": "namib_rocks",
+   "combinacion": "Sin ayudas",
+   "huella": 0.281,
+   "garra": 0.145,
+   "craneo": 0.025,
+   "excavaciones_por_craneo": 40
+  },
+  {
+   "yacimiento": "namib_rocks",
+   "combinacion": "Laboratorio de fósiles",
+   "huella": 0.381,
+   "garra": 0.195,
+   "craneo": 0.025,
+   "excavaciones_por_craneo": 40
+  },
+  {
+   "yacimiento": "namib_rocks",
+   "combinacion": "Laboratorio + Abrigo",
+   "huella": 0.401,
+   "garra": 0.205,
+   "craneo": 0.025,
+   "excavaciones_por_craneo": 40
+  },
+  {
+   "yacimiento": "namib_rocks",
+   "combinacion": "Laboratorio + Abrigo + Levantamiento de huellas",
+   "huella": 0.721,
+   "garra": 0.164,
+   "craneo": 0.025,
+   "excavaciones_por_craneo": 40
+  },
+  {
+   "yacimiento": "namib_rocks",
+   "combinacion": "Laboratorio + Abrigo + Extracción de garras",
+   "huella": 0.401,
+   "garra": 0.35,
+   "craneo": 0.025,
+   "excavaciones_por_craneo": 40
+  },
+  {
+   "yacimiento": "namib_rocks",
+   "combinacion": "Laboratorio + Abrigo + Prospección craneal",
+   "huella": 0.32,
+   "garra": 0.164,
+   "craneo": 0.05,
+   "excavaciones_por_craneo": 20
+  },
+  {
+   "yacimiento": "british_cliffs",
+   "combinacion": "Sin ayudas",
+   "huella": 0.213,
+   "garra": 0.035,
+   "craneo": 0.004,
+   "excavaciones_por_craneo": 250
+  },
+  {
+   "yacimiento": "british_cliffs",
+   "combinacion": "Laboratorio de fósiles",
+   "huella": 0.313,
+   "garra": 0.085,
+   "craneo": 0.004,
+   "excavaciones_por_craneo": 250
+  },
+  {
+   "yacimiento": "british_cliffs",
+   "combinacion": "Laboratorio + Abrigo",
+   "huella": 0.333,
+   "garra": 0.095,
+   "craneo": 0.004,
+   "excavaciones_por_craneo": 250
+  },
+  {
+   "yacimiento": "british_cliffs",
+   "combinacion": "Laboratorio + Abrigo + Levantamiento de huellas",
+   "huella": 0.599,
+   "garra": 0.076,
+   "craneo": 0.004,
+   "excavaciones_por_craneo": 250
+  },
+  {
+   "yacimiento": "british_cliffs",
+   "combinacion": "Laboratorio + Abrigo + Extracción de garras",
+   "huella": 0.333,
+   "garra": 0.189,
+   "craneo": 0.004,
+   "excavaciones_por_craneo": 250
+  },
+  {
+   "yacimiento": "british_cliffs",
+   "combinacion": "Laboratorio + Abrigo + Prospección craneal",
+   "huella": 0.266,
+   "garra": 0.076,
+   "craneo": 0.008,
+   "excavaciones_por_craneo": 125
+  }
+ ],
+ "escenarios": [
+  {
+   "id": "S1",
+   "nombre": "Equipo histórico",
+   "contenido": "Solo los 12 equipables reales y sus efectos tal cual; Torso vacío; sin n_equip_1…4."
+  },
+  {
+   "id": "S2",
+   "nombre": "Equipo corregido",
+   "contenido": "S1 + correcciones documentales (alcance real de gorro y morral) + equivalencia de textos; sin prendas."
+  },
+  {
+   "id": "S3",
+   "nombre": "Cuatro prendas nuevas",
+   "contenido": "S2 + las cuatro prendas con un solo Torso equipado según actividad."
+  },
+  {
+   "id": "S4",
+   "nombre": "Especialización completa",
+   "contenido": "S3 con la mejor carga por actividad (cambiando de equipo entre actividades)."
+  },
+  {
+   "id": "S5",
+   "nombre": "Configuración equilibrada",
+   "contenido": "S3 con topes comunes (doc 7) y el ajuste que indique S4."
+  }
+ ],
+ "medir": [
+  "Adquisición por etapa",
+  "Utilización real (tiempo equipado)",
+  "Preferencia por objetos",
+  "Objetos dominantes",
+  "Materiales consumidos",
+  "Ahorro de tiempo",
+  "Ahorro de recursos",
+  "Producción pasiva",
+  "Rendimiento de expediciones",
+  "Rendimiento paleontológico",
+  "Efecto económico",
+  "Impacto en la progresión territorial"
+ ],
+ "pruebas": [
+  {
+   "id": "AT6-01",
+   "area": "EF-01",
+   "dado": "Chaleco equipado",
+   "cuando": "Búsqueda manual",
+   "entonces": "Probabilidad ambiental 0,04; en automática 0,0075"
+  },
+  {
+   "id": "AT6-02",
+   "area": "EF-02",
+   "dado": "Chaleco equipado",
+   "cuando": "Búsqueda manual con alimentación pendiente",
+   "entonces": "Tirada de alimentación +2 pp; sin cambio en automática"
+  },
+  {
+   "id": "AT6-03",
+   "area": "EF-03",
+   "dado": "Chaqueta equipada",
+   "cuando": "Reservar Campaña extendida",
+   "entonces": "Coste £450; Estudio local y Salida breve sin cambio"
+  },
+  {
+   "id": "AT6-04",
+   "area": "EF-04",
+   "dado": "Abrigo equipado",
+   "cuando": "Iniciar excavación profunda de 1 h",
+   "entonces": "Duración 54 min; la duración queda fijada"
+  },
+  {
+   "id": "AT6-05",
+   "area": "EF-05",
+   "dado": "Abrigo equipado y orientación de huellas",
+   "cuando": "Liquidar 10.000 excavaciones sintéticas",
+   "entonces": "Huella ≤ 0,85; cráneo idéntico al sin abrigo"
+  },
+  {
+   "id": "AT6-06",
+   "area": "EF-06",
+   "dado": "Casaca equipada",
+   "cuando": "Programar un Estudio local científico",
+   "entonces": "Tirada de evidencia +10 pp; nunca se supera el máximo por especie"
+  },
+  {
+   "id": "AT6-07",
+   "area": "EF-07",
+   "dado": "Medallón equipado",
+   "cuando": "Calcular museumRate",
+   "entonces": "Sin cambio respecto al motor"
+  },
+  {
+   "id": "AT6-08",
+   "area": "Ranuras",
+   "dado": "Cualquier estado",
+   "cuando": "Abrir el equipo",
+   "entonces": "Cuatro ranuras: Cabeza, Torso, Instrumento, Colgante"
+  },
+  {
+   "id": "AT6-09",
+   "area": "Ranuras",
+   "dado": "Ranura Torso vacía",
+   "cuando": "Pulsar la ranura",
+   "entonces": "Muestra las prendas en posesión o el mensaje de que no se posee ninguna"
+  },
+  {
+   "id": "AT6-10",
+   "area": "Ranuras",
+   "dado": "Prenda sin posesión",
+   "cuando": "Intentar equipar",
+   "entonces": "Rechazado; sin cambios"
+  },
+  {
+   "id": "AT6-11",
+   "area": "Bolsa/Equipo",
+   "dado": "Pestañas Bolsa y Equipo",
+   "cuando": "Navegar",
+   "entonces": "Siguen separadas"
+  },
+  {
+   "id": "AT6-12",
+   "area": "Instantánea",
+   "dado": "Chaqueta equipada y actividad reservada",
+   "cuando": "Cambiar de prenda a mitad",
+   "entonces": "El coste comprometido no cambia"
+  },
+  {
+   "id": "AT6-13",
+   "area": "Instantánea",
+   "dado": "Abrigo equipado al iniciar excavación",
+   "cuando": "Quitar el abrigo antes de recoger",
+   "entonces": "La duración y las probabilidades capturadas se mantienen"
+  },
+  {
+   "id": "AT6-14",
+   "area": "Instantánea",
+   "dado": "Actividad terminada sin informe procesado",
+   "cuando": "Cambiar equipo y procesar",
+   "entonces": "El informe usa la instantánea; no hay repetición de tirada"
+  },
+  {
+   "id": "AT6-15",
+   "area": "Desconexión",
+   "dado": "Jugador ausente con actividad programada",
+   "cuando": "Volver",
+   "entonces": "Se liquida con la instantánea; no con el equipo actual"
+  },
+  {
+   "id": "AT6-16",
+   "area": "Desconexión",
+   "dado": "Actividad en cola",
+   "cuando": "Cambiar equipo",
+   "entonces": "Las programadas conservan su instantánea; las nuevas toman el equipo nuevo"
+  },
+  {
+   "id": "AT6-17",
+   "area": "Topes",
+   "dado": "Descuento de investigación −20 % + chaqueta −10 %",
+   "cuando": "Reservar",
+   "entonces": "Descuento total 30 % (suma aditiva)"
+  },
+  {
+   "id": "AT6-18",
+   "area": "Topes",
+   "dado": "Reducción de duración de investigaciones −25 % + abrigo −10 %",
+   "cuando": "Iniciar excavación",
+   "entonces": "Reducción total 30 %; mínimo 30 s"
+  },
+  {
+   "id": "AT6-19",
+   "area": "Paleontología",
+   "dado": "Cualquier combinación de D.5 y equipo",
+   "cuando": "Liquidar excavaciones",
+   "entonces": "Cráneo sin bono de equipo y ≤ 0,08"
+  },
+  {
+   "id": "AT6-20",
+   "area": "Paleontología",
+   "dado": "Antes de Norteamérica",
+   "cuando": "Obtener hallazgos tempranos",
+   "entonces": "Tasas de E.5B intactas; el abrigo no está disponible"
+  },
+  {
+   "id": "AT6-21",
+   "area": "Paleontología",
+   "dado": "Abrigo equipado",
+   "cuando": "Liquidar excavación",
+   "entonces": "Ningún cambio en fragmentos, dientes ni ámbar"
+  },
+  {
+   "id": "AT6-22",
+   "area": "Recetas",
+   "dado": "Cada prenda",
+   "cuando": "Fabricar con inventario justo",
+   "entonces": "Consume exactamente la receta; no consume equipables"
+  },
+  {
+   "id": "AT6-23",
+   "area": "Recetas",
+   "dado": "Casaca",
+   "cuando": "Fabricar",
+   "entonces": "Consume Carta estelar y Espejo ya fabricados"
+  },
+  {
+   "id": "AT6-24",
+   "area": "Recetas",
+   "dado": "Cualquier prenda",
+   "cuando": "Verificar",
+   "entonces": "No exige cráneos, ámbar, garras ni piedras de ranura clave"
+  },
+  {
+   "id": "AT6-25",
+   "area": "Dependencias",
+   "dado": "Ingredientes de prendas",
+   "cuando": "Revisar",
+   "entonces": "Ninguno requiere equipo para obtenerlo"
+  },
+  {
+   "id": "AT6-26",
+   "area": "Objetos clave",
+   "dado": "Abrigo polar y preparaciones",
+   "cuando": "Fabricar una prenda",
+   "entonces": "No se modifica ninguno; polos_1 sin cambio"
+  },
+  {
+   "id": "AT6-27",
+   "area": "Migración",
+   "dado": "Partida anterior sin prendas",
+   "cuando": "Cargar",
+   "entonces": "Sin errores; torso null"
+  },
+  {
+   "id": "AT6-28",
+   "area": "Migración",
+   "dado": "n_equip_1…4 comprados en la rama experimental",
+   "cuando": "Cargar",
+   "entonces": "Se hereda la compra; sin cobro ni pago"
+  },
+  {
+   "id": "AT6-29",
+   "area": "Interfaz",
+   "dado": "Ficha de prenda",
+   "cuando": "Abrir",
+   "entonces": "Efecto concreto, magnitud, alcance y faltantes"
+  },
+  {
+   "id": "AT6-30",
+   "area": "Interfaz",
+   "dado": "Ficha de dos objetos de la misma ranura",
+   "cuando": "Comparar",
+   "entonces": "Muestra ambos efectos y la diferencia"
+  },
+  {
+   "id": "AT6-31",
+   "area": "Interfaz",
+   "dado": "Móvil",
+   "cuando": "Abrir ficha",
+   "entonces": "Cabe en una pantalla sin desplazamiento horizontal"
+  },
+  {
+   "id": "AT6-32",
+   "area": "Cosmética",
+   "dado": "Apariencia alternativa",
+   "cuando": "Equipar",
+   "entonces": "Atributos idénticos"
+  },
+  {
+   "id": "AT6-33",
+   "area": "Monetización",
+   "dado": "Cualquier prenda",
+   "cuando": "Revisar",
+   "entonces": "Ninguna exclusiva de pago; sin tienda ni precios"
+  },
+  {
+   "id": "AT6-34",
+   "area": "Regresión",
+   "dado": "Sin prendas fabricadas",
+   "cuando": "Jugar",
+   "entonces": "Idéntico al motor actual"
+  },
+  {
+   "id": "AT6-35",
+   "area": "Efectos",
+   "dado": "Prismáticos y catalejo",
+   "cuando": "Equipar",
+   "entonces": "El catalejo sustituye, no suma"
+  },
+  {
+   "id": "AT6-36",
+   "area": "Efectos",
+   "dado": "Gorro y morral",
+   "cuando": "Botín clásico",
+   "entonces": "+0,09 de probabilidad en total; sin cambios en E.6 hasta decidir D6-07"
+  }
+ ]
+}

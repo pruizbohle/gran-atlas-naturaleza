@@ -1,0 +1,355 @@
+{
+ "binoculars": {
+  "name": "Prismáticos de viaje",
+  "slot": "instrument",
+  "kind": "equip",
+  "bonus": "+12 % relativo de probabilidad de encuentro manual",
+  "recipe": {
+   "polished_lens": 2,
+   "map_fragment": 1
+  },
+  "extra": []
+ },
+ "brass_compass": {
+  "name": "Brújula de latón",
+  "slot": "instrument",
+  "kind": "equip",
+  "bonus": "+4 % de conocimiento de expediciones (redondeado)",
+  "recipe": {
+   "ancient_coin": 1,
+   "map_fragment": 1
+  },
+  "extra": []
+ },
+ "sturdy_pack": {
+  "name": "Morral reforzado",
+  "slot": "instrument",
+  "kind": "equip",
+  "bonus": "+3 puntos porcentuales de probabilidad de botín de expedición",
+  "recipe": {
+   "animal_trace": 2,
+   "beaver_tail_scale": 1
+  },
+  "extra": []
+ },
+ "field_hat": {
+  "name": "Sombrero de naturalista",
+  "slot": "hat",
+  "kind": "equip",
+  "bonus": "+10 % de conocimiento por búsquedas",
+  "recipe": {
+   "pressed_flower": 2,
+   "parchment_scrap": 2
+  },
+  "extra": []
+ },
+ "feather_cap": {
+  "name": "Gorro emplumado",
+  "slot": "hat",
+  "kind": "equip",
+  "bonus": "+6 puntos porcentuales de probabilidad de botín de expedición",
+  "recipe": {
+   "owl_feather": 2,
+   "pressed_flower": 1
+  },
+  "extra": []
+ },
+ "rain_hood": {
+  "name": "Capucha impermeable",
+  "slot": "hat",
+  "kind": "equip",
+  "bonus": "+5 % relativo de probabilidad de encuentro automático",
+  "recipe": {
+   "pressed_flower": 1,
+   "animal_trace": 1
+  },
+  "extra": []
+ },
+ "amulet": {
+  "name": "Colgante del explorador",
+  "slot": "necklace",
+  "kind": "equip",
+  "bonus": "+8 % relativo de probabilidad de encuentro automático",
+  "recipe": {
+   "ancient_coin": 1,
+   "otter_whisker": 1
+  },
+  "extra": []
+ },
+ "amber_charm": {
+  "name": "Amuleto de ámbar",
+  "slot": "necklace",
+  "kind": "equip",
+  "bonus": "+5 % relativo sobre la subvención base",
+  "recipe": {
+   "pressed_flower": 1,
+   "wolf_tooth": 1
+  },
+  "extra": []
+ },
+ "shell_necklace": {
+  "name": "Collar de conchas",
+  "slot": "necklace",
+  "kind": "equip",
+  "bonus": "+5 % de libras recibidas en expediciones",
+  "recipe": {
+   "ancient_coin": 1,
+   "fossil_fragment": 1
+  },
+  "extra": []
+ },
+ "asia_map": {
+  "name": "Mapa de Asia",
+  "slot": null,
+  "kind": "voyage",
+  "bonus": "Mapa ensamblado para futuras exploraciones",
+  "recipe": {
+   "asia_map_piece": 10
+  },
+  "extra": []
+ },
+ "africa_map": {
+  "name": "Mapa de África",
+  "slot": null,
+  "kind": "voyage",
+  "bonus": "Cartografía requerida en investigación de África",
+  "recipe": {
+   "africa_map_piece": 10
+  },
+  "extra": []
+ },
+ "north_america_map": {
+  "name": "Mapa de Norteamérica",
+  "slot": null,
+  "kind": "voyage",
+  "bonus": "Mapa para investigar el acceso a Norteamérica",
+  "recipe": {
+   "north_america_map_piece": 8
+  },
+  "extra": []
+ },
+ "oceanic_quadrant": {
+  "name": "Cuadrante transatlántico",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "Artefacto necesario para investigar el Nuevo Mundo",
+  "recipe": {
+   "brass_shard": 3,
+   "polished_lens": 2,
+   "map_fragment": 2,
+   "parchment_scrap": 1
+  },
+  "extra": []
+ },
+ "brass_shard": {
+  "name": "Pieza de latón antiguo",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "Material histórico hallado en viajes",
+  "extra": []
+ },
+ "old_ink": {
+  "name": "Tintero antiguo",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "Material de encuadernación",
+  "extra": []
+ },
+ "carved_wood": {
+  "name": "Madera tallada",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "Material de montaje histórico",
+  "extra": []
+ },
+ "field_telescope": {
+  "name": "Catalejo de precisión",
+  "slot": "instrument",
+  "kind": "equip",
+  "bonus": "+24 % relativo de encuentro manual (sustituye el bono de prismáticos)",
+  "recipe": {
+   "binoculars": 1,
+   "polished_lens": 2,
+   "brass_shard": 2,
+   "parchment_scrap": 2
+  },
+  "extra": []
+ },
+ "scholar_hat": {
+  "name": "Sombrero académico",
+  "slot": "hat",
+  "kind": "equip",
+  "bonus": "+20 % de conocimiento por búsqueda",
+  "recipe": {
+   "field_hat": 1,
+   "feather_cap": 1,
+   "old_ink": 1,
+   "pressed_flower": 3
+  },
+  "extra": []
+ },
+ "museum_medallion": {
+  "name": "Medallón de ámbar",
+  "slot": "necklace",
+  "kind": "equip",
+  "bonus": "+10 % de ingresos de las muestras expuestas en el Museo",
+  "recipe": {
+   "amulet": 1,
+   "fossil_amber": 1,
+   "river_pearl": 1,
+   "brass_shard": 1
+  },
+  "extra": []
+ },
+ "polar_coat": {
+  "name": "Abrigo de expedición polar",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "Preparación permanente para expediciones frías",
+  "recipe": {
+   "rain_hood": 1,
+   "sturdy_pack": 1,
+   "carved_wood": 3,
+   "parchment_scrap": 2
+  },
+  "extra": []
+ },
+ "sounding_kit": {
+  "name": "Equipo de sondeo y muestreo",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "Habilita red de columna, draga y examen indirecto de muestras profundas",
+  "recipe": {
+   "brass_shard": 4,
+   "carved_wood": 4,
+   "parchment_scrap": 3,
+   "sturdy_pack": 1
+  },
+  "extra": []
+ },
+ "south_america_map": {
+  "name": "Mapa de Sudamérica",
+  "slot": null,
+  "kind": "voyage",
+  "bonus": "Cartografía permanente de Sudamérica; no se consume al abrir regiones",
+  "recipe": {
+   "south_america_map_piece": 10
+  },
+  "extra": []
+ },
+ "oceania_map": {
+  "name": "Mapa de Oceanía",
+  "slot": null,
+  "kind": "voyage",
+  "bonus": "Cartografía permanente de Oceanía; no se consume al abrir regiones",
+  "recipe": {
+   "oceania_map_piece": 10
+  },
+  "extra": []
+ },
+ "polar_map": {
+  "name": "Mapa de regiones polares",
+  "slot": null,
+  "kind": "voyage",
+  "bonus": "Cartografía permanente de regiones polares; no se consume al abrir regiones",
+  "recipe": {
+   "polar_map_piece": 8
+  },
+  "extra": []
+ },
+ "world_map": {
+  "name": "Mapamundi",
+  "slot": null,
+  "kind": "voyage",
+  "bonus": "Unión documental permanente de seis mapas; conserva los originales",
+  "recipe": {
+   "asia_map": 1,
+   "africa_map": 1,
+   "north_america_map": 1,
+   "south_america_map": 1,
+   "oceania_map": 1,
+   "polar_map": 1
+  },
+  "extra": [
+   "preserveInputs"
+  ]
+ },
+ "engranaje": {
+  "name": "Engranaje de latón",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "BETA · Material de artefactos · Se fabrica en el Taller",
+  "recipe": {
+   "brass_shard": 2
+  },
+  "extra": [
+   "minWorkshop"
+  ]
+ },
+ "espejo": {
+  "name": "Espejo pulido",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "BETA · Material de artefactos · Se fabrica en el Taller",
+  "recipe": {
+   "polished_lens": 1,
+   "brass_shard": 1
+  },
+  "extra": [
+   "minWorkshop"
+  ]
+ },
+ "carta_estelar": {
+  "name": "Carta estelar",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "BETA · Material de artefactos · Se fabrica en el Taller",
+  "recipe": {
+   "parchment_scrap": 1,
+   "old_ink": 1
+  },
+  "extra": [
+   "minWorkshop"
+  ]
+ },
+ "placa_daguerrotipo": {
+  "name": "Placa de daguerrotipo",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "BETA · Material de artefactos · Se fabrica en el Taller",
+  "recipe": {
+   "brass_shard": 1,
+   "polished_lens": 1
+  },
+  "extra": [
+   "minWorkshop"
+  ]
+ },
+ "modulo_luminoso": {
+  "name": "Módulo luminoso",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "BETA · Material de artefactos · Se fabrica en el Taller",
+  "recipe": {
+   "polished_lens": 1,
+   "brass_shard": 1,
+   "carved_wood": 1
+  },
+  "extra": [
+   "minWorkshop"
+  ]
+ },
+ "componente_electrico": {
+  "name": "Componente eléctrico",
+  "slot": null,
+  "kind": "artifact_material",
+  "bonus": "BETA · Material de artefactos · Se fabrica en el Taller",
+  "recipe": {
+   "brass_shard": 2,
+   "river_pebble": 1
+  },
+  "extra": [
+   "minWorkshop"
+  ]
+ }
+}
