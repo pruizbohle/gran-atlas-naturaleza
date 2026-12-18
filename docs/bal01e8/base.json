@@ -1,0 +1,23 @@
+[
+ {
+  "instrument": null,
+  "hat": null,
+  "necklace": null,
+  "torso": null,
+  "manual": 0.5,
+  "auto": 0.4142,
+  "Kmanual": 4,
+  "Kauto": 2.4142,
+  "ambient": 0.03,
+  "feed": 0.12,
+  "loot": 35,
+  "classicK": 25,
+  "classicGBP": 65,
+  "grant": 40,
+  "museum": 0.24,
+  "localEvidence": 0.6,
+  "returnGBP": 3150,
+  "costGBP": 4658,
+  "digGBP": 750
+ }
+]

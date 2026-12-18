@@ -1,0 +1,73 @@
+[
+ {
+  "id": "binoculars",
+  "manual": 0.06,
+  "Kmanual": 0.12
+ },
+ {
+  "id": "field_telescope",
+  "manual": 0.12,
+  "Kmanual": 0.24
+ },
+ {
+  "id": "brass_compass",
+  "classicK": 1
+ },
+ {
+  "id": "sturdy_pack",
+  "loot": 3
+ },
+ {
+  "id": "field_hat",
+  "Kmanual": 0.5
+ },
+ {
+  "id": "scholar_hat",
+  "Kmanual": 1,
+  "Kauto": 0.4142
+ },
+ {
+  "id": "feather_cap",
+  "loot": 6
+ },
+ {
+  "id": "rain_hood",
+  "auto": 0.019,
+  "Kauto": 0.019
+ },
+ {
+  "id": "amulet",
+  "auto": 0.0304,
+  "Kauto": 0.0304
+ },
+ {
+  "id": "amber_charm",
+  "grant": 2
+ },
+ {
+  "id": "shell_necklace",
+  "classicGBP": 3,
+  "returnGBP": 158
+ },
+ {
+  "id": "museum_medallion",
+  "museum": 0.024
+ },
+ {
+  "id": "naturalist_vest",
+  "ambient": 0.01,
+  "feed": 0.02
+ },
+ {
+  "id": "exploration_jacket",
+  "costGBP": -460
+ },
+ {
+  "id": "advanced_expedition_coat",
+  "localEvidence": 0.1
+ },
+ {
+  "id": "waterproof_coat",
+  "digGBP": -37
+ }
+]

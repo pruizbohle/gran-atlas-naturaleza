@@ -1,7 +1,8 @@
 'use strict';
 const assert=require('assert/strict'),G=require('./e8-gear.cjs'),P=require('./e7-levels.cjs');
 const {settle}=require('./e7-museum.cjs'),{random}=require('./e6-native.cjs');
-const {d,vest,jacket,science,coat}=G;
+const {vest,jacket,science,coat}=G;
+const config=require('../docs/bal01e8/configuracion.json');
 const tables=structuredClone(P.targets),corrections=[];
 for(const [curve,table] of Object.entries(tables)){
  for(const key of ['oviraptor','pteranodon','quetzalcoatlus']){
@@ -17,10 +18,12 @@ for(const [curve,table] of Object.entries(tables)){
   }
  }
 }
-const discount=(base,other,bonus)=>Math.ceil(base*(1-Math.min(.3,other+bonus))-1e-8);
+const discount=(base,other,bonus)=>Math.ceil(base*(1-Math.min(config.descuentoMaximo,other+bonus))-1e-8);
 const duration=(seconds,other,bonus)=>Math.max(30,discount(seconds,other,bonus));
 function patch(app){
  const sub=(a,b)=>{assert(app.includes(a),a);app=app.replace(a,()=>b)};
+ sub('state.money>=site.money&&state.knowledge>=site.knowledge','state.money>=(window.e8Price?.(site.money)??site.money)&&state.knowledge>=site.knowledge');
+ sub('state.money-=site.money;state.knowledge-=site.knowledge;', 'state.money-=(window.e8Price?.(site.money)??site.money);state.knowledge-=site.knowledge;');
  sub("base=X.RATES.ambiental[c.manual?'manual':'auto']","base=window.e8Ambient(c.manual,X.RATES.ambiental[c.manual?'manual':'auto'])");
  sub('museumMEC05.ambientBands(pool,base)',"museumMEC05.ambientBands(pool,X.RATES.ambiental[c.manual?'manual':'auto'])");
  sub('(manual&&window.b?.use("n_conducta_1")?0.15:0.12)','window.e8Feed(manual,feed(chosen),(manual&&window.b?.use("n_conducta_1")?0.15:0.12))');
@@ -33,8 +36,8 @@ function patch(app){
  return app;
 }
 function adjust(c,site,variant,up,enabled=()=>true){
- const o=d.orientaciones[c.orientation];
- if(variant==='coste')c.money=discount(c.money,0,.05);
+ const o=P.d.orientaciones[c.orientation];
+ if(variant==='coste')c.money=discount(c.money,0,config.descuentoExcavacion);
  if(variant==='fragmentos')c.extraChance=.2;
  if(variant==='D6'){
   if(enabled('EF-04'))c.seconds=duration(c.seconds,0,.10);
@@ -46,9 +49,10 @@ function adjust(c,site,variant,up,enabled=()=>true){
  }
  return c;
 }
-function game(seed,saved,variant='coste',off=[]){
+function game(seed,saved,variant=config.variante,off=[]){
  function attach(h){
   const s=h.g.state,e=h.e8,enabled=id=>!off.includes(id),on=id=>s.equipment.torso===id;
+  h.window.e8Price=price=>on(coat)&&variant==='coste'?discount(price,0,config.descuentoExcavacion):price;
   h.window.e8Ambient=(manual,p)=>manual&&on(vest)&&enabled('EF-01')?Math.min(.08,p+.01):p;
   h.window.e8Feed=(manual,n,p)=>manual&&n<10&&on(vest)&&enabled('EF-02')?Math.min(.2,p+.02):p;
   e.voyage=(spec,m,price)=>{

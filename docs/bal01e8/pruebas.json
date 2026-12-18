@@ -1,0 +1,326 @@
+[
+ {
+  "id": "AT6-01",
+  "area": "EF-01",
+  "dado": "Chaleco equipado",
+  "cuando": "Búsqueda manual",
+  "entonces": "Probabilidad ambiental 0,04; en automática 0,0075",
+  "status": "OK",
+  "note": "Una tirada ambiental"
+ },
+ {
+  "id": "AT6-02",
+  "area": "EF-02",
+  "dado": "Chaleco equipado",
+  "cuando": "Búsqueda manual con alimentación pendiente",
+  "entonces": "Tirada de alimentación +2 pp; sin cambio en automática",
+  "status": "OK",
+  "note": "Solo si quedan registros"
+ },
+ {
+  "id": "AT6-03",
+  "area": "EF-03",
+  "dado": "Chaqueta equipada",
+  "cuando": "Reservar Campaña extendida",
+  "entonces": "Coste £450; Estudio local y Salida breve sin cambio",
+  "status": "Conciliado",
+  "note": "Logística obligatoria. £450 es el caso teórico sin ella"
+ },
+ {
+  "id": "AT6-04",
+  "area": "EF-04",
+  "dado": "Abrigo equipado",
+  "cuando": "Iniciar excavación profunda de 1 h",
+  "entonces": "Duración 54 min; la duración queda fijada",
+  "status": "OK",
+  "note": "Profunda con tiempo capturado"
+ },
+ {
+  "id": "AT6-05",
+  "area": "EF-05",
+  "dado": "Abrigo equipado y orientación de huellas",
+  "cuando": "Liquidar 10.000 excavaciones sintéticas",
+  "entonces": "Huella ≤ 0,85; cráneo idéntico al sin abrigo",
+  "status": "OK",
+  "note": "40 tratamientos de 10000"
+ },
+ {
+  "id": "AT6-06",
+  "area": "EF-06",
+  "dado": "Casaca equipada",
+  "cuando": "Programar un Estudio local científico",
+  "entonces": "Tirada de evidencia +10 pp; nunca se supera el máximo por especie",
+  "status": "OK",
+  "note": "Estudio y Gran. Se comprueba también el límite al liquidar"
+ },
+ {
+  "id": "AT6-07",
+  "area": "EF-07",
+  "dado": "Medallón equipado",
+  "cuando": "Calcular museumRate",
+  "entonces": "Sin cambio respecto al motor",
+  "status": "OK",
+  "note": "Solo el sumando original"
+ },
+ {
+  "id": "AT6-08",
+  "area": "Ranuras",
+  "dado": "Cualquier estado",
+  "cuando": "Abrir el equipo",
+  "entonces": "Cuatro ranuras: Cabeza, Torso, Instrumento, Colgante",
+  "status": "OK",
+  "note": "4 × 4"
+ },
+ {
+  "id": "AT6-09",
+  "area": "Ranuras",
+  "dado": "Ranura Torso vacía",
+  "cuando": "Pulsar la ranura",
+  "entonces": "Muestra las prendas en posesión o el mensaje de que no se posee ninguna",
+  "status": "OK",
+  "note": "Vacía y con cuatro prendas"
+ },
+ {
+  "id": "AT6-10",
+  "area": "Ranuras",
+  "dado": "Prenda sin posesión",
+  "cuando": "Intentar equipar",
+  "entonces": "Rechazado; sin cambios",
+  "status": "OK",
+  "note": "Sin inventario"
+ },
+ {
+  "id": "AT6-11",
+  "area": "Bolsa/Equipo",
+  "dado": "Pestañas Bolsa y Equipo",
+  "cuando": "Navegar",
+  "entonces": "Siguen separadas",
+  "status": "Modelo",
+  "note": "Modelo de equipo independiente del inventario. Sin cambios en www"
+ },
+ {
+  "id": "AT6-12",
+  "area": "Instantánea",
+  "dado": "Chaqueta equipada y actividad reservada",
+  "cuando": "Cambiar de prenda a mitad",
+  "entonces": "El coste comprometido no cambia",
+  "status": "OK",
+  "note": "Reserva intacta"
+ },
+ {
+  "id": "AT6-13",
+  "area": "Instantánea",
+  "dado": "Abrigo equipado al iniciar excavación",
+  "cuando": "Quitar el abrigo antes de recoger",
+  "entonces": "La duración y las probabilidades capturadas se mantienen",
+  "status": "OK",
+  "note": "Abrigo retirado antes del cobro"
+ },
+ {
+  "id": "AT6-14",
+  "area": "Instantánea",
+  "dado": "Actividad terminada sin informe procesado",
+  "cuando": "Cambiar equipo y procesar",
+  "entonces": "El informe usa la instantánea; no hay repetición de tirada",
+  "status": "OK",
+  "note": "Segundo tick idéntico y cancelada sin recibo"
+ },
+ {
+  "id": "AT6-15",
+  "area": "Desconexión",
+  "dado": "Jugador ausente con actividad programada",
+  "cuando": "Volver",
+  "entonces": "Se liquida con la instantánea; no con el equipo actual",
+  "status": "OK",
+  "note": "Salida, actividad prolongada y cola tras reapertura"
+ },
+ {
+  "id": "AT6-16",
+  "area": "Desconexión",
+  "dado": "Actividad en cola",
+  "cuando": "Cambiar equipo",
+  "entonces": "Las programadas conservan su instantánea; las nuevas toman el equipo nuevo",
+  "status": "OK",
+  "note": "Dos reservas consecutivas"
+ },
+ {
+  "id": "AT6-17",
+  "area": "Topes",
+  "dado": "Descuento de investigación −20 % + chaqueta −10 %",
+  "cuando": "Reservar",
+  "entonces": "Descuento total 30 % (suma aditiva)",
+  "status": "OK",
+  "note": "−30 %"
+ },
+ {
+  "id": "AT6-18",
+  "area": "Topes",
+  "dado": "Reducción de duración de investigaciones −25 % + abrigo −10 %",
+  "cuando": "Iniciar excavación",
+  "entonces": "Reducción total 30 %; mínimo 30 s",
+  "status": "OK",
+  "note": "Tope y mínimo"
+ },
+ {
+  "id": "AT6-19",
+  "area": "Paleontología",
+  "dado": "Cualquier combinación de D.5 y equipo",
+  "cuando": "Liquidar excavaciones",
+  "entonces": "Cráneo sin bono de equipo y ≤ 0,08",
+  "status": "OK",
+  "note": "Mismas semillas, 160 filas"
+ },
+ {
+  "id": "AT6-20",
+  "area": "Paleontología",
+  "dado": "Antes de Norteamérica",
+  "cuando": "Obtener hallazgos tempranos",
+  "entonces": "Tasas de E.5B intactas; el abrigo no está disponible",
+  "status": "OK",
+  "note": "Sin acceso ni cambio de filtro"
+ },
+ {
+  "id": "AT6-21",
+  "area": "Paleontología",
+  "dado": "Abrigo equipado",
+  "cuando": "Liquidar excavación",
+  "entonces": "Ningún cambio en fragmentos, dientes ni ámbar",
+  "status": "OK",
+  "note": "D.6 sin rendimiento adicional"
+ },
+ {
+  "id": "AT6-22",
+  "area": "Recetas",
+  "dado": "Cada prenda",
+  "cuando": "Fabricar con inventario justo",
+  "entonces": "Consume exactamente la receta; no consume equipables",
+  "status": "OK",
+  "note": "Ensayo exacto en e8-gear y partidas en e8-pilots"
+ },
+ {
+  "id": "AT6-23",
+  "area": "Recetas",
+  "dado": "Casaca",
+  "cuando": "Fabricar",
+  "entonces": "Consume Carta estelar y Espejo ya fabricados",
+  "status": "OK",
+  "note": "Componentes fabricados previamente"
+ },
+ {
+  "id": "AT6-24",
+  "area": "Recetas",
+  "dado": "Cualquier prenda",
+  "cuando": "Verificar",
+  "entonces": "No exige cráneos, ámbar, garras ni piedras de ranura clave",
+  "status": "OK",
+  "note": "Ingredientes revisados"
+ },
+ {
+  "id": "AT6-25",
+  "area": "Dependencias",
+  "dado": "Ingredientes de prendas",
+  "cuando": "Revisar",
+  "entonces": "Ninguno requiere equipo para obtenerlo",
+  "status": "OK",
+  "note": "Expansión sin equipo"
+ },
+ {
+  "id": "AT6-26",
+  "area": "Objetos clave",
+  "dado": "Abrigo polar y preparaciones",
+  "cuando": "Fabricar una prenda",
+  "entonces": "No se modifica ninguno; polos_1 sin cambio",
+  "status": "OK",
+  "note": "Polar sigue fuera de Torso"
+ },
+ {
+  "id": "AT6-27",
+  "area": "Migración",
+  "dado": "Partida anterior sin prendas",
+  "cuando": "Cargar",
+  "entonces": "Sin errores; torso null",
+  "status": "OK",
+  "note": "Partida de origen sin prenda"
+ },
+ {
+  "id": "AT6-28",
+  "area": "Migración",
+  "dado": "n_equip_1…4 comprados en la rama experimental",
+  "cuando": "Cargar",
+  "entonces": "Se hereda la compra; sin cobro ni pago",
+  "status": "OK",
+  "note": "Compra heredada y crédito AT26 idempotente"
+ },
+ {
+  "id": "AT6-29",
+  "area": "Interfaz",
+  "dado": "Ficha de prenda",
+  "cuando": "Abrir",
+  "entonces": "Efecto concreto, magnitud, alcance y faltantes",
+  "status": "Modelo",
+  "note": "Magnitud, alcance y faltantes"
+ },
+ {
+  "id": "AT6-30",
+  "area": "Interfaz",
+  "dado": "Ficha de dos objetos de la misma ranura",
+  "cuando": "Comparar",
+  "entonces": "Muestra ambos efectos y la diferencia",
+  "status": "Modelo",
+  "note": "Efectos frente a frente"
+ },
+ {
+  "id": "AT6-31",
+  "area": "Interfaz",
+  "dado": "Móvil",
+  "cuando": "Abrir ficha",
+  "entonces": "Cabe en una pantalla sin desplazamiento horizontal",
+  "status": "Prototipo",
+  "note": "Comparador local en Chromium, 48 casos de 320, 360 y 390 px por 640 px. Android pendiente"
+ },
+ {
+  "id": "AT6-32",
+  "area": "Cosmética",
+  "dado": "Apariencia alternativa",
+  "cuando": "Equipar",
+  "entonces": "Atributos idénticos",
+  "status": "Modelo",
+  "note": "Campo de apariencia ignorado"
+ },
+ {
+  "id": "AT6-33",
+  "area": "Monetización",
+  "dado": "Cualquier prenda",
+  "cuando": "Revisar",
+  "entonces": "Ninguna exclusiva de pago; sin tienda ni precios",
+  "status": "OK",
+  "note": "Solo investigación y fabricación"
+ },
+ {
+  "id": "AT6-34",
+  "area": "Regresión",
+  "dado": "Sin prendas fabricadas",
+  "cuando": "Jugar",
+  "entonces": "Idéntico al motor actual",
+  "status": "OK",
+  "note": "S1 y S2 en once pares. Se retiran sustitutos E.5B en ambas"
+ },
+ {
+  "id": "AT6-35",
+  "area": "Efectos",
+  "dado": "Prismáticos y catalejo",
+  "cuando": "Equipar",
+  "entonces": "El catalejo sustituye, no suma",
+  "status": "OK",
+  "note": "Sin acumulación"
+ },
+ {
+  "id": "AT6-36",
+  "area": "Efectos",
+  "dado": "Gorro y morral",
+  "cuando": "Botín clásico",
+  "entonces": "+0,09 de probabilidad en total; sin cambios en E.6 hasta decidir D6-07",
+  "status": "OK",
+  "note": "Umbral 44 % en clásica"
+ }
+]

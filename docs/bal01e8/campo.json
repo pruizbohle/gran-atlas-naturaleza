@@ -1,0 +1,51 @@
+[
+ {
+  "seed": 29,
+  "searches": 1000,
+  "observations": 487,
+  "extra": 12,
+  "food": 12
+ },
+ {
+  "seed": 31,
+  "searches": 1000,
+  "observations": 498,
+  "extra": 7,
+  "food": 14
+ },
+ {
+  "seed": 37,
+  "searches": 1000,
+  "observations": 515,
+  "extra": 7,
+  "food": 9
+ },
+ {
+  "seed": 41,
+  "searches": 1000,
+  "observations": 495,
+  "extra": 10,
+  "food": 9
+ },
+ {
+  "seed": 43,
+  "searches": 1000,
+  "observations": 492,
+  "extra": 13,
+  "food": 17
+ },
+ {
+  "seed": 47,
+  "searches": 1000,
+  "observations": 531,
+  "extra": 11,
+  "food": 13
+ },
+ {
+  "seed": 53,
+  "searches": 1000,
+  "observations": 523,
+  "extra": 8,
+  "food": 14
+ }
+]

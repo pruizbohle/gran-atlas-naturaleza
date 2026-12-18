@@ -1,0 +1,17 @@
+{
+ "base":"1bbc4d415fc2b9231b16bcaeaf7b3032ac3bbb63",
+ "diseno":"0454d0d5f6303c5b806480c8ea78d837d1d4a110",
+ "candidata":"S5",
+ "variante":"coste",
+ "catalogo":"catalogo.json",
+ "orden":["naturalist_vest","exploration_jacket","advanced_expedition_coat","waterproof_coat"],
+ "nodos":["n_equip_1","n_equip_2","n_equip_3","n_equip_4"],
+ "activarD6":["EF-01","EF-02","EF-03","EF-06","EF-07"],
+ "sustituirD6":["EF-04","EF-05"],
+ "descuentoExcavacion":0.05,
+ "descuentoMaximo":0.30,
+ "instantanea":"reserva",
+ "cargosRetroactivos":false,
+ "plazasAdicionales":0,
+ "cambiosAnatomicos":"AT26.json"
+}

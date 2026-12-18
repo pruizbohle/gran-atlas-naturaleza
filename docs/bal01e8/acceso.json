@@ -1,0 +1,668 @@
+[
+ {
+  "profile": "casual",
+  "seed": 29,
+  "day": 30,
+  "id": "naturalist_vest",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "casual",
+  "seed": 29,
+  "day": 30,
+  "id": "exploration_jacket",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "casual",
+  "seed": 29,
+  "day": 30,
+  "id": "advanced_expedition_coat",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "casual",
+  "seed": 29,
+  "day": 30,
+  "id": "waterproof_coat",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "casual",
+  "seed": 41,
+  "day": 30,
+  "id": "naturalist_vest",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": false,
+  "steps": [],
+  "reason": "taller o stock"
+ },
+ {
+  "profile": "casual",
+  "seed": 41,
+  "day": 30,
+  "id": "exploration_jacket",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "casual",
+  "seed": 41,
+  "day": 30,
+  "id": "advanced_expedition_coat",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "casual",
+  "seed": 41,
+  "day": 30,
+  "id": "waterproof_coat",
+  "stage": 1,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 29,
+  "day": 14,
+  "id": "naturalist_vest",
+  "stage": 2,
+  "when": 6,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 29,
+  "day": 14,
+  "id": "exploration_jacket",
+  "stage": 2,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 29,
+  "day": 14,
+  "id": "advanced_expedition_coat",
+  "stage": 2,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 29,
+  "day": 14,
+  "id": "waterproof_coat",
+  "stage": 2,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 41,
+  "day": 14,
+  "id": "naturalist_vest",
+  "stage": 2,
+  "when": 5,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 41,
+  "day": 14,
+  "id": "exploration_jacket",
+  "stage": 2,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 41,
+  "day": 14,
+  "id": "advanced_expedition_coat",
+  "stage": 2,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "intensivo",
+  "seed": 41,
+  "day": 14,
+  "id": "waterproof_coat",
+  "stage": 2,
+  "when": null,
+  "owned": false,
+  "unlocked": false,
+  "can": false,
+  "steps": [],
+  "reason": "investigación"
+ },
+ {
+  "profile": "regular",
+  "seed": 29,
+  "day": 60,
+  "id": "naturalist_vest",
+  "stage": 4,
+  "when": 16,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 29,
+  "day": 60,
+  "id": "exploration_jacket",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 29,
+  "day": 60,
+  "id": "advanced_expedition_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "carta_estelar",
+   "espejo",
+   "advanced_expedition_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 29,
+  "day": 60,
+  "id": "waterproof_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "waterproof_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 31,
+  "day": 60,
+  "id": "naturalist_vest",
+  "stage": 4,
+  "when": 15,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 31,
+  "day": 60,
+  "id": "exploration_jacket",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 31,
+  "day": 60,
+  "id": "advanced_expedition_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "carta_estelar",
+   "espejo",
+   "advanced_expedition_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 31,
+  "day": 60,
+  "id": "waterproof_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "waterproof_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 37,
+  "day": 60,
+  "id": "naturalist_vest",
+  "stage": 4,
+  "when": 17,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 37,
+  "day": 60,
+  "id": "exploration_jacket",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 37,
+  "day": 60,
+  "id": "advanced_expedition_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "carta_estelar",
+   "espejo",
+   "advanced_expedition_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 37,
+  "day": 60,
+  "id": "waterproof_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "waterproof_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 41,
+  "day": 90,
+  "id": "naturalist_vest",
+  "stage": 5,
+  "when": 16,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 41,
+  "day": 90,
+  "id": "exploration_jacket",
+  "stage": 5,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 41,
+  "day": 90,
+  "id": "advanced_expedition_coat",
+  "stage": 5,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "carta_estelar",
+   "espejo",
+   "advanced_expedition_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 41,
+  "day": 90,
+  "id": "waterproof_coat",
+  "stage": 5,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "waterproof_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 43,
+  "day": 60,
+  "id": "naturalist_vest",
+  "stage": 4,
+  "when": 16,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 43,
+  "day": 60,
+  "id": "exploration_jacket",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 43,
+  "day": 60,
+  "id": "advanced_expedition_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "carta_estelar",
+   "espejo",
+   "advanced_expedition_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 43,
+  "day": 60,
+  "id": "waterproof_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "waterproof_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 47,
+  "day": 60,
+  "id": "naturalist_vest",
+  "stage": 4,
+  "when": 15,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 47,
+  "day": 60,
+  "id": "exploration_jacket",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 47,
+  "day": 60,
+  "id": "advanced_expedition_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "carta_estelar",
+   "espejo",
+   "advanced_expedition_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 47,
+  "day": 60,
+  "id": "waterproof_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "waterproof_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 53,
+  "day": 60,
+  "id": "naturalist_vest",
+  "stage": 4,
+  "when": 16,
+  "owned": true,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "naturalist_vest"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 53,
+  "day": 60,
+  "id": "exploration_jacket",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "exploration_jacket"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 53,
+  "day": 60,
+  "id": "advanced_expedition_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "carta_estelar",
+   "espejo",
+   "advanced_expedition_coat"
+  ],
+  "reason": "lista"
+ },
+ {
+  "profile": "regular",
+  "seed": 53,
+  "day": 60,
+  "id": "waterproof_coat",
+  "stage": 4,
+  "when": null,
+  "owned": false,
+  "unlocked": true,
+  "can": true,
+  "steps": [
+   "engranaje",
+   "waterproof_coat"
+  ],
+  "reason": "lista"
+ }
+]

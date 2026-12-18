@@ -1,0 +1,183 @@
+[
+ {
+  "profile": "casual",
+  "seed": 29,
+  "day": 30,
+  "money": 0,
+  "knowledge": 0,
+  "consumed": {}
+ },
+ {
+  "profile": "casual",
+  "seed": 41,
+  "day": 30,
+  "money": 345,
+  "knowledge": 260,
+  "consumed": {}
+ },
+ {
+  "profile": "intensivo",
+  "seed": 29,
+  "day": 14,
+  "money": 390,
+  "knowledge": 290,
+  "consumed": {
+   "animal_trace": 3,
+   "brass_shard": 2,
+   "parchment_scrap": 6,
+   "pressed_flower": 4,
+   "river_pebble": 2,
+   "carved_wood": 3,
+   "heron_feather": 1
+  }
+ },
+ {
+  "profile": "intensivo",
+  "seed": 41,
+  "day": 14,
+  "money": 390,
+  "knowledge": 290,
+  "consumed": {
+   "parchment_scrap": 6,
+   "brass_shard": 2,
+   "carved_wood": 3,
+   "pressed_flower": 4,
+   "heron_feather": 1,
+   "river_pebble": 2,
+   "animal_trace": 3
+  }
+ },
+ {
+  "profile": "regular",
+  "seed": 29,
+  "day": 60,
+  "money": 1865,
+  "knowledge": 1395,
+  "consumed": {
+   "fossil_fragment": 6,
+   "carved_wood": 6,
+   "old_ink": 2,
+   "river_pebble": 2,
+   "brass_shard": 5,
+   "parchment_scrap": 13,
+   "pressed_flower": 6,
+   "animal_trace": 6,
+   "heron_feather": 1,
+   "polished_lens": 2
+  }
+ },
+ {
+  "profile": "regular",
+  "seed": 31,
+  "day": 60,
+  "money": 1865,
+  "knowledge": 1395,
+  "consumed": {
+   "brass_shard": 5,
+   "pressed_flower": 6,
+   "carved_wood": 6,
+   "animal_trace": 6,
+   "parchment_scrap": 13,
+   "fossil_fragment": 6,
+   "river_pebble": 2,
+   "old_ink": 2,
+   "heron_feather": 1,
+   "polished_lens": 2
+  }
+ },
+ {
+  "profile": "regular",
+  "seed": 37,
+  "day": 60,
+  "money": 1865,
+  "knowledge": 1395,
+  "consumed": {
+   "pressed_flower": 6,
+   "fossil_fragment": 6,
+   "river_pebble": 2,
+   "brass_shard": 5,
+   "carved_wood": 6,
+   "animal_trace": 6,
+   "parchment_scrap": 13,
+   "old_ink": 2,
+   "polished_lens": 2,
+   "heron_feather": 1
+  }
+ },
+ {
+  "profile": "regular",
+  "seed": 41,
+  "day": 90,
+  "money": 1865,
+  "knowledge": 1395,
+  "consumed": {
+   "brass_shard": 5,
+   "carved_wood": 6,
+   "pressed_flower": 6,
+   "heron_feather": 1,
+   "fossil_fragment": 6,
+   "parchment_scrap": 13,
+   "river_pebble": 2,
+   "polished_lens": 2,
+   "animal_trace": 6,
+   "old_ink": 2
+  }
+ },
+ {
+  "profile": "regular",
+  "seed": 43,
+  "day": 60,
+  "money": 1865,
+  "knowledge": 1395,
+  "consumed": {
+   "river_pebble": 2,
+   "brass_shard": 5,
+   "parchment_scrap": 13,
+   "fossil_fragment": 6,
+   "animal_trace": 6,
+   "carved_wood": 6,
+   "old_ink": 2,
+   "pressed_flower": 6,
+   "polished_lens": 2,
+   "heron_feather": 1
+  }
+ },
+ {
+  "profile": "regular",
+  "seed": 47,
+  "day": 60,
+  "money": 1865,
+  "knowledge": 1395,
+  "consumed": {
+   "animal_trace": 6,
+   "brass_shard": 5,
+   "old_ink": 2,
+   "fossil_fragment": 6,
+   "parchment_scrap": 13,
+   "pressed_flower": 6,
+   "river_pebble": 2,
+   "carved_wood": 6,
+   "polished_lens": 2,
+   "heron_feather": 1
+  }
+ },
+ {
+  "profile": "regular",
+  "seed": 53,
+  "day": 60,
+  "money": 1865,
+  "knowledge": 1395,
+  "consumed": {
+   "fossil_fragment": 6,
+   "brass_shard": 5,
+   "carved_wood": 6,
+   "old_ink": 2,
+   "parchment_scrap": 13,
+   "river_pebble": 2,
+   "pressed_flower": 6,
+   "polished_lens": 2,
+   "animal_trace": 6,
+   "heron_feather": 1
+  }
+ }
+]
