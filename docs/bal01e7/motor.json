@@ -1,0 +1,696 @@
+{
+ "recipes": [
+  {
+   "id": "bone_short",
+   "name": "Hueso corto",
+   "icon": "🦴",
+   "requires": {
+    "fossil_fragment": 2
+   }
+  },
+  {
+   "id": "bone_long",
+   "name": "Hueso largo",
+   "icon": "🦴",
+   "requires": {
+    "fossil_fragment": 4
+   }
+  },
+  {
+   "id": "carnivore_skull",
+   "name": "Cráneo carnívoro",
+   "icon": "💀",
+   "requires": {
+    "fossil_skull": 1,
+    "fossil_tooth": 10
+   }
+  },
+  {
+   "id": "trex_mount",
+   "name": "Reconstrucción de T. rex",
+   "icon": "🦖",
+   "requires": {
+    "bone_long": 10,
+    "bone_short": 25,
+    "carnivore_skull": 1
+   },
+   "unique": true
+  },
+  {
+   "id": "herbivore_skull",
+   "name": "Cráneo herbívoro",
+   "icon": "💀",
+   "requires": {
+    "fossil_skull": 1,
+    "fossil_tooth": 4
+   }
+  },
+  {
+   "id": "fossil_horn",
+   "name": "Cuerno fósil",
+   "icon": "🦴",
+   "requires": {
+    "fossil_fragment": 4,
+    "fossil_tooth": 2
+   }
+  },
+  {
+   "id": "hard_bone",
+   "name": "Hueso duro",
+   "icon": "🪨",
+   "requires": {
+    "fossil_fragment": 6,
+    "river_pebble": 2
+   }
+  },
+  {
+   "id": "fossil_plate",
+   "name": "Placa fósil dorsal",
+   "icon": "🦴",
+   "requires": {
+    "fossil_fragment": 5
+   }
+  },
+  {
+   "id": "fossil_sail",
+   "name": "Espina de vela fósil",
+   "icon": "🦴",
+   "requires": {
+    "fossil_fragment": 8,
+    "fossil_tooth": 2
+   }
+  },
+  {
+   "id": "triceratops_mount",
+   "name": "Reconstrucción de Triceratops",
+   "icon": "🦕",
+   "requires": {
+    "bone_long": 8,
+    "bone_short": 18,
+    "herbivore_skull": 1,
+    "fossil_horn": 3
+   },
+   "unique": true
+  },
+  {
+   "id": "stegosaurus_mount",
+   "name": "Reconstrucción de Estegosaurio",
+   "icon": "🦕",
+   "requires": {
+    "bone_long": 12,
+    "bone_short": 20,
+    "fossil_plate": 5
+   },
+   "unique": true
+  },
+  {
+   "id": "spinosaurus_mount",
+   "name": "Reconstrucción de Espinosaurio",
+   "icon": "🦖",
+   "requires": {
+    "bone_long": 14,
+    "bone_short": 18,
+    "carnivore_skull": 1,
+    "fossil_sail": 3
+   },
+   "unique": true
+  },
+  {
+   "id": "fossil_rib",
+   "name": "Costilla fósil",
+   "icon": "🦴",
+   "requires": {
+    "fossil_fragment": 3
+   }
+  },
+  {
+   "id": "ankylosaurus_mount",
+   "name": "Reconstrucción de Anquilosaurio",
+   "icon": "🦕",
+   "requires": {
+    "bone_long": 9,
+    "bone_short": 15,
+    "fossil_plate": 4,
+    "fossil_rib": 4,
+    "hard_bone": 4
+   },
+   "unique": true
+  },
+  {
+   "id": "iguanodon_mount",
+   "name": "Reconstrucción de Iguanodonte",
+   "icon": "🦕",
+   "requires": {
+    "bone_long": 10,
+    "bone_short": 13,
+    "herbivore_skull": 1,
+    "fossil_rib": 5,
+    "fossil_claw": 2
+   },
+   "unique": true
+  },
+  {
+   "id": "pachycephalosaurus_mount",
+   "name": "Reconstrucción de Paquicefalosaurio",
+   "icon": "🦖",
+   "requires": {
+    "bone_long": 7,
+    "bone_short": 13,
+    "herbivore_skull": 1,
+    "hard_bone": 6,
+    "fossil_rib": 3
+   },
+   "unique": true
+  },
+  {
+   "id": "carnotaurus_mount",
+   "name": "Reconstrucción de Carnotauro",
+   "icon": "🦖",
+   "requires": {
+    "bone_long": 9,
+    "bone_short": 15,
+    "carnivore_skull": 1,
+    "fossil_horn": 2,
+    "fossil_claw": 3
+   },
+   "unique": true
+  },
+  {
+   "id": "fossil_vertebra",
+   "name": "Vértebra fósil",
+   "requires": {
+    "fossil_fragment": 3
+   }
+  },
+  {
+   "id": "fossil_hollow_bone",
+   "name": "Hueso hueco",
+   "requires": {
+    "fossil_fragment": 2
+   }
+  },
+  {
+   "id": "fossil_bony_fin",
+   "name": "Aleta ósea fósil",
+   "requires": {
+    "fossil_fragment": 4
+   }
+  },
+  {
+   "id": "fossil_feather_impression",
+   "name": "Impresión de pluma fósil",
+   "requires": {
+    "fossil_track": 1,
+    "fossil_fragment": 2
+   }
+  },
+  {
+   "id": "fossil_cranial_crest",
+   "name": "Cresta craneal fósil",
+   "requires": {
+    "fossil_fragment": 4,
+    "fossil_tooth": 1
+   }
+  },
+  {
+   "id": "velociraptor_mount",
+   "genus": "Velociraptor",
+   "group": "dinosaur",
+   "requires": {
+    "bone_short": 5,
+    "fossil_hollow_bone": 3,
+    "fossil_feather_impression": 1
+   },
+   "name": "Reconstrucción de Velociraptor",
+   "unique": true
+  },
+  {
+   "id": "brachiosaurus_mount",
+   "genus": "Brachiosaurus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 12,
+    "fossil_vertebra": 6,
+    "fossil_rib": 3
+   },
+   "name": "Reconstrucción de Brachiosaurus",
+   "unique": true
+  },
+  {
+   "id": "diplodocus_mount",
+   "genus": "Diplodocus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 10,
+    "fossil_vertebra": 8,
+    "bone_short": 6
+   },
+   "name": "Reconstrucción de Diplodocus",
+   "unique": true
+  },
+  {
+   "id": "apatosaurus_mount",
+   "genus": "Apatosaurus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 10,
+    "fossil_vertebra": 5,
+    "fossil_rib": 5
+   },
+   "name": "Reconstrucción de Apatosaurus",
+   "unique": true
+  },
+  {
+   "id": "allosaurus_mount",
+   "genus": "Allosaurus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 8,
+    "fossil_vertebra": 3,
+    "fossil_tooth": 4
+   },
+   "name": "Reconstrucción de Allosaurus",
+   "unique": true
+  },
+  {
+   "id": "parasaurolophus_mount",
+   "genus": "Parasaurolophus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 7,
+    "fossil_rib": 3,
+    "fossil_cranial_crest": 3
+   },
+   "name": "Reconstrucción de Parasaurolophus",
+   "unique": true
+  },
+  {
+   "id": "gallimimus_mount",
+   "genus": "Gallimimus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 5,
+    "fossil_hollow_bone": 5,
+    "fossil_feather_impression": 1
+   },
+   "name": "Reconstrucción de Gallimimus",
+   "unique": true
+  },
+  {
+   "id": "compsognathus_mount",
+   "genus": "Compsognathus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_short": 6,
+    "fossil_hollow_bone": 2,
+    "fossil_tooth": 1
+   },
+   "name": "Reconstrucción de Compsognathus",
+   "unique": true
+  },
+  {
+   "id": "archaeopteryx_mount",
+   "genus": "Archaeopteryx",
+   "group": "dinosaur",
+   "requires": {
+    "bone_short": 5,
+    "fossil_hollow_bone": 2,
+    "fossil_feather_impression": 3
+   },
+   "name": "Reconstrucción de Archaeopteryx",
+   "unique": true
+  },
+  {
+   "id": "baryonyx_mount",
+   "genus": "Baryonyx",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 7,
+    "fossil_vertebra": 3,
+    "fossil_claw": 1
+   },
+   "name": "Reconstrucción de Baryonyx",
+   "unique": true
+  },
+  {
+   "id": "utahraptor_mount",
+   "genus": "Utahraptor",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 5,
+    "fossil_hollow_bone": 4,
+    "fossil_claw": 1
+   },
+   "name": "Reconstrucción de Utahraptor",
+   "unique": true
+  },
+  {
+   "id": "deinonychus_mount",
+   "genus": "Deinonychus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_short": 8,
+    "fossil_hollow_bone": 3,
+    "fossil_feather_impression": 2
+   },
+   "name": "Reconstrucción de Deinonychus",
+   "unique": true
+  },
+  {
+   "id": "oviraptor_mount",
+   "genus": "Oviraptor",
+   "group": "dinosaur",
+   "requires": {
+    "bone_short": 6,
+    "fossil_cranial_crest": 1,
+    "fossil_feather_impression": 2
+   },
+   "name": "Reconstrucción de Oviraptor",
+   "unique": true
+  },
+  {
+   "id": "therizinosaurus_mount",
+   "genus": "Therizinosaurus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 7,
+    "fossil_hollow_bone": 4,
+    "fossil_claw": 2
+   },
+   "name": "Reconstrucción de Therizinosaurus",
+   "unique": true
+  },
+  {
+   "id": "styracosaurus_mount",
+   "genus": "Styracosaurus",
+   "group": "dinosaur",
+   "requires": {
+    "bone_long": 7,
+    "fossil_rib": 4,
+    "fossil_horn": 3
+   },
+   "name": "Reconstrucción de Styracosaurus",
+   "unique": true
+  },
+  {
+   "id": "pteranodon_mount",
+   "genus": "Pteranodon",
+   "group": "pterosaur",
+   "requires": {
+    "bone_long": 4,
+    "fossil_hollow_bone": 6,
+    "fossil_cranial_crest": 2
+   },
+   "name": "Reconstrucción de Pteranodon",
+   "unique": true
+  },
+  {
+   "id": "quetzalcoatlus_mount",
+   "genus": "Quetzalcoatlus",
+   "group": "pterosaur",
+   "requires": {
+    "bone_long": 8,
+    "fossil_hollow_bone": 8,
+    "fossil_cranial_crest": 1
+   },
+   "name": "Reconstrucción de Quetzalcoatlus",
+   "unique": true
+  },
+  {
+   "id": "pterodactylus_mount",
+   "genus": "Pterodactylus",
+   "group": "pterosaur",
+   "requires": {
+    "bone_short": 5,
+    "fossil_hollow_bone": 4,
+    "fossil_tooth": 1
+   },
+   "name": "Reconstrucción de Pterodactylus",
+   "unique": true
+  },
+  {
+   "id": "mosasaurus_mount",
+   "genus": "Mosasaurus",
+   "group": "marine",
+   "requires": {
+    "fossil_vertebra": 8,
+    "fossil_bony_fin": 4,
+    "fossil_tooth": 4
+   },
+   "name": "Reconstrucción de Mosasaurus",
+   "unique": true
+  },
+  {
+   "id": "plesiosaurus_mount",
+   "genus": "Plesiosaurus",
+   "group": "marine",
+   "requires": {
+    "fossil_vertebra": 6,
+    "fossil_bony_fin": 4,
+    "fossil_rib": 4
+   },
+   "name": "Reconstrucción de Plesiosaurus",
+   "unique": true
+  },
+  {
+   "id": "elasmosaurus_mount",
+   "genus": "Elasmosaurus",
+   "group": "marine",
+   "requires": {
+    "fossil_vertebra": 10,
+    "fossil_bony_fin": 4,
+    "fossil_rib": 3
+   },
+   "name": "Reconstrucción de Elasmosaurus",
+   "unique": true
+  },
+  {
+   "id": "ichthyosaurus_mount",
+   "genus": "Ichthyosaurus",
+   "group": "marine",
+   "requires": {
+    "fossil_vertebra": 4,
+    "fossil_bony_fin": 5,
+    "fossil_tooth": 2
+   },
+   "name": "Reconstrucción de Ichthyosaurus",
+   "unique": true
+  }
+ ],
+ "sites": [
+  {
+   "id": "british_cliffs",
+   "name": "Estratos de las Islas Británicas",
+   "region": "HX-01-09",
+   "seconds": 180,
+   "money": 55,
+   "knowledge": 15,
+   "fragments": [
+    2,
+    3
+   ],
+   "tooth": 0.12,
+   "track": 0.24,
+   "claw": 0.03,
+   "skull": 0.004
+  },
+  {
+   "id": "alpine_basin",
+   "name": "Cuenca sedimentaria alpina",
+   "region": "HX-02-09",
+   "seconds": 300,
+   "money": 135,
+   "knowledge": 45,
+   "fragments": [
+    3,
+    5
+   ],
+   "tooth": 0.2,
+   "track": 0.32,
+   "claw": 0.075,
+   "skull": 0.009
+  },
+  {
+   "id": "namib_rocks",
+   "name": "Estratos del desierto del Namib",
+   "region": "HX-11-08",
+   "seconds": 540,
+   "money": 550,
+   "knowledge": 160,
+   "fragments": [
+    5,
+    8
+   ],
+   "tooth": 0.3,
+   "track": 0.43,
+   "claw": 0.13,
+   "skull": 0.025,
+   "reqResearch": "africa_1"
+  },
+  {
+   "id": "canadian_rocks",
+   "name": "Sedimentos de Columbia Británica",
+   "region": "HX-02-02",
+   "seconds": 660,
+   "money": 750,
+   "knowledge": 225,
+   "fragments": [
+    6,
+    9
+   ],
+   "tooth": 0.32,
+   "track": 0.5,
+   "claw": 0.16,
+   "skull": 0.035,
+   "reqResearch": "norteamerica_1"
+  },
+  {
+   "id": "anatolia_strata",
+   "name": "Estratos de Anatolia",
+   "region": "HX-03-15",
+   "seconds": 600,
+   "money": 600,
+   "knowledge": 180,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.25,
+   "track": 0.35,
+   "claw": 0.1,
+   "skull": 0.02,
+   "reqResearch": "asia_1",
+   "mec04": true
+  },
+  {
+   "id": "andes_strata",
+   "name": "Estratos andinos",
+   "region": "sa_andes_centrales",
+   "seconds": 660,
+   "money": 750,
+   "knowledge": 220,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.25,
+   "track": 0.4,
+   "claw": 0.12,
+   "skull": 0.02,
+   "reqResearch": "sudamerica_1",
+   "mec04": true
+  },
+  {
+   "id": "australia_strata",
+   "name": "Estratos del desierto australiano",
+   "region": "oc_desierto_australiano",
+   "seconds": 720,
+   "money": 850,
+   "knowledge": 260,
+   "fragments": [
+    5,
+    8
+   ],
+   "tooth": 0.28,
+   "track": 0.42,
+   "claw": 0.12,
+   "skull": 0.025,
+   "reqResearch": "oceania_1",
+   "mec04": true
+  },
+  {
+   "mec09b": true,
+   "id": "siwalik_beds",
+   "name": "Colinas de Siwalik",
+   "region": "HX-05-16",
+   "seconds": 640,
+   "money": 680,
+   "knowledge": 200,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.26,
+   "track": 0.36,
+   "claw": 0.1,
+   "skull": 0.02,
+   "reqResearch": "asia_1",
+   "inherits": "anatolia_strata",
+   "gap": "Asia: un solo yacimiento (anatolia_strata) para 23 regiones"
+  },
+  {
+   "mec09b": true,
+   "id": "punta_alta",
+   "name": "Barrancas de Punta Alta",
+   "region": "sa_pampas",
+   "seconds": 660,
+   "money": 720,
+   "knowledge": 210,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.25,
+   "track": 0.38,
+   "claw": 0.12,
+   "skull": 0.02,
+   "reqResearch": "sudamerica_1",
+   "inherits": "andes_strata",
+   "gap": "Sudamérica: un solo yacimiento (andes_strata); los fósiles de las Pampas son históricamente célebres"
+  },
+  {
+   "mec09b": true,
+   "id": "moa_deposits",
+   "name": "Depósitos de moa de Nueva Zelanda",
+   "region": "oc_nueva_zelanda",
+   "seconds": 700,
+   "money": 800,
+   "knowledge": 240,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.18,
+   "track": 0.3,
+   "claw": 0.14,
+   "skull": 0.02,
+   "reqResearch": "oceania_1",
+   "inherits": "australia_strata",
+   "gap": "Oceanía: un solo yacimiento (australia_strata, interior australiano)"
+  }
+ ],
+ "sets": [
+  {
+   "id": "comparative",
+   "name": "Dinosaurios contrastados",
+   "icon": "🦖",
+   "requires": [
+    "trex_mount",
+    "triceratops_mount"
+   ],
+   "bonus": 0.05
+  },
+  {
+   "id": "armored",
+   "name": "Galería de esqueletos",
+   "icon": "🦕",
+   "requires": [
+    "stegosaurus_mount",
+    "ankylosaurus_mount",
+    "iguanodon_mount"
+   ],
+   "bonus": 0.05
+  },
+  {
+   "id": "skull_lab",
+   "name": "Cráneos y defensas fósiles",
+   "icon": "💀",
+   "requires": [
+    "triceratops_mount",
+    "pachycephalosaurus_mount",
+    "carnotaurus_mount"
+   ],
+   "bonus": 0.025
+  }
+ ]
+}

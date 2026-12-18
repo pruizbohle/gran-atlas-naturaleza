@@ -1,0 +1,9 @@
+# Preparación y reanudación
+
+El límite de 500 es por llamada, no por segmento. Un segmento puede contener miles de intentos. E6-INT decide con saldo pendiente (38 y 39 segmentos casuales en el corte de 30 días, véase ../bal01e6/pendientes.json). E6-DRAIN agota la cola sin adelantar el reloj. E7 expone un generador con una cesión por lote. El consumidor debe agotar el iterador antes de decidir. En simulación puede hacerlo de forma síncrona. Al reabrir se reconstruye el iterador con el reloj, estado, cola y RNG guardados. No se repite el intervalo offline.
+
+La prueba de doce horas con seis ayudantes interrumpida tras un lote reproduce los 18 lotes, inventario, RNG, contador, conocimiento y fracción. Con tres ayudantes fijos el saldo SCI pasa de 8.332 a 10.409 y 12.479 al ampliar la ventana. Con seis llega a 12.654. Es un ensayo inicial con semilla 29. Se mantienen pesos, fracciones y umbrales de 120.000 y 240.000 individuos. Si falta el contador se usa la suma de avistamientos enteros como aproximación documentada, que puede incluir otras fuentes. Prevalece siempre el contador guardado.
+
+S2 conserva su importe. Con solicitudes cada minuto durante media hora, incluyendo extremos y reapertura tras la primera, se pagan 31 frente a 3. Cada seis horas se pagan las cuatro en ambos casos. Son pruebas de frecuencia, sin cupo diario. No hay espera inicial.
+
+Android pendiente. Medir latencia p95 y memoria en terminal lento con 8/10/12 h, ceder al presupuesto de fotograma incluso dentro de 500 intentos, impedir decisiones dependientes hasta terminar, matar el proceso entre lotes y al acreditar, comparar RNG y saldos con ejecución continua, verificar rotación, reloj regresivo, doble toque, informe único y subvención en 899/900 s. Conservar una instantánea atómica y contabilizar aparte tiempo real transcurrido durante el procesamiento.
