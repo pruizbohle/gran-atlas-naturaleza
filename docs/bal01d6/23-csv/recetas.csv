@@ -1,0 +1,18 @@
+﻿id,nombre,receta,expandido,tiradas_limitantes,material_limitante,rareza,consume_equipo,objeto_clave
+binoculars,Prismáticos de viaje,"{""map_fragment"": 1, ""polished_lens"": 2}","{""map_fragment"": 1, ""polished_lens"": 2}",74,polished_lens,Común,[],
+field_telescope,Catalejo de precisión,"{""binoculars"": 1, ""brass_shard"": 2, ""parchment_scrap"": 2, ""polished_lens"": 2}","{""brass_shard"": 2, ""map_fragment"": 1, ""parchment_scrap"": 2, ""polished_lens"": 4}",149,polished_lens,Poco común,"[""binoculars""]",Sudamérica
+brass_compass,Brújula de latón,"{""ancient_coin"": 1, ""map_fragment"": 1}","{""ancient_coin"": 1, ""map_fragment"": 1}",50,ancient_coin,Común,[],África
+sturdy_pack,Morral reforzado,"{""animal_trace"": 2, ""beaver_tail_scale"": 1}","{""animal_trace"": 2, ""beaver_tail_scale"": 1}",50,animal_trace,Común,[],
+field_hat,Sombrero de naturalista,"{""parchment_scrap"": 2, ""pressed_flower"": 2}","{""parchment_scrap"": 2, ""pressed_flower"": 2}",42,pressed_flower,Común,[],
+scholar_hat,Sombrero académico,"{""feather_cap"": 1, ""field_hat"": 1, ""old_ink"": 1, ""pressed_flower"": 3}","{""old_ink"": 1, ""owl_feather"": 2, ""parchment_scrap"": 2, ""pressed_flower"": 6}",127,pressed_flower,Poco común,"[""field_hat"", ""feather_cap""]",Oceanía
+feather_cap,Gorro emplumado,"{""owl_feather"": 2, ""pressed_flower"": 1}","{""owl_feather"": 2, ""pressed_flower"": 1}",21,pressed_flower,Común,[],
+rain_hood,Capucha impermeable,"{""animal_trace"": 1, ""pressed_flower"": 1}","{""animal_trace"": 1, ""pressed_flower"": 1}",25,animal_trace,Común,[],
+amulet,Colgante del explorador,"{""ancient_coin"": 1, ""otter_whisker"": 1}","{""ancient_coin"": 1, ""otter_whisker"": 1}",50,ancient_coin,Común,[],
+amber_charm,Amuleto de ámbar,"{""pressed_flower"": 1, ""wolf_tooth"": 1}","{""pressed_flower"": 1, ""wolf_tooth"": 1}",21,pressed_flower,Común,[],
+shell_necklace,Collar de conchas,"{""ancient_coin"": 1, ""fossil_fragment"": 1}","{""ancient_coin"": 1, ""fossil_fragment"": 1}",50,ancient_coin,Común,[],
+museum_medallion,Medallón de ámbar,"{""amulet"": 1, ""brass_shard"": 1, ""fossil_amber"": 1, ""river_pearl"": 1}","{""ancient_coin"": 1, ""brass_shard"": 1, ""fossil_amber"": 1, ""otter_whisker"": 1, ""river_pearl"": 1}",74,brass_shard,Muy rara,"[""amulet""]",
+naturalist_vest,Chaleco de campo,"{""heron_feather"": 1, ""parchment_scrap"": 3, ""pressed_flower"": 4, ""river_pebble"": 2}","{""heron_feather"": 1, ""parchment_scrap"": 3, ""pressed_flower"": 4, ""river_pebble"": 2}",85,pressed_flower,Común,[],
+exploration_jacket,Chaqueta de expedición,"{""animal_trace"": 3, ""carved_wood"": 3, ""engranaje"": 1, ""parchment_scrap"": 3}","{""animal_trace"": 3, ""brass_shard"": 2, ""carved_wood"": 3, ""parchment_scrap"": 3}",149,carved_wood,Poco común,[],
+advanced_expedition_coat,Casaca de investigador,"{""carta_estelar"": 1, ""espejo"": 1, ""old_ink"": 1, ""parchment_scrap"": 3, ""pressed_flower"": 2}","{""brass_shard"": 1, ""old_ink"": 2, ""parchment_scrap"": 4, ""polished_lens"": 1, ""pressed_flower"": 2}",149,old_ink,Poco común,[],
+waterproof_coat,Abrigo de explorador,"{""animal_trace"": 3, ""carved_wood"": 3, ""engranaje"": 1, ""fossil_fragment"": 6, ""parchment_scrap"": 3, ""polished_lens"": 1}","{""animal_trace"": 3, ""brass_shard"": 2, ""carved_wood"": 3, ""fossil_fragment"": 6, ""parchment_scrap"": 3, ""polished_lens"": 1}",149,carved_wood,Poco común,[],
+polar_coat,Abrigo de expedición polar,"{""carved_wood"": 3, ""parchment_scrap"": 2, ""rain_hood"": 1, ""sturdy_pack"": 1}","{""animal_trace"": 3, ""beaver_tail_scale"": 1, ""carved_wood"": 3, ""parchment_scrap"": 2, ""pressed_flower"": 1}",149,carved_wood,Poco común,"[""rain_hood"", ""sturdy_pack""]",Polos

@@ -1,0 +1,5 @@
+﻿ranura,nombre,piezas
+hat,Cabeza,"[""field_hat"", ""scholar_hat"", ""feather_cap"", ""rain_hood""]"
+torso,Torso,"[""naturalist_vest"", ""exploration_jacket"", ""advanced_expedition_coat"", ""waterproof_coat""]"
+instrument,Instrumento,"[""binoculars"", ""field_telescope"", ""brass_compass"", ""sturdy_pack""]"
+necklace,Colgante,"[""amulet"", ""amber_charm"", ""shell_necklace"", ""museum_medallion""]"

@@ -1,0 +1,6 @@
+﻿id,nombre,contenido,objetivo
+S1,Equipo histórico,Solo los 12 equipables reales y sus efectos tal cual; Torso vacío; sin n_equip_1…4.,Línea base
+S2,Equipo corregido,S1 + correcciones documentales (alcance real de gorro y morral) + equivalencia de textos; sin prendas.,Mide el efecto de las correcciones
+S3,Cuatro prendas nuevas,S2 + las cuatro prendas con un solo Torso equipado según actividad.,"Mide ahorro, uso y preferencia"
+S4,Especialización completa,S3 con la mejor carga por actividad (cambiando de equipo entre actividades).,Detecta combinaciones dominantes
+S5,Configuración equilibrada,S3 con topes comunes (doc 7) y el ajuste que indique S4.,Candidata para implementar

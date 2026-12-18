@@ -1,0 +1,11 @@
+﻿id,decision,motivo
+D6-01,Mantener los identificadores y las ilustraciones de las cuatro prendas,Compatibilidad y arte existente [P]
+D6-02,"Reasignar nombres: Chaleco de campo, Chaqueta de expedición, Casaca de investigador, Abrigo de explorador",Funciones diferenciadas
+D6-03,"Intercambiar las etapas de n_equip_3 (casaca, África) y n_equip_4 (abrigo, Norteamérica)","El abrigo actúa en excavaciones, que abren con Norteamérica"
+D6-04,Un único efecto principal por prenda y ninguna prenda lineal,Evita cuatro versiones crecientes de lo mismo
+D6-05,"No tocar cola, ranuras simultáneas, avistamientos automáticos ni cráneos",Restricciones del propietario
+D6-06,"Topes comunes: descuentos 30 %, duración 30 %, huella 0,85, garra 0,35",Evitar exponenciales
+D6-07,Documentar el alcance real de gorro y morral (solo expediciones clásicas),Sin alterar equilibrio en E.8
+D6-08,Instantánea de efectos al reservar o programar,Recomendación del propietario
+D6-09,Recetas con ingredientes existentes y sin equipo consumido,Evita dependencias circulares
+D6-10,"Conjuntos guardados: futura comodidad, no ahora",Fuera de alcance

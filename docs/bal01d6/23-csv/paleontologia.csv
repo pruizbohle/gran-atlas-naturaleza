@@ -1,0 +1,19 @@
+﻿yacimiento,combinacion,huella,garra,craneo,excavaciones_por_craneo
+canadian_rocks,Sin ayudas,0.402,0.145,0.035,29
+canadian_rocks,Laboratorio de fósiles,0.502,0.195,0.035,29
+canadian_rocks,Laboratorio + Abrigo,0.522,0.205,0.035,29
+canadian_rocks,Laboratorio + Abrigo + Levantamiento de huellas,0.85,0.164,0.035,29
+canadian_rocks,Laboratorio + Abrigo + Extracción de garras,0.522,0.35,0.035,29
+canadian_rocks,Laboratorio + Abrigo + Prospección craneal,0.417,0.164,0.07,14
+namib_rocks,Sin ayudas,0.281,0.145,0.025,40
+namib_rocks,Laboratorio de fósiles,0.381,0.195,0.025,40
+namib_rocks,Laboratorio + Abrigo,0.401,0.205,0.025,40
+namib_rocks,Laboratorio + Abrigo + Levantamiento de huellas,0.721,0.164,0.025,40
+namib_rocks,Laboratorio + Abrigo + Extracción de garras,0.401,0.35,0.025,40
+namib_rocks,Laboratorio + Abrigo + Prospección craneal,0.32,0.164,0.05,20
+british_cliffs,Sin ayudas,0.213,0.035,0.004,250
+british_cliffs,Laboratorio de fósiles,0.313,0.085,0.004,250
+british_cliffs,Laboratorio + Abrigo,0.333,0.095,0.004,250
+british_cliffs,Laboratorio + Abrigo + Levantamiento de huellas,0.599,0.076,0.004,250
+british_cliffs,Laboratorio + Abrigo + Extracción de garras,0.333,0.189,0.004,250
+british_cliffs,Laboratorio + Abrigo + Prospección craneal,0.266,0.076,0.008,125

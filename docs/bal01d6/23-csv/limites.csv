@@ -1,0 +1,10 @@
+﻿id,parametro,limite,origen
+prob_encuentro,Probabilidad de encuentro,"≤ 0,96 (histórico)",Existente [C]
+desc_coste,Descuento total de coste en libras,≤ 30 %,Evita costes triviales; propuesta [H]
+red_duracion,Reducción total de duración,≤ 30 % (el globo celeste suma −10 % propio),Propuesta [H]
+huella,Probabilidad de huella tras orientación,"≤ 0,85",Propuesta [H]
+garra,Probabilidad de garra tras orientación,"≤ 0,35",Propuesta [H]
+craneo,Probabilidad de cráneo por excavación,"≤ 0,08 y sin ningún bono de equipo",Garantía de no determinismo [H]
+evidencia,Tirada de evidencia,≤ 80 %,Propuesta [H]
+ambiental,Hallazgo ambiental manual,"≤ 0,08",Propuesta [H]
+museo,Bono de ingreso del Museo,Aditivo dentro del multiplicador del Museo; el de D.5 ≤ +10 %,D.5 [H]
