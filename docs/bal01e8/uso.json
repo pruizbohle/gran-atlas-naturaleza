@@ -1,0 +1,1058 @@
+[
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "binoculars",
+  "adquisición": 18,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "field_telescope",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "brass_compass",
+  "adquisición": 13,
+  "horas": 422.59
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "sturdy_pack",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "field_hat",
+  "adquisición": 10,
+  "horas": 470.68
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "scholar_hat",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "feather_cap",
+  "adquisición": 15,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "rain_hood",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "amulet",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 29,
+  "día": 30,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "binoculars",
+  "adquisición": 28,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "field_telescope",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "brass_compass",
+  "adquisición": 9,
+  "horas": 504.72
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "sturdy_pack",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "field_hat",
+  "adquisición": 10,
+  "horas": 456.7
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "scholar_hat",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "feather_cap",
+  "adquisición": 17,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "rain_hood",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "amulet",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "casual",
+  "semilla": 41,
+  "día": 30,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "binoculars",
+  "adquisición": 7,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "field_telescope",
+  "adquisición": 7,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "brass_compass",
+  "adquisición": 6,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "sturdy_pack",
+  "adquisición": 4,
+  "horas": 245.52
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "field_hat",
+  "adquisición": 3,
+  "horas": 27.73
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "scholar_hat",
+  "adquisición": 4,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "feather_cap",
+  "adquisición": 4,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "rain_hood",
+  "adquisición": 4,
+  "horas": 244.43
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "amulet",
+  "adquisición": 11,
+  "horas": 86.83
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 29,
+  "día": 14,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "binoculars",
+  "adquisición": 5,
+  "horas": 27.6
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "field_telescope",
+  "adquisición": 6,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "brass_compass",
+  "adquisición": 5,
+  "horas": 197.02
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "sturdy_pack",
+  "adquisición": 6,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "field_hat",
+  "adquisición": 2,
+  "horas": 99.78
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "scholar_hat",
+  "adquisición": 6,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "feather_cap",
+  "adquisición": 5,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "rain_hood",
+  "adquisición": 6,
+  "horas": 195.3
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "amulet",
+  "adquisición": 10,
+  "horas": 101.67
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "intensivo",
+  "semilla": 41,
+  "día": 14,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "binoculars",
+  "adquisición": 18,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "field_telescope",
+  "adquisición": 18,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "brass_compass",
+  "adquisición": 14,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "sturdy_pack",
+  "adquisición": 9,
+  "horas": 1232.76
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "field_hat",
+  "adquisición": 6,
+  "horas": 67.54
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "scholar_hat",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "feather_cap",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "rain_hood",
+  "adquisición": 8,
+  "horas": 1238.26
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "amulet",
+  "adquisición": 27,
+  "horas": 801.55
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 29,
+  "día": 60,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "binoculars",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "field_telescope",
+  "adquisición": 13,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "brass_compass",
+  "adquisición": 5,
+  "horas": 1319.09
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "sturdy_pack",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "field_hat",
+  "adquisición": 5,
+  "horas": 130.07
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "scholar_hat",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "feather_cap",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "rain_hood",
+  "adquisición": 9,
+  "horas": 1203.69
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "amulet",
+  "adquisición": 9,
+  "horas": 1228.07
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 31,
+  "día": 60,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "binoculars",
+  "adquisición": 11,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "field_telescope",
+  "adquisición": 17,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "brass_compass",
+  "adquisición": 7,
+  "horas": 1272.63
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "sturdy_pack",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "field_hat",
+  "adquisición": 5,
+  "horas": 119.09
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "scholar_hat",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "feather_cap",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "rain_hood",
+  "adquisición": 10,
+  "horas": 1200.72
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "amulet",
+  "adquisición": 12,
+  "horas": 1155.51
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 37,
+  "día": 60,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "binoculars",
+  "adquisición": 7,
+  "horas": 240.16
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "field_telescope",
+  "adquisición": 17,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "brass_compass",
+  "adquisición": 7,
+  "horas": 1766.78
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "sturdy_pack",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "field_hat",
+  "adquisición": 5,
+  "horas": 95.21
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "scholar_hat",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "feather_cap",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "rain_hood",
+  "adquisición": 9,
+  "horas": 1944.12
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "amulet",
+  "adquisición": 14,
+  "horas": 1837.86
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 41,
+  "día": 90,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "binoculars",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "field_telescope",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "brass_compass",
+  "adquisición": 6,
+  "horas": 1300.08
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "sturdy_pack",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "field_hat",
+  "adquisición": 6,
+  "horas": 120.02
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "scholar_hat",
+  "adquisición": 11,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "feather_cap",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "rain_hood",
+  "adquisición": 10,
+  "horas": 1185.11
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "amulet",
+  "adquisición": 7,
+  "horas": 1281.66
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 43,
+  "día": 60,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "binoculars",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "field_telescope",
+  "adquisición": 17,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "brass_compass",
+  "adquisición": 5,
+  "horas": 1320.07
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "sturdy_pack",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "field_hat",
+  "adquisición": 5,
+  "horas": 86.54
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "scholar_hat",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "feather_cap",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "rain_hood",
+  "adquisición": 9,
+  "horas": 1223.09
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "amulet",
+  "adquisición": 9,
+  "horas": 1210.22
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 47,
+  "día": 60,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "binoculars",
+  "adquisición": 7,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "field_telescope",
+  "adquisición": 10,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "brass_compass",
+  "adquisición": 6,
+  "horas": 1311.97
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "sturdy_pack",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "field_hat",
+  "adquisición": 5,
+  "horas": 106.5
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "scholar_hat",
+  "adquisición": 9,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "feather_cap",
+  "adquisición": 8,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "rain_hood",
+  "adquisición": 9,
+  "horas": 1228.07
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "amulet",
+  "adquisición": 9,
+  "horas": 1224.11
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "amber_charm",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "shell_necklace",
+  "adquisición": null,
+  "horas": 0.0
+ },
+ {
+  "perfil": "regular",
+  "semilla": 53,
+  "día": 60,
+  "id": "museum_medallion",
+  "adquisición": null,
+  "horas": 0.0
+ }
+]

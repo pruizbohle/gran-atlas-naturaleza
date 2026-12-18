@@ -1,0 +1,167 @@
+[
+ {
+  "Perfil": "regular",
+  "Variante": "S1",
+  "N": 7,
+  "£ operación": 0.0,
+  "K operación": 0,
+  "£ con nodos": 0.0,
+  "K con nodos": 0,
+  "Avistamientos": 0,
+  "Alimentación": 0
+ },
+ {
+  "Perfil": "regular",
+  "Variante": "S2",
+  "N": 7,
+  "£ operación": 0.0,
+  "K operación": 0,
+  "£ con nodos": 0.0,
+  "K con nodos": 0,
+  "Avistamientos": 0,
+  "Alimentación": 0
+ },
+ {
+  "Perfil": "regular",
+  "Variante": "S3",
+  "N": 7,
+  "£ operación": 50.0,
+  "K operación": 0,
+  "£ con nodos": -1815.0,
+  "K con nodos": -1395,
+  "Avistamientos": 0,
+  "Alimentación": 0
+ },
+ {
+  "Perfil": "regular",
+  "Variante": "S4",
+  "N": 7,
+  "£ operación": 50.0,
+  "K operación": 3,
+  "£ con nodos": -1815.0,
+  "K con nodos": -1392,
+  "Avistamientos": 5,
+  "Alimentación": 2
+ },
+ {
+  "Perfil": "regular",
+  "Variante": "S5",
+  "N": 7,
+  "£ operación": 52.0,
+  "K operación": 3,
+  "£ con nodos": -1813.0,
+  "K con nodos": -1392,
+  "Avistamientos": 5,
+  "Alimentación": 2
+ },
+ {
+  "Perfil": "casual",
+  "Variante": "S1",
+  "N": 2,
+  "£ operación": 0.0,
+  "K operación": 0.0,
+  "£ con nodos": 0.0,
+  "K con nodos": 0.0,
+  "Avistamientos": 0.0,
+  "Alimentación": 0.0
+ },
+ {
+  "Perfil": "casual",
+  "Variante": "S2",
+  "N": 2,
+  "£ operación": 0.0,
+  "K operación": 0.0,
+  "£ con nodos": 0.0,
+  "K con nodos": 0.0,
+  "Avistamientos": 0.0,
+  "Alimentación": 0.0
+ },
+ {
+  "Perfil": "casual",
+  "Variante": "S3",
+  "N": 2,
+  "£ operación": 0.0,
+  "K operación": 0.0,
+  "£ con nodos": -172.5,
+  "K con nodos": -130.0,
+  "Avistamientos": 0.0,
+  "Alimentación": 0.0
+ },
+ {
+  "Perfil": "casual",
+  "Variante": "S4",
+  "N": 2,
+  "£ operación": 0.0,
+  "K operación": 0.5,
+  "£ con nodos": -172.5,
+  "K con nodos": -129.5,
+  "Avistamientos": 3.0,
+  "Alimentación": 0.0
+ },
+ {
+  "Perfil": "casual",
+  "Variante": "S5",
+  "N": 2,
+  "£ operación": 0.0,
+  "K operación": 0.5,
+  "£ con nodos": -172.5,
+  "K con nodos": -129.5,
+  "Avistamientos": 3.0,
+  "Alimentación": 0.0
+ },
+ {
+  "Perfil": "intensivo",
+  "Variante": "S1",
+  "N": 2,
+  "£ operación": 0.0,
+  "K operación": 0.0,
+  "£ con nodos": 0.0,
+  "K con nodos": 0.0,
+  "Avistamientos": 0.0,
+  "Alimentación": 0.0
+ },
+ {
+  "Perfil": "intensivo",
+  "Variante": "S2",
+  "N": 2,
+  "£ operación": 0.0,
+  "K operación": 0.0,
+  "£ con nodos": 0.0,
+  "K con nodos": 0.0,
+  "Avistamientos": 0.0,
+  "Alimentación": 0.0
+ },
+ {
+  "Perfil": "intensivo",
+  "Variante": "S3",
+  "N": 2,
+  "£ operación": 50.0,
+  "K operación": -1.5,
+  "£ con nodos": -340.0,
+  "K con nodos": -291.5,
+  "Avistamientos": -1.0,
+  "Alimentación": -1.5
+ },
+ {
+  "Perfil": "intensivo",
+  "Variante": "S4",
+  "N": 2,
+  "£ operación": 50.0,
+  "K operación": 6.0,
+  "£ con nodos": -340.0,
+  "K con nodos": -284.0,
+  "Avistamientos": 5.0,
+  "Alimentación": 1.0
+ },
+ {
+  "Perfil": "intensivo",
+  "Variante": "S5",
+  "N": 2,
+  "£ operación": 50.0,
+  "K operación": 6.0,
+  "£ con nodos": -340.0,
+  "K con nodos": -284.0,
+  "Avistamientos": 5.0,
+  "Alimentación": 1.0
+ }
+]
