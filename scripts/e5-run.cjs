@@ -6,13 +6,13 @@ const random=z=>()=>((z=(Math.imul(z,1664525)+1013904223)>>>0)/4294967296);
 const clock=random(seed^0x97ed011),pick=(a,b)=>a+Math.floor(clock()*(b-a+1));
 const p=require('../docs/bal01b/perfiles.json')[profile],base=Date.UTC(2027,2,1);
 const {game,reconcile}=require('./e5-model.cjs');
-const variant=id.startsWith('E6-')?require('./e6-plan.cjs')(id,seed):id.startsWith('B-')?require('./e5b-plan.cjs')(id,seed):null;
+const variant=id.startsWith('E7-')?require('./e7-plan.cjs')(id,seed,profile):id.startsWith('E6-')?require('./e6-plan.cjs')(id,seed):id.startsWith('B-')?require('./e5b-plan.cjs')(id,seed):null;
 const h=require('./e5-fast.cjs')(()=>variant?variant.game(base):game(id,seed,base)),audit=h.window.audit;
 h.window.confirm=()=>true;
 const {g,x}=h,s=g.state,e=h.window.e4,mode=id==='P1'||id==='P3'?id:'P2';
 const {options,exposure}=policy(h,mode);
 assert.equal(require('child_process').execSync('git rev-parse HEAD:www').toString().trim(),'bb48083b9eab24f946936ee74f481cff6979b026');
-const transitions=[],marks={},sessions=[],curve=[],file=dir+'/'+[id,profile,seed].join('-')+'.json';
+const transitions=[],marks={...variant?.marks},sessions=[],curve=[],file=dir+'/'+[id,profile,seed].join('-')+'.json';
 fs.mkdirSync(dir,{recursive:true});
 let day=0,session=0,end=0,ops,spent,chosen,reserve=0,idle=0,capacity=0;
 const count=o=>Object.keys(o).length;
@@ -30,7 +30,7 @@ function advance(at){
  }
  for(const item of Object.values(s.equipment))if(item&&exposure[item])exposure[item].seconds=(exposure[item].seconds||0)+(at-h.now)/1000;
  h.now=at;audit.action='automático';if(h.e6){
-  h.e6.tick();
+  if(h.build){for(const pending of require('./e7-base.cjs').drain(h)){} }else h.e6.tick();
   if(id==='E6-DRAIN'){
    let batches=0;
    while(s.autoPending.length){assert(++batches<=5000);h.e6.tick()}
@@ -50,7 +50,8 @@ function launch(){
  const a=x.AtlasMEC03Actions;
  for(const j of [...s.museum.excavations])if(j.endAt<=h.now)act('cobrar excavación',12,()=>g.collectExcavation(j.id,h.now));
  for(const j of [...a.prospections().jobs])if(j.endAt<=h.now)act('cobrar prospección',12,()=>a.collectProspection(j.id,h.now));
- if(e.geo.stage()>=4){
+ if(h.build&&e.geo.stage()>=4)require('./e7-plan.cjs').session(h,act,marks,day);
+ else if(e.geo.stage()>=4){
   const site=g.MUSEUM_DIG_SITES.find(d=>g.canStartExcavation(d.id));
   if(site&&act('excavación',24,()=>g.startExcavation(site.id,h.now)))marks.dig??=day;
  }
@@ -113,7 +114,7 @@ function decisions(duration){
  }
  return limit;
 }
-for(day=1;day<=days;day++){
+for(day=(variant?.day||0)+1;day<=days;day++){
  const n=pick(...p.sessions);
  const hours=p.hours?p.hours.map((m,i)=>m+pick(-p.jitter[i],p.jitter[i])):Array.from({length:n},(_,i)=>450+Math.round(i*870/(n-1))+pick(-25,25));
  while(hours.length>n)hours.splice(pick(0,hours.length-1),1);
