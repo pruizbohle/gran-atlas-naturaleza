@@ -1,0 +1,92 @@
+{
+ "byFacility": {
+  "Excavaciones": [
+   {
+    "id": "e6/1",
+    "mode": "excavación",
+    "target": "british_cliffs",
+    "at": 1803859380000,
+    "money": 0,
+    "knowledge": 0,
+    "items": {
+     "fossil_fragment": 3,
+     "fossil_track": 1
+    },
+    "collectibles": {},
+    "maps": {},
+    "special": [
+     "fossil_track"
+    ],
+    "evidence": {}
+   },
+   {
+    "id": "e6/2",
+    "mode": "excavación",
+    "target": "british_cliffs",
+    "at": 1803859776000,
+    "money": 0,
+    "knowledge": 0,
+    "items": {
+     "fossil_fragment": 4
+    },
+    "collectibles": {},
+    "maps": {},
+    "special": [],
+    "evidence": {}
+   },
+   {
+    "id": "e6/3",
+    "mode": "excavación",
+    "target": "british_cliffs",
+    "at": 1803859470000,
+    "money": 0,
+    "knowledge": 0,
+    "items": {
+     "fossil_fragment": 2,
+     "fossil_track": 1
+    },
+    "collectibles": {},
+    "maps": {},
+    "special": [
+     "fossil_track"
+    ],
+    "evidence": {}
+   },
+   {
+    "id": "e6/5",
+    "mode": "excavación",
+    "target": "british_cliffs",
+    "at": 1803859668000,
+    "money": 0,
+    "knowledge": 0,
+    "items": {
+     "fossil_fragment": 1
+    },
+    "collectibles": {
+     "CIV-03": 1
+    },
+    "maps": {},
+    "special": [
+     "CIV-03"
+    ],
+    "evidence": {}
+   }
+  ]
+ },
+ "highlights": [
+  {
+   "id": "e6/1",
+   "item": "fossil_track"
+  },
+  {
+   "id": "e6/3",
+   "item": "fossil_track"
+  },
+  {
+   "id": "e6/5",
+   "item": "CIV-03"
+  }
+ ],
+ "active": [],
+ "pending": []
+}
