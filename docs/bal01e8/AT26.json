@@ -1,0 +1,218 @@
+[
+ {
+  "curve": "moderada",
+  "id": "oviraptor_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "moderada",
+  "id": "pteranodon_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "moderada",
+  "id": "pteranodon_mount",
+  "level": 4,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "moderada",
+  "id": "quetzalcoatlus_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "oviraptor_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "oviraptor_mount",
+  "level": 4,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "pteranodon_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "pteranodon_mount",
+  "level": 3,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "pteranodon_mount",
+  "level": 4,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "pteranodon_mount",
+  "level": 5,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "quetzalcoatlus_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "progresiva",
+  "id": "quetzalcoatlus_mount",
+  "level": 4,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "oviraptor_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "oviraptor_mount",
+  "level": 3,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "oviraptor_mount",
+  "level": 4,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "oviraptor_mount",
+  "level": 5,
+  "removed": 2,
+  "hollow": 6,
+  "fragmentDelta": 4,
+  "toothDelta": -2
+ },
+ {
+  "curve": "completismo",
+  "id": "pteranodon_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "pteranodon_mount",
+  "level": 3,
+  "removed": 2,
+  "hollow": 6,
+  "fragmentDelta": 4,
+  "toothDelta": -2
+ },
+ {
+  "curve": "completismo",
+  "id": "pteranodon_mount",
+  "level": 4,
+  "removed": 2,
+  "hollow": 6,
+  "fragmentDelta": 4,
+  "toothDelta": -2
+ },
+ {
+  "curve": "completismo",
+  "id": "pteranodon_mount",
+  "level": 5,
+  "removed": 4,
+  "hollow": 12,
+  "fragmentDelta": 8,
+  "toothDelta": -4
+ },
+ {
+  "curve": "completismo",
+  "id": "quetzalcoatlus_mount",
+  "level": 2,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "quetzalcoatlus_mount",
+  "level": 3,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "quetzalcoatlus_mount",
+  "level": 4,
+  "removed": 1,
+  "hollow": 3,
+  "fragmentDelta": 2,
+  "toothDelta": -1
+ },
+ {
+  "curve": "completismo",
+  "id": "quetzalcoatlus_mount",
+  "level": 5,
+  "removed": 2,
+  "hollow": 6,
+  "fragmentDelta": 4,
+  "toothDelta": -2
+ }
+]

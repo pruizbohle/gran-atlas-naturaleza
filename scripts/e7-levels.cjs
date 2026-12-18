@@ -25,8 +25,8 @@ function migrate(s){
  }
  return p;
 }
-function quote(s,id,curve='progresiva'){
- if(!ids.includes(id)||!Object.hasOwn(targets,curve))throw Error('referencia');
+function quote(s,id,curve='progresiva',table=targets){
+ if(!ids.includes(id)||!Object.hasOwn(table,curve))throw Error('referencia');
  const sample=s.museum.e7?.samples[id],level=sample?.level||0;
  if(level>=5)return {level,next:null};
  const installed={...sample?.installed},nominal={},actual={},missing={},discount={};
@@ -42,18 +42,18 @@ function quote(s,id,curve='progresiva'){
    take(item,n*(count-(save?1:0)));
   }
  }
- for(const [key,n] of Object.entries(targets[curve][id][level])){
+ for(const [key,n] of Object.entries(table[curve][id][level])){
   const diff=n-(installed[key]||0);
   if(diff>0){nominal[key]=diff;installed[key]=n;take(key,diff)}
  }
  return {level,next:level+1,installed,nominal,actual,discount,missing,curve};
 }
-function upgrade(s,id,curve){
- const p=migrate(s),q=quote(s,id,curve);
+function upgrade(s,id,curve,table){
+ const p=migrate(s),q=quote(s,id,curve,table);
  if(!q.next||Object.keys(q.missing).length)return false;
  for(const [k,n] of Object.entries(q.actual))s.inventory[k]-=n;
  const payments=p.samples[id]?.payments||[];
- payments.push(q);p.samples[id]={level:q.next,installed:q.installed,payments};
+ payments.push(q);p.samples[id]={...p.samples[id],level:q.next,installed:q.installed,payments};
  s.museum.collections[id]=true;
  (s.e5Paid??={})['mount:'+id]??=0;
  return true;

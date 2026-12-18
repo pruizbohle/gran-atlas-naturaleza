@@ -48,13 +48,14 @@ function attach(h){
  const s=h.g.state;
  h.dig=(id,P='P3',orientation='estandar',mode='normal')=>{
   const site=sites.find(x=>x.id===id),c=spec(site,P,orientation,mode,s.upgrades),inv=d.orientaciones[orientation].inv;
+  h.e8?.excavation?.(c,site);
   if(!h.g.canStartExcavation(id)||s.camp.levels.excavations<modes[mode].minLevel||inv!=='—'&&!inv.split(' + ').every(k=>s.purchases[k])||s.money<c.money||s.knowledge<c.knowledge)throw Error('requisitos');
   const j=h.e6.reserve('excavación',id),n=j.config.native;
   s.money-=c.money-j.cost.money;s.knowledge-=c.knowledge-j.cost.knowledge;
   Object.assign(j.cost,{money:c.money,knowledge:c.knowledge});
   j.duration=c.seconds*1000;if(j.start)j.end=j.start+j.duration;
   n.mode=mode;n.mec={...n.mec,mode,extra:modes[mode].extra};
-  if(P!=='P0')n.e7=c;
+  if(P!=='P0'||c.gear)n.e7=c;
   return j;
  };
  return h;

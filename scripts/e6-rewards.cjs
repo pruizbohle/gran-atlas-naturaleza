@@ -17,11 +17,12 @@ function prepare(h,mode,target,region,variant='L3'){
  const index=g.CARTOGRAPHY3400.findIndex(d=>!g.REGIONS.some(x=>s.regionsVisited[x.id]&&h.window.e4.continent(x)===d.continent));
  const map=index<0?null:g.CARTOGRAPHY3400[index];
  const extra=['as','af',null,'sa','oc','po'][index];
- return {mode,target,region,facility:'Astillero',duration:m.dur[2]*1000,
+ const spec={mode,target,region,facility:'Astillero',duration:m.dur[2]*1000,
  cost:{money:Math.ceil(m.costeL*price),knowledge:m.costeK,items:{...m.mats}},
  config:{variant,continent,pool,species,weights:o.w,rolls:m.rolls,profile:variants[variant],
  money:Math.round(m.ret*(s.equipment.necklace==='shell_necklace'?1.05:1)),knowledge:m.k,
  cart:o.cart||0,map:map?.piece,next:map&&g.CARTOGRAPHY3400[index+1]?.piece,rate:extra&&s.purchases['n_cart_'+extra]?.37:.35}};
+ return h.e8?.voyage?h.e8.voyage(spec,m,price):spec;
 }
 function rewards(job){
  const c=job.config,roll=random(job.seed),[amount,chance,science]=c.profile;
@@ -38,7 +39,7 @@ function rewards(job){
   const [id,tier]=c.pool[Math.floor(roll()*c.pool.length)];
   if(roll()<[1,.55,.15][tier]){add(r.collectibles,id);if(tier>=1)r.special.push(id)}
  }
- if(science&&c.species&&roll()<.6)r.evidence[c.species]=Math.min(10,c.rolls);
+ if(science&&c.species&&roll()<(c.evidenceChance??.6))r.evidence[c.species]=Math.min(10,c.rolls);
  if(job.target==='paleo'&&roll()<.12)add(r.items,'fossil_tooth');
  return r;
 }
