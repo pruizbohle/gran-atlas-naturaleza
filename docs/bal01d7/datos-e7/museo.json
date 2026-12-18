@@ -1,0 +1,1212 @@
+[
+ {
+  "level": 1,
+  "model": "M0",
+  "bonus": 0.125,
+  "points": 33,
+  "families": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 0
+ },
+ {
+  "level": 1,
+  "model": "M1",
+  "bonus": 0.00561,
+  "points": 33,
+  "families": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 1,
+  "model": "M2",
+  "bonus": 0.00962,
+  "points": 33,
+  "families": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "recognition": 10,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 1,
+  "model": "M3-15",
+  "bonus": 0.00561,
+  "points": 33,
+  "families": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 1,
+  "model": "M3-20",
+  "bonus": 0.00561,
+  "points": 33,
+  "families": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 2,
+  "model": "M0",
+  "bonus": 0.125,
+  "points": 66,
+  "families": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 0
+ },
+ {
+  "level": 2,
+  "model": "M1",
+  "bonus": 0.01122,
+  "points": 66,
+  "families": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 2,
+  "model": "M2",
+  "bonus": 0.01424,
+  "points": 66,
+  "families": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "recognition": 10,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 2,
+  "model": "M3-15",
+  "bonus": 0.01122,
+  "points": 66,
+  "families": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 2,
+  "model": "M3-20",
+  "bonus": 0.01122,
+  "points": 66,
+  "families": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 3
+ },
+ {
+  "level": 3,
+  "model": "M0",
+  "bonus": 0.125,
+  "points": 132,
+  "families": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 0
+ },
+ {
+  "level": 3,
+  "model": "M1",
+  "bonus": 0.042440000000000005,
+  "points": 132,
+  "families": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 3,
+  "model": "M2",
+  "bonus": 0.03948,
+  "points": 132,
+  "families": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "recognition": 50,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 3,
+  "model": "M3-15",
+  "bonus": 0.042440000000000005,
+  "points": 132,
+  "families": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 3,
+  "model": "M3-20",
+  "bonus": 0.042440000000000005,
+  "points": 132,
+  "families": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 4,
+  "model": "M0",
+  "bonus": 0.125,
+  "points": 231,
+  "families": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 0
+ },
+ {
+  "level": 4,
+  "model": "M1",
+  "bonus": 0.05927,
+  "points": 231,
+  "families": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 4,
+  "model": "M2",
+  "bonus": 0.05333999999999999,
+  "points": 231,
+  "families": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "recognition": 50,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 4,
+  "model": "M3-15",
+  "bonus": 0.05927,
+  "points": 231,
+  "families": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 4,
+  "model": "M3-20",
+  "bonus": 0.05927,
+  "points": 231,
+  "families": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   }
+  ],
+  "prestige": 4
+ },
+ {
+  "level": 5,
+  "model": "M0",
+  "bonus": 0.125,
+  "points": 363,
+  "families": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G05",
+    "nombre": "Primer ejemplar magistral",
+    "condicion": "Primera reconstrucción en nivel V",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G07",
+    "nombre": "Galería magistral",
+    "condicion": "Las 30 reconstrucciones en nivel V",
+    "prestigio": 2
+   }
+  ],
+  "prestige": 0
+ },
+ {
+  "level": 5,
+  "model": "M1",
+  "bonus": 0.08171,
+  "points": 363,
+  "families": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G05",
+    "nombre": "Primer ejemplar magistral",
+    "condicion": "Primera reconstrucción en nivel V",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G07",
+    "nombre": "Galería magistral",
+    "condicion": "Las 30 reconstrucciones en nivel V",
+    "prestigio": 2
+   }
+  ],
+  "prestige": 7
+ },
+ {
+  "level": 5,
+  "model": "M2",
+  "bonus": 0.09881999999999999,
+  "points": 363,
+  "families": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "recognition": 120,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G05",
+    "nombre": "Primer ejemplar magistral",
+    "condicion": "Primera reconstrucción en nivel V",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G07",
+    "nombre": "Galería magistral",
+    "condicion": "Las 30 reconstrucciones en nivel V",
+    "prestigio": 2
+   }
+  ],
+  "prestige": 7
+ },
+ {
+  "level": 5,
+  "model": "M3-15",
+  "bonus": 0.08171,
+  "points": 363,
+  "families": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G05",
+    "nombre": "Primer ejemplar magistral",
+    "condicion": "Primera reconstrucción en nivel V",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G07",
+    "nombre": "Galería magistral",
+    "condicion": "Las 30 reconstrucciones en nivel V",
+    "prestigio": 2
+   }
+  ],
+  "prestige": 7
+ },
+ {
+  "level": 5,
+  "model": "M3-20",
+  "bonus": 0.08171,
+  "points": 363,
+  "families": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "recognition": 0,
+  "milestones": [
+   {
+    "id": "G01",
+    "nombre": "Primera reconstrucción",
+    "condicion": "Obtener cualquier reconstrucción en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G02",
+    "nombre": "Diez reconstrucciones",
+    "condicion": "10 reconstrucciones en nivel I o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G03",
+    "nombre": "Colección completa",
+    "condicion": "Las 30 reconstrucciones en nivel I",
+    "prestigio": 1
+   },
+   {
+    "id": "G04",
+    "nombre": "Primer ejemplar de referencia",
+    "condicion": "Primera reconstrucción en nivel IV",
+    "prestigio": 0
+   },
+   {
+    "id": "G05",
+    "nombre": "Primer ejemplar magistral",
+    "condicion": "Primera reconstrucción en nivel V",
+    "prestigio": 1
+   },
+   {
+    "id": "G06",
+    "nombre": "Diez muestras detalladas",
+    "condicion": "10 reconstrucciones en nivel III o superior",
+    "prestigio": 1
+   },
+   {
+    "id": "G07",
+    "nombre": "Galería magistral",
+    "condicion": "Las 30 reconstrucciones en nivel V",
+    "prestigio": 2
+   }
+  ],
+  "prestige": 7
+ }
+]

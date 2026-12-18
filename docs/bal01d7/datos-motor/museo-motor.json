@@ -1,0 +1,1036 @@
+{
+ "collections": [
+  {
+   "id": "fosil_catalogado",
+   "tab": "fossils",
+   "name": "Fósil catalogado",
+   "icon": "🦴",
+   "description": "Ficha científica de fragmentos reunidos durante las expediciones.",
+   "requires": {
+    "fossil_fragment": 3
+   },
+   "knowledge": 180
+  },
+  {
+   "id": "huella_paleontologica",
+   "tab": "fossils",
+   "name": "Registro de huellas antiguas",
+   "icon": "🐾",
+   "description": "Comparación de huellas con materiales paleontológicos.",
+   "requires": {
+    "fossil_fragment": 2,
+    "animal_trace": 2
+   },
+   "knowledge": 300
+  },
+  {
+   "id": "huellas_teropodos",
+   "tab": "fossils",
+   "name": "Archivo de pisadas fósiles",
+   "icon": "🐾",
+   "description": "Conjunto de icnitas catalogadas y comparadas con huellas actuales.",
+   "requires": {
+    "fossil_track": 3,
+    "animal_trace": 2
+   },
+   "knowledge": 250
+  },
+  {
+   "id": "sedimentos_estratos",
+   "tab": "fossils",
+   "name": "Estudio de estratos antiguos",
+   "icon": "🪨",
+   "description": "Registro de sedimentos y fragmentos en un archivo paleontológico.",
+   "requires": {
+    "fossil_fragment": 4,
+    "river_pebble": 3,
+    "old_ink": 2
+   },
+   "knowledge": 310
+  },
+  {
+   "id": "carta_historica",
+   "tab": "artifacts",
+   "name": "Carta cartográfica histórica",
+   "icon": "🗺️",
+   "description": "Montaje de mapas y monedas procedentes de viajes científicos.",
+   "requires": {
+    "map_fragment": 2,
+    "ancient_coin": 1
+   },
+   "knowledge": 180
+  },
+  {
+   "id": "medallon_viajero",
+   "tab": "artifacts",
+   "name": "Medallón de expedición",
+   "icon": "🪙",
+   "description": "Colección clasificada de objetos de un viajero del siglo XIX.",
+   "requires": {
+    "ancient_coin": 2,
+    "parchment_scrap": 1
+   },
+   "knowledge": 300
+  },
+  {
+   "id": "astrolabio_laton",
+   "tab": "artifacts",
+   "name": "Astrolabio de latón",
+   "icon": "⚙️",
+   "description": "Instrumento astronómico histórico ensamblado con metal y óptica de viaje.",
+   "requires": {
+    "brass_shard": 3,
+    "polished_lens": 1,
+    "ancient_coin": 1
+   },
+   "knowledge": 420
+  },
+  {
+   "id": "diario_explorador",
+   "tab": "artifacts",
+   "name": "Diario de explorador",
+   "icon": "📖",
+   "description": "Cuaderno ilustrado y encuadernado con tinta y mapas antiguos.",
+   "requires": {
+    "old_ink": 1,
+    "parchment_scrap": 3,
+    "map_fragment": 2
+   },
+   "knowledge": 350
+  },
+  {
+   "id": "globo_cartografico",
+   "tab": "artifacts",
+   "name": "Globo cartográfico antiguo",
+   "icon": "🌐",
+   "description": "Esfera cartográfica montada sobre madera tallada y metal.",
+   "requires": {
+    "brass_shard": 2,
+    "carved_wood": 2,
+    "map_fragment": 4
+   },
+   "knowledge": 500
+  },
+  {
+   "id": "microscopio_compuesto",
+   "tab": "artifacts",
+   "name": "Microscopio compuesto",
+   "icon": "?",
+   "description": "BETA · Instrumento de lentes en serie para examinar muestras de gabinete.",
+   "requires": {
+    "brass_shard": 3,
+    "polished_lens": 2,
+    "carved_wood": 1,
+    "engranaje": 1
+   },
+   "knowledge": 490,
+   "beta": true
+  },
+  {
+   "id": "telescopio_astronomico",
+   "tab": "artifacts",
+   "name": "Telescopio refractor",
+   "icon": "?",
+   "description": "BETA · Telescopio refractor de gran longitud para la observación del cielo.",
+   "requires": {
+    "brass_shard": 4,
+    "polished_lens": 3,
+    "carved_wood": 2,
+    "engranaje": 2
+   },
+   "knowledge": 770,
+   "beta": true
+  },
+  {
+   "id": "globo_celeste",
+   "tab": "artifacts",
+   "name": "Globo celeste",
+   "icon": "?",
+   "description": "BETA · Esfera con la bóveda estrellada, hermana del globo terrestre.",
+   "requires": {
+    "brass_shard": 2,
+    "carved_wood": 2,
+    "map_fragment": 2,
+    "carta_estelar": 1
+   },
+   "knowledge": 490,
+   "beta": true
+  },
+  {
+   "id": "esfera_armilar",
+   "tab": "artifacts",
+   "name": "Esfera armilar",
+   "icon": "?",
+   "description": "BETA · Anillos de latón que reproducen los círculos de la esfera celeste.",
+   "requires": {
+    "brass_shard": 5,
+    "engranaje": 2,
+    "carta_estelar": 1
+   },
+   "knowledge": 560,
+   "beta": true
+  },
+  {
+   "id": "planetario_orrery",
+   "tab": "artifacts",
+   "name": "Planetario mecánico",
+   "icon": "?",
+   "description": "BETA · Modelo mecánico que muestra las órbitas de los planetas.",
+   "requires": {
+    "brass_shard": 3,
+    "engranaje": 3,
+    "carved_wood": 2,
+    "carta_estelar": 1
+   },
+   "knowledge": 630,
+   "beta": true
+  },
+  {
+   "id": "automata_ave",
+   "tab": "artifacts",
+   "name": "Autómata cantor",
+   "icon": "?",
+   "description": "BETA · Pájaro mecánico de relojería que imita un canto.",
+   "requires": {
+    "carved_wood": 2,
+    "engranaje": 4,
+    "brass_shard": 2
+   },
+   "knowledge": 560,
+   "beta": true
+  },
+  {
+   "id": "automata_escribiente",
+   "tab": "artifacts",
+   "name": "Autómata escribiente",
+   "icon": "?",
+   "description": "BETA · Figura de relojería capaz de escribir con pluma una frase corta.",
+   "requires": {
+    "carved_wood": 3,
+    "engranaje": 5,
+    "brass_shard": 2,
+    "old_ink": 1,
+    "parchment_scrap": 1
+   },
+   "knowledge": 840,
+   "beta": true
+  },
+  {
+   "id": "estereoscopio_espejos",
+   "tab": "artifacts",
+   "name": "Estereoscopio de espejos",
+   "icon": "?",
+   "description": "BETA · Visor de espejos para ver dos imágenes como una sola con relieve, según el modelo de 1838.",
+   "requires": {
+    "espejo": 2,
+    "carved_wood": 2,
+    "brass_shard": 2
+   },
+   "knowledge": 420,
+   "beta": true
+  },
+  {
+   "id": "camara_daguerrotipos",
+   "tab": "artifacts",
+   "name": "Cámara daguerrotípica",
+   "icon": "?",
+   "description": "BETA · Cámara de placa metálica para los expedientes fotográficos ficticios de 1842.",
+   "requires": {
+    "polished_lens": 2,
+    "carved_wood": 2,
+    "placa_daguerrotipo": 1,
+    "brass_shard": 2
+   },
+   "knowledge": 490,
+   "beta": true
+  },
+  {
+   "id": "linterna_magica",
+   "tab": "artifacts",
+   "name": "Linterna mágica",
+   "icon": "?",
+   "description": "BETA · Proyector de láminas de vidrio, usado en veladas científicas.",
+   "requires": {
+    "polished_lens": 2,
+    "brass_shard": 2,
+    "modulo_luminoso": 1,
+    "carved_wood": 1
+   },
+   "knowledge": 420,
+   "beta": true
+  },
+  {
+   "id": "camara_oscura",
+   "tab": "artifacts",
+   "name": "Cámara oscura",
+   "icon": "?",
+   "description": "BETA · Cámara cerrada que proyecta una imagen invertida para dibujarla.",
+   "requires": {
+    "carved_wood": 2,
+    "polished_lens": 2,
+    "espejo": 1,
+    "parchment_scrap": 1
+   },
+   "knowledge": 420,
+   "beta": true
+  },
+  {
+   "id": "maquina_electrostatica",
+   "tab": "artifacts",
+   "name": "Máquina electrostática",
+   "icon": "?",
+   "description": "BETA · Demostración de electricidad estática para el gabinete de física.",
+   "requires": {
+    "brass_shard": 2,
+    "carved_wood": 2,
+    "componente_electrico": 2,
+    "engranaje": 1
+   },
+   "knowledge": 490,
+   "beta": true
+  },
+  {
+   "id": "pila_volta",
+   "tab": "artifacts",
+   "name": "Pila de Volta",
+   "icon": "?",
+   "description": "BETA · Modelo museístico de la primera pila eléctrica, solo para exhibición.",
+   "requires": {
+    "brass_shard": 2,
+    "carved_wood": 2,
+    "componente_electrico": 2
+   },
+   "knowledge": 420,
+   "beta": true
+  },
+  {
+   "id": "galvanometro",
+   "tab": "artifacts",
+   "name": "Galvanómetro",
+   "icon": "?",
+   "description": "BETA · Instrumento histórico de laboratorio para detectar corrientes débiles.",
+   "requires": {
+    "brass_shard": 2,
+    "polished_lens": 1,
+    "carved_wood": 2,
+    "componente_electrico": 1
+   },
+   "knowledge": 420,
+   "beta": true
+  },
+  {
+   "id": "induccion_farad",
+   "tab": "artifacts",
+   "name": "Demostrador de inducción",
+   "icon": "?",
+   "description": "BETA · Montaje de demostración inspirado en las experiencias de inducción de Faraday.",
+   "requires": {
+    "brass_shard": 3,
+    "engranaje": 2,
+    "componente_electrico": 2,
+    "carved_wood": 1
+   },
+   "knowledge": 560,
+   "beta": true
+  }
+ ],
+ "relicts": [
+  {
+   "id": "coelacanth_indic",
+   "name": "Celacanto del Índico",
+   "latin": "Latimeria chalumnae",
+   "icon": "🐟",
+   "region": "HX-10-12",
+   "habitats": [
+    "costa"
+   ],
+   "times": [
+    "atardecer",
+    "noche"
+   ],
+   "desc": "Pez de aletas lobuladas que aún vive en el Índico occidental. Su primer registro por la ciencia moderna data de 1938.",
+   "shape": "fish",
+   "locality": "Aguas del cabo Oriental",
+   "habitatDetail": "Fondos rocosos de la plataforma, representados con el entorno de costa.",
+   "beforeSvg": true
+  },
+  {
+   "id": "atlas_lion",
+   "name": "León del Atlas",
+   "latin": "Panthera leo leo",
+   "icon": "🦁",
+   "region": "HX-06-08",
+   "habitats": [
+    "montana",
+    "estepa"
+   ],
+   "times": [
+    "amanecer",
+    "atardecer",
+    "noche"
+   ],
+   "desc": "Población histórica norteafricana, desaparecida de la naturaleza en la actualidad.",
+   "shape": "lion",
+   "speciesId": "af_leon",
+   "locality": "Montañas del Atlas, norte de África",
+   "habitatDetail": "Montes y estepas norteafricanas.",
+   "beforeSvg": true
+  },
+  {
+   "id": "seychelles_sheathbat",
+   "name": "Murciélago de Seychelles",
+   "latin": "Coleura seychellensis",
+   "icon": "🦇",
+   "region": "HX-07-14",
+   "habitats": [
+    "bosque"
+   ],
+   "times": [
+    "atardecer",
+    "noche"
+   ],
+   "desc": "Murciélago insular muy amenazado, de detección excepcional.",
+   "shape": "bat",
+   "locality": "Islas Seychelles",
+   "habitatDetail": "Bosques costeros próximos a refugios rocosos.",
+   "beforeSvg": true
+  },
+  {
+   "id": "gabon_dwarf_croc",
+   "name": "Cocodrilo enano africano",
+   "latin": "Osteolaemus tetraspis",
+   "icon": "🐊",
+   "region": "HX-08-10",
+   "habitats": [
+    "rio",
+    "bosque",
+    "humedal"
+   ],
+   "times": [
+    "atardecer",
+    "noche"
+   ],
+   "desc": "Crocodílido forestal de distribución restringida.",
+   "shape": "croc",
+   "speciesId": "af_xlsx_cocodrilo_enano",
+   "locality": "Gabón y litoral ecuatorial",
+   "habitatDetail": "Cursos lentos y humedales dentro del bosque.",
+   "beforeSvg": true
+  },
+  {
+   "id": "angonoka",
+   "name": "Tortuga angonoka",
+   "latin": "Astrochelys yniphora",
+   "icon": "🐢",
+   "region": "HX-09-14",
+   "habitats": [
+    "bosque",
+    "pradera"
+   ],
+   "times": [
+    "amanecer",
+    "dia",
+    "atardecer"
+   ],
+   "desc": "Tortuga endémica de Madagascar y gravemente amenazada; relicto insular extraordinario.",
+   "shape": "tortoise",
+   "locality": "Bahía de Baly, noroeste de Madagascar",
+   "habitatDetail": "Bosque seco y claros de matorral de la bahía de Baly.",
+   "beforeSvg": true
+  },
+  {
+   "id": "african_lungfish",
+   "name": "Pez pulmonado africano",
+   "latin": "Protopterus aethiopicus",
+   "icon": "🐟",
+   "region": "HX-09-11",
+   "habitats": [
+    "humedal"
+   ],
+   "times": [
+    "amanecer",
+    "atardecer",
+    "noche"
+   ],
+   "desc": "Pez de linaje antiguo capaz de respirar aire; hallazgo museístico extraordinario.",
+   "shape": "lungfish",
+   "locality": "Grandes lagos de África oriental",
+   "habitatDetail": "Humedales y aguas someras de los lagos.",
+   "beforeSvg": true
+  },
+  {
+   "id": "white_sturgeon",
+   "name": "Esturión blanco del Pacífico",
+   "latin": "Acipenser transmontanus",
+   "icon": "🐟",
+   "region": "HX-02-02",
+   "habitats": [
+    "rio"
+   ],
+   "times": [
+    "amanecer",
+    "atardecer",
+    "noche"
+   ],
+   "desc": "Linaje muy antiguo de peces; archivo de observaciones fluviales en Columbia Británica.",
+   "shape": "sturgeon",
+   "locality": "Sistema del río Fraser",
+   "habitatDetail": "Canal principal y pozas profundas del Fraser.",
+   "beforeSvg": true
+  },
+  {
+   "id": "gharial",
+   "name": "Gavial del Ganges",
+   "latin": "Gavialis gangeticus",
+   "icon": "🐊",
+   "region": "HX-05-16",
+   "habitats": [
+    "rio"
+   ],
+   "times": [
+    "amanecer",
+    "dia",
+    "atardecer"
+   ],
+   "desc": "Crocodiliano de hocico estrecho y linaje singular; registros excepcionales de ríos del subcontinente indio.",
+   "shape": "gharial",
+   "locality": "Cuenca del río Ganges",
+   "habitatDetail": "Ríos anchos, bancos arenosos y aguas permanentes.",
+   "beforeSvg": true
+  },
+  {
+   "id": "olm_balkans",
+   "name": "Proteo de las cuevas",
+   "latin": "Proteus anguinus",
+   "icon": "🦎",
+   "region": "HX-03-12",
+   "habitats": [
+    "rio"
+   ],
+   "times": [
+    "noche"
+   ],
+   "desc": "Anfibio cavernícola de los sistemas kársticos balcánicos; se investiga mediante registros subterráneos, no por aparición superficial.",
+   "shape": "olm",
+   "locality": "Karst dinárico",
+   "habitatDetail": "Arroyos subterráneos en cuevas kársticas, accesibles desde el entorno Río. El horario indica el turno de prospección.",
+   "beforeSvg": true
+  },
+  {
+   "id": "thylacine",
+   "name": "Tilacino",
+   "latin": "Thylacinus cynocephalus",
+   "region": "oc_tasmania",
+   "habitats": [
+    "bosque",
+    "pradera"
+   ],
+   "times": [
+    "atardecer",
+    "noche"
+   ],
+   "locality": "Tasmania",
+   "habitatDetail": "Borde de bosque y claros con cobertura.",
+   "desc": "Marsupial carnívoro de dorso rayado. En 1842 persistía en Tasmania y el último ejemplar cautivo murió en 1936."
+  },
+  {
+   "id": "great_auk",
+   "name": "Alca gigante",
+   "latin": "Pinguinus impennis",
+   "region": "mar_atlantico_septentrional",
+   "habitats": [
+    "archipielago"
+   ],
+   "times": [
+    "amanecer",
+    "dia"
+   ],
+   "locality": "Eldey, frente a Islandia",
+   "habitatDetail": "Islotes rocosos de cría del Atlántico norte.",
+   "desc": "Ave marina no voladora del Atlántico norte. En 1842 sobrevivían los últimos ejemplares cerca de Islandia, donde se documentaron los últimos en 1844."
+  },
+  {
+   "id": "falkland_wolf",
+   "name": "Lobo de las Malvinas",
+   "latin": "Dusicyon australis",
+   "region": "mar_atlantico_austral",
+   "habitats": [
+    "archipielago"
+   ],
+   "times": [
+    "amanecer",
+    "atardecer"
+   ],
+   "locality": "Islas Malvinas",
+   "habitatDetail": "Pastizales y dunas insulares, observados desde tierra.",
+   "desc": "También llamado guará. Fue el único mamífero terrestre nativo de las islas Malvinas y desapareció en el siglo XIX."
+  },
+  {
+   "id": "carolina_parakeet",
+   "name": "Periquito de Carolina",
+   "latin": "Conuropsis carolinensis",
+   "region": "HX-03-04",
+   "habitats": [
+    "bosque",
+    "humedal"
+   ],
+   "times": [
+    "amanecer",
+    "dia",
+    "atardecer"
+   ],
+   "locality": "Este de Norteamérica",
+   "habitatDetail": "Bosques de llanura aluvial y márgenes arboladas.",
+   "desc": "Loro norteamericano de rostro naranja y cola larga. En 1842 aún se encontraba en bosques y humedales del este de Norteamérica."
+  },
+  {
+   "id": "huia",
+   "name": "Huía",
+   "latin": "Heteralocha acutirostris",
+   "region": "oc_nueva_zelanda",
+   "habitats": [
+    "bosque"
+   ],
+   "times": [
+    "amanecer",
+    "dia"
+   ],
+   "locality": "Sur de la Isla Norte",
+   "habitatDetail": "Bosques nativos maduros de la Isla Norte neozelandesa.",
+   "desc": "Ave neozelandesa de plumaje oscuro y carúnculas anaranjadas. La lámina muestra a una hembra, cuyo pico largo y curvo la distingue del macho."
+  },
+  {
+   "id": "caribbean_monk_seal",
+   "name": "Foca monje del Caribe",
+   "latin": "Neomonachus tropicalis",
+   "region": "gm06_antillas",
+   "habitats": [
+    "costa"
+   ],
+   "times": [
+    "amanecer",
+    "dia",
+    "atardecer"
+   ],
+   "locality": "Caribe insular",
+   "habitatDetail": "Playas, cayos y orillas tranquilas del Caribe.",
+   "desc": "Foca tropical que descansaba en costas e islotes del Caribe. Estaba presente en 1842 y su último registro confirmado fue en 1952."
+  },
+  {
+   "id": "chinese_paddlefish",
+   "name": "Pez espátula chino",
+   "latin": "Psephurus gladius",
+   "region": "HX-05-17",
+   "habitats": [
+    "rio"
+   ],
+   "times": [
+    "amanecer",
+    "atardecer",
+    "noche"
+   ],
+   "locality": "Cuenca del Yangtsé",
+   "habitatDetail": "Canal fluvial principal y pozas profundas del Yangtsé.",
+   "desc": "Pez migratorio del Yangtsé con un rostro alargado en forma de espada. Vivía en 1842 y se extinguió a comienzos del siglo XXI."
+  },
+  {
+   "id": "australian_lungfish",
+   "name": "Pez pulmonado australiano",
+   "latin": "Neoceratodus forsteri",
+   "region": "oc_costa_nordeste_australiana",
+   "habitats": [
+    "rio"
+   ],
+   "times": [
+    "atardecer",
+    "noche"
+   ],
+   "locality": "Ríos Burnett y Mary, Queensland",
+   "habitatDetail": "Tramos fluviales lentos y pozas con vegetación sumergida.",
+   "desc": "Pez pulmonado australiano viviente de grandes escamas y aletas pareadas lobuladas. Su distribución nativa está ligada a los ríos Burnett y Mary."
+  },
+  {
+   "id": "largetooth_sawfish",
+   "name": "Pez sierra común",
+   "latin": "Pristis pristis",
+   "region": "HX-04-04",
+   "habitats": [
+    "rio",
+    "costa"
+   ],
+   "times": [
+    "amanecer",
+    "atardecer",
+    "noche"
+   ],
+   "locality": "Golfo de México",
+   "habitatDetail": "Estuarios y desembocaduras de aguas someras.",
+   "desc": "Raya con rostro dentado capaz de remontar aguas dulces. Corresponde al pez sierra de dientes grandes, Pristis pristis."
+  },
+  {
+   "id": "cuban_solenodon",
+   "name": "Solenodonte cubano",
+   "latin": "Atopogale cubana",
+   "region": "gm06_antillas",
+   "habitats": [
+    "bosque",
+    "selva"
+   ],
+   "times": [
+    "noche"
+   ],
+   "locality": "Oriente de Cuba",
+   "habitatDetail": "Bosques húmedos y su hojarasca en el oriente cubano.",
+   "desc": "Mamífero nocturno de hocico móvil, distinto del solenodonte de La Española. También se conoce como Solenodon cubanus."
+  },
+  {
+   "id": "fiji_banded_iguana",
+   "name": "Iguana bandeada de Fiyi",
+   "latin": "Brachylophus fasciatus",
+   "region": "gm06_melanesia",
+   "habitats": [
+    "bosque",
+    "selva"
+   ],
+   "times": [
+    "amanecer",
+    "dia"
+   ],
+   "locality": "Islas Lau y otras islas orientales de Fiyi",
+   "habitatDetail": "Dosel y ramas de bosques insulares de Fiyi oriental.",
+   "desc": "Iguana arborícola viviente. La lámina muestra un macho de la forma bandeada oriental, con franjas claras sobre el cuerpo verde."
+  }
+ ],
+ "curation": [
+  {
+   "id": "cleaning",
+   "name": "Conservación de fragmentos",
+   "icon": "🧽",
+   "requires": {
+    "fossil_fragment": 4,
+    "old_ink": 1
+   },
+   "knowledge": 80,
+   "points": 1
+  },
+  {
+   "id": "tracks",
+   "name": "Análisis de huellas",
+   "icon": "🐾",
+   "requires": {
+    "fossil_track": 2,
+    "animal_trace": 1
+   },
+   "knowledge": 115,
+   "points": 2
+  },
+  {
+   "id": "restoration",
+   "name": "Restauración de esqueletos",
+   "icon": "🦴",
+   "requires": {
+    "bone_long": 1,
+    "fossil_rib": 2,
+    "carved_wood": 1
+   },
+   "knowledge": 165,
+   "points": 3
+  }
+ ],
+ "MUSEUM_LEVELS": [
+  {
+   "level": 1,
+   "name": "Galería de fauna",
+   "cost": 0,
+   "prestige": 0,
+   "animalSlots": 3,
+   "cabinetSlots": 4,
+   "beta": false
+  },
+  {
+   "level": 2,
+   "name": "Sala de historia natural",
+   "cost": 300,
+   "prestige": 2,
+   "animalSlots": 7,
+   "cabinetSlots": 8,
+   "beta": false
+  },
+  {
+   "level": 3,
+   "name": "Gran galería zoológica",
+   "cost": 900,
+   "prestige": 5,
+   "animalSlots": 12,
+   "cabinetSlots": 12,
+   "beta": false
+  },
+  {
+   "level": 4,
+   "name": "Pabellón de ciencias (BETA)",
+   "cost": 50000,
+   "prestige": 60,
+   "animalSlots": 18,
+   "cabinetSlots": 16,
+   "beta": true
+  },
+  {
+   "level": 5,
+   "name": "Gabinete de maravillas (BETA)",
+   "cost": 500000,
+   "prestige": 150,
+   "animalSlots": 25,
+   "cabinetSlots": 20,
+   "beta": true
+  }
+ ],
+ "MUSEUM_FOSSIL_SETS": [
+  {
+   "id": "comparative",
+   "name": "Dinosaurios contrastados",
+   "icon": "🦖",
+   "requires": [
+    "trex_mount",
+    "triceratops_mount"
+   ],
+   "bonus": 0.05
+  },
+  {
+   "id": "armored",
+   "name": "Galería de esqueletos",
+   "icon": "🦕",
+   "requires": [
+    "stegosaurus_mount",
+    "ankylosaurus_mount",
+    "iguanodon_mount"
+   ],
+   "bonus": 0.05
+  },
+  {
+   "id": "skull_lab",
+   "name": "Cráneos y defensas fósiles",
+   "icon": "💀",
+   "requires": [
+    "triceratops_mount",
+    "pachycephalosaurus_mount",
+    "carnotaurus_mount"
+   ],
+   "bonus": 0.025
+  }
+ ],
+ "MUSEUM_RELICT_SETS": [
+  {
+   "id": "ancient_fishes",
+   "name": "Linajes acuáticos antiguos",
+   "icon": "🐟",
+   "requires": [
+    "coelacanth_indic",
+    "african_lungfish",
+    "white_sturgeon"
+   ],
+   "bonus": 0.025
+  },
+  {
+   "id": "island_survivors",
+   "name": "Biodiversidad insular singular",
+   "icon": "🏝️",
+   "requires": [
+    "seychelles_sheathbat",
+    "angonoka"
+   ],
+   "bonus": 0.02
+  },
+  {
+   "id": "crocodile_lineages",
+   "name": "Crocodilianos singulares",
+   "icon": "🐊",
+   "requires": [
+    "gabon_dwarf_croc",
+    "gharial"
+   ],
+   "bonus": 0.02
+  }
+ ],
+ "MUSEUM_DIG_SITES": [
+  {
+   "id": "british_cliffs",
+   "name": "Estratos de las Islas Británicas",
+   "region": "HX-01-09",
+   "seconds": 180,
+   "money": 55,
+   "knowledge": 15,
+   "fragments": [
+    2,
+    3
+   ],
+   "tooth": 0.12,
+   "track": 0.24,
+   "claw": 0.03,
+   "skull": 0.004
+  },
+  {
+   "id": "alpine_basin",
+   "name": "Cuenca sedimentaria alpina",
+   "region": "HX-02-09",
+   "seconds": 300,
+   "money": 135,
+   "knowledge": 45,
+   "fragments": [
+    3,
+    5
+   ],
+   "tooth": 0.2,
+   "track": 0.32,
+   "claw": 0.075,
+   "skull": 0.009
+  },
+  {
+   "id": "namib_rocks",
+   "name": "Estratos del desierto del Namib",
+   "region": "HX-11-08",
+   "seconds": 540,
+   "money": 550,
+   "knowledge": 160,
+   "fragments": [
+    5,
+    8
+   ],
+   "tooth": 0.3,
+   "track": 0.43,
+   "claw": 0.13,
+   "skull": 0.025,
+   "reqResearch": "africa_1"
+  },
+  {
+   "id": "canadian_rocks",
+   "name": "Sedimentos de Columbia Británica",
+   "region": "HX-02-02",
+   "seconds": 660,
+   "money": 750,
+   "knowledge": 225,
+   "fragments": [
+    6,
+    9
+   ],
+   "tooth": 0.32,
+   "track": 0.5,
+   "claw": 0.16,
+   "skull": 0.035,
+   "reqResearch": "norteamerica_1"
+  },
+  {
+   "id": "anatolia_strata",
+   "name": "Estratos de Anatolia",
+   "region": "HX-03-15",
+   "seconds": 600,
+   "money": 600,
+   "knowledge": 180,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.25,
+   "track": 0.35,
+   "claw": 0.1,
+   "skull": 0.02,
+   "reqResearch": "asia_1",
+   "mec04": true
+  },
+  {
+   "id": "andes_strata",
+   "name": "Estratos andinos",
+   "region": "sa_andes_centrales",
+   "seconds": 660,
+   "money": 750,
+   "knowledge": 220,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.25,
+   "track": 0.4,
+   "claw": 0.12,
+   "skull": 0.02,
+   "reqResearch": "sudamerica_1",
+   "mec04": true
+  },
+  {
+   "id": "australia_strata",
+   "name": "Estratos del desierto australiano",
+   "region": "oc_desierto_australiano",
+   "seconds": 720,
+   "money": 850,
+   "knowledge": 260,
+   "fragments": [
+    5,
+    8
+   ],
+   "tooth": 0.28,
+   "track": 0.42,
+   "claw": 0.12,
+   "skull": 0.025,
+   "reqResearch": "oceania_1",
+   "mec04": true
+  },
+  {
+   "mec09b": true,
+   "id": "siwalik_beds",
+   "name": "Colinas de Siwalik",
+   "region": "HX-05-16",
+   "seconds": 640,
+   "money": 680,
+   "knowledge": 200,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.26,
+   "track": 0.36,
+   "claw": 0.1,
+   "skull": 0.02,
+   "reqResearch": "asia_1",
+   "inherits": "anatolia_strata",
+   "gap": "Asia: un solo yacimiento (anatolia_strata) para 23 regiones"
+  },
+  {
+   "mec09b": true,
+   "id": "punta_alta",
+   "name": "Barrancas de Punta Alta",
+   "region": "sa_pampas",
+   "seconds": 660,
+   "money": 720,
+   "knowledge": 210,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.25,
+   "track": 0.38,
+   "claw": 0.12,
+   "skull": 0.02,
+   "reqResearch": "sudamerica_1",
+   "inherits": "andes_strata",
+   "gap": "Sudamérica: un solo yacimiento (andes_strata); los fósiles de las Pampas son históricamente célebres"
+  },
+  {
+   "mec09b": true,
+   "id": "moa_deposits",
+   "name": "Depósitos de moa de Nueva Zelanda",
+   "region": "oc_nueva_zelanda",
+   "seconds": 700,
+   "money": 800,
+   "knowledge": 240,
+   "fragments": [
+    4,
+    7
+   ],
+   "tooth": 0.18,
+   "track": 0.3,
+   "claw": 0.14,
+   "skull": 0.02,
+   "reqResearch": "oceania_1",
+   "inherits": "australia_strata",
+   "gap": "Oceanía: un solo yacimiento (australia_strata, interior australiano)"
+  }
+ ]
+}

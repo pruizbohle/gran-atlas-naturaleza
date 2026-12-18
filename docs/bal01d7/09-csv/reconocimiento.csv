@@ -1,0 +1,4 @@
+﻿nombre,condicion,beneficio,base
+Sala de supervivientes,Relictos expuestos 5 / 10 / 15 / 20 (de 20),"+0,10 pp ingreso por escalón (máx. +0,40); registro descriptivo",Museo + MUSEUM_RELICTS [C]
+Libro de indicios,Indicios registrados 5 / 10 / 20 (según registro vigente),+50 / 100 / 200 K una vez; no cambia el hallazgo,MEC-07/relictos [C]
+Vitrina de excepcionales,"Primer legendario, 3, 5 y 10 legendarios distintos","+0,10 pp por escalón (máx. +0,40) y reconocimiento visual",legendaryFound [C]

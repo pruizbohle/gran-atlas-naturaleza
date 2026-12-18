@@ -1,0 +1,11 @@
+const fs=require('fs');
+const {make}=require('/home/claude/gran-atlas-naturaleza/tests/helpers/mec01-game.cjs');
+const h=make({now:Date.UTC(2027,2,1),headless:true,full:true}),{g}=h;
+console.log(Object.keys(g).filter(k=>/^Atlas/.test(k)).join(' '));
+const out={};
+out.collections=g.MUSEUM_COLLECTIONS; out.relicts=g.MUSEUM_RELICTS; out.curation=g.MUSEUM_CURATORIAL_PROJECTS;
+for(const k of ['MUSEUM_LEVELS','MUSEUM_FOSSIL_SETS','MUSEUM_RELICT_SETS','MUSEUM_DIG_SITES']) if(g[k]) out[k]=g[k];
+fs.mkdirSync('docs/bal01d7/datos-motor',{recursive:true});
+fs.writeFileSync('docs/bal01d7/datos-motor/museo-motor.json',JSON.stringify(out,null,1));
+console.log(Object.keys(out), JSON.stringify(g.MUSEUM_COLLECTIONS).slice(0,500));
+console.log(JSON.stringify(g.MUSEUM_RELICTS).slice(0,700));

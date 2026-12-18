@@ -1,0 +1,21 @@
+﻿id,nombre,eje,posesion,exposicion,uso,estado
+carta_historica,Carta histórica,Cartografía,Registro del documento (K una vez),+1 región con «mapa conocido» en la ficha del continente actual [H],Sin uso activo,Historico; función nueva (E.9)
+medallon_viajero,Medallón viajero,Museo (ya vigente),Sin efecto,+10 % ingreso del Museo [C],Sin uso activo,Vigente [C]; no se toca
+astrolabio_laton,Astrolabio de latón,Expediciones,Registro,+3 % K de expediciones al liquidarlas [H],Sin uso activo,Nueva (E.9)
+diario_explorador,Diario del explorador,Interpretación,Registro,+10 % K en entradas de registro de campo,Sin uso activo,Nueva (E.9)
+globo_cartografico,Globo cartográfico,Cartografía,Registro,Muestra el progreso por continente en la sala (cosmético funcional),Sin uso activo,Cosmético/UI
+microscopio_compuesto,Microscopio compuesto,Paleontología,Registro,+5 % K al preparar muestras (X4),Instrumento: preparación de muestras reduce 20 % la espera,Nueva (E.9)
+telescopio_astronomico,Telescopio astronómico,Investigaciones,Registro,+3 % K de investigaciones del árbol de Ciencias,Sin uso activo,Nueva (E.9)
+globo_celeste,Globo celeste,Expediciones,Registro,"Expedición: duración −10 %, tope −10 % [C]",Vigente [C],Vigente; no se toca
+esfera_armilar,Esfera armilar,Cartografía,Registro,+5 % K al completar una cartografía de región,Sin uso activo,Nueva (E.9)
+planetario_orrery,Planetario orrery,Exposiciones,Registro,La «Exposición del mes» dura +4 h de refresco gratis,Sin uso activo,Nueva (E.9)
+automata_ave,Autómata ave,Exposiciones,Registro,"+0,10 pp ingreso si hay ≥1 pieza de «Huevos de aves» expuesta",Sin uso activo,Nueva (E.9)
+automata_escribiente,Autómata escribiente,Interpretación,Registro,+1 ficha de registro validable por semana (MEC-07),Sin uso activo,Nueva (E.9)
+estereoscopio_espejos,Estereoscopio de espejos,Fotografía,Registro,Fotografía: probabilidad +15 % [C],Vigente [C],Vigente; no se toca
+camara_daguerrotipos,Cámara de daguerrotipos,Interpretación,Registro,Los daguerrotipos de la colección «Imágenes daguerrotipadas» valen +25 % K al descubrirse,Sin uso activo,Nueva (E.9)
+linterna_magica,Linterna mágica,Exposiciones,Registro,Ofrece la Exposición especial X6 con +1 h de ventana,Sin uso activo,Nueva (E.9)
+camara_oscura,Cámara oscura,Interpretación,Registro,+3 pp probabilidad de validación de un récord (MEC-07),Sin uso activo,Nueva (E.9)
+maquina_electrostatica,Máquina electrostática,Paleontología,Registro,−10 % £ de réplicas (X1),Sin uso activo,Nueva (E.9)
+pila_volta,Pila de Volta,Investigaciones,Registro,+3 % K de investigaciones de Física,Sin uso activo,Nueva (E.9)
+galvanometro,Galvanómetro,Interpretación,Registro,+3 pp de validación (instrumento) en registros de MEC-07,Sin uso activo,Nueva (E.9)
+induccion_farad,Bobina de inducción,Expediciones,Registro,−4 % duración de expediciones prolongadas (dentro del tope D.6 de 30 %),Sin uso activo,Nueva (E.9)

@@ -1,0 +1,586 @@
+[
+ {
+  "coleccion": "Herbario del mundo",
+  "gabinete": "Botánica",
+  "n": 20,
+  "rareza": [
+   9,
+   6,
+   4,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Norteamérica",
+   "Sudamérica",
+   "África",
+   "Asia",
+   "Oceanía"
+  ]
+ },
+ {
+  "coleccion": "Semillas extraordinarias",
+  "gabinete": "Botánica",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Norteamérica",
+   "Sudamérica",
+   "África",
+   "Asia",
+   "Oceanía"
+  ]
+ },
+ {
+  "coleccion": "Pigmentos del mundo",
+  "gabinete": "Botánica",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "África",
+   "Sudamérica",
+   "Asia",
+   "Norteamérica"
+  ]
+ },
+ {
+  "coleccion": "Piedras preciosas",
+  "gabinete": "Geología",
+  "n": 20,
+  "rareza": [
+   9,
+   6,
+   4,
+   1
+  ],
+  "origenes": [
+   "Sudamérica",
+   "Europa",
+   "Norteamérica",
+   "Asia",
+   "África",
+   "Oceanía",
+   "Mundial"
+  ]
+ },
+ {
+  "coleccion": "Minerales extraordinarios",
+  "gabinete": "Geología",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "África",
+   "Norteamérica",
+   "Asia",
+   "Sudamérica"
+  ]
+ },
+ {
+  "coleccion": "Ámbar y resinas fósiles",
+  "gabinete": "Geología",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "África",
+   "Sudamérica",
+   "Norteamérica",
+   "Asia"
+  ]
+ },
+ {
+  "coleccion": "Meteoritos",
+  "gabinete": "Geología",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Asia",
+   "Norteamérica",
+   "África",
+   "Sudamérica"
+  ]
+ },
+ {
+  "coleccion": "Los siete mares",
+  "gabinete": "Oceanografía",
+  "n": 7,
+  "rareza": [
+   5,
+   2,
+   0,
+   0
+  ],
+  "origenes": [
+   "Europa",
+   "Sudamérica",
+   "Asia",
+   "Oceanía",
+   "África",
+   "Polos"
+  ]
+ },
+ {
+  "coleccion": "Secretos de Atlántida",
+  "gabinete": "Oceanografía",
+  "n": 5,
+  "rareza": [
+   0,
+   2,
+   2,
+   1
+  ],
+  "origenes": [
+   "Océanos"
+  ]
+ },
+ {
+  "coleccion": "Conchas de los océanos",
+  "gabinete": "Oceanografía",
+  "n": 20,
+  "rareza": [
+   9,
+   6,
+   4,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Asia",
+   "Norteamérica",
+   "África",
+   "Oceanía",
+   "Océanos",
+   "Mundial"
+  ]
+ },
+ {
+  "coleccion": "Curiosidades de marineros",
+  "gabinete": "Oceanografía",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Norteamérica",
+   "Oceanía",
+   "África",
+   "Sudamérica"
+  ]
+ },
+ {
+  "coleccion": "Corales del mundo",
+  "gabinete": "Oceanografía",
+  "n": 20,
+  "rareza": [
+   9,
+   6,
+   4,
+   1
+  ],
+  "origenes": [
+   "Norteamérica",
+   "África",
+   "Oceanía",
+   "Asia",
+   "Europa",
+   "Océanos",
+   "Mundial"
+  ]
+ },
+ {
+  "coleccion": "Numismática",
+  "gabinete": "Historia",
+  "n": 20,
+  "rareza": [
+   9,
+   6,
+   4,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Asia",
+   "Sudamérica",
+   "Norteamérica"
+  ]
+ },
+ {
+  "coleccion": "Objetos de civilizaciones",
+  "gabinete": "Historia",
+  "n": 20,
+  "rareza": [
+   9,
+   6,
+   4,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "África",
+   "Asia",
+   "Norteamérica",
+   "Sudamérica",
+   "Oceanía"
+  ]
+ },
+ {
+  "coleccion": "Armería histórica",
+  "gabinete": "Historia",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "África",
+   "Europa",
+   "Asia",
+   "Norteamérica",
+   "Sudamérica"
+  ]
+ },
+ {
+  "coleccion": "Máscaras y figurillas",
+  "gabinete": "Historia",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Asia",
+   "África",
+   "Norteamérica",
+   "Sudamérica",
+   "Oceanía"
+  ]
+ },
+ {
+  "coleccion": "Cartografía antigua",
+  "gabinete": "Historia",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Asia",
+   "África",
+   "Norteamérica",
+   "Sudamérica",
+   "Oceanía",
+   "Polos"
+  ]
+ },
+ {
+  "coleccion": "Huevos de aves",
+  "gabinete": "Historia natural y exploración",
+  "n": 20,
+  "rareza": [
+   9,
+   6,
+   4,
+   1
+  ],
+  "origenes": [
+   "Asia",
+   "Europa",
+   "África",
+   "Sudamérica",
+   "Oceanía",
+   "Polos",
+   "Océanos"
+  ]
+ },
+ {
+  "coleccion": "Fósiles menores",
+  "gabinete": "Historia natural y exploración",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Norteamérica",
+   "África",
+   "Asia",
+   "Sudamérica"
+  ]
+ },
+ {
+  "coleccion": "Instrumentos de exploración",
+  "gabinete": "Historia natural y exploración",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa"
+  ]
+ },
+ {
+  "coleccion": "Gabinete de maravillas",
+  "gabinete": "Historia natural y exploración",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "África",
+   "Norteamérica",
+   "Sudamérica",
+   "Oceanía",
+   "Polos"
+  ]
+ },
+ {
+  "coleccion": "Hojas y frondas del mundo",
+  "gabinete": "Botánica",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Asia",
+   "Norteamérica",
+   "Europa",
+   "Oceanía",
+   "Sudamérica",
+   "África"
+  ]
+ },
+ {
+  "coleccion": "Rocas y formaciones geológicas",
+  "gabinete": "Geología",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Oceanía",
+   "Asia",
+   "Sudamérica",
+   "África"
+  ]
+ },
+ {
+  "coleccion": "Algas del mundo",
+  "gabinete": "Oceanografía",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Océanos",
+   "Europa",
+   "Sudamérica",
+   "Norteamérica",
+   "Asia",
+   "África",
+   "Oceanía"
+  ]
+ },
+ {
+  "coleccion": "Medallas y condecoraciones históricas",
+  "gabinete": "Historia",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "Asia",
+   "Sudamérica",
+   "Norteamérica"
+  ]
+ },
+ {
+  "coleccion": "Arquitecturas animales",
+  "gabinete": "Historia natural y exploración",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   2,
+   1
+  ],
+  "origenes": [
+   "África",
+   "Sudamérica",
+   "Europa",
+   "Asia",
+   "Norteamérica",
+   "Oceanía"
+  ]
+ },
+ {
+  "coleccion": "Maderas del mundo",
+  "gabinete": "Botánica",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   3,
+   0
+  ],
+  "origenes": [
+   "Norteamérica",
+   "África",
+   "Asia",
+   "Sudamérica",
+   "Europa"
+  ]
+ },
+ {
+  "coleccion": "Pteridomanía",
+  "gabinete": "Botánica",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   3,
+   0
+  ],
+  "origenes": [
+   "Mundial",
+   "Asia",
+   "Oceanía",
+   "Sudamérica"
+  ]
+ },
+ {
+  "coleccion": "Metales raros",
+  "gabinete": "Geología",
+  "n": 12,
+  "rareza": [
+   5,
+   4,
+   3,
+   0
+  ],
+  "origenes": [
+   "Sudamérica",
+   "Mundial",
+   "Norteamérica",
+   "Europa"
+  ]
+ },
+ {
+  "coleccion": "Siete maravillas antiguas",
+  "gabinete": "Historia",
+  "n": 7,
+  "rareza": [
+   3,
+   3,
+   1,
+   0
+  ],
+  "origenes": [
+   "África",
+   "Asia",
+   "Europa"
+  ]
+ },
+ {
+  "coleccion": "Imágenes daguerrotipadas",
+  "gabinete": "Historia natural y exploración",
+  "n": 20,
+  "rareza": [
+   8,
+   7,
+   4,
+   1
+  ],
+  "origenes": [
+   "Europa",
+   "África",
+   "Asia",
+   "Norteamérica",
+   "Sudamérica",
+   "Oceanía"
+  ]
+ },
+ {
+  "coleccion": "Rarezas y mitos",
+  "gabinete": "Historia natural y exploración",
+  "n": 12,
+  "rareza": [
+   0,
+   0,
+   12,
+   0
+  ],
+  "origenes": [
+   "Mundial",
+   "Polos",
+   "Océanos",
+   "Europa",
+   "Asia",
+   "África"
+  ]
+ }
+]

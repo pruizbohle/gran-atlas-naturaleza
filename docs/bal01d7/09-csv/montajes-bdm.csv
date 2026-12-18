@@ -1,0 +1,31 @@
+﻿id,anatomia,tamano,dificultad,rareza,factor,bdm_I_pp,bdm_II_pp,bdm_III_pp,bdm_IV_pp,bdm_V_pp,inc_II_pp,inc_III_pp,inc_IV_pp,inc_V_pp
+trex_mount,terópodo grande,Grande,Excepcional,Muy rara,1.7325,0.0,0.0318,0.0796,0.1433,0.2229,0.0318,0.0478,0.0637,0.0796
+triceratops_mount,ceratopsio,Grande,Excepcional,Muy rara,1.7325,0.0,0.0318,0.0796,0.1433,0.2229,0.0318,0.0478,0.0637,0.0796
+stegosaurus_mount,tireóforo,Mediano,Grande,Común,1.2,0.0,0.0221,0.0551,0.0993,0.1544,0.0221,0.033,0.0442,0.0551
+spinosaurus_mount,terópodo grande,Grande,Excepcional,Muy rara,1.7325,0.0,0.0318,0.0796,0.1433,0.2229,0.0318,0.0478,0.0637,0.0796
+ankylosaurus_mount,tireóforo,Mediano,Grande,Común,1.2,0.0,0.0221,0.0551,0.0993,0.1544,0.0221,0.033,0.0442,0.0551
+iguanodon_mount,ornitópodo y paquicefalosaurio,Grande,Excepcional,Muy rara,1.7325,0.0,0.0318,0.0796,0.1433,0.2229,0.0318,0.0478,0.0637,0.0796
+pachycephalosaurus_mount,ornitópodo y paquicefalosaurio,Mediano,Excepcional,Muy rara,1.65,0.0,0.0303,0.0758,0.1365,0.2123,0.0303,0.0455,0.0607,0.0758
+carnotaurus_mount,terópodo grande,Mediano,Excepcional,Muy rara,1.65,0.0,0.0303,0.0758,0.1365,0.2123,0.0303,0.0455,0.0607,0.0758
+velociraptor_mount,dromeosáurido,Pequeño,Pequeña,Poco común,0.7416,0.0,0.0136,0.0341,0.0613,0.0954,0.0136,0.0205,0.0272,0.0341
+brachiosaurus_mount,saurópodo,Gigante,Mediana,Común,1.1,0.0,0.0202,0.0505,0.091,0.1415,0.0202,0.0303,0.0405,0.0505
+diplodocus_mount,saurópodo,Gigante,Mediana,Común,1.1,0.0,0.0202,0.0505,0.091,0.1415,0.0202,0.0303,0.0405,0.0505
+apatosaurus_mount,saurópodo,Gigante,Mediana,Común,1.1,0.0,0.0202,0.0505,0.091,0.1415,0.0202,0.0303,0.0405,0.0505
+allosaurus_mount,terópodo grande,Grande,Grande,Poco común,1.2978,0.0,0.0239,0.0596,0.1073,0.167,0.0239,0.0357,0.0477,0.0597
+parasaurolophus_mount,ornitópodo y paquicefalosaurio,Grande,Mediana,Poco común,1.0815,0.0,0.0199,0.0497,0.0895,0.1391,0.0199,0.0298,0.0398,0.0496
+gallimimus_mount,celurosaurio sin dientes,Mediano,Pequeña,Poco común,0.824,0.0,0.0151,0.0379,0.0682,0.106,0.0151,0.0228,0.0303,0.0378
+compsognathus_mount,terópodo pequeño,Pequeño,Pequeña,Poco común,0.7416,0.0,0.0136,0.0341,0.0613,0.0954,0.0136,0.0205,0.0272,0.0341
+archaeopteryx_mount,terópodo pequeño,Pequeño,Mediana,Poco común,0.927,0.0,0.017,0.0426,0.0767,0.1193,0.017,0.0256,0.0341,0.0426
+baryonyx_mount,terópodo grande,Grande,Mediana,Rara,1.113,0.0,0.0205,0.0511,0.0921,0.1432,0.0205,0.0306,0.041,0.0511
+utahraptor_mount,dromeosáurido,Mediano,Mediana,Rara,1.06,0.0,0.0195,0.0487,0.0877,0.1364,0.0195,0.0292,0.039,0.0487
+deinonychus_mount,dromeosáurido,Mediano,Pequeña,Poco común,0.824,0.0,0.0151,0.0379,0.0682,0.106,0.0151,0.0228,0.0303,0.0378
+oviraptor_mount,celurosaurio sin dientes,Pequeño,Pequeña,Poco común,0.7416,0.0,0.0136,0.0341,0.0613,0.0954,0.0136,0.0205,0.0272,0.0341
+therizinosaurus_mount,celurosaurio sin dientes,Grande,Grande,Rara,1.3356,0.0,0.0245,0.0614,0.1105,0.1718,0.0245,0.0369,0.0491,0.0613
+styracosaurus_mount,ceratopsio,Mediano,Grande,Poco común,1.236,0.0,0.0227,0.0568,0.1022,0.159,0.0227,0.0341,0.0454,0.0568
+pteranodon_mount,pterosaurio,Mediano,Mediana,Poco común,1.03,0.0,0.0189,0.0473,0.0852,0.1325,0.0189,0.0284,0.0379,0.0473
+quetzalcoatlus_mount,pterosaurio,Grande,Mediana,Poco común,1.0815,0.0,0.0199,0.0497,0.0895,0.1391,0.0199,0.0298,0.0398,0.0496
+pterodactylus_mount,pterosaurio,Pequeño,Pequeña,Poco común,0.7416,0.0,0.0136,0.0341,0.0613,0.0954,0.0136,0.0205,0.0272,0.0341
+mosasaurus_mount,reptil marino,Grande,Grande,Poco común,1.2978,0.0,0.0239,0.0596,0.1073,0.167,0.0239,0.0357,0.0477,0.0597
+plesiosaurus_mount,reptil marino,Mediano,Mediana,Común,1.0,0.0,0.0184,0.046,0.0827,0.1287,0.0184,0.0276,0.0367,0.046
+elasmosaurus_mount,reptil marino,Grande,Mediana,Común,1.05,0.0,0.0193,0.0482,0.0868,0.1351,0.0193,0.0289,0.0386,0.0483
+ichthyosaurus_mount,reptil marino,Pequeño,Mediana,Poco común,0.927,0.0,0.017,0.0426,0.0767,0.1193,0.017,0.0256,0.0341,0.0426
