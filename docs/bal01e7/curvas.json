@@ -1,0 +1,152 @@
+[
+ {
+  "curve": "moderada",
+  "level": 1,
+  "fossil_fragment": 1650,
+  "fossil_skull": 6,
+  "fossil_tooth": 83,
+  "river_pebble": 20,
+  "fossil_claw": 9,
+  "fossil_track": 9
+ },
+ {
+  "curve": "moderada",
+  "level": 2,
+  "fossil_fragment": 2517,
+  "fossil_skull": 6,
+  "fossil_tooth": 100,
+  "river_pebble": 30,
+  "fossil_claw": 14,
+  "fossil_track": 14
+ },
+ {
+  "curve": "moderada",
+  "level": 3,
+  "fossil_fragment": 3473,
+  "fossil_skull": 6,
+  "fossil_tooth": 113,
+  "river_pebble": 44,
+  "fossil_claw": 15,
+  "fossil_track": 17
+ },
+ {
+  "curve": "moderada",
+  "level": 4,
+  "fossil_fragment": 4525,
+  "fossil_skull": 6,
+  "fossil_tooth": 128,
+  "fossil_claw": 26,
+  "river_pebble": 58,
+  "fossil_track": 22
+ },
+ {
+  "curve": "moderada",
+  "level": 5,
+  "fossil_fragment": 5392,
+  "fossil_skull": 22,
+  "fossil_tooth": 250,
+  "fossil_claw": 33,
+  "river_pebble": 72,
+  "fossil_track": 24
+ },
+ {
+  "curve": "progresiva",
+  "level": 1,
+  "fossil_fragment": 1650,
+  "fossil_skull": 6,
+  "fossil_tooth": 83,
+  "river_pebble": 20,
+  "fossil_claw": 9,
+  "fossil_track": 9
+ },
+ {
+  "curve": "progresiva",
+  "level": 2,
+  "fossil_fragment": 2482,
+  "fossil_skull": 6,
+  "fossil_tooth": 100,
+  "river_pebble": 30,
+  "fossil_claw": 14,
+  "fossil_track": 14
+ },
+ {
+  "curve": "progresiva",
+  "level": 3,
+  "fossil_fragment": 3908,
+  "fossil_skull": 6,
+  "fossil_tooth": 119,
+  "river_pebble": 48,
+  "fossil_claw": 17,
+  "fossil_track": 19
+ },
+ {
+  "curve": "progresiva",
+  "level": 4,
+  "fossil_fragment": 5403,
+  "fossil_skull": 6,
+  "fossil_tooth": 137,
+  "fossil_claw": 28,
+  "river_pebble": 66,
+  "fossil_track": 27
+ },
+ {
+  "curve": "progresiva",
+  "level": 5,
+  "fossil_fragment": 7045,
+  "fossil_skull": 22,
+  "fossil_tooth": 274,
+  "fossil_claw": 38,
+  "river_pebble": 88,
+  "fossil_track": 32
+ },
+ {
+  "curve": "completismo",
+  "level": 1,
+  "fossil_fragment": 1650,
+  "fossil_skull": 6,
+  "fossil_tooth": 83,
+  "river_pebble": 20,
+  "fossil_claw": 9,
+  "fossil_track": 9
+ },
+ {
+  "curve": "completismo",
+  "level": 2,
+  "fossil_fragment": 3266,
+  "fossil_skull": 6,
+  "fossil_tooth": 109,
+  "river_pebble": 40,
+  "fossil_claw": 15,
+  "fossil_track": 15
+ },
+ {
+  "curve": "completismo",
+  "level": 3,
+  "fossil_fragment": 5922,
+  "fossil_skull": 6,
+  "fossil_tooth": 145,
+  "river_pebble": 74,
+  "fossil_claw": 23,
+  "fossil_track": 25
+ },
+ {
+  "curve": "completismo",
+  "level": 4,
+  "fossil_fragment": 10066,
+  "fossil_skull": 6,
+  "fossil_tooth": 197,
+  "fossil_claw": 41,
+  "river_pebble": 128,
+  "fossil_track": 37
+ },
+ {
+  "curve": "completismo",
+  "level": 5,
+  "fossil_fragment": 16602,
+  "fossil_skull": 22,
+  "fossil_tooth": 399,
+  "fossil_claw": 66,
+  "river_pebble": 212,
+  "fossil_track": 57
+ }
+]
