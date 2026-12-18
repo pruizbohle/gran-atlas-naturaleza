@@ -39,3 +39,12 @@ for t in d['hitos_150']:
  for key,ext in [('requisitos_acumulados','expandido_acumulado'),('coste_incremental','expandido_incremental')]:
   assert json.loads(r[key])==t[key] and expand(t[key])==t[ext]==json.loads(r[ext])
 write('niveles',d['hitos_150'])
+for key in ('probabilidades','orientaciones','yacimientos'):
+ ref=d[key]
+ if isinstance(ref,dict):ref=[dict(id=k,**v) for k,v in ref.items()]
+ tab=rows(key)
+ assert len(tab)==len(ref)
+ for row,t in zip(tab,ref):
+  for k,v in t.items():
+   value=row[k] if isinstance(v,str) else json.loads(row[k])
+   assert value==v,(key,k,value,v)

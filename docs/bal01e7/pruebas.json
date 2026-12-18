@@ -1,0 +1,272 @@
+[
+ {
+  "id": "AT-01",
+  "area": "Nivel I",
+  "dado": "Reconstrucción histórica no completada",
+  "cuando": "Fabricar con la receta vigente",
+  "entonces": "Coste idéntico al histórico; nivel I",
+  "status": "OK",
+  "evidence": "Receta de T. rex en componentes"
+ },
+ {
+  "id": "AT-02",
+  "area": "Nivel I",
+  "dado": "Partida con collections[id]=true",
+  "cuando": "Cargar tras la migración",
+  "entonces": "levels[id]=1; no se cobra nada",
+  "status": "OK",
+  "evidence": "Doble migración sin inventario"
+ },
+ {
+  "id": "AT-03",
+  "area": "Mejora",
+  "dado": "Nivel I y materiales acumulados del nivel II",
+  "cuando": "Mejorar I→II",
+  "entonces": "Se consume solo el incremento",
+  "status": "OK",
+  "evidence": "Solo delta I a II"
+ },
+ {
+  "id": "AT-04",
+  "area": "Mejora",
+  "dado": "Faltan componentes",
+  "cuando": "Mejorar",
+  "entonces": "Rechazado sin cargo; la ficha lista faltantes",
+  "status": "OK",
+  "evidence": "Faltantes básicos"
+ },
+ {
+  "id": "AT-05",
+  "area": "Monotonía",
+  "dado": "Cualquier reconstrucción",
+  "cuando": "Comparar niveles",
+  "entonces": "Cada componente es ≥ al del nivel anterior",
+  "status": "OK",
+  "evidence": "450 acumulados"
+ },
+ {
+  "id": "AT-06",
+  "area": "Sin retroceso",
+  "dado": "Nivel III",
+  "cuando": "Cambiar curva de configuración",
+  "entonces": "Los materiales ya aportados no se reducen",
+  "status": "OK",
+  "evidence": "III avanzada a IV moderada"
+ },
+ {
+  "id": "AT-07",
+  "area": "Nivel máximo",
+  "dado": "Nivel V",
+  "cuando": "Intentar mejorar",
+  "entonces": "Rechazado: no existe nivel VI",
+  "status": "OK",
+  "evidence": "Rechazo de VI"
+ },
+ {
+  "id": "AT-08",
+  "area": "Consulta gratuita",
+  "dado": "Ficha abierta",
+  "cuando": "Consultar",
+  "entonces": "Sin cargo ni cambio de estado",
+  "status": "OK",
+  "evidence": "Comparación integral antes y después"
+ },
+ {
+  "id": "AT-09",
+  "area": "Exposición",
+  "dado": "Mejora de una reconstrucción expuesta",
+  "cuando": "Mejorar",
+  "entonces": "Sigue expuesta",
+  "status": "OK",
+  "evidence": "Exposición sin cambios"
+ },
+ {
+  "id": "AT-10",
+  "area": "Beneficio",
+  "dado": "Nivel II→III",
+  "cuando": "Calcular ingreso",
+  "entonces": "Aumenta exactamente el delta de puntos ponderados",
+  "status": "OK",
+  "evidence": "Delta exacto 0,051 puntos porcentuales"
+ },
+ {
+  "id": "AT-11",
+  "area": "Tope",
+  "dado": "Todas en V",
+  "cuando": "Calcular bono paleontológico",
+  "entonces": "No supera +10 %",
+  "status": "OK",
+  "evidence": "Galería magistral"
+ },
+ {
+  "id": "AT-12",
+  "area": "Series",
+  "dado": "Todas las de una serie en III",
+  "cuando": "Evaluar",
+  "entonces": "+0,2 % una sola vez",
+  "status": "OK",
+  "evidence": "Una serie III"
+ },
+ {
+  "id": "AT-13",
+  "area": "Prestigio",
+  "dado": "Primera reconstrucción",
+  "cuando": "Obtener nivel I",
+  "entonces": "+1 prestigio una vez; no se repite al migrar",
+  "status": "OK",
+  "evidence": "Primera migración sin cobro previo"
+ },
+ {
+  "id": "AT-14",
+  "area": "Prestigio",
+  "dado": "Hito ya pagado",
+  "cuando": "Recargar",
+  "entonces": "Sin pago duplicado",
+  "status": "OK",
+  "evidence": "Segundo cálculo"
+ },
+ {
+  "id": "AT-15",
+  "area": "Prestigio",
+  "dado": "Fuente",
+  "cuando": "Revisar",
+  "entonces": "Ninguna ruta de continente exige estos hitos",
+  "status": "OK",
+  "evidence": "Control visitó Norteamérica sin niveles"
+ },
+ {
+  "id": "AT-16",
+  "area": "Excavación",
+  "dado": "Normal",
+  "cuando": "Excavar",
+  "entonces": "Probabilidades idénticas a las del motor",
+  "status": "OK",
+  "evidence": "Recibo nativo y 40 probabilidades"
+ },
+ {
+  "id": "AT-17",
+  "area": "Orientación",
+  "dado": "Cata de dentición",
+  "cuando": "Excavar",
+  "entonces": "Menos fragmentos, más dientes; coste ×1,3",
+  "status": "OK",
+  "evidence": "Redondeo único de £71,5"
+ },
+ {
+  "id": "AT-18",
+  "area": "Orientación",
+  "dado": "Prospección craneal",
+  "cuando": "Excavar 100 veces",
+  "entonces": "Cráneo no garantizado en ninguna tirada",
+  "status": "OK",
+  "evidence": "8 de 100 en Canadá"
+ },
+ {
+  "id": "AT-19",
+  "area": "Orientación",
+  "dado": "Sin la investigación",
+  "cuando": "Elegir orientación",
+  "entonces": "Rechazada",
+  "status": "OK",
+  "evidence": "Falta investigación"
+ },
+ {
+  "id": "AT-20",
+  "area": "Excavaciones",
+  "dado": "Antes de Norteamérica",
+  "cuando": "Intentar excavar",
+  "entonces": "No disponible; los hallazgos tempranos siguen por expediciones y búsqueda",
+  "status": "OK",
+  "evidence": "Acceso bloqueado antes de la visita"
+ },
+ {
+  "id": "AT-21",
+  "area": "Hallazgo temprano",
+  "dado": "Cráneo antes de Norteamérica",
+  "cuando": "Entrega con uniforme bajo",
+  "entonces": "Se acredita; sin filtro nuevo",
+  "status": "OK",
+  "evidence": "Uniforme de campo 0,0000002"
+ },
+ {
+  "id": "AT-22",
+  "area": "Hallazgo particular",
+  "dado": "Yacimiento con componente asociado",
+  "cuando": "Excavar",
+  "entonces": "1,5 % por excavación normal; nunca garantizado",
+  "status": "OK",
+  "evidence": "Una prueba particular en P2"
+ },
+ {
+  "id": "AT-23",
+  "area": "Compatibilidad",
+  "dado": "Equipo actual",
+  "cuando": "Excavar",
+  "entonces": "Sin cambio (ningún equipo afecta excavaciones [C])",
+  "status": "OK",
+  "evidence": "Mismo recibo con mochila"
+ },
+ {
+  "id": "AT-24",
+  "area": "Persistencia",
+  "dado": "Mejorar y recargar",
+  "cuando": "Cargar",
+  "entonces": "Mismo nivel y existencias",
+  "status": "OK",
+  "evidence": "Recarga desde exportData"
+ },
+ {
+  "id": "AT-25",
+  "area": "Persistencia",
+  "dado": "Exportar/importar",
+  "cuando": "Importar",
+  "entonces": "Niveles y hitos conservados",
+  "status": "OK",
+  "evidence": "Incluye hitos"
+ },
+ {
+  "id": "AT-26",
+  "area": "Coherencia",
+  "dado": "Especie sin dientes",
+  "cuando": "Niveles II–V",
+  "entonces": "Ningún nivel añade dientes ni cuernos que no correspondan",
+  "status": "Conflicto D.5",
+  "evidence": "oviraptor_II, oviraptor_IV, pteranodon_II, pteranodon_III, pteranodon_IV, pteranodon_V, quetzalcoatlus_II, quetzalcoatlus_IV"
+ },
+ {
+  "id": "AT-27",
+  "area": "Interfaz",
+  "dado": "Ficha",
+  "cuando": "Abrir",
+  "entonces": "Muestra nivel actual y siguiente, faltantes, beneficio actual y siguiente",
+  "status": "Modelo",
+  "evidence": "Ficha de datos sin interfaz Android"
+ },
+ {
+  "id": "AT-28",
+  "area": "Cosmética",
+  "dado": "Cualquier compra futura",
+  "cuando": "Revisar",
+  "entonces": "Ningún nivel ni yacimiento se vende",
+  "status": "OK",
+  "evidence": "Catálogo cerrado sin monetización"
+ },
+ {
+  "id": "AT-29",
+  "area": "Bloqueos",
+  "dado": "Jugador sin cráneos",
+  "cuando": "Nivel I–IV",
+  "entonces": "Alcanzable sin cráneo salvo las 6 reconstrucciones históricas que lo exigen",
+  "status": "OK",
+  "evidence": "Seis históricas en los cuatro niveles"
+ },
+ {
+  "id": "AT-30",
+  "area": "Regresión",
+  "dado": "Sin usar niveles",
+  "cuando": "Jugar",
+  "entonces": "Idéntico al motor actual",
+  "status": "Control",
+  "evidence": "Tasa y RNG sin muestras, P0 nativo. SCI y S2 se ensayan aparte"
+ }
+]

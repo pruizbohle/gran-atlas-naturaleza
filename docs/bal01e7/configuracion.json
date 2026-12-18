@@ -1,0 +1,13 @@
+{
+ "control": "E6-INT",
+ "motor": "9bc4eb61d97f1214d0998bedf891eb4e8ff9e91d",
+ "diseno": "f77a29f40a597f87dc2d5552450d5f34cdf5f24c",
+ "catalogo": "motor.json",
+ "propuesta": "d5.json",
+ "candidata": {"tratamiento":"P3","curva":"progresiva","beneficio":"M1","subvencion":"S2","intervaloMin":15,"conocimiento":"SCI","ventanaHoras":[8,10,12],"plazasExtra":0},
+ "excavacionesDia":{"regular":3,"casual":1,"intensivo":6},
+ "horizontes":[60,90,180,540],
+ "sensibilidad":{"librasDia":1500,"conocimientoDia":500},
+ "semillasRegulares":[29,31,37,41,43,47,53],
+ "otrosPerfiles":[29,41]
+}

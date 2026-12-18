@@ -1,0 +1,118 @@
+[
+ {
+  "seed": 29,
+  "gate": 56,
+  "fossil_fragment": 77,
+  "fossil_track": 1,
+  "fossil_amber": 1,
+  "fossil_tooth": 19,
+  "fossil_claw": 1,
+  "fossil_skull": 1,
+  "nominal": 3,
+  "discounted": 4,
+  "combo": [
+   "compsognathus_mount",
+   "velociraptor_mount",
+   "pterodactylus_mount",
+   "utahraptor_mount"
+  ]
+ },
+ {
+  "seed": 31,
+  "gate": 54,
+  "fossil_tooth": 26,
+  "fossil_fragment": 92,
+  "fossil_amber": 2,
+  "fossil_track": 1,
+  "nominal": 4,
+  "discounted": 4,
+  "combo": [
+   "compsognathus_mount",
+   "velociraptor_mount",
+   "pterodactylus_mount",
+   "pteranodon_mount"
+  ]
+ },
+ {
+  "seed": 37,
+  "gate": 54,
+  "fossil_fragment": 87,
+  "fossil_tooth": 13,
+  "fossil_track": 1,
+  "fossil_amber": 1,
+  "fossil_skull": 2,
+  "nominal": 4,
+  "discounted": 4,
+  "combo": [
+   "compsognathus_mount",
+   "velociraptor_mount",
+   "pterodactylus_mount",
+   "pteranodon_mount"
+  ]
+ },
+ {
+  "seed": 41,
+  "gate": 57,
+  "fossil_fragment": 106,
+  "fossil_track": 2,
+  "fossil_claw": 1,
+  "fossil_tooth": 14,
+  "fossil_amber": 2,
+  "nominal": 4,
+  "discounted": 5,
+  "combo": [
+   "compsognathus_mount",
+   "velociraptor_mount",
+   "pterodactylus_mount",
+   "utahraptor_mount",
+   "gallimimus_mount"
+  ]
+ },
+ {
+  "seed": 43,
+  "gate": 55,
+  "fossil_fragment": 106,
+  "fossil_tooth": 24,
+  "fossil_claw": 2,
+  "nominal": 4,
+  "discounted": 4,
+  "combo": [
+   "compsognathus_mount",
+   "pterodactylus_mount",
+   "utahraptor_mount",
+   "baryonyx_mount"
+  ]
+ },
+ {
+  "seed": 47,
+  "gate": 57,
+  "fossil_fragment": 98,
+  "fossil_tooth": 23,
+  "fossil_track": 1,
+  "nominal": 4,
+  "discounted": 4,
+  "combo": [
+   "compsognathus_mount",
+   "velociraptor_mount",
+   "pterodactylus_mount",
+   "pteranodon_mount"
+  ]
+ },
+ {
+  "seed": 53,
+  "gate": 56,
+  "fossil_fragment": 95,
+  "fossil_tooth": 28,
+  "fossil_track": 2,
+  "fossil_amber": 1,
+  "fossil_skull": 1,
+  "nominal": 4,
+  "discounted": 4,
+  "combo": [
+   "compsognathus_mount",
+   "velociraptor_mount",
+   "pterodactylus_mount",
+   "gallimimus_mount"
+  ]
+ }
+]
