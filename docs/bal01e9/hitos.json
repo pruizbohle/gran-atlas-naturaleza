@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "trex_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.7325000000000004,
+  "pp": 0
+ },
+ {
+  "id": "trex_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.7325000000000004,
+  "pp": 0.031843350000000006
+ },
+ {
+  "id": "trex_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.7325000000000004,
+  "pp": 0.07960837500000001
+ },
+ {
+  "id": "trex_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.7325000000000004,
+  "pp": 0.14329507500000002
+ },
+ {
+  "id": "trex_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.7325000000000004,
+  "pp": 0.22290345000000006
+ },
+ {
+  "id": "triceratops_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.7325000000000004,
+  "pp": 0
+ },
+ {
+  "id": "triceratops_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.7325000000000004,
+  "pp": 0.031843350000000006
+ },
+ {
+  "id": "triceratops_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.7325000000000004,
+  "pp": 0.07960837500000001
+ },
+ {
+  "id": "triceratops_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.7325000000000004,
+  "pp": 0.14329507500000002
+ },
+ {
+  "id": "triceratops_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.7325000000000004,
+  "pp": 0.22290345000000006
+ },
+ {
+  "id": "stegosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.2,
+  "pp": 0
+ },
+ {
+  "id": "stegosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.2,
+  "pp": 0.022056
+ },
+ {
+  "id": "stegosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.2,
+  "pp": 0.055139999999999995
+ },
+ {
+  "id": "stegosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.2,
+  "pp": 0.09925199999999999
+ },
+ {
+  "id": "stegosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.2,
+  "pp": 0.154392
+ },
+ {
+  "id": "spinosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.7325000000000004,
+  "pp": 0
+ },
+ {
+  "id": "spinosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.7325000000000004,
+  "pp": 0.031843350000000006
+ },
+ {
+  "id": "spinosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.7325000000000004,
+  "pp": 0.07960837500000001
+ },
+ {
+  "id": "spinosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.7325000000000004,
+  "pp": 0.14329507500000002
+ },
+ {
+  "id": "spinosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.7325000000000004,
+  "pp": 0.22290345000000006
+ },
+ {
+  "id": "ankylosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.2,
+  "pp": 0
+ },
+ {
+  "id": "ankylosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.2,
+  "pp": 0.022056
+ },
+ {
+  "id": "ankylosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.2,
+  "pp": 0.055139999999999995
+ },
+ {
+  "id": "ankylosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.2,
+  "pp": 0.09925199999999999
+ },
+ {
+  "id": "ankylosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.2,
+  "pp": 0.154392
+ },
+ {
+  "id": "iguanodon_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.7325000000000004,
+  "pp": 0
+ },
+ {
+  "id": "iguanodon_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.7325000000000004,
+  "pp": 0.031843350000000006
+ },
+ {
+  "id": "iguanodon_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.7325000000000004,
+  "pp": 0.07960837500000001
+ },
+ {
+  "id": "iguanodon_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.7325000000000004,
+  "pp": 0.14329507500000002
+ },
+ {
+  "id": "iguanodon_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.7325000000000004,
+  "pp": 0.22290345000000006
+ },
+ {
+  "id": "pachycephalosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.6500000000000001,
+  "pp": 0
+ },
+ {
+  "id": "pachycephalosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.6500000000000001,
+  "pp": 0.030327000000000003
+ },
+ {
+  "id": "pachycephalosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.6500000000000001,
+  "pp": 0.07581750000000001
+ },
+ {
+  "id": "pachycephalosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.6500000000000001,
+  "pp": 0.13647150000000002
+ },
+ {
+  "id": "pachycephalosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.6500000000000001,
+  "pp": 0.21228900000000003
+ },
+ {
+  "id": "carnotaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.6500000000000001,
+  "pp": 0
+ },
+ {
+  "id": "carnotaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.6500000000000001,
+  "pp": 0.030327000000000003
+ },
+ {
+  "id": "carnotaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.6500000000000001,
+  "pp": 0.07581750000000001
+ },
+ {
+  "id": "carnotaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.6500000000000001,
+  "pp": 0.13647150000000002
+ },
+ {
+  "id": "carnotaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.6500000000000001,
+  "pp": 0.21228900000000003
+ },
+ {
+  "id": "velociraptor_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.7416000000000001,
+  "pp": 0
+ },
+ {
+  "id": "velociraptor_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.7416000000000001,
+  "pp": 0.013630608000000002
+ },
+ {
+  "id": "velociraptor_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.7416000000000001,
+  "pp": 0.034076520000000006
+ },
+ {
+  "id": "velociraptor_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.7416000000000001,
+  "pp": 0.06133773600000001
+ },
+ {
+  "id": "velociraptor_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.7416000000000001,
+  "pp": 0.09541425600000002
+ },
+ {
+  "id": "brachiosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.1,
+  "pp": 0
+ },
+ {
+  "id": "brachiosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.1,
+  "pp": 0.020218000000000003
+ },
+ {
+  "id": "brachiosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.1,
+  "pp": 0.05054500000000001
+ },
+ {
+  "id": "brachiosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.1,
+  "pp": 0.09098100000000002
+ },
+ {
+  "id": "brachiosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.1,
+  "pp": 0.141526
+ },
+ {
+  "id": "diplodocus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.1,
+  "pp": 0
+ },
+ {
+  "id": "diplodocus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.1,
+  "pp": 0.020218000000000003
+ },
+ {
+  "id": "diplodocus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.1,
+  "pp": 0.05054500000000001
+ },
+ {
+  "id": "diplodocus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.1,
+  "pp": 0.09098100000000002
+ },
+ {
+  "id": "diplodocus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.1,
+  "pp": 0.141526
+ },
+ {
+  "id": "apatosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.1,
+  "pp": 0
+ },
+ {
+  "id": "apatosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.1,
+  "pp": 0.020218000000000003
+ },
+ {
+  "id": "apatosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.1,
+  "pp": 0.05054500000000001
+ },
+ {
+  "id": "apatosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.1,
+  "pp": 0.09098100000000002
+ },
+ {
+  "id": "apatosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.1,
+  "pp": 0.141526
+ },
+ {
+  "id": "allosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.2978,
+  "pp": 0
+ },
+ {
+  "id": "allosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.2978,
+  "pp": 0.023853564
+ },
+ {
+  "id": "allosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.2978,
+  "pp": 0.05963391
+ },
+ {
+  "id": "allosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.2978,
+  "pp": 0.107341038
+ },
+ {
+  "id": "allosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.2978,
+  "pp": 0.166974948
+ },
+ {
+  "id": "parasaurolophus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.0815000000000001,
+  "pp": 0
+ },
+ {
+  "id": "parasaurolophus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.0815000000000001,
+  "pp": 0.019877970000000002
+ },
+ {
+  "id": "parasaurolophus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.0815000000000001,
+  "pp": 0.049694925
+ },
+ {
+  "id": "parasaurolophus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.0815000000000001,
+  "pp": 0.089450865
+ },
+ {
+  "id": "parasaurolophus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.0815000000000001,
+  "pp": 0.13914579000000002
+ },
+ {
+  "id": "gallimimus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.8240000000000001,
+  "pp": 0
+ },
+ {
+  "id": "gallimimus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.8240000000000001,
+  "pp": 0.015145120000000001
+ },
+ {
+  "id": "gallimimus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.8240000000000001,
+  "pp": 0.0378628
+ },
+ {
+  "id": "gallimimus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.8240000000000001,
+  "pp": 0.06815304000000001
+ },
+ {
+  "id": "gallimimus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.8240000000000001,
+  "pp": 0.10601584000000001
+ },
+ {
+  "id": "compsognathus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.7416000000000001,
+  "pp": 0
+ },
+ {
+  "id": "compsognathus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.7416000000000001,
+  "pp": 0.013630608000000002
+ },
+ {
+  "id": "compsognathus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.7416000000000001,
+  "pp": 0.034076520000000006
+ },
+ {
+  "id": "compsognathus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.7416000000000001,
+  "pp": 0.06133773600000001
+ },
+ {
+  "id": "compsognathus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.7416000000000001,
+  "pp": 0.09541425600000002
+ },
+ {
+  "id": "archaeopteryx_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.927,
+  "pp": 0
+ },
+ {
+  "id": "archaeopteryx_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.927,
+  "pp": 0.017038260000000003
+ },
+ {
+  "id": "archaeopteryx_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.927,
+  "pp": 0.042595650000000006
+ },
+ {
+  "id": "archaeopteryx_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.927,
+  "pp": 0.07667217000000001
+ },
+ {
+  "id": "archaeopteryx_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.927,
+  "pp": 0.11926782000000002
+ },
+ {
+  "id": "baryonyx_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.1130000000000002,
+  "pp": 0
+ },
+ {
+  "id": "baryonyx_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.1130000000000002,
+  "pp": 0.020456940000000003
+ },
+ {
+  "id": "baryonyx_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.1130000000000002,
+  "pp": 0.05114235000000001
+ },
+ {
+  "id": "baryonyx_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.1130000000000002,
+  "pp": 0.09205623000000002
+ },
+ {
+  "id": "baryonyx_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.1130000000000002,
+  "pp": 0.14319858000000002
+ },
+ {
+  "id": "utahraptor_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.06,
+  "pp": 0
+ },
+ {
+  "id": "utahraptor_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.06,
+  "pp": 0.0194828
+ },
+ {
+  "id": "utahraptor_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.06,
+  "pp": 0.048707
+ },
+ {
+  "id": "utahraptor_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.06,
+  "pp": 0.0876726
+ },
+ {
+  "id": "utahraptor_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.06,
+  "pp": 0.13637960000000002
+ },
+ {
+  "id": "deinonychus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.8240000000000001,
+  "pp": 0
+ },
+ {
+  "id": "deinonychus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.8240000000000001,
+  "pp": 0.015145120000000001
+ },
+ {
+  "id": "deinonychus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.8240000000000001,
+  "pp": 0.0378628
+ },
+ {
+  "id": "deinonychus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.8240000000000001,
+  "pp": 0.06815304000000001
+ },
+ {
+  "id": "deinonychus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.8240000000000001,
+  "pp": 0.10601584000000001
+ },
+ {
+  "id": "oviraptor_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.7416000000000001,
+  "pp": 0
+ },
+ {
+  "id": "oviraptor_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.7416000000000001,
+  "pp": 0.013630608000000002
+ },
+ {
+  "id": "oviraptor_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.7416000000000001,
+  "pp": 0.034076520000000006
+ },
+ {
+  "id": "oviraptor_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.7416000000000001,
+  "pp": 0.06133773600000001
+ },
+ {
+  "id": "oviraptor_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.7416000000000001,
+  "pp": 0.09541425600000002
+ },
+ {
+  "id": "therizinosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.3356000000000001,
+  "pp": 0
+ },
+ {
+  "id": "therizinosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.3356000000000001,
+  "pp": 0.024548328
+ },
+ {
+  "id": "therizinosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.3356000000000001,
+  "pp": 0.061370820000000006
+ },
+ {
+  "id": "therizinosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.3356000000000001,
+  "pp": 0.11046747600000001
+ },
+ {
+  "id": "therizinosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.3356000000000001,
+  "pp": 0.171838296
+ },
+ {
+  "id": "styracosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.236,
+  "pp": 0
+ },
+ {
+  "id": "styracosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.236,
+  "pp": 0.02271768
+ },
+ {
+  "id": "styracosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.236,
+  "pp": 0.0567942
+ },
+ {
+  "id": "styracosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.236,
+  "pp": 0.10222956
+ },
+ {
+  "id": "styracosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.236,
+  "pp": 0.15902376000000001
+ },
+ {
+  "id": "pteranodon_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.03,
+  "pp": 0
+ },
+ {
+  "id": "pteranodon_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.03,
+  "pp": 0.0189314
+ },
+ {
+  "id": "pteranodon_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.03,
+  "pp": 0.0473285
+ },
+ {
+  "id": "pteranodon_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.03,
+  "pp": 0.0851913
+ },
+ {
+  "id": "pteranodon_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.03,
+  "pp": 0.13251980000000002
+ },
+ {
+  "id": "quetzalcoatlus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.0815000000000001,
+  "pp": 0
+ },
+ {
+  "id": "quetzalcoatlus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.0815000000000001,
+  "pp": 0.019877970000000002
+ },
+ {
+  "id": "quetzalcoatlus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.0815000000000001,
+  "pp": 0.049694925
+ },
+ {
+  "id": "quetzalcoatlus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.0815000000000001,
+  "pp": 0.089450865
+ },
+ {
+  "id": "quetzalcoatlus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.0815000000000001,
+  "pp": 0.13914579000000002
+ },
+ {
+  "id": "pterodactylus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.7416000000000001,
+  "pp": 0
+ },
+ {
+  "id": "pterodactylus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.7416000000000001,
+  "pp": 0.013630608000000002
+ },
+ {
+  "id": "pterodactylus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.7416000000000001,
+  "pp": 0.034076520000000006
+ },
+ {
+  "id": "pterodactylus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.7416000000000001,
+  "pp": 0.06133773600000001
+ },
+ {
+  "id": "pterodactylus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.7416000000000001,
+  "pp": 0.09541425600000002
+ },
+ {
+  "id": "mosasaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.2978,
+  "pp": 0
+ },
+ {
+  "id": "mosasaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.2978,
+  "pp": 0.023853564
+ },
+ {
+  "id": "mosasaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.2978,
+  "pp": 0.05963391
+ },
+ {
+  "id": "mosasaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.2978,
+  "pp": 0.107341038
+ },
+ {
+  "id": "mosasaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.2978,
+  "pp": 0.166974948
+ },
+ {
+  "id": "plesiosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1,
+  "pp": 0
+ },
+ {
+  "id": "plesiosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1,
+  "pp": 0.01838
+ },
+ {
+  "id": "plesiosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1,
+  "pp": 0.045950000000000005
+ },
+ {
+  "id": "plesiosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1,
+  "pp": 0.08271
+ },
+ {
+  "id": "plesiosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1,
+  "pp": 0.12866
+ },
+ {
+  "id": "elasmosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 1.05,
+  "pp": 0
+ },
+ {
+  "id": "elasmosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 1.05,
+  "pp": 0.019299
+ },
+ {
+  "id": "elasmosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 1.05,
+  "pp": 0.0482475
+ },
+ {
+  "id": "elasmosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 1.05,
+  "pp": 0.0868455
+ },
+ {
+  "id": "elasmosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 1.05,
+  "pp": 0.135093
+ },
+ {
+  "id": "ichthyosaurus_mount",
+  "grade": "I",
+  "level": 1,
+  "factor": 0.927,
+  "pp": 0
+ },
+ {
+  "id": "ichthyosaurus_mount",
+  "grade": "II",
+  "level": 2,
+  "factor": 0.927,
+  "pp": 0.017038260000000003
+ },
+ {
+  "id": "ichthyosaurus_mount",
+  "grade": "III",
+  "level": 3,
+  "factor": 0.927,
+  "pp": 0.042595650000000006
+ },
+ {
+  "id": "ichthyosaurus_mount",
+  "grade": "IV",
+  "level": 4,
+  "factor": 0.927,
+  "pp": 0.07667217000000001
+ },
+ {
+  "id": "ichthyosaurus_mount",
+  "grade": "V",
+  "level": 5,
+  "factor": 0.927,
+  "pp": 0.11926782000000002
+ }
+]

@@ -1,0 +1,3450 @@
+[
+ {
+  "id": "BOT-01",
+  "name": "Rosa silvestre",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-02",
+  "name": "Brezo común",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-03",
+  "name": "Amapola de California",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-04",
+  "name": "Lupino andino",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-05",
+  "name": "Jacarandá",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-06",
+  "name": "Protea real",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "BOT-07",
+  "name": "Flor de baobab",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "BOT-08",
+  "name": "Loto sagrado",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "BOT-09",
+  "name": "Flor de cerezo",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "BOT-10",
+  "name": "Waratah",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "BOT-11",
+  "name": "Edelweiss",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "BOT-12",
+  "name": "Rafflesia gigante",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "BOT-13",
+  "name": "Copihue",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-14",
+  "name": "Orquídea vainilla",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-15",
+  "name": "Pasiflora azul",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-16",
+  "name": "Ave del paraíso",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "BOT-17",
+  "name": "Camelia japonesa",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "BOT-18",
+  "name": "Frangipani",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "BOT-19",
+  "name": "Rododendro himalayo",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "BOT-20",
+  "name": "Magnolia americana",
+  "collection": "Herbario del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "SEM-01",
+  "name": "Bellota de roble",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "SEM-02",
+  "name": "Piñón mediterráneo",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "SEM-03",
+  "name": "Haya europea",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "SEM-04",
+  "name": "Semilla de saguaro",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "SEM-05",
+  "name": "Cacao criollo",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "SEM-06",
+  "name": "Vaina de flamboyán",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "SEM-07",
+  "name": "Semilla de araucaria",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "SEM-08",
+  "name": "Semilla de loto",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "SEM-09",
+  "name": "Cápsula de eucalipto",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "SEM-10",
+  "name": "Semilla de baobab",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "SEM-11",
+  "name": "Sámara de arce japonés",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "SEM-12",
+  "name": "Coco de mar",
+  "collection": "Semillas extraordinarias",
+  "cabinet": "Botánica",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "PIG-01",
+  "name": "Carbón vegetal negro",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "PIG-02",
+  "name": "Ocre amarillo",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "PIG-03",
+  "name": "Ocre rojo",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "PIG-04",
+  "name": "Siena natural",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "PIG-05",
+  "name": "Tierra verde",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "PIG-06",
+  "name": "Achiote rojo",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "PIG-07",
+  "name": "Índigo natural",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "PIG-08",
+  "name": "Cochinilla carmín",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "PIG-09",
+  "name": "Azul maya",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "PIG-10",
+  "name": "Malaquita molida",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "PIG-11",
+  "name": "Ultramar de lapislázuli",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "PIG-12",
+  "name": "Púrpura de Tiro",
+  "collection": "Pigmentos del mundo",
+  "cabinet": "Botánica",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "GEM-01",
+  "name": "Cuarzo rosa",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-02",
+  "name": "Granate almandino",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-03",
+  "name": "Amatista",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-04",
+  "name": "Topacio imperial",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-05",
+  "name": "Aguamarina",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-06",
+  "name": "Turquesa",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "GEM-07",
+  "name": "Jade nefrita",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "GEM-08",
+  "name": "Peridoto",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "GEM-09",
+  "name": "Esmeralda colombiana",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "GEM-10",
+  "name": "Zafiro de Ceilán",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "GEM-11",
+  "name": "Rubí birmano",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "GEM-12",
+  "name": "Ópalo negro",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "GEM-13",
+  "name": "Diamante",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-14",
+  "name": "Turmalina bicolor",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-15",
+  "name": "Espinela roja",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-16",
+  "name": "Ojo de gato",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "GEM-17",
+  "name": "Citrino",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "GEM-18",
+  "name": "Circón miel",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "GEM-19",
+  "name": "Ópalo de fuego",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "GEM-20",
+  "name": "Piedra lunar",
+  "collection": "Piedras preciosas",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MIN-01",
+  "name": "Cuarzo cristalino",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MIN-02",
+  "name": "Calcita óptica",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MIN-03",
+  "name": "Pirita cúbica",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MIN-04",
+  "name": "Hematita especular",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MIN-05",
+  "name": "Fluorita violeta",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MIN-06",
+  "name": "Magnetita natural",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MIN-07",
+  "name": "Azurita",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MIN-08",
+  "name": "Malaquita bandeada",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MIN-09",
+  "name": "Obsidiana negra",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MIN-10",
+  "name": "Azufre cristalizado",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MIN-11",
+  "name": "Lapislázuli",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MIN-12",
+  "name": "Vivianita cristalizada",
+  "collection": "Minerales extraordinarios",
+  "cabinet": "Geología",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "AMB-01",
+  "name": "Resina de pino endurecida",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "AMB-02",
+  "name": "Copal africano",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "AMB-03",
+  "name": "Copal colombiano",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "AMB-04",
+  "name": "Ámbar miel báltico",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "AMB-05",
+  "name": "Ámbar opaco báltico",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "AMB-06",
+  "name": "Ámbar de Chiapas",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "AMB-07",
+  "name": "Ámbar de Kuji",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "AMB-08",
+  "name": "Ámbar libanés",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "AMB-09",
+  "name": "Ámbar dominicano",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "AMB-10",
+  "name": "Ámbar con hoja fósil",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "AMB-11",
+  "name": "Ámbar birmano",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "AMB-12",
+  "name": "Ámbar azul dominicano",
+  "collection": "Ámbar y resinas fósiles",
+  "cabinet": "Geología",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "MET-13",
+  "name": "Meteorito de L’Aigle",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MET-02",
+  "name": "Meteorito de Ensisheim",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MET-14",
+  "name": "Meteorito de Wold Cottage",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MET-15",
+  "name": "Meteorito de Benares",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MET-16",
+  "name": "Meteorito de Weston",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MET-06",
+  "name": "Meteorito de Gibeon",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MET-07",
+  "name": "Meteorito de Campo del Cielo",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MET-17",
+  "name": "Meteorito de Chassigny",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MET-09",
+  "name": "Meteorito de Imilac",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MET-18",
+  "name": "Meteorito de Krasnojarsk",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MET-19",
+  "name": "Meteorito de Alais",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MET-20",
+  "name": "Meteorito de Stannern",
+  "collection": "Meteoritos",
+  "cabinet": "Geología",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "MAR-01",
+  "name": "Ficha portuaria del Atlántico Norte",
+  "collection": "Los siete mares",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAR-02",
+  "name": "Plomada de sonda del Atlántico Sur",
+  "collection": "Los siete mares",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAR-03",
+  "name": "Clavo de casco del Pacífico Norte",
+  "collection": "Los siete mares",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAR-04",
+  "name": "Fragmento de porcelana del Pacífico Sur",
+  "collection": "Los siete mares",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAR-05",
+  "name": "Contrapeso de red del Índico",
+  "collection": "Los siete mares",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAR-06",
+  "name": "Botella de mensaje del Ártico",
+  "collection": "Los siete mares",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAR-07",
+  "name": "Medalla de navegante del océano Austral",
+  "collection": "Los siete mares",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAR-08",
+  "name": "Fragmento del plano de los anillos",
+  "collection": "Secretos de Atlántida",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAR-09",
+  "name": "Sello del tridente sumergido",
+  "collection": "Secretos de Atlántida",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAR-10",
+  "name": "Llave de las compuertas de Atlántida",
+  "collection": "Secretos de Atlántida",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAR-11",
+  "name": "Prisma de las mareas",
+  "collection": "Secretos de Atlántida",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAR-12",
+  "name": "Corona de oricalco",
+  "collection": "Secretos de Atlántida",
+  "cabinet": "Oceanografía",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "CON-01",
+  "name": "Vieira atlántica",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-02",
+  "name": "Lapa mediterránea",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-03",
+  "name": "Caracola turbante",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-04",
+  "name": "Oreja de mar",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-05",
+  "name": "Cauri tigre",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-06",
+  "name": "Múrex espinoso",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CON-07",
+  "name": "Caracola reina",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CON-08",
+  "name": "Cono textil",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CON-09",
+  "name": "Nautilo perlado",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CON-10",
+  "name": "Caracola tritón",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CON-11",
+  "name": "Almeja gigante",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CON-12",
+  "name": "Argonauta hembra",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "CON-13",
+  "name": "Concha arpa",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-14",
+  "name": "Mitra episcopal",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-15",
+  "name": "Caracola araña",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-16",
+  "name": "Caracol oliva",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CON-17",
+  "name": "Cauri moneda",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CON-18",
+  "name": "Caracola melón",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CON-19",
+  "name": "Peine de Venus",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CON-20",
+  "name": "Tellina violeta",
+  "collection": "Conchas de los océanos",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CUR-01",
+  "name": "Nudo de ocho",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CUR-02",
+  "name": "Silbato de contramaestre",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CUR-03",
+  "name": "Ficha de rancho naval",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CUR-13",
+  "name": "Flotador pesquero de corcho",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CUR-05",
+  "name": "Caja de agujas de vela",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CUR-06",
+  "name": "Pipa de arcilla marinera",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CUR-07",
+  "name": "Cuaderno de mareas",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CUR-08",
+  "name": "Tablilla de señales",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CUR-09",
+  "name": "Trenzado de cabo",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CUR-10",
+  "name": "Rueda de bitácora miniatura",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CUR-11",
+  "name": "Botella de arena oceánica",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CUR-12",
+  "name": "Maqueta de barco en botella",
+  "collection": "Curiosidades de marineros",
+  "cabinet": "Oceanografía",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "COR-01",
+  "name": "Coral cerebro",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-02",
+  "name": "Coral estrella",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-03",
+  "name": "Coral plato",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-04",
+  "name": "Coral coliflor",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-05",
+  "name": "Coral asta de ciervo",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-06",
+  "name": "Gorgonia abanico",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "COR-07",
+  "name": "Coral azul",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "COR-08",
+  "name": "Coral tubo de órgano",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "COR-09",
+  "name": "Coral bambú",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "COR-10",
+  "name": "Coral negro",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "COR-11",
+  "name": "Coral rojo mediterráneo",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "COR-12",
+  "name": "Coral cuerno de alce",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "COR-13",
+  "name": "Coral hongo",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-14",
+  "name": "Coral burbuja",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-15",
+  "name": "Coral sol",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-16",
+  "name": "Coral látigo",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "COR-17",
+  "name": "Coral de encaje",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "COR-18",
+  "name": "Coral hoja",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "COR-19",
+  "name": "Coral de cuero",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "COR-20",
+  "name": "Coral hidnóforo",
+  "collection": "Corales del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "NUM-01",
+  "name": "Penique victoriano",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-02",
+  "name": "Denario romano",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-03",
+  "name": "Dracma griega",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-04",
+  "name": "Moneda cash china",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-05",
+  "name": "Rupia de la India británica",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-06",
+  "name": "Real brasileño antiguo",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "NUM-07",
+  "name": "Dólar de plata estadounidense",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "NUM-08",
+  "name": "Koban japonés",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "NUM-13",
+  "name": "Tálero de María Teresa",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "NUM-10",
+  "name": "Soberano británico de oro",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "NUM-11",
+  "name": "Ocho reales mexicano",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "NUM-12",
+  "name": "Doblón español de naufragio",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "NUM-09",
+  "name": "Estátero lidio",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-14",
+  "name": "Sólido bizantino",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-15",
+  "name": "Dinar abasí",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-16",
+  "name": "Ducado veneciano",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "NUM-17",
+  "name": "Placa sueca",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "NUM-18",
+  "name": "Rublo imperial",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "NUM-19",
+  "name": "Akçe otomano",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "NUM-20",
+  "name": "Macuquina de Potosí",
+  "collection": "Numismática",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CIV-01",
+  "name": "Lucerna romana",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-02",
+  "name": "Ánfora griega",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-03",
+  "name": "Fíbula nórdica",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-04",
+  "name": "Escarabeo egipcio",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-05",
+  "name": "Sello cilíndrico",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-06",
+  "name": "Figurilla del valle del Indo",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CIV-07",
+  "name": "Cerámica pueblo ancestral",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CIV-08",
+  "name": "Colgante de jade maya",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CIV-09",
+  "name": "Quipu andino",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CIV-10",
+  "name": "Textil nazca",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CIV-11",
+  "name": "Colgante pounamu maorí",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CIV-12",
+  "name": "Placa del Reino de Benín",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "CIV-13",
+  "name": "Tablilla sumeria",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-14",
+  "name": "Vasija etrusca",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-15",
+  "name": "Amuleto fenicio",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-16",
+  "name": "Sello aqueménida",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "CIV-17",
+  "name": "Cerámica Jōmon",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CIV-18",
+  "name": "Tapa polinesia",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "CIV-19",
+  "name": "Disco misisipiano",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "CIV-20",
+  "name": "Relieve jemer",
+  "collection": "Objetos de civilizaciones",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ARM-01",
+  "name": "Khopesh egipcio",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARM-02",
+  "name": "Casco corintio",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARM-03",
+  "name": "Gladius romano",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARM-04",
+  "name": "Armadura samurái",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARM-05",
+  "name": "Jian chino",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARM-06",
+  "name": "Keris indonesio",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARM-07",
+  "name": "Cota de malla europea",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARM-08",
+  "name": "Espada ropera española",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARM-09",
+  "name": "Sable otomano ceremonial",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARM-10",
+  "name": "Escudo zulú",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ARM-11",
+  "name": "Chimalli mexica",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ARM-12",
+  "name": "Clava mapuche ceremonial",
+  "collection": "Armería histórica",
+  "cabinet": "Historia",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "MAS-01",
+  "name": "Máscara teatral griega",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAS-02",
+  "name": "Máscara veneciana",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAS-03",
+  "name": "Kokeshi de madera",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAS-04",
+  "name": "Netsuke tallado",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAS-05",
+  "name": "Peso de oro akan",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAS-06",
+  "name": "Máscara gelede",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAS-07",
+  "name": "Figurilla olmeca",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAS-08",
+  "name": "Máscara maya de jade",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAS-09",
+  "name": "Vasija retrato moche",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAS-10",
+  "name": "Figurilla inca",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAS-11",
+  "name": "Hei-tiki maorí",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAS-12",
+  "name": "Máscara de madera baulé",
+  "collection": "Máscaras y figurillas",
+  "cabinet": "Historia",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "MAP-01",
+  "name": "Carta portulana mediterránea",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAP-02",
+  "name": "Tabula Peutingeriana",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAP-03",
+  "name": "Mapa de Juan de la Cosa",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAP-04",
+  "name": "Atlas de Mercator",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAP-05",
+  "name": "Mapa de Piri Reis",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAP-06",
+  "name": "Carta de las rutas de la seda",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAP-07",
+  "name": "Carta de la costa suajili",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAP-08",
+  "name": "Mapa del valle de México",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAP-09",
+  "name": "Carta del estrecho de Magallanes",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAP-10",
+  "name": "Carta de la Gran Barrera",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAP-11",
+  "name": "Carta del Pacífico de Cook",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAP-12",
+  "name": "Carta de las tierras antárticas",
+  "collection": "Cartografía antigua",
+  "cabinet": "Historia",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "HUE-01",
+  "name": "Huevo de codorniz",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-02",
+  "name": "Huevo de frailecillo",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-03",
+  "name": "Huevo de halcón peregrino",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-04",
+  "name": "Huevo de flamenco",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-05",
+  "name": "Huevo de ñandú",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-06",
+  "name": "Huevo de emú",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HUE-07",
+  "name": "Huevo de casuario",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HUE-08",
+  "name": "Huevo de kiwi",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HUE-09",
+  "name": "Huevo de colibrí",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HUE-10",
+  "name": "Huevo de avestruz",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HUE-11",
+  "name": "Huevo de pingüino emperador",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HUE-12",
+  "name": "Huevo de ave elefante",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "HUE-13",
+  "name": "Cisne cantor",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-14",
+  "name": "Alcatraz atlántico",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-15",
+  "name": "Arao común",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-16",
+  "name": "Albatros viajero",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HUE-17",
+  "name": "Tinamú",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HUE-18",
+  "name": "Ave tejedora",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HUE-19",
+  "name": "Cálao rinoceronte",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HUE-20",
+  "name": "Guacamayo azul",
+  "collection": "Huevos de aves",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "FOS-01",
+  "name": "Helecho fósil",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "FOS-02",
+  "name": "Ammonite espiral",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "FOS-03",
+  "name": "Madera petrificada",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "FOS-04",
+  "name": "Trilobite marroquí",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "FOS-05",
+  "name": "Diente de tiburón fósil",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "FOS-06",
+  "name": "Pez fósil",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "FOS-07",
+  "name": "Hoja fósil",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "FOS-08",
+  "name": "Cangrejo herradura fósil",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "FOS-09",
+  "name": "Huellas de dinosaurio",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "FOS-10",
+  "name": "Gastrólito fósil documentado",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "FOS-11",
+  "name": "Pluma fósil de Solnhofen",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "FOS-12",
+  "name": "Diente de reptil marino",
+  "collection": "Fósiles menores",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "INS-01",
+  "name": "Lupa de naturalista",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "INS-02",
+  "name": "Brújula de bolsillo",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "INS-03",
+  "name": "Prensa botánica",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "INS-04",
+  "name": "Plomada cartográfica",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "INS-13",
+  "name": "Barómetro de mercurio de gabinete",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "INS-06",
+  "name": "Cuaderno de campo impermeable",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "INS-07",
+  "name": "Teodolito antiguo",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "INS-08",
+  "name": "Catalejo de latón",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "INS-09",
+  "name": "Cámara de placas",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "INS-10",
+  "name": "Sextante náutico",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "INS-11",
+  "name": "Microscopio de campo",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "INS-12",
+  "name": "Cronómetro marino",
+  "collection": "Instrumentos de exploración",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "MARV-01",
+  "name": "Piedra de río perforada",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MARV-02",
+  "name": "Rosa del desierto",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MARV-03",
+  "name": "Concreción esférica",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MARV-04",
+  "name": "Ventifacto",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MARV-05",
+  "name": "Vidrio volcánico iridiscente",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MARV-06",
+  "name": "Geoda de cuarzo",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MARV-07",
+  "name": "Piedra solar de calcita",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MARV-08",
+  "name": "Perla barroca",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MARV-09",
+  "name": "Fulgurita",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MARV-10",
+  "name": "Geoda de amatista gigante",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MARV-11",
+  "name": "Vidrio del desierto libio",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MARV-12",
+  "name": "Copo de nieve antártico",
+  "collection": "Gabinete de maravillas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "HOJ-01",
+  "name": "Hoja de ginkgo",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HOJ-02",
+  "name": "Hoja de arce azucarero",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HOJ-03",
+  "name": "Hoja de higuera común",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HOJ-04",
+  "name": "Fronda de culantrillo",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HOJ-05",
+  "name": "Hoja de eucalipto azul",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HOJ-06",
+  "name": "Hoja de tulípero",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HOJ-07",
+  "name": "Fronda de helecho arborescente plateado",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HOJ-08",
+  "name": "Hoja de nenúfar gigante amazónico",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HOJ-09",
+  "name": "Hoja de gneto africano",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HOJ-10",
+  "name": "Fronda de helecho lengua de ciervo",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HOJ-11",
+  "name": "Hoja de planta jarro de Raffles",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HOJ-12",
+  "name": "Hoja de palma viajera",
+  "collection": "Hojas y frondas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "ROC-01",
+  "name": "Basalto columnar de Antrim",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ROC-02",
+  "name": "Granito de Cornualles",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ROC-03",
+  "name": "Pizarra de Gales",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ROC-04",
+  "name": "Pumita del Vesubio",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ROC-05",
+  "name": "Arenisca de las Blue Mountains",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ROC-06",
+  "name": "Travertino de Pamukkale",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ROC-07",
+  "name": "Toba volcánica de Capadocia",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ROC-08",
+  "name": "Conglomerado de los Andes",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ROC-09",
+  "name": "Gneis de Lewis",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ROC-10",
+  "name": "Diatomita lacustre",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ROC-11",
+  "name": "Hierro bandeado de Hamersley",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ROC-13",
+  "name": "Basalto olivínico escocés",
+  "collection": "Rocas y formaciones geológicas",
+  "cabinet": "Geología",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "ALG-01",
+  "name": "Sargazo",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ALG-02",
+  "name": "Lechuga de mar",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ALG-03",
+  "name": "Musgo de Irlanda",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ALG-04",
+  "name": "Cochayuyo",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ALG-05",
+  "name": "Alga coralina articulada",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ALG-06",
+  "name": "Kelpo gigante",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ALG-07",
+  "name": "Wakame",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ALG-08",
+  "name": "Alga uva del Indo-Pacífico",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ALG-09",
+  "name": "Dulse atlántico",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ALG-10",
+  "name": "Alga abanico de pavo",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ALG-11",
+  "name": "Verde de cordón",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ALG-12",
+  "name": "Alga arcoíris australiana",
+  "collection": "Algas del mundo",
+  "cabinet": "Oceanografía",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "MED-01",
+  "name": "Medalla histórica de Waterloo",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MED-02",
+  "name": "Medalla de campaña de Seringapatam",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MED-03",
+  "name": "Insignia del Águila Blanca",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MED-04",
+  "name": "Cruz de la Legión de Honor",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MED-05",
+  "name": "Medalla de la Reconquista de Buenos Aires",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MED-06",
+  "name": "Medalla de proclamación de Pedro I",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MED-07",
+  "name": "Cruz de la Orden de Guadalupe",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MED-13",
+  "name": "Insignia civil de la Orden de Leopoldo",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MED-09",
+  "name": "Cruz de San Jorge rusa",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MED-10",
+  "name": "Medalla de oro de la Real Sociedad Geográfica",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MED-11",
+  "name": "Medalla de Trafalgar de Boulton",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MED-12",
+  "name": "Orden del Sol del Perú",
+  "collection": "Medallas y condecoraciones históricas",
+  "cabinet": "Historia",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "ARQ-01",
+  "name": "Nido de ave tejedora",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARQ-02",
+  "name": "Nido de hornero",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARQ-03",
+  "name": "Nido de golondrina común",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARQ-04",
+  "name": "Celda de avispa alfarera",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARQ-05",
+  "name": "Panal de abeja gigante",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "ARQ-06",
+  "name": "Dique de castor canadiense",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARQ-07",
+  "name": "Pérgola de ave jardinera satinada",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARQ-08",
+  "name": "Nido de pájaro sastre",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARQ-09",
+  "name": "Termitero catedral",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "ARQ-10",
+  "name": "Rueda de telaraña de seda dorada",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ARQ-11",
+  "name": "Refugio de tricóptero de grava",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "ARQ-12",
+  "name": "Madriguera de perrito de la pradera",
+  "collection": "Arquitecturas animales",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "MAD-01",
+  "name": "Caoba cubana",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAD-02",
+  "name": "Caoba hondureña",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAD-03",
+  "name": "Ébano africano",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAD-04",
+  "name": "Ébano de Ceilán",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAD-05",
+  "name": "Palo de rosa brasileño",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MAD-06",
+  "name": "Palo de rosa indio",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAD-07",
+  "name": "Teca birmana",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAD-08",
+  "name": "Nogal europeo",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAD-09",
+  "name": "Cocobolo",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MAD-10",
+  "name": "Sándalo rojo",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAD-11",
+  "name": "Guayacán",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MAD-12",
+  "name": "Roble de turbera",
+  "collection": "Maderas del mundo",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HEL-01",
+  "name": "Helecho macho",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HEL-02",
+  "name": "Helecho hembra",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HEL-03",
+  "name": "Helecho real",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HEL-04",
+  "name": "Helecho águila",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HEL-05",
+  "name": "Helecho nido de ave",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "HEL-06",
+  "name": "Helecho cuerno de alce",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HEL-07",
+  "name": "Helecho espada",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HEL-08",
+  "name": "Helecho botón",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HEL-09",
+  "name": "Helecho película",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "HEL-10",
+  "name": "Azolla",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HEL-11",
+  "name": "Salvinia",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "HEL-12",
+  "name": "Mamaku",
+  "collection": "Pteridomanía",
+  "cabinet": "Botánica",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MTR-01",
+  "name": "Platino nativo",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MTR-02",
+  "name": "Paladio",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MTR-03",
+  "name": "Rodio",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MTR-04",
+  "name": "Iridio",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MTR-05",
+  "name": "Osmio",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MTR-06",
+  "name": "Oro nativo",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MTR-07",
+  "name": "Plata nativa",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MTR-08",
+  "name": "Bismuto",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MTR-09",
+  "name": "Wolframita",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MTR-10",
+  "name": "Vanadinita",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MTR-11",
+  "name": "Columbita",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MTR-12",
+  "name": "Tantalita",
+  "collection": "Metales raros",
+  "cabinet": "Geología",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "MUN-01",
+  "name": "Gran Pirámide",
+  "collection": "Siete maravillas antiguas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MUN-02",
+  "name": "Jardines de Babilonia",
+  "collection": "Siete maravillas antiguas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MUN-03",
+  "name": "Zeus de Olimpia",
+  "collection": "Siete maravillas antiguas",
+  "cabinet": "Historia",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "MUN-04",
+  "name": "Templo de Artemisa",
+  "collection": "Siete maravillas antiguas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MUN-05",
+  "name": "Mausoleo de Halicarnaso",
+  "collection": "Siete maravillas antiguas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MUN-06",
+  "name": "Coloso de Rodas",
+  "collection": "Siete maravillas antiguas",
+  "cabinet": "Historia",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "MUN-07",
+  "name": "Faro de Alejandría",
+  "collection": "Siete maravillas antiguas",
+  "cabinet": "Historia",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "DAG-01",
+  "name": "Westminster",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-02",
+  "name": "Notre-Dame",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-03",
+  "name": "Coliseo",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-04",
+  "name": "Acrópolis",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-05",
+  "name": "Alhambra",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-06",
+  "name": "San Basilio",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-07",
+  "name": "Pirámides de Guiza",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-08",
+  "name": "Karnak",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 0,
+  "K": 10
+ },
+ {
+  "id": "DAG-09",
+  "name": "Cabo de Buena Esperanza",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "DAG-10",
+  "name": "Santa Sofía",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "DAG-11",
+  "name": "Petra",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "DAG-12",
+  "name": "Taj Mahal",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "DAG-13",
+  "name": "Gran Muralla",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "DAG-14",
+  "name": "Ciudad Prohibida",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "DAG-15",
+  "name": "Monte Fuji",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 1,
+  "K": 25
+ },
+ {
+  "id": "DAG-16",
+  "name": "Angkor Wat",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "DAG-17",
+  "name": "Teotihuacán",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "DAG-18",
+  "name": "Chichén Itzá",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "DAG-19",
+  "name": "Cusco histórico",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "DAG-20",
+  "name": "Moáis de Rapa Nui",
+  "collection": "Imágenes daguerrotipadas",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 3,
+  "K": 150
+ },
+ {
+  "id": "RAR-01",
+  "name": "Bezoar",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-02",
+  "name": "Alicornio",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-03",
+  "name": "Ámbar gris",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-04",
+  "name": "Piedra de sapo",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-05",
+  "name": "Piedra de serpiente",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-06",
+  "name": "Aetita",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-07",
+  "name": "Lengua de dragón",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-08",
+  "name": "Huevo de sirena",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-09",
+  "name": "Almizcle",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-10",
+  "name": "Basilisco",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-11",
+  "name": "Sangre de dragón",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ },
+ {
+  "id": "RAR-12",
+  "name": "Colmillo apócrifo",
+  "collection": "Rarezas y mitos",
+  "cabinet": "Historia natural y exploración",
+  "rarity": 2,
+  "K": 60
+ }
+]

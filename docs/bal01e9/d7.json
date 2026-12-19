@@ -1,0 +1,2002 @@
+{
+ "version": "D7-1",
+ "etiqueta": "PROPUESTA",
+ "principios": [
+  "Se conservan los +12,5 pp históricos de conjuntos fósiles",
+  "Todo lo nuevo suma aparte con tope de bloque 10 pp",
+  "No se cobra dos veces el mismo avance"
+ ],
+ "topes_pp": {
+  "historico": 12.5,
+  "bdm": 4.5,
+  "series": 0.8,
+  "replicas": 1.2,
+  "salas": 0.9,
+  "maestria": 1.2,
+  "reconocimiento": 0.8,
+  "temporal": 2.0,
+  "bloque_d7": 10.0
+ },
+ "puntos_desarrollo": {
+  "I": 0,
+  "II": 1.0,
+  "III": 2.5,
+  "IV": 4.5,
+  "V": 7.0
+ },
+ "unidad_pp": 0.01838,
+ "factores": {
+  "dificultad": {
+   "Pequeña": 0.8,
+   "Mediana": 1.0,
+   "Grande": 1.2,
+   "Excepcional": 1.5
+  },
+  "tamano": {
+   "Pequeño": 0.9,
+   "Mediano": 1.0,
+   "Grande": 1.05,
+   "Gigante": 1.1
+  },
+  "rareza": {
+   "Común": 1.0,
+   "Poco común": 1.03,
+   "Rara": 1.06,
+   "Muy rara": 1.1
+  }
+ },
+ "montajes": [
+  {
+   "id": "trex_mount",
+   "nombre": "Reconstrucción de T. rex",
+   "grupo": "terópodo grande",
+   "tamano": "Grande",
+   "dificultad": "Excepcional",
+   "rareza": "Muy rara",
+   "factor": 1.7325,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0318,
+   "bdm_III": 0.0796,
+   "bdm_IV": 0.1433,
+   "bdm_V": 0.2229,
+   "inc_I": 0.0,
+   "inc_II": 0.0318,
+   "inc_III": 0.0478,
+   "inc_IV": 0.0637,
+   "inc_V": 0.0796
+  },
+  {
+   "id": "triceratops_mount",
+   "nombre": "Reconstrucción de Triceratops",
+   "grupo": "ceratopsio",
+   "tamano": "Grande",
+   "dificultad": "Excepcional",
+   "rareza": "Muy rara",
+   "factor": 1.7325,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0318,
+   "bdm_III": 0.0796,
+   "bdm_IV": 0.1433,
+   "bdm_V": 0.2229,
+   "inc_I": 0.0,
+   "inc_II": 0.0318,
+   "inc_III": 0.0478,
+   "inc_IV": 0.0637,
+   "inc_V": 0.0796
+  },
+  {
+   "id": "stegosaurus_mount",
+   "nombre": "Reconstrucción de Estegosaurio",
+   "grupo": "tireóforo",
+   "tamano": "Mediano",
+   "dificultad": "Grande",
+   "rareza": "Común",
+   "factor": 1.2,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0221,
+   "bdm_III": 0.0551,
+   "bdm_IV": 0.0993,
+   "bdm_V": 0.1544,
+   "inc_I": 0.0,
+   "inc_II": 0.0221,
+   "inc_III": 0.033,
+   "inc_IV": 0.0442,
+   "inc_V": 0.0551
+  },
+  {
+   "id": "spinosaurus_mount",
+   "nombre": "Reconstrucción de Espinosaurio",
+   "grupo": "terópodo grande",
+   "tamano": "Grande",
+   "dificultad": "Excepcional",
+   "rareza": "Muy rara",
+   "factor": 1.7325,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0318,
+   "bdm_III": 0.0796,
+   "bdm_IV": 0.1433,
+   "bdm_V": 0.2229,
+   "inc_I": 0.0,
+   "inc_II": 0.0318,
+   "inc_III": 0.0478,
+   "inc_IV": 0.0637,
+   "inc_V": 0.0796
+  },
+  {
+   "id": "ankylosaurus_mount",
+   "nombre": "Reconstrucción de Anquilosaurio",
+   "grupo": "tireóforo",
+   "tamano": "Mediano",
+   "dificultad": "Grande",
+   "rareza": "Común",
+   "factor": 1.2,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0221,
+   "bdm_III": 0.0551,
+   "bdm_IV": 0.0993,
+   "bdm_V": 0.1544,
+   "inc_I": 0.0,
+   "inc_II": 0.0221,
+   "inc_III": 0.033,
+   "inc_IV": 0.0442,
+   "inc_V": 0.0551
+  },
+  {
+   "id": "iguanodon_mount",
+   "nombre": "Reconstrucción de Iguanodonte",
+   "grupo": "ornitópodo y paquicefalosaurio",
+   "tamano": "Grande",
+   "dificultad": "Excepcional",
+   "rareza": "Muy rara",
+   "factor": 1.7325,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0318,
+   "bdm_III": 0.0796,
+   "bdm_IV": 0.1433,
+   "bdm_V": 0.2229,
+   "inc_I": 0.0,
+   "inc_II": 0.0318,
+   "inc_III": 0.0478,
+   "inc_IV": 0.0637,
+   "inc_V": 0.0796
+  },
+  {
+   "id": "pachycephalosaurus_mount",
+   "nombre": "Reconstrucción de Paquicefalosaurio",
+   "grupo": "ornitópodo y paquicefalosaurio",
+   "tamano": "Mediano",
+   "dificultad": "Excepcional",
+   "rareza": "Muy rara",
+   "factor": 1.65,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0303,
+   "bdm_III": 0.0758,
+   "bdm_IV": 0.1365,
+   "bdm_V": 0.2123,
+   "inc_I": 0.0,
+   "inc_II": 0.0303,
+   "inc_III": 0.0455,
+   "inc_IV": 0.0607,
+   "inc_V": 0.0758
+  },
+  {
+   "id": "carnotaurus_mount",
+   "nombre": "Reconstrucción de Carnotauro",
+   "grupo": "terópodo grande",
+   "tamano": "Mediano",
+   "dificultad": "Excepcional",
+   "rareza": "Muy rara",
+   "factor": 1.65,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0303,
+   "bdm_III": 0.0758,
+   "bdm_IV": 0.1365,
+   "bdm_V": 0.2123,
+   "inc_I": 0.0,
+   "inc_II": 0.0303,
+   "inc_III": 0.0455,
+   "inc_IV": 0.0607,
+   "inc_V": 0.0758
+  },
+  {
+   "id": "velociraptor_mount",
+   "nombre": "Reconstrucción de Velociraptor",
+   "grupo": "dromeosáurido",
+   "tamano": "Pequeño",
+   "dificultad": "Pequeña",
+   "rareza": "Poco común",
+   "factor": 0.7416,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0136,
+   "bdm_III": 0.0341,
+   "bdm_IV": 0.0613,
+   "bdm_V": 0.0954,
+   "inc_I": 0.0,
+   "inc_II": 0.0136,
+   "inc_III": 0.0205,
+   "inc_IV": 0.0272,
+   "inc_V": 0.0341
+  },
+  {
+   "id": "brachiosaurus_mount",
+   "nombre": "Reconstrucción de Brachiosaurus",
+   "grupo": "saurópodo",
+   "tamano": "Gigante",
+   "dificultad": "Mediana",
+   "rareza": "Común",
+   "factor": 1.1,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0202,
+   "bdm_III": 0.0505,
+   "bdm_IV": 0.091,
+   "bdm_V": 0.1415,
+   "inc_I": 0.0,
+   "inc_II": 0.0202,
+   "inc_III": 0.0303,
+   "inc_IV": 0.0405,
+   "inc_V": 0.0505
+  },
+  {
+   "id": "diplodocus_mount",
+   "nombre": "Reconstrucción de Diplodocus",
+   "grupo": "saurópodo",
+   "tamano": "Gigante",
+   "dificultad": "Mediana",
+   "rareza": "Común",
+   "factor": 1.1,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0202,
+   "bdm_III": 0.0505,
+   "bdm_IV": 0.091,
+   "bdm_V": 0.1415,
+   "inc_I": 0.0,
+   "inc_II": 0.0202,
+   "inc_III": 0.0303,
+   "inc_IV": 0.0405,
+   "inc_V": 0.0505
+  },
+  {
+   "id": "apatosaurus_mount",
+   "nombre": "Reconstrucción de Apatosaurus",
+   "grupo": "saurópodo",
+   "tamano": "Gigante",
+   "dificultad": "Mediana",
+   "rareza": "Común",
+   "factor": 1.1,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0202,
+   "bdm_III": 0.0505,
+   "bdm_IV": 0.091,
+   "bdm_V": 0.1415,
+   "inc_I": 0.0,
+   "inc_II": 0.0202,
+   "inc_III": 0.0303,
+   "inc_IV": 0.0405,
+   "inc_V": 0.0505
+  },
+  {
+   "id": "allosaurus_mount",
+   "nombre": "Reconstrucción de Allosaurus",
+   "grupo": "terópodo grande",
+   "tamano": "Grande",
+   "dificultad": "Grande",
+   "rareza": "Poco común",
+   "factor": 1.2978,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0239,
+   "bdm_III": 0.0596,
+   "bdm_IV": 0.1073,
+   "bdm_V": 0.167,
+   "inc_I": 0.0,
+   "inc_II": 0.0239,
+   "inc_III": 0.0357,
+   "inc_IV": 0.0477,
+   "inc_V": 0.0597
+  },
+  {
+   "id": "parasaurolophus_mount",
+   "nombre": "Reconstrucción de Parasaurolophus",
+   "grupo": "ornitópodo y paquicefalosaurio",
+   "tamano": "Grande",
+   "dificultad": "Mediana",
+   "rareza": "Poco común",
+   "factor": 1.0815,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0199,
+   "bdm_III": 0.0497,
+   "bdm_IV": 0.0895,
+   "bdm_V": 0.1391,
+   "inc_I": 0.0,
+   "inc_II": 0.0199,
+   "inc_III": 0.0298,
+   "inc_IV": 0.0398,
+   "inc_V": 0.0496
+  },
+  {
+   "id": "gallimimus_mount",
+   "nombre": "Reconstrucción de Gallimimus",
+   "grupo": "celurosaurio sin dientes",
+   "tamano": "Mediano",
+   "dificultad": "Pequeña",
+   "rareza": "Poco común",
+   "factor": 0.824,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0151,
+   "bdm_III": 0.0379,
+   "bdm_IV": 0.0682,
+   "bdm_V": 0.106,
+   "inc_I": 0.0,
+   "inc_II": 0.0151,
+   "inc_III": 0.0228,
+   "inc_IV": 0.0303,
+   "inc_V": 0.0378
+  },
+  {
+   "id": "compsognathus_mount",
+   "nombre": "Reconstrucción de Compsognathus",
+   "grupo": "terópodo pequeño",
+   "tamano": "Pequeño",
+   "dificultad": "Pequeña",
+   "rareza": "Poco común",
+   "factor": 0.7416,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0136,
+   "bdm_III": 0.0341,
+   "bdm_IV": 0.0613,
+   "bdm_V": 0.0954,
+   "inc_I": 0.0,
+   "inc_II": 0.0136,
+   "inc_III": 0.0205,
+   "inc_IV": 0.0272,
+   "inc_V": 0.0341
+  },
+  {
+   "id": "archaeopteryx_mount",
+   "nombre": "Reconstrucción de Archaeopteryx",
+   "grupo": "terópodo pequeño",
+   "tamano": "Pequeño",
+   "dificultad": "Mediana",
+   "rareza": "Poco común",
+   "factor": 0.927,
+   "bdm_I": 0.0,
+   "bdm_II": 0.017,
+   "bdm_III": 0.0426,
+   "bdm_IV": 0.0767,
+   "bdm_V": 0.1193,
+   "inc_I": 0.0,
+   "inc_II": 0.017,
+   "inc_III": 0.0256,
+   "inc_IV": 0.0341,
+   "inc_V": 0.0426
+  },
+  {
+   "id": "baryonyx_mount",
+   "nombre": "Reconstrucción de Baryonyx",
+   "grupo": "terópodo grande",
+   "tamano": "Grande",
+   "dificultad": "Mediana",
+   "rareza": "Rara",
+   "factor": 1.113,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0205,
+   "bdm_III": 0.0511,
+   "bdm_IV": 0.0921,
+   "bdm_V": 0.1432,
+   "inc_I": 0.0,
+   "inc_II": 0.0205,
+   "inc_III": 0.0306,
+   "inc_IV": 0.041,
+   "inc_V": 0.0511
+  },
+  {
+   "id": "utahraptor_mount",
+   "nombre": "Reconstrucción de Utahraptor",
+   "grupo": "dromeosáurido",
+   "tamano": "Mediano",
+   "dificultad": "Mediana",
+   "rareza": "Rara",
+   "factor": 1.06,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0195,
+   "bdm_III": 0.0487,
+   "bdm_IV": 0.0877,
+   "bdm_V": 0.1364,
+   "inc_I": 0.0,
+   "inc_II": 0.0195,
+   "inc_III": 0.0292,
+   "inc_IV": 0.039,
+   "inc_V": 0.0487
+  },
+  {
+   "id": "deinonychus_mount",
+   "nombre": "Reconstrucción de Deinonychus",
+   "grupo": "dromeosáurido",
+   "tamano": "Mediano",
+   "dificultad": "Pequeña",
+   "rareza": "Poco común",
+   "factor": 0.824,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0151,
+   "bdm_III": 0.0379,
+   "bdm_IV": 0.0682,
+   "bdm_V": 0.106,
+   "inc_I": 0.0,
+   "inc_II": 0.0151,
+   "inc_III": 0.0228,
+   "inc_IV": 0.0303,
+   "inc_V": 0.0378
+  },
+  {
+   "id": "oviraptor_mount",
+   "nombre": "Reconstrucción de Oviraptor",
+   "grupo": "celurosaurio sin dientes",
+   "tamano": "Pequeño",
+   "dificultad": "Pequeña",
+   "rareza": "Poco común",
+   "factor": 0.7416,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0136,
+   "bdm_III": 0.0341,
+   "bdm_IV": 0.0613,
+   "bdm_V": 0.0954,
+   "inc_I": 0.0,
+   "inc_II": 0.0136,
+   "inc_III": 0.0205,
+   "inc_IV": 0.0272,
+   "inc_V": 0.0341
+  },
+  {
+   "id": "therizinosaurus_mount",
+   "nombre": "Reconstrucción de Therizinosaurus",
+   "grupo": "celurosaurio sin dientes",
+   "tamano": "Grande",
+   "dificultad": "Grande",
+   "rareza": "Rara",
+   "factor": 1.3356,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0245,
+   "bdm_III": 0.0614,
+   "bdm_IV": 0.1105,
+   "bdm_V": 0.1718,
+   "inc_I": 0.0,
+   "inc_II": 0.0245,
+   "inc_III": 0.0369,
+   "inc_IV": 0.0491,
+   "inc_V": 0.0613
+  },
+  {
+   "id": "styracosaurus_mount",
+   "nombre": "Reconstrucción de Styracosaurus",
+   "grupo": "ceratopsio",
+   "tamano": "Mediano",
+   "dificultad": "Grande",
+   "rareza": "Poco común",
+   "factor": 1.236,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0227,
+   "bdm_III": 0.0568,
+   "bdm_IV": 0.1022,
+   "bdm_V": 0.159,
+   "inc_I": 0.0,
+   "inc_II": 0.0227,
+   "inc_III": 0.0341,
+   "inc_IV": 0.0454,
+   "inc_V": 0.0568
+  },
+  {
+   "id": "pteranodon_mount",
+   "nombre": "Reconstrucción de Pteranodon",
+   "grupo": "pterosaurio",
+   "tamano": "Mediano",
+   "dificultad": "Mediana",
+   "rareza": "Poco común",
+   "factor": 1.03,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0189,
+   "bdm_III": 0.0473,
+   "bdm_IV": 0.0852,
+   "bdm_V": 0.1325,
+   "inc_I": 0.0,
+   "inc_II": 0.0189,
+   "inc_III": 0.0284,
+   "inc_IV": 0.0379,
+   "inc_V": 0.0473
+  },
+  {
+   "id": "quetzalcoatlus_mount",
+   "nombre": "Reconstrucción de Quetzalcoatlus",
+   "grupo": "pterosaurio",
+   "tamano": "Grande",
+   "dificultad": "Mediana",
+   "rareza": "Poco común",
+   "factor": 1.0815,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0199,
+   "bdm_III": 0.0497,
+   "bdm_IV": 0.0895,
+   "bdm_V": 0.1391,
+   "inc_I": 0.0,
+   "inc_II": 0.0199,
+   "inc_III": 0.0298,
+   "inc_IV": 0.0398,
+   "inc_V": 0.0496
+  },
+  {
+   "id": "pterodactylus_mount",
+   "nombre": "Reconstrucción de Pterodactylus",
+   "grupo": "pterosaurio",
+   "tamano": "Pequeño",
+   "dificultad": "Pequeña",
+   "rareza": "Poco común",
+   "factor": 0.7416,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0136,
+   "bdm_III": 0.0341,
+   "bdm_IV": 0.0613,
+   "bdm_V": 0.0954,
+   "inc_I": 0.0,
+   "inc_II": 0.0136,
+   "inc_III": 0.0205,
+   "inc_IV": 0.0272,
+   "inc_V": 0.0341
+  },
+  {
+   "id": "mosasaurus_mount",
+   "nombre": "Reconstrucción de Mosasaurus",
+   "grupo": "reptil marino",
+   "tamano": "Grande",
+   "dificultad": "Grande",
+   "rareza": "Poco común",
+   "factor": 1.2978,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0239,
+   "bdm_III": 0.0596,
+   "bdm_IV": 0.1073,
+   "bdm_V": 0.167,
+   "inc_I": 0.0,
+   "inc_II": 0.0239,
+   "inc_III": 0.0357,
+   "inc_IV": 0.0477,
+   "inc_V": 0.0597
+  },
+  {
+   "id": "plesiosaurus_mount",
+   "nombre": "Reconstrucción de Plesiosaurus",
+   "grupo": "reptil marino",
+   "tamano": "Mediano",
+   "dificultad": "Mediana",
+   "rareza": "Común",
+   "factor": 1.0,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0184,
+   "bdm_III": 0.046,
+   "bdm_IV": 0.0827,
+   "bdm_V": 0.1287,
+   "inc_I": 0.0,
+   "inc_II": 0.0184,
+   "inc_III": 0.0276,
+   "inc_IV": 0.0367,
+   "inc_V": 0.046
+  },
+  {
+   "id": "elasmosaurus_mount",
+   "nombre": "Reconstrucción de Elasmosaurus",
+   "grupo": "reptil marino",
+   "tamano": "Grande",
+   "dificultad": "Mediana",
+   "rareza": "Común",
+   "factor": 1.05,
+   "bdm_I": 0.0,
+   "bdm_II": 0.0193,
+   "bdm_III": 0.0482,
+   "bdm_IV": 0.0868,
+   "bdm_V": 0.1351,
+   "inc_I": 0.0,
+   "inc_II": 0.0193,
+   "inc_III": 0.0289,
+   "inc_IV": 0.0386,
+   "inc_V": 0.0483
+  },
+  {
+   "id": "ichthyosaurus_mount",
+   "nombre": "Reconstrucción de Ichthyosaurus",
+   "grupo": "reptil marino",
+   "tamano": "Pequeño",
+   "dificultad": "Mediana",
+   "rareza": "Poco común",
+   "factor": 0.927,
+   "bdm_I": 0.0,
+   "bdm_II": 0.017,
+   "bdm_III": 0.0426,
+   "bdm_IV": 0.0767,
+   "bdm_V": 0.1193,
+   "inc_I": 0.0,
+   "inc_II": 0.017,
+   "inc_III": 0.0256,
+   "inc_IV": 0.0341,
+   "inc_V": 0.0426
+  }
+ ],
+ "series": [
+  {
+   "serie": "celurosaurio sin dientes",
+   "miembros": [
+    "gallimimus",
+    "oviraptor",
+    "therizinosaurus"
+   ],
+   "n": 3,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "ceratopsio",
+   "miembros": [
+    "triceratops",
+    "styracosaurus"
+   ],
+   "n": 2,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "dromeosáurido",
+   "miembros": [
+    "velociraptor",
+    "utahraptor",
+    "deinonychus"
+   ],
+   "n": 3,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "ornitópodo y paquicefalosaurio",
+   "miembros": [
+    "iguanodon",
+    "pachycephalosaurus",
+    "parasaurolophus"
+   ],
+   "n": 3,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "pterosaurio",
+   "miembros": [
+    "pteranodon",
+    "quetzalcoatlus",
+    "pterodactylus"
+   ],
+   "n": 3,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "reptil marino",
+   "miembros": [
+    "mosasaurus",
+    "plesiosaurus",
+    "elasmosaurus",
+    "ichthyosaurus"
+   ],
+   "n": 4,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "saurópodo",
+   "miembros": [
+    "brachiosaurus",
+    "diplodocus",
+    "apatosaurus"
+   ],
+   "n": 3,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "terópodo grande",
+   "miembros": [
+    "trex",
+    "spinosaurus",
+    "carnotaurus",
+    "allosaurus",
+    "baryonyx"
+   ],
+   "n": 5,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "terópodo pequeño",
+   "miembros": [
+    "compsognathus",
+    "archaeopteryx"
+   ],
+   "n": 2,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  },
+  {
+   "serie": "tireóforo",
+   "miembros": [
+    "stegosaurus",
+    "ankylosaurus"
+   ],
+   "n": 2,
+   "bono_III": 0.04,
+   "bono_V": 0.08
+  }
+ ],
+ "replicas": [
+  {
+   "id": "trex_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0372,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0217
+  },
+  {
+   "id": "triceratops_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0372,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0217
+  },
+  {
+   "id": "stegosaurus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0258,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.015
+  },
+  {
+   "id": "spinosaurus_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0372,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0217
+  },
+  {
+   "id": "ankylosaurus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0258,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.015
+  },
+  {
+   "id": "iguanodon_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0372,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0217
+  },
+  {
+   "id": "pachycephalosaurus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0355,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0206
+  },
+  {
+   "id": "carnotaurus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0355,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0206
+  },
+  {
+   "id": "velociraptor_mount",
+   "r1_huellas": 5,
+   "r1_garras": 1,
+   "r1_dientes": 1,
+   "r1_libras": 150,
+   "r1_bono": 0.0159,
+   "r2_huellas": 8,
+   "r2_garras": 2,
+   "r2_dientes": 2,
+   "r2_libras": 220,
+   "r2_bono": 0.0093
+  },
+  {
+   "id": "brachiosaurus_mount",
+   "r1_huellas": 11,
+   "r1_garras": 3,
+   "r1_dientes": 3,
+   "r1_libras": 600,
+   "r1_bono": 0.0237,
+   "r2_huellas": 16,
+   "r2_garras": 4,
+   "r2_dientes": 4,
+   "r2_libras": 880,
+   "r2_bono": 0.0138
+  },
+  {
+   "id": "diplodocus_mount",
+   "r1_huellas": 11,
+   "r1_garras": 3,
+   "r1_dientes": 3,
+   "r1_libras": 600,
+   "r1_bono": 0.0237,
+   "r2_huellas": 16,
+   "r2_garras": 4,
+   "r2_dientes": 4,
+   "r2_libras": 880,
+   "r2_bono": 0.0138
+  },
+  {
+   "id": "apatosaurus_mount",
+   "r1_huellas": 11,
+   "r1_garras": 3,
+   "r1_dientes": 3,
+   "r1_libras": 600,
+   "r1_bono": 0.0237,
+   "r2_huellas": 16,
+   "r2_garras": 4,
+   "r2_dientes": 4,
+   "r2_libras": 880,
+   "r2_bono": 0.0138
+  },
+  {
+   "id": "allosaurus_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0279,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0162
+  },
+  {
+   "id": "parasaurolophus_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0233,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0135
+  },
+  {
+   "id": "gallimimus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0177,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0103
+  },
+  {
+   "id": "compsognathus_mount",
+   "r1_huellas": 5,
+   "r1_garras": 1,
+   "r1_dientes": 1,
+   "r1_libras": 150,
+   "r1_bono": 0.0159,
+   "r2_huellas": 8,
+   "r2_garras": 2,
+   "r2_dientes": 2,
+   "r2_libras": 220,
+   "r2_bono": 0.0093
+  },
+  {
+   "id": "archaeopteryx_mount",
+   "r1_huellas": 5,
+   "r1_garras": 1,
+   "r1_dientes": 1,
+   "r1_libras": 150,
+   "r1_bono": 0.0199,
+   "r2_huellas": 8,
+   "r2_garras": 2,
+   "r2_dientes": 2,
+   "r2_libras": 220,
+   "r2_bono": 0.0116
+  },
+  {
+   "id": "baryonyx_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0239,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0139
+  },
+  {
+   "id": "utahraptor_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0228,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0133
+  },
+  {
+   "id": "deinonychus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0177,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0103
+  },
+  {
+   "id": "oviraptor_mount",
+   "r1_huellas": 5,
+   "r1_garras": 1,
+   "r1_dientes": 1,
+   "r1_libras": 150,
+   "r1_bono": 0.0159,
+   "r2_huellas": 8,
+   "r2_garras": 2,
+   "r2_dientes": 2,
+   "r2_libras": 220,
+   "r2_bono": 0.0093
+  },
+  {
+   "id": "therizinosaurus_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0287,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0167
+  },
+  {
+   "id": "styracosaurus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0266,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0155
+  },
+  {
+   "id": "pteranodon_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0221,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0129
+  },
+  {
+   "id": "quetzalcoatlus_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0233,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0135
+  },
+  {
+   "id": "pterodactylus_mount",
+   "r1_huellas": 5,
+   "r1_garras": 1,
+   "r1_dientes": 1,
+   "r1_libras": 150,
+   "r1_bono": 0.0159,
+   "r2_huellas": 8,
+   "r2_garras": 2,
+   "r2_dientes": 2,
+   "r2_libras": 220,
+   "r2_bono": 0.0093
+  },
+  {
+   "id": "mosasaurus_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0279,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0162
+  },
+  {
+   "id": "plesiosaurus_mount",
+   "r1_huellas": 7,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 300,
+   "r1_bono": 0.0215,
+   "r2_huellas": 10,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 440,
+   "r2_bono": 0.0125
+  },
+  {
+   "id": "elasmosaurus_mount",
+   "r1_huellas": 9,
+   "r1_garras": 2,
+   "r1_dientes": 2,
+   "r1_libras": 450,
+   "r1_bono": 0.0226,
+   "r2_huellas": 14,
+   "r2_garras": 3,
+   "r2_dientes": 3,
+   "r2_libras": 660,
+   "r2_bono": 0.0131
+  },
+  {
+   "id": "ichthyosaurus_mount",
+   "r1_huellas": 5,
+   "r1_garras": 1,
+   "r1_dientes": 1,
+   "r1_libras": 150,
+   "r1_bono": 0.0199,
+   "r2_huellas": 8,
+   "r2_garras": 2,
+   "r2_dientes": 2,
+   "r2_libras": 220,
+   "r2_bono": 0.0116
+  }
+ ],
+ "excedentes": [
+  {
+   "id": "X1",
+   "uso": "Réplicas didácticas (R1/R2)",
+   "huellas": 582,
+   "garras": 144,
+   "recompensa": "BDM-réplicas hasta +1.2 pp, ejemplares ilimitados no",
+   "repetible": "No (2 por montaje)",
+   "tipo": "Duplicado controlado"
+  },
+  {
+   "id": "X2",
+   "uso": "Sala temática de rastros (6 salas)",
+   "huellas": 48,
+   "garras": 18,
+   "recompensa": "+0,15 pp por sala, tope 0.9 pp; reconocimiento descriptivo",
+   "repetible": "No (única)",
+   "tipo": "Exposición temática"
+  },
+  {
+   "id": "X3",
+   "uso": "Estudio comparativo entre montajes de una serie",
+   "huellas": 6,
+   "garras": 3,
+   "recompensa": "Conocimiento 150 K × 0,8^n por estudio (n=estudios previos), mín. 40 K; sin £",
+   "repetible": "Sí, con rendimiento decreciente",
+   "tipo": "Estudio"
+  },
+  {
+   "id": "X4",
+   "uso": "Preparación de muestras de laboratorio",
+   "huellas": 5,
+   "garras": 5,
+   "recompensa": "1 muestra preparada (insumo de X1/X5); tope de 6 en inventario",
+   "repetible": "Sí, cooldown 4 h",
+   "tipo": "Preparación"
+  },
+  {
+   "id": "X5",
+   "uso": "Monografía paleontológica",
+   "huellas": 10,
+   "garras": 4,
+   "recompensa": "+1 prestigio (máx. 5 monografías), 200 K, +£120; requiere 1 muestra preparada",
+   "repetible": "Hasta 5",
+   "tipo": "Publicación científica"
+  },
+  {
+   "id": "X6",
+   "uso": "Exposición especial paleontológica (temporal)",
+   "huellas": 12,
+   "garras": 6,
+   "recompensa": "+1,2 pp de ingreso durante 12 h (tope temporal 2.0 pp); no se acumulan dos",
+   "repetible": "Sí, cooldown 24 h",
+   "tipo": "Exposición especializada"
+  },
+  {
+   "id": "X7",
+   "uso": "Canje proporcional en la Caravana",
+   "huellas": 8,
+   "garras": 4,
+   "recompensa": "1 coleccionable de «Fósiles menores» de rareza ≤ Poco común (nunca Raro/Muy raro garantizado)",
+   "repetible": "Sí, 1 por periodo de Caravana",
+   "tipo": "Intercambio proporcionado"
+  },
+  {
+   "id": "X8",
+   "uso": "Proyectos curatoriales existentes [C]",
+   "huellas": 2,
+   "garras": 0,
+   "recompensa": "+2 pt de curaduría (1 % c/u) hasta 20 pt: se mantiene sin cambios",
+   "repetible": "Hasta el tope 20",
+   "tipo": "Vigente"
+  }
+ ],
+ "salas": [
+  "Terópodos y carnívoros",
+  "Herbívoros y acorazados",
+  "Cielos del Mesozoico",
+  "Mares del Mesozoico",
+  "Rastros y pisadas",
+  "Garras y dentición"
+ ],
+ "colecciones": [
+  {
+   "coleccion": "Herbario del mundo",
+   "gabinete": "Botánica",
+   "familia": "Flora viva",
+   "piezas": 20,
+   "rareza": [
+    9,
+    6,
+    4,
+    1
+   ],
+   "k_primera_total": 630,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Semillas extraordinarias",
+   "gabinete": "Botánica",
+   "familia": "Flora útil",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Pigmentos del mundo",
+   "gabinete": "Botánica",
+   "familia": "Flora útil",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Piedras preciosas",
+   "gabinete": "Geología",
+   "familia": "Gemas y metales",
+   "piezas": 20,
+   "rareza": [
+    9,
+    6,
+    4,
+    1
+   ],
+   "k_primera_total": 630,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Minerales extraordinarios",
+   "gabinete": "Geología",
+   "familia": "Gemas y metales",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Ámbar y resinas fósiles",
+   "gabinete": "Geología",
+   "familia": "Cielo y suelo",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Meteoritos",
+   "gabinete": "Geología",
+   "familia": "Cielo y suelo",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Los siete mares",
+   "gabinete": "Oceanografía",
+   "familia": "Mares y rutas",
+   "piezas": 7,
+   "rareza": [
+    5,
+    2,
+    0,
+    0
+   ],
+   "k_primera_total": 100,
+   "k_sello": 50
+  },
+  {
+   "coleccion": "Secretos de Atlántida",
+   "gabinete": "Oceanografía",
+   "familia": "Mares y rutas",
+   "piezas": 5,
+   "rareza": [
+    0,
+    2,
+    2,
+    1
+   ],
+   "k_primera_total": 320,
+   "k_sello": 160
+  },
+  {
+   "coleccion": "Conchas de los océanos",
+   "gabinete": "Oceanografía",
+   "familia": "Vida marina",
+   "piezas": 20,
+   "rareza": [
+    9,
+    6,
+    4,
+    1
+   ],
+   "k_primera_total": 630,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Curiosidades de marineros",
+   "gabinete": "Oceanografía",
+   "familia": "Mares y rutas",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Corales del mundo",
+   "gabinete": "Oceanografía",
+   "familia": "Vida marina",
+   "piezas": 20,
+   "rareza": [
+    9,
+    6,
+    4,
+    1
+   ],
+   "k_primera_total": 630,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Numismática",
+   "gabinete": "Historia",
+   "familia": "Moneda y honor",
+   "piezas": 20,
+   "rareza": [
+    9,
+    6,
+    4,
+    1
+   ],
+   "k_primera_total": 630,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Objetos de civilizaciones",
+   "gabinete": "Historia",
+   "familia": "Civilizaciones",
+   "piezas": 20,
+   "rareza": [
+    9,
+    6,
+    4,
+    1
+   ],
+   "k_primera_total": 630,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Armería histórica",
+   "gabinete": "Historia",
+   "familia": "Moneda y honor",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Máscaras y figurillas",
+   "gabinete": "Historia",
+   "familia": "Civilizaciones",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Cartografía antigua",
+   "gabinete": "Historia",
+   "familia": "Mapas e instrumentos",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Huevos de aves",
+   "gabinete": "Historia natural y exploración",
+   "familia": "Vida natural",
+   "piezas": 20,
+   "rareza": [
+    9,
+    6,
+    4,
+    1
+   ],
+   "k_primera_total": 630,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Fósiles menores",
+   "gabinete": "Historia natural y exploración",
+   "familia": "Vida natural",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Instrumentos de exploración",
+   "gabinete": "Historia natural y exploración",
+   "familia": "Mapas e instrumentos",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Gabinete de maravillas",
+   "gabinete": "Historia natural y exploración",
+   "familia": "Maravillas",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Hojas y frondas del mundo",
+   "gabinete": "Botánica",
+   "familia": "Flora viva",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Rocas y formaciones geológicas",
+   "gabinete": "Geología",
+   "familia": "Cielo y suelo",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Algas del mundo",
+   "gabinete": "Oceanografía",
+   "familia": "Vida marina",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Medallas y condecoraciones históricas",
+   "gabinete": "Historia",
+   "familia": "Moneda y honor",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Arquitecturas animales",
+   "gabinete": "Historia natural y exploración",
+   "familia": "Vida natural",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    2,
+    1
+   ],
+   "k_primera_total": 420,
+   "k_sello": 210
+  },
+  {
+   "coleccion": "Maderas del mundo",
+   "gabinete": "Botánica",
+   "familia": "Flora útil",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    3,
+    0
+   ],
+   "k_primera_total": 330,
+   "k_sello": 160
+  },
+  {
+   "coleccion": "Pteridomanía",
+   "gabinete": "Botánica",
+   "familia": "Flora viva",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    3,
+    0
+   ],
+   "k_primera_total": 330,
+   "k_sello": 160
+  },
+  {
+   "coleccion": "Metales raros",
+   "gabinete": "Geología",
+   "familia": "Gemas y metales",
+   "piezas": 12,
+   "rareza": [
+    5,
+    4,
+    3,
+    0
+   ],
+   "k_primera_total": 330,
+   "k_sello": 160
+  },
+  {
+   "coleccion": "Siete maravillas antiguas",
+   "gabinete": "Historia",
+   "familia": "Civilizaciones",
+   "piezas": 7,
+   "rareza": [
+    3,
+    3,
+    1,
+    0
+   ],
+   "k_primera_total": 165,
+   "k_sello": 80
+  },
+  {
+   "coleccion": "Imágenes daguerrotipadas",
+   "gabinete": "Historia natural y exploración",
+   "familia": "Mapas e instrumentos",
+   "piezas": 20,
+   "rareza": [
+    8,
+    7,
+    4,
+    1
+   ],
+   "k_primera_total": 645,
+   "k_sello": 320
+  },
+  {
+   "coleccion": "Rarezas y mitos",
+   "gabinete": "Historia natural y exploración",
+   "familia": "Maravillas",
+   "piezas": 12,
+   "rareza": [
+    0,
+    0,
+    12,
+    0
+   ],
+   "k_primera_total": 720,
+   "k_sello": 360
+  }
+ ],
+ "k_descubrimiento_por_rareza": [
+  10,
+  25,
+  60,
+  150
+ ],
+ "familias": {
+  "Flora viva": [
+   "Herbario del mundo",
+   "Hojas y frondas del mundo",
+   "Pteridomanía"
+  ],
+  "Flora útil": [
+   "Maderas del mundo",
+   "Semillas extraordinarias",
+   "Pigmentos del mundo"
+  ],
+  "Gemas y metales": [
+   "Piedras preciosas",
+   "Minerales extraordinarios",
+   "Metales raros"
+  ],
+  "Cielo y suelo": [
+   "Meteoritos",
+   "Ámbar y resinas fósiles",
+   "Rocas y formaciones geológicas"
+  ],
+  "Mares y rutas": [
+   "Los siete mares",
+   "Curiosidades de marineros",
+   "Secretos de Atlántida"
+  ],
+  "Vida marina": [
+   "Conchas de los océanos",
+   "Corales del mundo",
+   "Algas del mundo"
+  ],
+  "Moneda y honor": [
+   "Numismática",
+   "Medallas y condecoraciones históricas",
+   "Armería histórica"
+  ],
+  "Civilizaciones": [
+   "Objetos de civilizaciones",
+   "Máscaras y figurillas",
+   "Siete maravillas antiguas"
+  ],
+  "Mapas e instrumentos": [
+   "Cartografía antigua",
+   "Instrumentos de exploración",
+   "Imágenes daguerrotipadas"
+  ],
+  "Vida natural": [
+   "Huevos de aves",
+   "Fósiles menores",
+   "Arquitecturas animales"
+  ],
+  "Maravillas": [
+   "Gabinete de maravillas",
+   "Rarezas y mitos"
+  ]
+ },
+ "artefactos": [
+  {
+   "id": "carta_historica",
+   "nombre": "Carta histórica",
+   "eje": "Cartografía",
+   "posesion": "Registro del documento (K una vez)",
+   "exposicion": "+1 región con «mapa conocido» en la ficha del continente actual [H]",
+   "uso": "Sin uso activo",
+   "estado": "Historico; función nueva (E.9)"
+  },
+  {
+   "id": "medallon_viajero",
+   "nombre": "Medallón viajero",
+   "eje": "Museo (ya vigente)",
+   "posesion": "Sin efecto",
+   "exposicion": "+10 % ingreso del Museo [C]",
+   "uso": "Sin uso activo",
+   "estado": "Vigente [C]; no se toca"
+  },
+  {
+   "id": "astrolabio_laton",
+   "nombre": "Astrolabio de latón",
+   "eje": "Expediciones",
+   "posesion": "Registro",
+   "exposicion": "+3 % K de expediciones al liquidarlas [H]",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "diario_explorador",
+   "nombre": "Diario del explorador",
+   "eje": "Interpretación",
+   "posesion": "Registro",
+   "exposicion": "+10 % K en entradas de registro de campo",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "globo_cartografico",
+   "nombre": "Globo cartográfico",
+   "eje": "Cartografía",
+   "posesion": "Registro",
+   "exposicion": "Muestra el progreso por continente en la sala (cosmético funcional)",
+   "uso": "Sin uso activo",
+   "estado": "Cosmético/UI"
+  },
+  {
+   "id": "microscopio_compuesto",
+   "nombre": "Microscopio compuesto",
+   "eje": "Paleontología",
+   "posesion": "Registro",
+   "exposicion": "+5 % K al preparar muestras (X4)",
+   "uso": "Instrumento: preparación de muestras reduce 20 % la espera",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "telescopio_astronomico",
+   "nombre": "Telescopio astronómico",
+   "eje": "Investigaciones",
+   "posesion": "Registro",
+   "exposicion": "+3 % K de investigaciones del árbol de Ciencias",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "globo_celeste",
+   "nombre": "Globo celeste",
+   "eje": "Expediciones",
+   "posesion": "Registro",
+   "exposicion": "Expedición: duración −10 %, tope −10 % [C]",
+   "uso": "Vigente [C]",
+   "estado": "Vigente; no se toca"
+  },
+  {
+   "id": "esfera_armilar",
+   "nombre": "Esfera armilar",
+   "eje": "Cartografía",
+   "posesion": "Registro",
+   "exposicion": "+5 % K al completar una cartografía de región",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "planetario_orrery",
+   "nombre": "Planetario orrery",
+   "eje": "Exposiciones",
+   "posesion": "Registro",
+   "exposicion": "La «Exposición del mes» dura +4 h de refresco gratis",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "automata_ave",
+   "nombre": "Autómata ave",
+   "eje": "Exposiciones",
+   "posesion": "Registro",
+   "exposicion": "+0,10 pp ingreso si hay ≥1 pieza de «Huevos de aves» expuesta",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "automata_escribiente",
+   "nombre": "Autómata escribiente",
+   "eje": "Interpretación",
+   "posesion": "Registro",
+   "exposicion": "+1 ficha de registro validable por semana (MEC-07)",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "estereoscopio_espejos",
+   "nombre": "Estereoscopio de espejos",
+   "eje": "Fotografía",
+   "posesion": "Registro",
+   "exposicion": "Fotografía: probabilidad +15 % [C]",
+   "uso": "Vigente [C]",
+   "estado": "Vigente; no se toca"
+  },
+  {
+   "id": "camara_daguerrotipos",
+   "nombre": "Cámara de daguerrotipos",
+   "eje": "Interpretación",
+   "posesion": "Registro",
+   "exposicion": "Los daguerrotipos de la colección «Imágenes daguerrotipadas» valen +25 % K al descubrirse",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "linterna_magica",
+   "nombre": "Linterna mágica",
+   "eje": "Exposiciones",
+   "posesion": "Registro",
+   "exposicion": "Ofrece la Exposición especial X6 con +1 h de ventana",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "camara_oscura",
+   "nombre": "Cámara oscura",
+   "eje": "Interpretación",
+   "posesion": "Registro",
+   "exposicion": "+3 pp probabilidad de validación de un récord (MEC-07)",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "maquina_electrostatica",
+   "nombre": "Máquina electrostática",
+   "eje": "Paleontología",
+   "posesion": "Registro",
+   "exposicion": "−10 % £ de réplicas (X1)",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "pila_volta",
+   "nombre": "Pila de Volta",
+   "eje": "Investigaciones",
+   "posesion": "Registro",
+   "exposicion": "+3 % K de investigaciones de Física",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "galvanometro",
+   "nombre": "Galvanómetro",
+   "eje": "Interpretación",
+   "posesion": "Registro",
+   "exposicion": "+3 pp de validación (instrumento) en registros de MEC-07",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  },
+  {
+   "id": "induccion_farad",
+   "nombre": "Bobina de inducción",
+   "eje": "Expediciones",
+   "posesion": "Registro",
+   "exposicion": "−4 % duración de expediciones prolongadas (dentro del tope D.6 de 30 %)",
+   "uso": "Sin uso activo",
+   "estado": "Nueva (E.9)"
+  }
+ ],
+ "reconocimiento": [
+  {
+   "nombre": "Sala de supervivientes",
+   "condicion": "Relictos expuestos 5 / 10 / 15 / 20 (de 20)",
+   "beneficio": "+0,10 pp ingreso por escalón (máx. +0,40); registro descriptivo",
+   "base": "Museo + MUSEUM_RELICTS [C]"
+  },
+  {
+   "nombre": "Libro de indicios",
+   "condicion": "Indicios registrados 5 / 10 / 20 (según registro vigente)",
+   "beneficio": "+50 / 100 / 200 K una vez; no cambia el hallazgo",
+   "base": "MEC-07/relictos [C]"
+  },
+  {
+   "nombre": "Vitrina de excepcionales",
+   "condicion": "Primer legendario, 3, 5 y 10 legendarios distintos",
+   "beneficio": "+0,10 pp por escalón (máx. +0,40) y reconocimiento visual",
+   "base": "legendaryFound [C]"
+  }
+ ],
+ "etapas": [
+  {
+   "etapa": "E1 · Islas Británicas",
+   "museo": "Nivel 1 «Galería de fauna» (3 animales / 4 gabinete)",
+   "actividades": "Primeras piezas de campo; exposición de 4 coleccionables; primer hito de colección «Conjunto inicial» (3 piezas)",
+   "sistemas": "Descubrimientos y Libro de colecciones; ninguna paleontología aún",
+   "metas": "Corto: 1.ª pieza expuesta y 1.ª colección con 3 piezas"
+  },
+  {
+   "etapa": "E2 · Europa",
+   "museo": "Nivel 2 «Sala de historia natural» (£300)",
+   "actividades": "Gabinete de 8; primera Caravana; excavaciones europeas; primeras reconstrucciones (nivel I)",
+   "sistemas": "Reconstrucciones I; Sala temática 1; maestría de colección I",
+   "metas": "Corto-medio: 5 reconstrucciones, primer conjunto fósil histórico"
+  },
+  {
+   "etapa": "E3 · Asia",
+   "museo": "Nivel 3 «Gran galería» (£900)",
+   "actividades": "Gabinete de 12; modalidad prolongada; réplicas didácticas (nivel III); estudios comparativos",
+   "sistemas": "Réplicas R1; X3/X4; Exposición del mes",
+   "metas": "Medio: 10 montajes ≥III, primeras réplicas"
+  },
+  {
+   "etapa": "E4 · África",
+   "museo": "Nivel 3 completo (12/12)",
+   "actividades": "Muestras II–III de las series; Monografía 1; relictos africanos",
+   "sistemas": "Series III; Monografía; Libro de indicios",
+   "metas": "Medio: serie completa en III"
+  },
+  {
+   "etapa": "E5 · Norteamérica",
+   "museo": "Nivel 4 beta «Pabellón» (£50.000, rango 11)",
+   "actividades": "Gabinete de 16; muestras IV; Exposición especial X6; estudios con reconocimiento",
+   "sistemas": "Niveles IV; X6; maestría II",
+   "metas": "Medio-largo: primeras muestras IV"
+  },
+  {
+   "etapa": "E6 · Sudamérica y avanzado",
+   "museo": "Nivel 5 beta «Gabinete de maravillas» (£500.000, rango 14)",
+   "actividades": "Gabinete de 20; muestras V; réplicas R2; Gran galería magistral",
+   "sistemas": "V, G07, Sala completa; maestría III",
+   "metas": "Largo: 30 montajes en V (≈día 336–420 [E]) y gabinetes descubiertos"
+  }
+ ],
+ "comparacion_e7": [
+  {
+   "dia": 60,
+   "montajes_I_III_V": "16/14/6",
+   "M0_hist": 12.5,
+   "M1": 8.171,
+   "M2": 9.882,
+   "D7_nuevo": 1.329,
+   "D7_total": 13.829
+  },
+  {
+   "dia": 90,
+   "montajes_I_III_V": "20/18/11",
+   "M0_hist": 12.5,
+   "M1": 8.171,
+   "M2": 9.882,
+   "D7_nuevo": 2.025,
+   "D7_total": 14.525
+  },
+  {
+   "dia": 180,
+   "montajes_I_III_V": "26/25/24",
+   "M0_hist": 12.5,
+   "M1": 8.171,
+   "M2": 9.882,
+   "D7_nuevo": 3.91,
+   "D7_total": 16.41
+  },
+  {
+   "dia": 540,
+   "montajes_I_III_V": "30/30/30",
+   "M0_hist": 12.5,
+   "M1": 8.171,
+   "M2": 9.882,
+   "D7_nuevo": 5.3,
+   "D7_total": 17.8
+  }
+ ]
+}

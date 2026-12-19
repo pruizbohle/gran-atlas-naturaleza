@@ -49,7 +49,7 @@ function adjust(c,site,variant,up,enabled=()=>true){
  }
  return c;
 }
-function game(seed,saved,variant=config.variante,off=[]){
+function game(seed,saved,variant=config.variante,off=[],extend=x=>x){
  function attach(h){
   const s=h.g.state,e=h.e8,enabled=id=>!off.includes(id),on=id=>s.equipment.torso===id;
   h.window.e8Price=price=>on(coat)&&variant==='coste'?discount(price,0,config.descuentoExcavacion):price;
@@ -104,7 +104,7 @@ function game(seed,saved,variant=config.variante,off=[]){
   e.quote=(id,curve)=>P.quote(s,id,curve,tables);
   h.build=(id,curve)=>{if(!P.upgrade(s,id,curve,tables))return false;settle(s);return true};
  }
- return G.game(seed,saved,variant,{patch,attach});
+ return G.game(seed,saved,variant,{patch:app=>extend(patch(app)),attach});
 }
 module.exports={game,adjust,discount,duration,tables,corrections};
 if(require.main===module){

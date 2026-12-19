@@ -1,0 +1,96 @@
+[
+ {
+  "name": "Terópodos y carnívoros",
+  "ids": [
+   "trex_mount",
+   "spinosaurus_mount",
+   "carnotaurus_mount",
+   "velociraptor_mount",
+   "allosaurus_mount",
+   "compsognathus_mount",
+   "archaeopteryx_mount",
+   "baryonyx_mount",
+   "utahraptor_mount",
+   "deinonychus_mount"
+  ]
+ },
+ {
+  "name": "Herbívoros y acorazados",
+  "ids": [
+   "triceratops_mount",
+   "stegosaurus_mount",
+   "ankylosaurus_mount",
+   "iguanodon_mount",
+   "pachycephalosaurus_mount",
+   "brachiosaurus_mount",
+   "diplodocus_mount",
+   "apatosaurus_mount",
+   "parasaurolophus_mount",
+   "styracosaurus_mount"
+  ]
+ },
+ {
+  "name": "Cielos del Mesozoico",
+  "ids": [
+   "pteranodon_mount",
+   "quetzalcoatlus_mount",
+   "pterodactylus_mount"
+  ]
+ },
+ {
+  "name": "Mares del Mesozoico",
+  "ids": [
+   "mosasaurus_mount",
+   "plesiosaurus_mount",
+   "elasmosaurus_mount",
+   "ichthyosaurus_mount"
+  ]
+ },
+ {
+  "name": "Rastros y pisadas",
+  "ids": [
+   "trex_mount",
+   "triceratops_mount",
+   "stegosaurus_mount",
+   "spinosaurus_mount",
+   "ankylosaurus_mount",
+   "iguanodon_mount",
+   "pachycephalosaurus_mount",
+   "carnotaurus_mount",
+   "velociraptor_mount",
+   "brachiosaurus_mount",
+   "diplodocus_mount",
+   "apatosaurus_mount",
+   "allosaurus_mount",
+   "parasaurolophus_mount",
+   "gallimimus_mount",
+   "compsognathus_mount",
+   "archaeopteryx_mount",
+   "baryonyx_mount",
+   "utahraptor_mount",
+   "deinonychus_mount",
+   "oviraptor_mount",
+   "therizinosaurus_mount",
+   "styracosaurus_mount"
+  ]
+ },
+ {
+  "name": "Garras y dentición",
+  "ids": [
+   "trex_mount",
+   "spinosaurus_mount",
+   "carnotaurus_mount",
+   "velociraptor_mount",
+   "allosaurus_mount",
+   "compsognathus_mount",
+   "archaeopteryx_mount",
+   "baryonyx_mount",
+   "utahraptor_mount",
+   "deinonychus_mount",
+   "mosasaurus_mount",
+   "plesiosaurus_mount",
+   "elasmosaurus_mount",
+   "ichthyosaurus_mount"
+  ]
+ }
+]
