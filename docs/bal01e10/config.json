@@ -1,0 +1,266 @@
+{
+ "base": "cae506c1ab00d6f58643f9124fccc7c82fb38b07",
+ "tree": "bb48083b9eab24f946936ee74f481cff6979b026",
+ "design": "21063883736557f18cba653332b7bc5a02383286",
+ "inputs": {
+  "docs/bal01b/perfiles.json": "9af1f50c3707ac635816ee1ce92a47bc0226f3aef597587e5b05edceacabb45e",
+  "docs/bal01e4/arbol.json": "b52187f486697b090a115f28cfb96da0fbe7faaf20a189a8fd7ae5eb2a06e488",
+  "docs/bal01e4/instalaciones.json": "9cc48614426353b43b026f63d9b0af67defc7d7212dff9ae881981e1681d7888",
+  "docs/bal01e5/politicas.json": "0668ab383b10c64fed9692bcd6e58d61344a1a0633a0dcd7bbc8f7785fc123f4",
+  "docs/bal01e5b/catalogo.json": "f7a1a66588dccf869dea23bf8f731d4cb3d5db1876f85f881515583574995043",
+  "docs/bal01e6/catalogo.json": "8fe6a66c524659b157c237d0e2f318ecf37dc011462992d5263a862729519347",
+  "docs/bal01e6/modalidades.json": "606928a43a5f6151f78b51661ea0ed56425ebe34c50bc1a51f59260f119e9ddb",
+  "docs/bal01e7/configuracion.json": "4868cbc3ccd644f46d3fc6cbd4f2b3dbfe4ba6b1cd478e6bda8fbce02feabc37",
+  "docs/bal01e8/configuracion.json": "7ae77edfce57e2d54f28c39045b877c9378302bf06fb66cc6e6c0d6d1d1bb785",
+  "docs/bal01e8/AT26.json": "20d74b37ae8356934fbc689fcb13e8624ce1613db3140bb9fdfaca58e2f2b93a",
+  "docs/bal01e9/configuracion.json": "402c3aa07cfbe3327e5d67cb7f57f9ac691abc16d9d695e3595382f085e5261c",
+  "docs/bal01e9/d7.json": "f0f68329fadb9f9a69e29312ba0d39a73009e9bbe17f7f0e485889ea6bcef058",
+  "docs/bal01e9/replicas.json": "1b4062e05fcd63432b01a5f5f715ce849bff582e8c405ab182e2e5825b0310b5"
+ },
+ "profiles": {
+  "casual": [
+   29,
+   31,
+   41,
+   37,
+   43,
+   47,
+   53,
+   59,
+   61,
+   67,
+   71,
+   73,
+   79,
+   83,
+   89,
+   97,
+   101,
+   103,
+   107,
+   109
+  ],
+  "regular": [
+   29,
+   31,
+   41,
+   37,
+   43,
+   47,
+   53,
+   59,
+   61,
+   67,
+   71,
+   73,
+   79,
+   83,
+   89,
+   97,
+   101,
+   103,
+   107,
+   109,
+   113,
+   127,
+   131,
+   137,
+   139,
+   149,
+   151,
+   157,
+   163,
+   167
+  ],
+  "intensivo": [
+   29,
+   31,
+   41,
+   37,
+   43,
+   47,
+   53,
+   59,
+   61,
+   67,
+   71,
+   73,
+   79,
+   83,
+   89,
+   97,
+   101,
+   103,
+   107,
+   109
+  ]
+ },
+ "calendar": {
+  "casual": {
+   "sessions": [
+    1,
+    2
+   ],
+   "minutes": [
+    3,
+    6
+   ],
+   "hours": [
+    450,
+    1320
+   ],
+   "jitter": [
+    45,
+    45
+   ],
+   "decisions": 1,
+   "fieldShare": 0.4
+  },
+  "regular": {
+   "sessions": [
+    3,
+    4
+   ],
+   "minutes": [
+    8,
+    12
+   ],
+   "hours": [
+    450,
+    750,
+    1080,
+    1320
+   ],
+   "jitter": [
+    45,
+    45,
+    60,
+    45
+   ],
+   "decisions": 2,
+   "fieldShare": 0.4
+  },
+  "intensivo": {
+   "sessions": [
+    6,
+    10
+   ],
+   "minutes": [
+    10,
+    20
+   ],
+   "decisions": 4,
+   "fieldShare": 0.5
+  },
+  "completista": {
+   "sessions": [
+    3,
+    5
+   ],
+   "minutes": [
+    12,
+    20
+   ],
+   "decisions": 3,
+   "fieldShare": 0.4
+  },
+  "fauna": {
+   "sessions": [
+    3,
+    4
+   ],
+   "minutes": [
+    8,
+    15
+   ],
+   "hours": [
+    450,
+    750,
+    1080,
+    1320
+   ],
+   "jitter": [
+    45,
+    45,
+    60,
+    45
+   ],
+   "decisions": 2,
+   "fieldShare": 0.7
+  },
+  "museo": {
+   "sessions": [
+    3,
+    4
+   ],
+   "minutes": [
+    10,
+    20
+   ],
+   "hours": [
+    450,
+    750,
+    1080,
+    1320
+   ],
+   "jitter": [
+    45,
+    45,
+    60,
+    45
+   ],
+   "decisions": 4,
+   "fieldShare": 0.3
+  }
+ },
+ "start": "2027-03-01T00:00:00Z",
+ "calendarXOR": 159305745,
+ "cuts": [
+  7,
+  14,
+  30,
+  60,
+  90,
+  180,
+  365,
+  540
+ ],
+ "variants": [
+  "CTRL-V5.7.2",
+  "CAND-E9",
+  "CAND-sin-paleo"
+ ],
+ "candidate": {
+  "model": "E6-INT",
+  "policy": "P2",
+  "grants": "S2",
+  "minutes": 15,
+  "science": "SCI",
+  "offline": [
+   8,
+   10,
+   12
+  ],
+  "queue": "Q0",
+  "voyage": "L3",
+  "map": "M3",
+  "gate": [
+   10,
+   53,
+   116,
+   125
+  ],
+  "gear": "S5",
+  "coat": 0.05,
+  "curve": "progresiva",
+  "dig": "P3",
+  "anatomy": "AT26",
+  "museum": "moderada",
+  "historicalSets": 12.5,
+  "cap": 10,
+  "prestigeFamily": 0,
+  "prestigeCabinet": 0,
+  "books": 5
+ },
+ "without": "Sin excavaciones, desarrollo, réplicas ni actividades paleontológicas. Hallazgos incidentales conservados."
+}
