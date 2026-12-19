@@ -1,0 +1,16 @@
+﻿id,indicador,definicion,evidencia,fuente
+I01,Primer logro relevante,Día de la 1.ª monografía; del 1.er ascenso de rango; de la salida de las Islas Británicas,INT,Hitos de trazas
+I02,Progresión continental,"Día de la primera visita efectiva (mapa + acreditación + desplazamiento) a Asia, África, Norteamérica y Sudamérica",INT,"Visitas, censura"
+I03,Desbloqueo de instalaciones,Día en que cada instalación y nivel de Campamento queda disponible y se compra,INT,Instalaciones
+I04,Disponibilidad de investigaciones,"Investigaciones disponibles, compradas y bloqueadas por falta de K, £, rango o materiales",INT,Bloqueos
+I05,Libras y conocimiento,"Ingreso, gasto útil, saldo y relación saldo/gasto; fuente por procedencia (libro de ingresos)",INT,Libro de ingresos
+I06,Acceso a equipamiento,Día de la 1.ª y de la 4.ª prenda; faltantes (p. ej. pluma de garza); cambios de equipo por sesión,INT,Equipo
+I07,Expediciones y colas,Horas de ranura ocupadas / disponibles; operaciones por modalidad; reclamaciones tardías; colas vacías entre sesiones,INT,Colas
+I08,Coleccionismo,"Piezas descubiertas, poseídas y expuestas; colecciones con sello; duplicados",INT,Registro MEC-01
+I09,Paleontología I–V,"Montajes ≥I/III/V; primer V; consumo y excedente de fragmentos, dientes, cráneos, huellas, garras",INT,Reconstrucciones
+I10,Beneficios del Museo,"pp por término (histórico, BDM, series, réplicas, maestría, reconocimiento) y peso en el ingreso total",INT,museumRate
+I11,Hallazgos extraordinarios,"Relictos, legendarios e indicios hallados/expuestos; **sin alterar** probabilidades",INT,Registros
+I12,Acumulación y escasez,Stock por material al corte; días de stock; cuellos de botella,INT,Inventario
+I13,Funcionamiento offline,Producción acreditada tras 8/10/12 h; coincidencia tras recarga; segmentos pendientes,INT,Reloj simulado
+I14,Decisiones por sesión,Número de decisiones útiles por sesión y tiempo de ocupación,INT,Sesiones
+I15,Integridad,"Stocks negativos, duplicación de recompensas, desajustes de guardado",INT,Pruebas

@@ -1,0 +1,21 @@
+﻿id,dimension,criterio,umbral,indicador
+K01,Primer logro,Regular: 1.ª monografía ≤ día 3,≥ 90 % de semillas,I01
+K02,Primer logro,Casual: 1.ª monografía ≤ día 7,≥ 80 %,I01
+K03,Asia,Regular: primera visita efectiva en días 7–10,≥ 80 % (7–12 el p90),I02
+K04,África,Regular: días 21–30,≥ 80 %,I02
+K05,Norteamérica,Regular: días 40–60,≥ 80 %,I02
+K06,Casual,Asia visitada ≤ día 30,≥ 70 % (no se exige completar contenido),I02
+K07,Intensivo,Sin llegar a Norteamérica antes del día 25 ni completar la progresión continental antes del día 90,≥ 80 %,I02
+K08,Economía,"Saldo de £ al día 60 ≤ 1,0 × gasto útil acumulado de ese periodo (regular)",mediana,I05
+K09,Conocimiento,"Saldo de K al día 60 en el orden de E.5B (≈ 0,3 M) sin déficit sostenido",mediana ±50 %,I05
+K10,Investigaciones,Ninguna investigación necesaria para avanzar bloqueada > 7 días solo por K,100 % de semillas regulares,I04
+K11,Colas,Utilización efectiva de ranuras ≥ 60 % de las horas disponibles con 3 sesiones/día,regular; mediana,I07
+K12,Coleccionismo,Regular: ≥ 1 colección con sello al día 90; casual no se exige,mediana,I08
+K13,Paleontología,Regular: primer V ≤ día 45; 30 en V entre los días 300 y 540,mediana,I09
+K14,Excedentes,Huellas y garras al cierre ≤ 50 % de las producidas,mediana,"I09, I12"
+K15,Museo,Bloque D.7 ≤ 10 pp y ≤ 12 % del ingreso total; museo no supera 35 % del £ total [H],todas las semillas,I10
+K16,Prestigio,CAND-E9 no retrasa las visitas respecto de CAND-sin-paleo en > 2 días (mediana),par por semilla,"I02, I10"
+K17,Hallazgos,"Probabilidades y tasas de relictos, legendarios, indicios y fósiles iguales al control",100 %,I11
+K18,Equipo,Cambios de equipo ≤ 1 por orden de media; 1.ª prenda ≤ día 20 (regular),mediana,I06
+K19,Offline,Producción acreditada = esperada ±1 %; coincidencia tras recarga 100 %,100 %,I13
+K20,Integridad,"0 stocks negativos, 0 recompensas duplicadas, 0 pérdidas de guardado",100 %,I15

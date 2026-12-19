@@ -1,0 +1,11 @@
+﻿rama,commit,fecha,version,contenido,situacion
+main (= versión pública),9006b53b,2026-11-24,5.5.1,Referencia pública. Sin 2.400 archivos `www` de MEC/UX/BAL,No es base
+integration/int-01,17a1e731,2026-11-30,5.6.9,2.336 archivos nuevos frente a main; 2.321 idénticos en ux-02 y 15 evolucionados; 0 ausentes,Contenida
+art-camp-03 / art-obj-13,9f31084 / ec84903,2026-11-26/28,—,Arte de Campamento y objetos: 2.320 de 2.336 y 2.254 de 2.269 archivos idénticos; el resto evolucionó; 0 ausentes,Contenidas
+mec-09d/consolidation,d7cc4cb3,2026-11-25,5.6.9,"31 archivos; 14 idénticos, 17 evolucionados, 0 ausentes",Contenida
+mec-09e/v5.7.0-beta · android/gm-test-v5.7.0,ad4078fb · f27b6398,2026-11-30,5.7.0,Árbol `www` igual entre sí; 15 archivos evolucionaron en ux-02; 0 ausentes,Contenidas
+ux-01g/consolidacion-movil-gm,a91a7379,2026-12-07,5.7.0 (APK GM V5.7.1),2.350 de 2.365 idénticos; 15 evolucionados; 0 ausentes,Contenida
+ux-02/revision-android,6af842b4,2026-12-14,5.7.0 (candidato V5.7.2 GM),"Añade 56 archivos sobre ux-01g (p. ej. `paleo-science-ux02f.js`, `css/ux02.css`)",Última rama de mecánicas y UX
+bal-01/auditoria-cuantitativa,e0222d25,2026-12-15,5.7.0,"Diferencia de `www`, `android` y `package.json` con ux-02: ninguna",Mismo motor
+bal-01e/experimentacion,24b9a313,2026-12-18,5.7.0,"Frente a bal-01: 432 archivos, solo `docs/bal01e*` y 2 scripts (`bal01-geo-probe`, `bal01-sessions`); sin cambios en `www`",Mismo motor + evidencia
+bal-01-diseno/experiencia-progresion,50b2dc3f,2026-12-18,5.7.0,Solo `docs/bal01*`; sin cambios en `www`,Mismo motor + diseño

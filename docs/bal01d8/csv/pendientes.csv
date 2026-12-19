@@ -1,0 +1,12 @@
+﻿id,etapa,asunto,recomendacion,depende_E9
+P-D6-1…5,D.6,"Cinco decisiones de diseño de equipamiento (p. ej. permuta de etapas de n_equip_3/n_equip_4, variante artística sin pelaje)",Ver bal01d6/27,No
+D7-P1,D.7,"Topes: bloque 10 pp y BDM 4,5 pp","Aprobar; BDM 3,5 si el ingreso crece más de lo esperado",Sí
+D7-P2,D.7,Réplicas didácticas (duplicados controlados),"Aprobar con tope 1,2 pp",Sí
+D7-P3,D.7,Prestigio por familias y gabinetes,Solo si E.9 confirma que no desplaza visitas,Sí
+D7-P4,D.7,Recompensas retroactivas para partidas existentes,"Una vez, en la primera carga",Sí
+D7-P5,D.7,Funciones nuevas de artefactos,Solo si la mecánica de apoyo existe,Sí
+D7-P6,D.7,"Exposición del mes (×1,25 temático)",Aprobar,Sí
+D7-P7 / AT-26,D.7 / E.7,Anatomía incompatible de 8 mejoras,Congelar I–V o sustituir anatómicamente,Sí
+E7-01,E.7,Mantener la curva progresiva y el tope del 10 %; probar M2 con jugadores,Decidir tras E.9/E.10,Sí
+E6-01,E.6,Resolver la demora casual y contrastar el rendimiento de ampliar la ausencia,Antes de aprobar el equilibrio,No
+E8-01,E.8,Acceso temprano casual al equipo; rutina de cambio de equipo,Mostrar origen y faltantes,No

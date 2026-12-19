@@ -1,0 +1,17 @@
+﻿id,riesgo,detalle,prob,impacto,mitigacion,fase
+R01,Promover hipótesis a definitivo,Valores sin validación integral se aplican como finales,Media,Alto,Estados DA/CE/PV visibles en el consolidado; aprobación expresa,BAL-01D.8
+R02,Base equivocada,Partir de main o de una rama anterior pierde MEC/UX,Baja,Crítico,Base ux-02; verificación por contenido; clon completo,BAL-02
+R03,Divergencia D.6 / E.8,Dos definiciones de la misma prenda,Alta,Medio,DD8-02 antes del bloque 6,BAL-02
+R04,Museo sustituye el histórico,"M1/M2 de E.7 reducen 12,5 pp",Media,Alto,D.7: M0 + términos aditivos; T02,BAL-02 bloque 7
+R05,Inflación de £,"Techo 52,5 pp del Museo",Media,Medio,Tope de bloque; K15,E.10
+R06,Muestra pequeña,"7 regulares, 2 casuales, 2 intensivas",Alta,Medio,E.10 con 30/20/20 semillas,E.10
+R07,Casual rezagado,Sin Asia al día 30 (2 partidas); demora de procesamiento,Media,Alto,K06; E6-DRAIN; pistas,E.10
+R08,Pérdida de partidas,Migraciones mal hechas,Baja,Crítico,Bloque 8; guardados de 3 versiones; copias,BAL-02
+R09,Regresión de arte o interfaz,Se reemplaza arte o se rompe UX-01,Media,Alto,Inventario por hash; capturas móviles,BAL-02
+R10,Offline erróneo,Créditos duplicados o perdidos,Media,Alto,K19; pruebas con reloj simulado,E.10/BAL-03
+R11,Prestigio desplaza visitas,Paleontología cambia la ruta continental,Media,Medio,K16 (CAND-sin-paleo),E.10
+R12,Colas alteradas,D.7/D.8 no deben cambiar capacidad,Baja,Alto,DA-D7-02; prueba T23,BAL-02
+R13,Service Worker obsoleto,Caché desactualizada tras cambiar versión,Media,Medio,Versionado de `sw.js`; prueba de actualización,BAL-02 bloque 9
+R14,Ritmo del Museo desmedido,Completismo agota al intensivo,Media,Medio,Topes y rendimientos decrecientes de D.7,E.10
+R15,Dependencia de E.9,Resultados de E.9 contradicen D.7,Media,Medio,DD8-05; revisión documentada,E.9/E.10
+R16,Clon superficial,Historial incompleto,Media,Bajo,Clon completo antes de BAL-02,BAL-02
