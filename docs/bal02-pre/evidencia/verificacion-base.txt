@@ -1,0 +1,52 @@
+# Verificación de base · 2026-12-19T17:12:56Z
+repo superficial: false
+base: origin/ux-02/revision-android -> 6af842b49f48068e3062a571d40c354d87a2e24f
+
+## 1. Ascendencia (¿es ancestro de la base?)
+SI  origin/main (9006b53b)
+SI  origin/integration/int-01 (17a1e731)
+SI  origin/mec-09d/consolidation (d7cc4cb3)
+SI  origin/mec-09e/v5.7.0-beta (ad4078fb)
+SI  origin/android/gm-test-v5.7.0 (f27b6398)
+SI  origin/ux-01g/consolidacion-movil-gm (a91a7379)
+SI  origin/ux-01f/inventario-equipo-taller (036ead56)
+SI  origin/feat/relictos-5 (03bf3296)
+SI  origin/feat/museo-avanzado-v3380 (45137aae)
+SI  origin/gm05/consolidacion-mundial (90fc5c0f)
+SI  origin/feat/v560-beta (23cbd1e8)
+NO  origin/art-camp-03 (9f310846)
+NO  origin/art-obj-13 (ec84903d)
+
+## 2. Árboles del motor (hash de árbol Git = contenido idéntico)
+origin/ux-02/revision-android                        www=bb48083b9e android-native=604dd29a11 capacitor=9ecff44b package=20e0b527 lock=1d541ea5 workflows=99c62b43
+origin/bal-01/auditoria-cuantitativa                 www=bb48083b9e android-native=604dd29a11 capacitor=9ecff44b package=20e0b527 lock=1d541ea5 workflows=99c62b43
+origin/bal-01e/experimentacion                       www=bb48083b9e android-native=604dd29a11 capacitor=9ecff44b package=20e0b527 lock=1d541ea5 workflows=99c62b43
+origin/bal-01-diseno/experiencia-progresion          www=bb48083b9e android-native=604dd29a11 capacitor=9ecff44b package=20e0b527 lock=1d541ea5 workflows=99c62b43
+origin/android/gm-test-v5.7.0                        www=5acaacca93 android-native=604dd29a11 capacitor=9ecff44b package=20e0b527 lock=1d541ea5 workflows=99c62b43
+origin/mec-09e/v5.7.0-beta                           www=5acaacca93 android-native=604dd29a11 capacitor=9ecff44b package=20e0b527 lock=1d541ea5 workflows=99c62b43
+
+## 3. Divergencias de bal-01 y bal-01e frente a la base (fuera de docs/ y scripts/)
+origin/bal-01/auditoria-cuantitativa merge-base=f999f694 adelante=19 detrás=2
+   ROADMAP.md
+   tests/paleo01.test.cjs
+origin/bal-01e/experimentacion merge-base=f999f694 adelante=60 detrás=2
+   ROADMAP.md
+   "docs/bal01e5b/comparaci\303\263n.csv"
+   "docs/bal01e5b/f\303\263siles.csv"
+   tests/helpers/mec01-game.cjs
+   tests/paleo01.test.cjs
+origin/bal-01-diseno/experiencia-progresion merge-base=6af842b4 adelante=31 detrás=0
+
+## 4. Manifiesto de integridad de la base
+version 5.7.0 archivos 9168 faltan 0 hash distinto 0
+revision release == CACHE del SW: True | gran-atlas-v5.7.0-naturalist-1aca917516ac
+digest del manifiesto == sw.js: True
+package.json version 5.7.0
+
+## 5. Última diferencia entre el commit validado por UX-02F y la punta
+ docs/ux02/mediciones-ux02f.json        |  380 +++++++++++
+ docs/ux02/pruebas-ux02f-complement.txt | 1117 ++++++++++++++++++++++++++++++++
+ docs/ux02/pruebas-ux02f-release.txt    |  311 +++++++++
+ docs/ux02/pruebas-ux02f.json           |   32 +
+ docs/ux02/ux02f.md                     |   42 ++
+ 7 files changed, 1890 insertions(+)

@@ -1,0 +1,31 @@
+﻿Bloque;Id;Prueba;Tipo
+B0;P0-1;Migrar dos veces produce el mismo estado;bloqueante
+B0;P0-2;Partida nueva: bal02.schema creado, sin efectos de balance;bloqueante
+B0;P0-3;Respaldo GM (gmTest) rechazado en build pública;bloqueante
+B0;P0-4;restoreGame conserva bal02;bloqueante
+B1;P1-1;Mismo entrada→misma subvención con parámetros antiguos;bloqueante
+B1;P1-2;K manual×1, automático×escala, fracción sin pérdida;bloqueante
+B1;P1-3;Prestigio no baja tras migrar;bloqueante
+B2;P2-1;Cada uno de los 97 nodos: comprar y observar efecto;bloqueante
+B2;P2-2;Compras V5.7.0 conservadas;bloqueante
+B3;P3-1;Reserva con máximo de plazas por nivel;bloqueante
+B3;P3-2;Compuerta de etapa bloquea y desbloquea;funcional
+B4;P4-1;Reserva legado liquida con fórmula antigua;bloqueante
+B4;P4-2;Offline 8 h/72 h sin regresión;bloqueante
+B4;P4-3;Reservar→cerrar→reabrir: un solo cobro;bloqueante
+B4;P4-4;Cartografía version 1 se lee;funcional
+B5;P5-1;Liquidaciones iguales con configuración antigua;funcional
+B6;P6-1;Precio mostrado == precio cobrado con descuento;bloqueante
+B6;P6-2;AT26: −1 cresta, +3 hueso hueco, +2 fragmentos, −1 diente;funcional
+B6;P6-3;Montajes existentes quedan en nivel I;bloqueante
+B7;P7-1;"Efectos S5 aplicados una vez; reequipar no duplica";bloqueante
+B7;P7-2;Reservas con instantánea mantienen el equipo reservado;bloqueante
+B8;P8-1;Ingreso nuevo ≤10 pp (objetivo 10 %, alerta 12 %);bloqueante
+B8;P8-2;"K de primer hallazgo una vez por id; escala solo en K nuevo";bloqueante
+B8;P8-3;Reproducir T01–T25 y R1–R7 de E.9;funcional
+B8;P8-4;Exponer e instrumento excluyentes;funcional
+B9;P9-1;Capturas en 5 viewports sin desbordamiento;funcional
+B9;P9-2;Foco y teclado en paneles nuevos;funcional
+B10;P10-1;Suite completa + release:verify;bloqueante
+B10;P10-2;Fixtures nuevo/migrado/GM;bloqueante
+B10;P10-3;Preview PC y móvil, APK GM solo con autorización;posterior
