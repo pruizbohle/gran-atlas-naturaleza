@@ -1,0 +1,10 @@
+[
+ {"id":"X1","actividad":"Réplica","coste":"Ver 60 recetas","efecto":"Hasta 1,2 pp","acceso":"III desde Norteamérica, V desde Sudamérica"},
+ {"id":"X2","actividad":"Sala","coste":"8 H y 3 G","efecto":"0,15 pp con ejemplar visible","acceso":"Una por tema, seis en total"},
+ {"id":"X3","actividad":"Estudio","coste":"6 H y 3 G","efecto":"150 K × 0,8ⁿ redondeados, mínimo 40","acceso":"Dos miembros de una serie"},
+ {"id":"X4","actividad":"Preparación","coste":"5 H y 5 G","efecto":"Una muestra, máximo seis","acceso":"Cada 4 h o 3,2 h con microscopio"},
+ {"id":"X5","actividad":"Monografía","coste":"10 H, 4 G y una muestra","efecto":"200 K, 120 £ y 1 P","acceso":"III, una por montaje, máximo cinco"},
+ {"id":"X6","actividad":"Exposición especial","coste":"12 H y 6 G","efecto":"1,2 pp durante 12 h o 13 h con linterna","acceso":"III visible, cada 24 h"},
+ {"id":"X7","actividad":"Canje","coste":"8 H y 4 G","efecto":"Un fósil menor de rareza 0 o 1","acceso":"Caravana II, uno por renovación"},
+ {"id":"X8","actividad":"Curaduría histórica","coste":"Huellas · 2 H y un rastro animal","efecto":"115 K y 2 puntos de conservación","acceso":"Reglas originales, máximo 20 puntos"}
+]
