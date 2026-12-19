@@ -1,0 +1,92 @@
+[
+ {
+  "variant": "historica",
+  "phase": "431 piezas",
+  "K": 0,
+  "P": 0,
+  "base": 0.24,
+  "hour": 14.4,
+  "pp": 0,
+  "share": 0
+ },
+ {
+  "variant": "historica",
+  "phase": "Más 30 V",
+  "K": 0,
+  "P": 7,
+  "base": 0.24,
+  "hour": 16.2,
+  "pp": 0,
+  "share": 0
+ },
+ {
+  "variant": "historica",
+  "phase": "Con maestría",
+  "K": 0,
+  "P": 7,
+  "base": 0.24,
+  "hour": 16.2,
+  "pp": 0,
+  "share": 0
+ },
+ {
+  "variant": "D7",
+  "phase": "431 piezas",
+  "K": 25392,
+  "P": 21,
+  "base": 0.24,
+  "hour": 14.4,
+  "pp": 0,
+  "share": 0
+ },
+ {
+  "variant": "D7",
+  "phase": "Más 30 V",
+  "K": 25392,
+  "P": 28,
+  "base": 0.24,
+  "hour": 16.9632,
+  "pp": 5.3,
+  "share": 4.49915
+ },
+ {
+  "variant": "D7",
+  "phase": "Con maestría",
+  "K": 25392,
+  "P": 28,
+  "base": 0.24,
+  "hour": 17.136,
+  "pp": 6.5,
+  "share": 5.46218
+ },
+ {
+  "variant": "moderada",
+  "phase": "431 piezas",
+  "K": 12755,
+  "P": 0,
+  "base": 0.24,
+  "hour": 14.4,
+  "pp": 0,
+  "share": 0
+ },
+ {
+  "variant": "moderada",
+  "phase": "Más 30 V",
+  "K": 12755,
+  "P": 7,
+  "base": 0.24,
+  "hour": 16.9632,
+  "pp": 5.3,
+  "share": 4.49915
+ },
+ {
+  "variant": "moderada",
+  "phase": "Con maestría",
+  "K": 12755,
+  "P": 7,
+  "base": 0.24,
+  "hour": 17.136,
+  "pp": 6.5,
+  "share": 5.46218
+ }
+]

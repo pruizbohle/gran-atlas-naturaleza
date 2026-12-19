@@ -8,6 +8,11 @@ function patch(app){
  sub('function museumFossilSetBonus(){','function museumFossilSetBonus() {');
  sub('+museumFossilSetBonus()+museumCurationBonus()', '+museumFossilSetBonus()+(window.e9?.rate()||0)+museumCurationBonus()');
  sub("earnMoney(museumRate()*(elapsed/60000),'museo')","earnMoney(window.e9.integrate(museumRate(),previous,elapsed),'museo')");
+ sub('existingTotal:sum,newBonuses:[],total,perHour:total*3600','existingTotal:sum,newBonuses:window.e9?[window.e9.parts()]:[],total,perHour:total*60');
+ sub('offlineMax:total*MAX_OFFLINE_MS/1000,consistent:Math.abs(base*(1+sum)-total)','offlineMax:window.e9?window.e9.integrate(total,Date.now(),MAX_OFFLINE_MS):total*MAX_OFFLINE_MS/60000,consistent:Math.abs(base*(1+sum+(window.e9?.rate()||0))-total)');
+ sub('combined:z.total+art,combinedPerHour:(z.total+art)*3600','combined:z.total/60+art,combinedPerHour:z.perHour+art*3600');
+ sub('offlineZoological:z.total*h,offlineArtifacts:art*h,offlineCombined:(z.total+art)*h','offlineZoological:z.offlineMax,offlineArtifacts:art*h,offlineCombined:z.offlineMax+art*h');
+ sub('A1.withSource(source,()=>addInventory(id,n));','A1.withSource(source,()=>addInventory(id,n));window.e9?.sync();');
  sub("const key=state.museum.wing+'|'","const key=(window.e9?.cache()||'')+state.museum.wing+'|'");
  sub('model:X5.compute(state,CAT,slots())','model:window.e9?window.e9.enhance(X5.compute(state,CAT,slots())):X5.compute(state,CAT,slots())');
  sub('const stock=id=>E.stock(state,id,reserved);',`const stock=id=>{

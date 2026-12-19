@@ -12,7 +12,7 @@ function cabinets(h,api){
  const collections=new Map(d.colecciones.map(r=>[r.coleccion,r]));
  const pay=(key,knowledge,prestige=0)=>{
   if(Object.hasOwn(p.paid,key))return;
-  const K=Math.round(knowledge*api.scale),P=api.variant==='D7'?prestige:0;
+  const K=Math.max(knowledge>0?1:0,Math.round(knowledge*api.scale)),P=api.variant==='D7'?prestige:0;
   p.paid[key]={K,P};s.knowledge+=K;s.prestige+=P;
  };
  function sync(){

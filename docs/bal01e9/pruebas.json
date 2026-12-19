@@ -1,0 +1,162 @@
+[
+ {
+  "id": "R1",
+  "prueba": "Seis salas, preparación, monografía y conservación nativa",
+  "estado": "OK"
+ },
+ {
+  "id": "R2",
+  "prueba": "Persistencia de movimientos y derechos",
+  "estado": "OK"
+ },
+ {
+  "id": "R3",
+  "prueba": "Vencimiento de X6 dentro del intervalo offline",
+  "estado": "OK"
+ },
+ {
+  "id": "R4",
+  "prueba": "S5 y artefactos aplicados una vez sin variar mapa ni probabilidad",
+  "estado": "OK"
+ },
+ {
+  "id": "R5",
+  "prueba": "Microscopio en taller, linterna y máquina en exposición",
+  "estado": "OK"
+ },
+ {
+  "id": "R6",
+  "prueba": "Cámara expuesta, primer descubrimiento con tope de 15 %",
+  "estado": "OK"
+ },
+ {
+  "id": "R7",
+  "prueba": "Tema de tres piezas y caducidad después de siete días",
+  "estado": "OK"
+ },
+ {
+  "id": "T01",
+  "prueba": "Un montaje aislado no paga conjuntos. Tres conjuntos completos suman 12,5 pp",
+  "estado": "OK"
+ },
+ {
+  "id": "T02",
+  "prueba": "Ingreso real conserva conjuntos y añade desarrollo una vez",
+  "estado": "OK"
+ },
+ {
+  "id": "T03",
+  "prueba": "30 montajes I aportan cero desarrollo",
+  "estado": "OK"
+ },
+ {
+  "id": "T04",
+  "prueba": "Desarrollo con 30 V",
+  "estado": "OK"
+ },
+ {
+  "id": "T05",
+  "prueba": "Tope de desarrollo en el extremo superior",
+  "estado": "OK"
+ },
+ {
+  "id": "T06",
+  "prueba": "Saturación con temporal recortado",
+  "estado": "OK"
+ },
+ {
+  "id": "T07",
+  "prueba": "III y V no se suman",
+  "estado": "OK"
+ },
+ {
+  "id": "T08",
+  "prueba": "60 réplicas sin dientes, cráneos ni fragmentos",
+  "estado": "OK"
+ },
+ {
+  "id": "T09",
+  "prueba": "Sin ocupación adicional",
+  "estado": "OK"
+ },
+ {
+  "id": "T10",
+  "prueba": "Sin sexto nivel ni segundo ejemplar",
+  "estado": "OK"
+ },
+ {
+  "id": "T11",
+  "prueba": "150 hitos sin salas. Segunda réplica bloqueada hasta Sudamérica",
+  "estado": "OK"
+ },
+ {
+  "id": "T12",
+  "prueba": "Doce estudios con suelo de 40 K",
+  "estado": "OK"
+ },
+ {
+  "id": "T13",
+  "prueba": "Intercambio diario de rarezas 0–1",
+  "estado": "OK"
+ },
+ {
+  "id": "T14",
+  "prueba": "Mismo controlador de excavación E.8 con AT26",
+  "estado": "OK"
+ },
+ {
+  "id": "T15",
+  "prueba": "Redescubrimiento sin segundo abono",
+  "estado": "OK"
+ },
+ {
+  "id": "T16",
+  "prueba": "Registro, posesión y exposición separados",
+  "estado": "OK"
+ },
+ {
+  "id": "T17",
+  "prueba": "32 sellos sin repetir",
+  "estado": "OK"
+ },
+ {
+  "id": "T18",
+  "prueba": "96 niveles por 384 duplicados",
+  "estado": "OK"
+ },
+ {
+  "id": "T19",
+  "prueba": "Cinco donaciones con redondeo · 3, 1, 1, 1, 1",
+  "estado": "OK"
+ },
+ {
+  "id": "T20",
+  "prueba": "Última unidad reservada",
+  "estado": "OK"
+ },
+ {
+  "id": "T21",
+  "prueba": "Globo y estereoscopio instalados. Solo el colgante añade 10 pp",
+  "estado": "OK"
+ },
+ {
+  "id": "T22",
+  "prueba": "Reconocimiento de registros sintéticos sin consumir azar ni indicios",
+  "estado": "OK"
+ },
+ {
+  "id": "T23",
+  "prueba": "Astillero V mantiene tres plazas",
+  "estado": "OK"
+ },
+ {
+  "id": "T24",
+  "prueba": "Partida anterior a E.7 cargada dos veces",
+  "estado": "OK"
+ },
+ {
+  "id": "T25",
+  "prueba": "Cambio gratis con límites MEC05",
+  "estado": "OK"
+ }
+]
