@@ -29,17 +29,31 @@ for src in sorted(root.glob('*.json')):
  files.append(dict(**b,sha256=hashlib.sha256(data).hexdigest(),segundos=x['elapsed'],checkpointOnly=day<30))
  a=x['stats'];m=x['marks'];p=x.get('parts',{});L=x['ledger']
  def total(k,d):return sum(n for key,n in L.items() if key.startswith(k+'|'+d+'|'))
+ if v==cfg['variants'][0]:
+  # Native earnMoney has a separate journal. Do not also count the automatic tick.
+  L={k:y for k,y in L.items() if not k.startswith('money|entrada|')}
+  L.update({'money|entrada|'+k:y for k,y in s['moneyLedger']['bySource'].items()})
+  assert abs(total('money','entrada')-total('money','salida')+420-s['money'])<.001
  for k,n in L.items():
   currency,d,source=k.split('|',2);flows.append(dict(**b,unidad=currency,flujo=d,origen=source,importe=n))
  for key,t in x['exposure'].items():
   assets.append(dict(**b,id=key,visible=t.get('available'),asequible=t.get('possible'),compra=t.get('buy'),motivo=t['reason']))
- for f,h in a['hours'].items():
+ capacities=dict(a['hours'])
+ if v!=cfg['variants'][0] and m.get('exit'):
+  # Calendar-day resolution for the caravan. Trade becomes available on entering Europe.
+  last=(snap['save']['time']-1803859200000)/3600000
+  capacities['Caravana']=sum(max(0,min(24,last-24*(j-1)))*[1,2,2,3,4][max([1]+[lv for lv in range(2,6) if x['exposure']['caravan'+str(lv)].get('buy',9999)<=j])-1] for j in range(m['exit'],day+1))
+ for f,h in capacities.items():
+  assert h+1e-4>=x['hours'].get(f,0),(src,f,h,x['hours'])
   if h>0:occupancy.append(dict(**b,instalacion=f,horas=h,uso=x['hours'].get(f,0),fraccion=x['hours'].get(f,0)/h,reservas=x['queued'].get(f,0)))
  gross=total('money','entrada');spent=total('money','salida');mus=L.get('money|entrada|museo',0)
  row=dict(**b,sesiones=x['session'],acciones=a['actions'],decisiones=a['decisions'],**{k:m.get(k) for k in ['book','rank','exit','Asia','África','Norteamérica','Sudamérica','Oceanía','dig','firstV','allV','gear','four']},
   diasPaleo=day-m['dig']+1 if 'dig' in m else None,
   libras=x['money'],entra=gross,gasta=spent,ratio=x['money']/spent if spent else None,K=x['knowledge'],entraK=total('knowledge','entrada'),gastaK=total('knowledge','salida'),P=x['prestige'],obras=x['books'],nodos=x['research'],disponibles=a['blocks'].get('disponible',0),faltanK=a['blocks'].get('K',0),viajes=x['voyages'],largas=sum(n for k,n in x['jobs'].items() if k.startswith('mod_')),cambios=a['gear'],piezas=x['pieces'],poseidas=x['owned'],expuestas=x['shown'],duplicados=x['duplicates'],sellos=x['seals'],I=x['I'],III=x['III'],V=x['V'],replicas=x['replicas'],librosPaleo=x['paleoBooks'],**{k:x['stock'].get('fossil_'+k,0) for k in ['fragment','tooth','skull','track','claw']},museo=mus,pesoMuseo=mus/gross if gross else None,pp=p.get('total'),historico=p.get('historical'),relictos=x['relics'],legendarios=x['legendary'],indicios=x['leads'],pendientes=x['pending'])
  results.append(row)
+params=json.loads((dest/'parametros.json').read_text())
+table_json=lambda y:json.dumps(y,ensure_ascii=False,separators=(',',':')) if isinstance(y,(dict,list)) else y
+table('parametros',[{k:table_json(v) for k,v in r.items()} for r in params])
 table('cortes',results);table('fuentes',flows);table('activos',assets);table('ocupacion',occupancy);table('manifest',files)
 out=[]
 for key in sorted(set((x['variante'],x['perfil'],x['dia']) for x in results)):

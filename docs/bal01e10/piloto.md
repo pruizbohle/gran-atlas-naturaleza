@@ -22,3 +22,13 @@ El empaquetador regenera las tablas en docs/bal01e10. Para reproducir un subconj
 Tres candidatas de cada perfil alcanzaron 30 días. En orden 29, 31 y 41, las primeras visitas regulares fueron 6, 8 y 9 a Asia y 28, 26 y 26 a África. Las tres casuales visitaron Asia los días 29, 28 y 28. Son resultados descriptivos. Las tres intensivas ya tienen un primer corte a siete días. Los bloques más lentos siguen su propio calendario de cierre.
 
 El escenario sin paleontología puede partir del mismo archivo de control candidato mientras no haya visita a Norteamérica. En el controlador la primera divergencia posible es lanzar una actividad en esa etapa. La comparación conserva las compras ordinarias y los hallazgos incidentales. El tratamiento activo usa las cotizaciones AT26, da prioridad al nivel menor y ofrece sala, réplica o publicación si sobran materiales. Los dos recorridos permiten cambios de torso y exhibición de piezas al alcanzar Norteamérica. La concentración de estas decisiones en el tramo avanzado limita la inferencia sobre uso temprano del Museo.
+
+## Piloto completo y primera ampliación
+
+Se completaron los nueve escenarios candidatos a 30 días y tres controles a 30 días, uno por perfil con semilla 29. La variante sin desarrollo no tiene decisiones distintas hasta Norteamérica, ausente al día 30 en las nueve candidatas. Para evitar nueve ejecuciones idénticas se conserva una sola copia por prefijo. La primera ampliación cubre las siete semillas de continuidad a siete días en cada perfil. Los controles se limitan por coste y se usan solo en su par.
+
+En las intensivas 29, 31 y 41, Asia llegó en los días 3, 4 y 6. África en 25, 22 y sin visita al día 30 respectivamente. Con 5.032, 456 y 2.684 K restantes conviene estudiar gasto y restricciones por compra. Un saldo pequeño por sí solo no implica bloqueo.
+
+En la regular 29 el ingreso del Museo pasó de £1.085.411,30 a £18.122,80 en 30 días. El control reconoce el ingreso nativo por segundo y la candidata lo hace por minuto. Las actuaciones y las fechas de exposición varían, así que la comparación no estima un efecto causal aislado.
+
+La Caravana opera desde Europa. La primera medición de capacidad empezaba en Asia y podía producir más del 100 %. La tabla ocupacion.csv corrige el denominador con el nivel comprado y los días desde la salida de las islas, contando desde medianoche del día de acceso o ampliación hasta el último cierre. Esta aproximación diaria puede subestimar la ocupación. Las demás instalaciones utilizan intervalos de sesión. Los registros crudos retienen los contadores originales. Para el control usar el desglose moneyLedger del guardado y no sumar otra vez la entrada automática.

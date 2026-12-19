@@ -827,6 +827,144 @@ CAND-E9,casual,31,7,naturalist_vest,,,,bloqueado
 CAND-E9,casual,31,7,exploration_jacket,,,,bloqueado
 CAND-E9,casual,31,7,advanced_expedition_coat,,,,bloqueado
 CAND-E9,casual,31,7,waterproof_coat,,,,bloqueado
+CAND-E9,casual,37,7,metodo_1,1,1,1,adquirido
+CAND-E9,casual,37,7,capacitacion_1,1,2,2,adquirido
+CAND-E9,casual,37,7,novato,1,1,1,adquirido
+CAND-E9,casual,37,7,astillero,2,2,2,adquirido
+CAND-E9,casual,37,7,cuaderno_1,1,1,2,adquirido
+CAND-E9,casual,37,7,rutas_1,2,2,2,adquirido
+CAND-E9,casual,37,7,prismaticos_1,1,1,3,adquirido
+CAND-E9,casual,37,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,casual,37,7,metodo_2,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,n_auxiliar_0,,,,bloqueado
+CAND-E9,casual,37,7,asia_1,6,,,requisitos o saldo
+CAND-E9,casual,37,7,n_cart_as,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,censo_campo_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,n_equip_1,,,,bloqueado
+CAND-E9,casual,37,7,casco_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,n_taller_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,masto_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,gabinete_1,,,,bloqueado
+CAND-E9,casual,37,7,n_museo_1,,,,bloqueado
+CAND-E9,casual,37,7,n_metodo_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,rutas_2,6,6,6,adquirido
+CAND-E9,casual,37,7,prismaticos_2,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,ornito_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,paleontologia_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,grupos_1,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,sociedad_1,6,6,7,adquirido
+CAND-E9,casual,37,7,sociedad_2,,,,bloqueado
+CAND-E9,casual,37,7,metodo_3,,,,bloqueado
+CAND-E9,casual,37,7,capacitacion_2,,,,bloqueado
+CAND-E9,casual,37,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,casual,37,7,africa_1,,,,bloqueado
+CAND-E9,casual,37,7,n_cart_af,,,,bloqueado
+CAND-E9,casual,37,7,n_caravana_1,,,,bloqueado
+CAND-E9,casual,37,7,n_equip_2,,,,bloqueado
+CAND-E9,casual,37,7,etologia_1,,,,bloqueado
+CAND-E9,casual,37,7,n_conducta_1,,,,bloqueado
+CAND-E9,casual,37,7,n_herbario_1,,,,bloqueado
+CAND-E9,casual,37,7,flota_1,,,,bloqueado
+CAND-E9,casual,37,7,n_logistica_1,,,,bloqueado
+CAND-E9,casual,37,7,economia_museo_1,,,,bloqueado
+CAND-E9,casual,37,7,n_paleo_cons,,,,bloqueado
+CAND-E9,casual,37,7,grupos_2,,,,bloqueado
+CAND-E9,casual,37,7,fondos_x10,,,,bloqueado
+CAND-E9,casual,37,7,metodo_4,,,,bloqueado
+CAND-E9,casual,37,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,casual,37,7,norteamerica_1,,,,bloqueado
+CAND-E9,casual,37,7,censo_campo_2,,,,bloqueado
+CAND-E9,casual,37,7,n_equip_3,,,,bloqueado
+CAND-E9,casual,37,7,etologia_2,,,,bloqueado
+CAND-E9,casual,37,7,herpeto_1,,,,bloqueado
+CAND-E9,casual,37,7,masto_2,,,,bloqueado
+CAND-E9,casual,37,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,casual,37,7,n_turnos_1,,,,bloqueado
+CAND-E9,casual,37,7,grupos_3,,,,bloqueado
+CAND-E9,casual,37,7,n_prosp_1,,,,bloqueado
+CAND-E9,casual,37,7,n_prosp_2,,,,bloqueado
+CAND-E9,casual,37,7,relictos_1,,,,bloqueado
+CAND-E9,casual,37,7,relictos_2,,,,bloqueado
+CAND-E9,casual,37,7,fondos_x100,,,,bloqueado
+CAND-E9,casual,37,7,grupos_auto_1,,,,bloqueado
+CAND-E9,casual,37,7,metodo_5,,,,bloqueado
+CAND-E9,casual,37,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,casual,37,7,n_cart_sa,,,,bloqueado
+CAND-E9,casual,37,7,sudamerica_1,,,,bloqueado
+CAND-E9,casual,37,7,n_equip_4,,,,bloqueado
+CAND-E9,casual,37,7,n_series_1,,,,bloqueado
+CAND-E9,casual,37,7,excavaciones_1,,,,bloqueado
+CAND-E9,casual,37,7,n_montaje_na,,,,bloqueado
+CAND-E9,casual,37,7,paleontologia_2,,,,bloqueado
+CAND-E9,casual,37,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,casual,37,7,censo_auto_1,,,,bloqueado
+CAND-E9,casual,37,7,metodo_6,,,,bloqueado
+CAND-E9,casual,37,7,n_cart_oc,,,,bloqueado
+CAND-E9,casual,37,7,oceania_1,,,,bloqueado
+CAND-E9,casual,37,7,herpeto_2,,,,bloqueado
+CAND-E9,casual,37,7,ornito_2,,,,bloqueado
+CAND-E9,casual,37,7,paleontologia_3,,,,bloqueado
+CAND-E9,casual,37,7,n_prosp_3,,,,bloqueado
+CAND-E9,casual,37,7,n_cart_po,,,,bloqueado
+CAND-E9,casual,37,7,n_exp_oc,,,,bloqueado
+CAND-E9,casual,37,7,n_isla_1,,,,bloqueado
+CAND-E9,casual,37,7,polos_1,,,,bloqueado
+CAND-E9,casual,37,7,ictio_1,,,,bloqueado
+CAND-E9,casual,37,7,n_polo_equip,,,,bloqueado
+CAND-E9,casual,37,7,n_hielo_1,,,,bloqueado
+CAND-E9,casual,37,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,casual,37,7,ictio_2,,,,bloqueado
+CAND-E9,casual,37,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,casual,37,7,n_ocean_1,,,,bloqueado
+CAND-E9,casual,37,7,fondos_x1000,,,,bloqueado
+CAND-E9,casual,37,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,casual,37,7,n_dragado_1,,,,bloqueado
+CAND-E9,casual,37,7,n_hadal_1,,,,bloqueado
+CAND-E9,casual,37,7,n_registro,,,,bloqueado
+CAND-E9,casual,37,7,d4_campanas,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,d4_largo,,,,bloqueado
+CAND-E9,casual,37,7,d4_gran,,,,bloqueado
+CAND-E9,casual,37,7,shipyard1,2,2,2,inicial
+CAND-E9,casual,37,7,shipyard2,6,,,requisitos o saldo
+CAND-E9,casual,37,7,shipyard3,,,,bloqueado
+CAND-E9,casual,37,7,shipyard4,,,,bloqueado
+CAND-E9,casual,37,7,shipyard5,,,,bloqueado
+CAND-E9,casual,37,7,caravan1,6,6,6,inicial
+CAND-E9,casual,37,7,caravan2,,,,bloqueado
+CAND-E9,casual,37,7,caravan3,,,,bloqueado
+CAND-E9,casual,37,7,caravan4,,,,bloqueado
+CAND-E9,casual,37,7,caravan5,,,,bloqueado
+CAND-E9,casual,37,7,workshop1,6,6,6,inicial
+CAND-E9,casual,37,7,workshop2,6,,,requisitos o saldo
+CAND-E9,casual,37,7,workshop3,,,,bloqueado
+CAND-E9,casual,37,7,workshop4,,,,bloqueado
+CAND-E9,casual,37,7,workshop5,,,,bloqueado
+CAND-E9,casual,37,7,surveys1,,,,bloqueado
+CAND-E9,casual,37,7,surveys2,,,,bloqueado
+CAND-E9,casual,37,7,surveys3,,,,bloqueado
+CAND-E9,casual,37,7,surveys4,,,,bloqueado
+CAND-E9,casual,37,7,surveys5,,,,bloqueado
+CAND-E9,casual,37,7,excavations1,,,,bloqueado
+CAND-E9,casual,37,7,excavations2,,,,bloqueado
+CAND-E9,casual,37,7,excavations3,,,,bloqueado
+CAND-E9,casual,37,7,excavations4,,,,bloqueado
+CAND-E9,casual,37,7,excavations5,,,,bloqueado
+CAND-E9,casual,37,7,binoculars,6,,,requisitos o saldo
+CAND-E9,casual,37,7,brass_compass,6,,,requisitos o saldo
+CAND-E9,casual,37,7,sturdy_pack,6,,,requisitos o saldo
+CAND-E9,casual,37,7,field_hat,6,,,requisitos o saldo
+CAND-E9,casual,37,7,feather_cap,6,,,requisitos o saldo
+CAND-E9,casual,37,7,rain_hood,6,,,requisitos o saldo
+CAND-E9,casual,37,7,amulet,6,,,requisitos o saldo
+CAND-E9,casual,37,7,amber_charm,6,,,requisitos o saldo
+CAND-E9,casual,37,7,shell_necklace,6,6,,asequible sin prioridad
+CAND-E9,casual,37,7,field_telescope,6,,,requisitos o saldo
+CAND-E9,casual,37,7,scholar_hat,6,,,requisitos o saldo
+CAND-E9,casual,37,7,museum_medallion,6,,,requisitos o saldo
+CAND-E9,casual,37,7,naturalist_vest,6,,,requisitos o saldo
+CAND-E9,casual,37,7,exploration_jacket,6,,,requisitos o saldo
+CAND-E9,casual,37,7,advanced_expedition_coat,6,,,requisitos o saldo
+CAND-E9,casual,37,7,waterproof_coat,6,,,requisitos o saldo
 CAND-E9,casual,41,14,metodo_1,1,1,1,adquirido
 CAND-E9,casual,41,14,capacitacion_1,1,2,2,adquirido
 CAND-E9,casual,41,14,novato,1,1,1,adquirido
@@ -1241,6 +1379,420 @@ CAND-E9,casual,41,7,naturalist_vest,5,,,requisitos o saldo
 CAND-E9,casual,41,7,exploration_jacket,5,,,requisitos o saldo
 CAND-E9,casual,41,7,advanced_expedition_coat,5,,,requisitos o saldo
 CAND-E9,casual,41,7,waterproof_coat,5,,,requisitos o saldo
+CAND-E9,casual,43,7,metodo_1,1,1,1,adquirido
+CAND-E9,casual,43,7,capacitacion_1,1,2,2,adquirido
+CAND-E9,casual,43,7,novato,1,1,1,adquirido
+CAND-E9,casual,43,7,astillero,2,2,3,adquirido
+CAND-E9,casual,43,7,cuaderno_1,1,1,4,adquirido
+CAND-E9,casual,43,7,rutas_1,3,3,3,adquirido
+CAND-E9,casual,43,7,prismaticos_1,1,1,5,adquirido
+CAND-E9,casual,43,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,casual,43,7,metodo_2,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,n_auxiliar_0,,,,bloqueado
+CAND-E9,casual,43,7,asia_1,,,,bloqueado
+CAND-E9,casual,43,7,n_cart_as,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,censo_campo_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,n_equip_1,,,,bloqueado
+CAND-E9,casual,43,7,casco_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,n_taller_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,masto_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,gabinete_1,,,,bloqueado
+CAND-E9,casual,43,7,n_museo_1,,,,bloqueado
+CAND-E9,casual,43,7,n_metodo_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,rutas_2,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,prismaticos_2,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,ornito_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,paleontologia_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,grupos_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,sociedad_1,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,sociedad_2,,,,bloqueado
+CAND-E9,casual,43,7,metodo_3,,,,bloqueado
+CAND-E9,casual,43,7,capacitacion_2,,,,bloqueado
+CAND-E9,casual,43,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,casual,43,7,africa_1,,,,bloqueado
+CAND-E9,casual,43,7,n_cart_af,,,,bloqueado
+CAND-E9,casual,43,7,n_caravana_1,,,,bloqueado
+CAND-E9,casual,43,7,n_equip_2,,,,bloqueado
+CAND-E9,casual,43,7,etologia_1,,,,bloqueado
+CAND-E9,casual,43,7,n_conducta_1,,,,bloqueado
+CAND-E9,casual,43,7,n_herbario_1,,,,bloqueado
+CAND-E9,casual,43,7,flota_1,,,,bloqueado
+CAND-E9,casual,43,7,n_logistica_1,,,,bloqueado
+CAND-E9,casual,43,7,economia_museo_1,,,,bloqueado
+CAND-E9,casual,43,7,n_paleo_cons,,,,bloqueado
+CAND-E9,casual,43,7,grupos_2,,,,bloqueado
+CAND-E9,casual,43,7,fondos_x10,,,,bloqueado
+CAND-E9,casual,43,7,metodo_4,,,,bloqueado
+CAND-E9,casual,43,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,casual,43,7,norteamerica_1,,,,bloqueado
+CAND-E9,casual,43,7,censo_campo_2,,,,bloqueado
+CAND-E9,casual,43,7,n_equip_3,,,,bloqueado
+CAND-E9,casual,43,7,etologia_2,,,,bloqueado
+CAND-E9,casual,43,7,herpeto_1,,,,bloqueado
+CAND-E9,casual,43,7,masto_2,,,,bloqueado
+CAND-E9,casual,43,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,casual,43,7,n_turnos_1,,,,bloqueado
+CAND-E9,casual,43,7,grupos_3,,,,bloqueado
+CAND-E9,casual,43,7,n_prosp_1,,,,bloqueado
+CAND-E9,casual,43,7,n_prosp_2,,,,bloqueado
+CAND-E9,casual,43,7,relictos_1,,,,bloqueado
+CAND-E9,casual,43,7,relictos_2,,,,bloqueado
+CAND-E9,casual,43,7,fondos_x100,,,,bloqueado
+CAND-E9,casual,43,7,grupos_auto_1,,,,bloqueado
+CAND-E9,casual,43,7,metodo_5,,,,bloqueado
+CAND-E9,casual,43,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,casual,43,7,n_cart_sa,,,,bloqueado
+CAND-E9,casual,43,7,sudamerica_1,,,,bloqueado
+CAND-E9,casual,43,7,n_equip_4,,,,bloqueado
+CAND-E9,casual,43,7,n_series_1,,,,bloqueado
+CAND-E9,casual,43,7,excavaciones_1,,,,bloqueado
+CAND-E9,casual,43,7,n_montaje_na,,,,bloqueado
+CAND-E9,casual,43,7,paleontologia_2,,,,bloqueado
+CAND-E9,casual,43,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,casual,43,7,censo_auto_1,,,,bloqueado
+CAND-E9,casual,43,7,metodo_6,,,,bloqueado
+CAND-E9,casual,43,7,n_cart_oc,,,,bloqueado
+CAND-E9,casual,43,7,oceania_1,,,,bloqueado
+CAND-E9,casual,43,7,herpeto_2,,,,bloqueado
+CAND-E9,casual,43,7,ornito_2,,,,bloqueado
+CAND-E9,casual,43,7,paleontologia_3,,,,bloqueado
+CAND-E9,casual,43,7,n_prosp_3,,,,bloqueado
+CAND-E9,casual,43,7,n_cart_po,,,,bloqueado
+CAND-E9,casual,43,7,n_exp_oc,,,,bloqueado
+CAND-E9,casual,43,7,n_isla_1,,,,bloqueado
+CAND-E9,casual,43,7,polos_1,,,,bloqueado
+CAND-E9,casual,43,7,ictio_1,,,,bloqueado
+CAND-E9,casual,43,7,n_polo_equip,,,,bloqueado
+CAND-E9,casual,43,7,n_hielo_1,,,,bloqueado
+CAND-E9,casual,43,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,casual,43,7,ictio_2,,,,bloqueado
+CAND-E9,casual,43,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,casual,43,7,n_ocean_1,,,,bloqueado
+CAND-E9,casual,43,7,fondos_x1000,,,,bloqueado
+CAND-E9,casual,43,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,casual,43,7,n_dragado_1,,,,bloqueado
+CAND-E9,casual,43,7,n_hadal_1,,,,bloqueado
+CAND-E9,casual,43,7,n_registro,,,,bloqueado
+CAND-E9,casual,43,7,d4_campanas,7,7,,asequible sin prioridad
+CAND-E9,casual,43,7,d4_largo,,,,bloqueado
+CAND-E9,casual,43,7,d4_gran,,,,bloqueado
+CAND-E9,casual,43,7,shipyard1,3,3,3,inicial
+CAND-E9,casual,43,7,shipyard2,7,,,requisitos o saldo
+CAND-E9,casual,43,7,shipyard3,,,,bloqueado
+CAND-E9,casual,43,7,shipyard4,,,,bloqueado
+CAND-E9,casual,43,7,shipyard5,,,,bloqueado
+CAND-E9,casual,43,7,caravan1,7,7,7,inicial
+CAND-E9,casual,43,7,caravan2,,,,bloqueado
+CAND-E9,casual,43,7,caravan3,,,,bloqueado
+CAND-E9,casual,43,7,caravan4,,,,bloqueado
+CAND-E9,casual,43,7,caravan5,,,,bloqueado
+CAND-E9,casual,43,7,workshop1,7,7,7,inicial
+CAND-E9,casual,43,7,workshop2,7,,,requisitos o saldo
+CAND-E9,casual,43,7,workshop3,,,,bloqueado
+CAND-E9,casual,43,7,workshop4,,,,bloqueado
+CAND-E9,casual,43,7,workshop5,,,,bloqueado
+CAND-E9,casual,43,7,surveys1,,,,bloqueado
+CAND-E9,casual,43,7,surveys2,,,,bloqueado
+CAND-E9,casual,43,7,surveys3,,,,bloqueado
+CAND-E9,casual,43,7,surveys4,,,,bloqueado
+CAND-E9,casual,43,7,surveys5,,,,bloqueado
+CAND-E9,casual,43,7,excavations1,,,,bloqueado
+CAND-E9,casual,43,7,excavations2,,,,bloqueado
+CAND-E9,casual,43,7,excavations3,,,,bloqueado
+CAND-E9,casual,43,7,excavations4,,,,bloqueado
+CAND-E9,casual,43,7,excavations5,,,,bloqueado
+CAND-E9,casual,43,7,binoculars,7,,,requisitos o saldo
+CAND-E9,casual,43,7,brass_compass,7,,,requisitos o saldo
+CAND-E9,casual,43,7,sturdy_pack,7,,,requisitos o saldo
+CAND-E9,casual,43,7,field_hat,7,,,requisitos o saldo
+CAND-E9,casual,43,7,feather_cap,7,,,requisitos o saldo
+CAND-E9,casual,43,7,rain_hood,7,,,requisitos o saldo
+CAND-E9,casual,43,7,amulet,7,,,requisitos o saldo
+CAND-E9,casual,43,7,amber_charm,7,,,requisitos o saldo
+CAND-E9,casual,43,7,shell_necklace,7,,,requisitos o saldo
+CAND-E9,casual,43,7,field_telescope,7,,,requisitos o saldo
+CAND-E9,casual,43,7,scholar_hat,7,,,requisitos o saldo
+CAND-E9,casual,43,7,museum_medallion,7,,,requisitos o saldo
+CAND-E9,casual,43,7,naturalist_vest,7,,,requisitos o saldo
+CAND-E9,casual,43,7,exploration_jacket,7,,,requisitos o saldo
+CAND-E9,casual,43,7,advanced_expedition_coat,7,,,requisitos o saldo
+CAND-E9,casual,43,7,waterproof_coat,7,,,requisitos o saldo
+CAND-E9,casual,47,7,metodo_1,1,2,5,adquirido
+CAND-E9,casual,47,7,capacitacion_1,1,2,2,adquirido
+CAND-E9,casual,47,7,novato,1,1,1,adquirido
+CAND-E9,casual,47,7,astillero,2,2,2,adquirido
+CAND-E9,casual,47,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,casual,47,7,rutas_1,2,2,5,adquirido
+CAND-E9,casual,47,7,prismaticos_1,1,1,5,adquirido
+CAND-E9,casual,47,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,casual,47,7,metodo_2,,,,bloqueado
+CAND-E9,casual,47,7,n_auxiliar_0,,,,bloqueado
+CAND-E9,casual,47,7,asia_1,,,,bloqueado
+CAND-E9,casual,47,7,n_cart_as,,,,bloqueado
+CAND-E9,casual,47,7,censo_campo_1,,,,bloqueado
+CAND-E9,casual,47,7,n_equip_1,,,,bloqueado
+CAND-E9,casual,47,7,casco_1,,,,bloqueado
+CAND-E9,casual,47,7,n_taller_1,,,,bloqueado
+CAND-E9,casual,47,7,masto_1,,,,bloqueado
+CAND-E9,casual,47,7,gabinete_1,,,,bloqueado
+CAND-E9,casual,47,7,n_museo_1,,,,bloqueado
+CAND-E9,casual,47,7,n_metodo_1,,,,bloqueado
+CAND-E9,casual,47,7,rutas_2,,,,bloqueado
+CAND-E9,casual,47,7,prismaticos_2,,,,bloqueado
+CAND-E9,casual,47,7,ornito_1,,,,bloqueado
+CAND-E9,casual,47,7,paleontologia_1,,,,bloqueado
+CAND-E9,casual,47,7,grupos_1,,,,bloqueado
+CAND-E9,casual,47,7,sociedad_1,,,,bloqueado
+CAND-E9,casual,47,7,sociedad_2,,,,bloqueado
+CAND-E9,casual,47,7,metodo_3,,,,bloqueado
+CAND-E9,casual,47,7,capacitacion_2,,,,bloqueado
+CAND-E9,casual,47,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,casual,47,7,africa_1,,,,bloqueado
+CAND-E9,casual,47,7,n_cart_af,,,,bloqueado
+CAND-E9,casual,47,7,n_caravana_1,,,,bloqueado
+CAND-E9,casual,47,7,n_equip_2,,,,bloqueado
+CAND-E9,casual,47,7,etologia_1,,,,bloqueado
+CAND-E9,casual,47,7,n_conducta_1,,,,bloqueado
+CAND-E9,casual,47,7,n_herbario_1,,,,bloqueado
+CAND-E9,casual,47,7,flota_1,,,,bloqueado
+CAND-E9,casual,47,7,n_logistica_1,,,,bloqueado
+CAND-E9,casual,47,7,economia_museo_1,,,,bloqueado
+CAND-E9,casual,47,7,n_paleo_cons,,,,bloqueado
+CAND-E9,casual,47,7,grupos_2,,,,bloqueado
+CAND-E9,casual,47,7,fondos_x10,,,,bloqueado
+CAND-E9,casual,47,7,metodo_4,,,,bloqueado
+CAND-E9,casual,47,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,casual,47,7,norteamerica_1,,,,bloqueado
+CAND-E9,casual,47,7,censo_campo_2,,,,bloqueado
+CAND-E9,casual,47,7,n_equip_3,,,,bloqueado
+CAND-E9,casual,47,7,etologia_2,,,,bloqueado
+CAND-E9,casual,47,7,herpeto_1,,,,bloqueado
+CAND-E9,casual,47,7,masto_2,,,,bloqueado
+CAND-E9,casual,47,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,casual,47,7,n_turnos_1,,,,bloqueado
+CAND-E9,casual,47,7,grupos_3,,,,bloqueado
+CAND-E9,casual,47,7,n_prosp_1,,,,bloqueado
+CAND-E9,casual,47,7,n_prosp_2,,,,bloqueado
+CAND-E9,casual,47,7,relictos_1,,,,bloqueado
+CAND-E9,casual,47,7,relictos_2,,,,bloqueado
+CAND-E9,casual,47,7,fondos_x100,,,,bloqueado
+CAND-E9,casual,47,7,grupos_auto_1,,,,bloqueado
+CAND-E9,casual,47,7,metodo_5,,,,bloqueado
+CAND-E9,casual,47,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,casual,47,7,n_cart_sa,,,,bloqueado
+CAND-E9,casual,47,7,sudamerica_1,,,,bloqueado
+CAND-E9,casual,47,7,n_equip_4,,,,bloqueado
+CAND-E9,casual,47,7,n_series_1,,,,bloqueado
+CAND-E9,casual,47,7,excavaciones_1,,,,bloqueado
+CAND-E9,casual,47,7,n_montaje_na,,,,bloqueado
+CAND-E9,casual,47,7,paleontologia_2,,,,bloqueado
+CAND-E9,casual,47,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,casual,47,7,censo_auto_1,,,,bloqueado
+CAND-E9,casual,47,7,metodo_6,,,,bloqueado
+CAND-E9,casual,47,7,n_cart_oc,,,,bloqueado
+CAND-E9,casual,47,7,oceania_1,,,,bloqueado
+CAND-E9,casual,47,7,herpeto_2,,,,bloqueado
+CAND-E9,casual,47,7,ornito_2,,,,bloqueado
+CAND-E9,casual,47,7,paleontologia_3,,,,bloqueado
+CAND-E9,casual,47,7,n_prosp_3,,,,bloqueado
+CAND-E9,casual,47,7,n_cart_po,,,,bloqueado
+CAND-E9,casual,47,7,n_exp_oc,,,,bloqueado
+CAND-E9,casual,47,7,n_isla_1,,,,bloqueado
+CAND-E9,casual,47,7,polos_1,,,,bloqueado
+CAND-E9,casual,47,7,ictio_1,,,,bloqueado
+CAND-E9,casual,47,7,n_polo_equip,,,,bloqueado
+CAND-E9,casual,47,7,n_hielo_1,,,,bloqueado
+CAND-E9,casual,47,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,casual,47,7,ictio_2,,,,bloqueado
+CAND-E9,casual,47,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,casual,47,7,n_ocean_1,,,,bloqueado
+CAND-E9,casual,47,7,fondos_x1000,,,,bloqueado
+CAND-E9,casual,47,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,casual,47,7,n_dragado_1,,,,bloqueado
+CAND-E9,casual,47,7,n_hadal_1,,,,bloqueado
+CAND-E9,casual,47,7,n_registro,,,,bloqueado
+CAND-E9,casual,47,7,d4_campanas,,,,bloqueado
+CAND-E9,casual,47,7,d4_largo,,,,bloqueado
+CAND-E9,casual,47,7,d4_gran,,,,bloqueado
+CAND-E9,casual,47,7,shipyard1,2,2,2,inicial
+CAND-E9,casual,47,7,shipyard2,,,,bloqueado
+CAND-E9,casual,47,7,shipyard3,,,,bloqueado
+CAND-E9,casual,47,7,shipyard4,,,,bloqueado
+CAND-E9,casual,47,7,shipyard5,,,,bloqueado
+CAND-E9,casual,47,7,caravan1,,,,bloqueado
+CAND-E9,casual,47,7,caravan2,,,,bloqueado
+CAND-E9,casual,47,7,caravan3,,,,bloqueado
+CAND-E9,casual,47,7,caravan4,,,,bloqueado
+CAND-E9,casual,47,7,caravan5,,,,bloqueado
+CAND-E9,casual,47,7,workshop1,,,,bloqueado
+CAND-E9,casual,47,7,workshop2,,,,bloqueado
+CAND-E9,casual,47,7,workshop3,,,,bloqueado
+CAND-E9,casual,47,7,workshop4,,,,bloqueado
+CAND-E9,casual,47,7,workshop5,,,,bloqueado
+CAND-E9,casual,47,7,surveys1,,,,bloqueado
+CAND-E9,casual,47,7,surveys2,,,,bloqueado
+CAND-E9,casual,47,7,surveys3,,,,bloqueado
+CAND-E9,casual,47,7,surveys4,,,,bloqueado
+CAND-E9,casual,47,7,surveys5,,,,bloqueado
+CAND-E9,casual,47,7,excavations1,,,,bloqueado
+CAND-E9,casual,47,7,excavations2,,,,bloqueado
+CAND-E9,casual,47,7,excavations3,,,,bloqueado
+CAND-E9,casual,47,7,excavations4,,,,bloqueado
+CAND-E9,casual,47,7,excavations5,,,,bloqueado
+CAND-E9,casual,47,7,binoculars,,,,bloqueado
+CAND-E9,casual,47,7,brass_compass,,,,bloqueado
+CAND-E9,casual,47,7,sturdy_pack,,,,bloqueado
+CAND-E9,casual,47,7,field_hat,,,,bloqueado
+CAND-E9,casual,47,7,feather_cap,,,,bloqueado
+CAND-E9,casual,47,7,rain_hood,,,,bloqueado
+CAND-E9,casual,47,7,amulet,,,,bloqueado
+CAND-E9,casual,47,7,amber_charm,,,,bloqueado
+CAND-E9,casual,47,7,shell_necklace,,,,bloqueado
+CAND-E9,casual,47,7,field_telescope,,,,bloqueado
+CAND-E9,casual,47,7,scholar_hat,,,,bloqueado
+CAND-E9,casual,47,7,museum_medallion,,,,bloqueado
+CAND-E9,casual,47,7,naturalist_vest,,,,bloqueado
+CAND-E9,casual,47,7,exploration_jacket,,,,bloqueado
+CAND-E9,casual,47,7,advanced_expedition_coat,,,,bloqueado
+CAND-E9,casual,47,7,waterproof_coat,,,,bloqueado
+CAND-E9,casual,53,7,metodo_1,1,2,2,adquirido
+CAND-E9,casual,53,7,capacitacion_1,1,2,2,adquirido
+CAND-E9,casual,53,7,novato,1,1,1,adquirido
+CAND-E9,casual,53,7,astillero,2,2,2,adquirido
+CAND-E9,casual,53,7,cuaderno_1,1,1,3,adquirido
+CAND-E9,casual,53,7,rutas_1,2,2,2,adquirido
+CAND-E9,casual,53,7,prismaticos_1,1,1,5,adquirido
+CAND-E9,casual,53,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,casual,53,7,metodo_2,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,n_auxiliar_0,,,,bloqueado
+CAND-E9,casual,53,7,asia_1,6,,,requisitos o saldo
+CAND-E9,casual,53,7,n_cart_as,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,censo_campo_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,n_equip_1,,,,bloqueado
+CAND-E9,casual,53,7,casco_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,n_taller_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,masto_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,gabinete_1,,,,bloqueado
+CAND-E9,casual,53,7,n_museo_1,,,,bloqueado
+CAND-E9,casual,53,7,n_metodo_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,rutas_2,6,6,6,adquirido
+CAND-E9,casual,53,7,prismaticos_2,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,ornito_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,paleontologia_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,grupos_1,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,sociedad_1,6,6,7,adquirido
+CAND-E9,casual,53,7,sociedad_2,,,,bloqueado
+CAND-E9,casual,53,7,metodo_3,,,,bloqueado
+CAND-E9,casual,53,7,capacitacion_2,,,,bloqueado
+CAND-E9,casual,53,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,casual,53,7,africa_1,,,,bloqueado
+CAND-E9,casual,53,7,n_cart_af,,,,bloqueado
+CAND-E9,casual,53,7,n_caravana_1,,,,bloqueado
+CAND-E9,casual,53,7,n_equip_2,,,,bloqueado
+CAND-E9,casual,53,7,etologia_1,,,,bloqueado
+CAND-E9,casual,53,7,n_conducta_1,,,,bloqueado
+CAND-E9,casual,53,7,n_herbario_1,,,,bloqueado
+CAND-E9,casual,53,7,flota_1,,,,bloqueado
+CAND-E9,casual,53,7,n_logistica_1,,,,bloqueado
+CAND-E9,casual,53,7,economia_museo_1,,,,bloqueado
+CAND-E9,casual,53,7,n_paleo_cons,,,,bloqueado
+CAND-E9,casual,53,7,grupos_2,,,,bloqueado
+CAND-E9,casual,53,7,fondos_x10,,,,bloqueado
+CAND-E9,casual,53,7,metodo_4,,,,bloqueado
+CAND-E9,casual,53,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,casual,53,7,norteamerica_1,,,,bloqueado
+CAND-E9,casual,53,7,censo_campo_2,,,,bloqueado
+CAND-E9,casual,53,7,n_equip_3,,,,bloqueado
+CAND-E9,casual,53,7,etologia_2,,,,bloqueado
+CAND-E9,casual,53,7,herpeto_1,,,,bloqueado
+CAND-E9,casual,53,7,masto_2,,,,bloqueado
+CAND-E9,casual,53,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,casual,53,7,n_turnos_1,,,,bloqueado
+CAND-E9,casual,53,7,grupos_3,,,,bloqueado
+CAND-E9,casual,53,7,n_prosp_1,,,,bloqueado
+CAND-E9,casual,53,7,n_prosp_2,,,,bloqueado
+CAND-E9,casual,53,7,relictos_1,,,,bloqueado
+CAND-E9,casual,53,7,relictos_2,,,,bloqueado
+CAND-E9,casual,53,7,fondos_x100,,,,bloqueado
+CAND-E9,casual,53,7,grupos_auto_1,,,,bloqueado
+CAND-E9,casual,53,7,metodo_5,,,,bloqueado
+CAND-E9,casual,53,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,casual,53,7,n_cart_sa,,,,bloqueado
+CAND-E9,casual,53,7,sudamerica_1,,,,bloqueado
+CAND-E9,casual,53,7,n_equip_4,,,,bloqueado
+CAND-E9,casual,53,7,n_series_1,,,,bloqueado
+CAND-E9,casual,53,7,excavaciones_1,,,,bloqueado
+CAND-E9,casual,53,7,n_montaje_na,,,,bloqueado
+CAND-E9,casual,53,7,paleontologia_2,,,,bloqueado
+CAND-E9,casual,53,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,casual,53,7,censo_auto_1,,,,bloqueado
+CAND-E9,casual,53,7,metodo_6,,,,bloqueado
+CAND-E9,casual,53,7,n_cart_oc,,,,bloqueado
+CAND-E9,casual,53,7,oceania_1,,,,bloqueado
+CAND-E9,casual,53,7,herpeto_2,,,,bloqueado
+CAND-E9,casual,53,7,ornito_2,,,,bloqueado
+CAND-E9,casual,53,7,paleontologia_3,,,,bloqueado
+CAND-E9,casual,53,7,n_prosp_3,,,,bloqueado
+CAND-E9,casual,53,7,n_cart_po,,,,bloqueado
+CAND-E9,casual,53,7,n_exp_oc,,,,bloqueado
+CAND-E9,casual,53,7,n_isla_1,,,,bloqueado
+CAND-E9,casual,53,7,polos_1,,,,bloqueado
+CAND-E9,casual,53,7,ictio_1,,,,bloqueado
+CAND-E9,casual,53,7,n_polo_equip,,,,bloqueado
+CAND-E9,casual,53,7,n_hielo_1,,,,bloqueado
+CAND-E9,casual,53,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,casual,53,7,ictio_2,,,,bloqueado
+CAND-E9,casual,53,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,casual,53,7,n_ocean_1,,,,bloqueado
+CAND-E9,casual,53,7,fondos_x1000,,,,bloqueado
+CAND-E9,casual,53,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,casual,53,7,n_dragado_1,,,,bloqueado
+CAND-E9,casual,53,7,n_hadal_1,,,,bloqueado
+CAND-E9,casual,53,7,n_registro,,,,bloqueado
+CAND-E9,casual,53,7,d4_campanas,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,d4_largo,,,,bloqueado
+CAND-E9,casual,53,7,d4_gran,,,,bloqueado
+CAND-E9,casual,53,7,shipyard1,2,2,2,inicial
+CAND-E9,casual,53,7,shipyard2,6,7,,asequible sin prioridad
+CAND-E9,casual,53,7,shipyard3,,,,bloqueado
+CAND-E9,casual,53,7,shipyard4,,,,bloqueado
+CAND-E9,casual,53,7,shipyard5,,,,bloqueado
+CAND-E9,casual,53,7,caravan1,6,6,6,inicial
+CAND-E9,casual,53,7,caravan2,,,,bloqueado
+CAND-E9,casual,53,7,caravan3,,,,bloqueado
+CAND-E9,casual,53,7,caravan4,,,,bloqueado
+CAND-E9,casual,53,7,caravan5,,,,bloqueado
+CAND-E9,casual,53,7,workshop1,6,6,6,inicial
+CAND-E9,casual,53,7,workshop2,6,7,,asequible sin prioridad
+CAND-E9,casual,53,7,workshop3,,,,bloqueado
+CAND-E9,casual,53,7,workshop4,,,,bloqueado
+CAND-E9,casual,53,7,workshop5,,,,bloqueado
+CAND-E9,casual,53,7,surveys1,,,,bloqueado
+CAND-E9,casual,53,7,surveys2,,,,bloqueado
+CAND-E9,casual,53,7,surveys3,,,,bloqueado
+CAND-E9,casual,53,7,surveys4,,,,bloqueado
+CAND-E9,casual,53,7,surveys5,,,,bloqueado
+CAND-E9,casual,53,7,excavations1,,,,bloqueado
+CAND-E9,casual,53,7,excavations2,,,,bloqueado
+CAND-E9,casual,53,7,excavations3,,,,bloqueado
+CAND-E9,casual,53,7,excavations4,,,,bloqueado
+CAND-E9,casual,53,7,excavations5,,,,bloqueado
+CAND-E9,casual,53,7,binoculars,6,,,requisitos o saldo
+CAND-E9,casual,53,7,brass_compass,6,,,requisitos o saldo
+CAND-E9,casual,53,7,sturdy_pack,6,,,requisitos o saldo
+CAND-E9,casual,53,7,field_hat,6,7,,asequible sin prioridad
+CAND-E9,casual,53,7,feather_cap,6,,,requisitos o saldo
+CAND-E9,casual,53,7,rain_hood,6,6,,asequible sin prioridad
+CAND-E9,casual,53,7,amulet,6,,,requisitos o saldo
+CAND-E9,casual,53,7,amber_charm,6,,,requisitos o saldo
+CAND-E9,casual,53,7,shell_necklace,6,,,requisitos o saldo
+CAND-E9,casual,53,7,field_telescope,6,,,requisitos o saldo
+CAND-E9,casual,53,7,scholar_hat,6,,,requisitos o saldo
+CAND-E9,casual,53,7,museum_medallion,6,,,requisitos o saldo
+CAND-E9,casual,53,7,naturalist_vest,6,,,requisitos o saldo
+CAND-E9,casual,53,7,exploration_jacket,6,,,requisitos o saldo
+CAND-E9,casual,53,7,advanced_expedition_coat,6,,,requisitos o saldo
+CAND-E9,casual,53,7,waterproof_coat,6,,,requisitos o saldo
 CAND-E9,intensivo,29,14,metodo_1,1,1,1,adquirido
 CAND-E9,intensivo,29,14,capacitacion_1,1,1,1,adquirido
 CAND-E9,intensivo,29,14,novato,1,1,1,adquirido
@@ -1793,6 +2345,144 @@ CAND-E9,intensivo,31,14,naturalist_vest,2,7,7,adquirido
 CAND-E9,intensivo,31,14,exploration_jacket,2,,,requisitos o saldo
 CAND-E9,intensivo,31,14,advanced_expedition_coat,2,,,requisitos o saldo
 CAND-E9,intensivo,31,14,waterproof_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,31,30,metodo_1,1,1,1,adquirido
+CAND-E9,intensivo,31,30,capacitacion_1,1,1,1,adquirido
+CAND-E9,intensivo,31,30,novato,1,1,1,adquirido
+CAND-E9,intensivo,31,30,astillero,1,1,1,adquirido
+CAND-E9,intensivo,31,30,cuaderno_1,1,1,1,adquirido
+CAND-E9,intensivo,31,30,rutas_1,1,1,1,adquirido
+CAND-E9,intensivo,31,30,prismaticos_1,1,1,1,adquirido
+CAND-E9,intensivo,31,30,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,intensivo,31,30,metodo_2,2,2,2,adquirido
+CAND-E9,intensivo,31,30,n_auxiliar_0,2,2,4,adquirido
+CAND-E9,intensivo,31,30,asia_1,2,4,4,adquirido
+CAND-E9,intensivo,31,30,n_cart_as,2,2,,asequible sin prioridad
+CAND-E9,intensivo,31,30,censo_campo_1,2,2,6,adquirido
+CAND-E9,intensivo,31,30,n_equip_1,7,7,7,adquirido
+CAND-E9,intensivo,31,30,casco_1,2,2,3,adquirido
+CAND-E9,intensivo,31,30,n_taller_1,2,2,7,adquirido
+CAND-E9,intensivo,31,30,masto_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,31,30,gabinete_1,2,2,3,adquirido
+CAND-E9,intensivo,31,30,n_museo_1,3,3,8,adquirido
+CAND-E9,intensivo,31,30,n_metodo_1,2,2,8,adquirido
+CAND-E9,intensivo,31,30,rutas_2,2,2,2,adquirido
+CAND-E9,intensivo,31,30,prismaticos_2,2,2,6,adquirido
+CAND-E9,intensivo,31,30,ornito_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,31,30,paleontologia_1,2,2,7,adquirido
+CAND-E9,intensivo,31,30,grupos_1,2,2,7,adquirido
+CAND-E9,intensivo,31,30,sociedad_1,2,2,2,adquirido
+CAND-E9,intensivo,31,30,sociedad_2,2,2,,asequible sin prioridad
+CAND-E9,intensivo,31,30,metodo_3,4,4,4,adquirido
+CAND-E9,intensivo,31,30,capacitacion_2,4,4,4,adquirido
+CAND-E9,intensivo,31,30,n_auxiliar_1,4,4,5,adquirido
+CAND-E9,intensivo,31,30,africa_1,4,5,5,adquirido
+CAND-E9,intensivo,31,30,n_cart_af,8,8,,asequible sin prioridad
+CAND-E9,intensivo,31,30,n_caravana_1,4,4,8,adquirido
+CAND-E9,intensivo,31,30,n_equip_2,7,7,8,adquirido
+CAND-E9,intensivo,31,30,etologia_1,4,4,7,adquirido
+CAND-E9,intensivo,31,30,n_conducta_1,7,7,8,adquirido
+CAND-E9,intensivo,31,30,n_herbario_1,4,4,,requisitos o saldo
+CAND-E9,intensivo,31,30,flota_1,4,4,4,adquirido
+CAND-E9,intensivo,31,30,n_logistica_1,7,7,8,adquirido
+CAND-E9,intensivo,31,30,economia_museo_1,4,4,4,adquirido
+CAND-E9,intensivo,31,30,n_paleo_cons,7,7,9,adquirido
+CAND-E9,intensivo,31,30,grupos_2,7,7,7,adquirido
+CAND-E9,intensivo,31,30,fondos_x10,,,,bloqueado
+CAND-E9,intensivo,31,30,metodo_4,22,22,,asequible sin prioridad
+CAND-E9,intensivo,31,30,n_auxiliar_2,22,22,22,adquirido
+CAND-E9,intensivo,31,30,norteamerica_1,22,26,26,adquirido
+CAND-E9,intensivo,31,30,censo_campo_2,22,22,,requisitos o saldo
+CAND-E9,intensivo,31,30,n_equip_3,22,22,23,adquirido
+CAND-E9,intensivo,31,30,etologia_2,22,22,22,adquirido
+CAND-E9,intensivo,31,30,herpeto_1,22,22,,asequible sin prioridad
+CAND-E9,intensivo,31,30,masto_2,,,,bloqueado
+CAND-E9,intensivo,31,30,nuevo_mundo_1,22,22,22,adquirido
+CAND-E9,intensivo,31,30,n_turnos_1,22,22,22,adquirido
+CAND-E9,intensivo,31,30,grupos_3,22,22,22,adquirido
+CAND-E9,intensivo,31,30,n_prosp_1,22,22,23,adquirido
+CAND-E9,intensivo,31,30,n_prosp_2,23,23,,requisitos o saldo
+CAND-E9,intensivo,31,30,relictos_1,22,22,,asequible sin prioridad
+CAND-E9,intensivo,31,30,relictos_2,,,,bloqueado
+CAND-E9,intensivo,31,30,fondos_x100,,,,bloqueado
+CAND-E9,intensivo,31,30,grupos_auto_1,,,,bloqueado
+CAND-E9,intensivo,31,30,metodo_5,,,,bloqueado
+CAND-E9,intensivo,31,30,n_auxiliar_3,,,,bloqueado
+CAND-E9,intensivo,31,30,n_cart_sa,,,,bloqueado
+CAND-E9,intensivo,31,30,sudamerica_1,,,,bloqueado
+CAND-E9,intensivo,31,30,n_equip_4,,,,bloqueado
+CAND-E9,intensivo,31,30,n_series_1,,,,bloqueado
+CAND-E9,intensivo,31,30,excavaciones_1,,,,bloqueado
+CAND-E9,intensivo,31,30,n_montaje_na,,,,bloqueado
+CAND-E9,intensivo,31,30,paleontologia_2,,,,bloqueado
+CAND-E9,intensivo,31,30,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,intensivo,31,30,censo_auto_1,,,,bloqueado
+CAND-E9,intensivo,31,30,metodo_6,,,,bloqueado
+CAND-E9,intensivo,31,30,n_cart_oc,,,,bloqueado
+CAND-E9,intensivo,31,30,oceania_1,,,,bloqueado
+CAND-E9,intensivo,31,30,herpeto_2,,,,bloqueado
+CAND-E9,intensivo,31,30,ornito_2,,,,bloqueado
+CAND-E9,intensivo,31,30,paleontologia_3,,,,bloqueado
+CAND-E9,intensivo,31,30,n_prosp_3,,,,bloqueado
+CAND-E9,intensivo,31,30,n_cart_po,,,,bloqueado
+CAND-E9,intensivo,31,30,n_exp_oc,,,,bloqueado
+CAND-E9,intensivo,31,30,n_isla_1,,,,bloqueado
+CAND-E9,intensivo,31,30,polos_1,,,,bloqueado
+CAND-E9,intensivo,31,30,ictio_1,,,,bloqueado
+CAND-E9,intensivo,31,30,n_polo_equip,,,,bloqueado
+CAND-E9,intensivo,31,30,n_hielo_1,,,,bloqueado
+CAND-E9,intensivo,31,30,mares_superficiales_1,,,,bloqueado
+CAND-E9,intensivo,31,30,ictio_2,,,,bloqueado
+CAND-E9,intensivo,31,30,exploracion_profunda_1,,,,bloqueado
+CAND-E9,intensivo,31,30,n_ocean_1,,,,bloqueado
+CAND-E9,intensivo,31,30,fondos_x1000,,,,bloqueado
+CAND-E9,intensivo,31,30,exploracion_abisal_1,,,,bloqueado
+CAND-E9,intensivo,31,30,n_dragado_1,,,,bloqueado
+CAND-E9,intensivo,31,30,n_hadal_1,,,,bloqueado
+CAND-E9,intensivo,31,30,n_registro,,,,bloqueado
+CAND-E9,intensivo,31,30,d4_campanas,2,2,7,adquirido
+CAND-E9,intensivo,31,30,d4_largo,,,,bloqueado
+CAND-E9,intensivo,31,30,d4_gran,,,,bloqueado
+CAND-E9,intensivo,31,30,shipyard1,1,1,1,inicial
+CAND-E9,intensivo,31,30,shipyard2,2,3,3,adquirido
+CAND-E9,intensivo,31,30,shipyard3,4,4,5,adquirido
+CAND-E9,intensivo,31,30,shipyard4,22,22,27,adquirido
+CAND-E9,intensivo,31,30,shipyard5,,,,bloqueado
+CAND-E9,intensivo,31,30,caravan1,2,2,2,inicial
+CAND-E9,intensivo,31,30,caravan2,4,4,4,adquirido
+CAND-E9,intensivo,31,30,caravan3,4,4,6,adquirido
+CAND-E9,intensivo,31,30,caravan4,22,27,,requisitos o saldo
+CAND-E9,intensivo,31,30,caravan5,,,,bloqueado
+CAND-E9,intensivo,31,30,workshop1,2,2,2,inicial
+CAND-E9,intensivo,31,30,workshop2,2,3,4,adquirido
+CAND-E9,intensivo,31,30,workshop3,4,4,6,adquirido
+CAND-E9,intensivo,31,30,workshop4,,,,bloqueado
+CAND-E9,intensivo,31,30,workshop5,,,,bloqueado
+CAND-E9,intensivo,31,30,surveys1,22,22,22,inicial
+CAND-E9,intensivo,31,30,surveys2,22,22,22,adquirido
+CAND-E9,intensivo,31,30,surveys3,,,,bloqueado
+CAND-E9,intensivo,31,30,surveys4,,,,bloqueado
+CAND-E9,intensivo,31,30,surveys5,,,,bloqueado
+CAND-E9,intensivo,31,30,excavations1,,,,bloqueado
+CAND-E9,intensivo,31,30,excavations2,,,,bloqueado
+CAND-E9,intensivo,31,30,excavations3,,,,bloqueado
+CAND-E9,intensivo,31,30,excavations4,,,,bloqueado
+CAND-E9,intensivo,31,30,excavations5,,,,bloqueado
+CAND-E9,intensivo,31,30,binoculars,2,3,3,adquirido
+CAND-E9,intensivo,31,30,brass_compass,2,4,4,adquirido
+CAND-E9,intensivo,31,30,sturdy_pack,2,4,4,adquirido
+CAND-E9,intensivo,31,30,field_hat,2,3,3,adquirido
+CAND-E9,intensivo,31,30,feather_cap,2,4,4,adquirido
+CAND-E9,intensivo,31,30,rain_hood,2,3,4,adquirido
+CAND-E9,intensivo,31,30,amulet,2,10,10,adquirido
+CAND-E9,intensivo,31,30,amber_charm,2,4,,asequible sin prioridad
+CAND-E9,intensivo,31,30,shell_necklace,2,4,,asequible sin prioridad
+CAND-E9,intensivo,31,30,field_telescope,2,7,7,adquirido
+CAND-E9,intensivo,31,30,scholar_hat,2,4,4,adquirido
+CAND-E9,intensivo,31,30,museum_medallion,2,,,requisitos o saldo
+CAND-E9,intensivo,31,30,naturalist_vest,2,7,7,adquirido
+CAND-E9,intensivo,31,30,exploration_jacket,2,,,requisitos o saldo
+CAND-E9,intensivo,31,30,advanced_expedition_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,31,30,waterproof_coat,2,,,requisitos o saldo
 CAND-E9,intensivo,31,7,metodo_1,1,1,1,adquirido
 CAND-E9,intensivo,31,7,capacitacion_1,1,1,1,adquirido
 CAND-E9,intensivo,31,7,novato,1,1,1,adquirido
@@ -1931,6 +2621,420 @@ CAND-E9,intensivo,31,7,naturalist_vest,2,7,7,adquirido
 CAND-E9,intensivo,31,7,exploration_jacket,2,,,requisitos o saldo
 CAND-E9,intensivo,31,7,advanced_expedition_coat,2,,,requisitos o saldo
 CAND-E9,intensivo,31,7,waterproof_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,37,7,metodo_1,1,1,1,adquirido
+CAND-E9,intensivo,37,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,intensivo,37,7,novato,1,1,1,adquirido
+CAND-E9,intensivo,37,7,astillero,1,1,1,adquirido
+CAND-E9,intensivo,37,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,intensivo,37,7,rutas_1,1,1,1,adquirido
+CAND-E9,intensivo,37,7,prismaticos_1,1,1,1,adquirido
+CAND-E9,intensivo,37,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,intensivo,37,7,metodo_2,2,2,2,adquirido
+CAND-E9,intensivo,37,7,n_auxiliar_0,2,2,3,adquirido
+CAND-E9,intensivo,37,7,asia_1,2,4,4,adquirido
+CAND-E9,intensivo,37,7,n_cart_as,2,2,,requisitos o saldo
+CAND-E9,intensivo,37,7,censo_campo_1,2,2,3,adquirido
+CAND-E9,intensivo,37,7,n_equip_1,4,4,4,adquirido
+CAND-E9,intensivo,37,7,casco_1,2,2,3,adquirido
+CAND-E9,intensivo,37,7,n_taller_1,2,2,4,adquirido
+CAND-E9,intensivo,37,7,masto_1,2,2,,requisitos o saldo
+CAND-E9,intensivo,37,7,gabinete_1,2,2,3,adquirido
+CAND-E9,intensivo,37,7,n_museo_1,3,3,4,adquirido
+CAND-E9,intensivo,37,7,n_metodo_1,2,2,4,adquirido
+CAND-E9,intensivo,37,7,rutas_2,2,2,2,adquirido
+CAND-E9,intensivo,37,7,prismaticos_2,2,2,3,adquirido
+CAND-E9,intensivo,37,7,ornito_1,2,2,,requisitos o saldo
+CAND-E9,intensivo,37,7,paleontologia_1,2,2,4,adquirido
+CAND-E9,intensivo,37,7,grupos_1,2,2,4,adquirido
+CAND-E9,intensivo,37,7,sociedad_1,2,2,2,adquirido
+CAND-E9,intensivo,37,7,sociedad_2,2,2,,requisitos o saldo
+CAND-E9,intensivo,37,7,metodo_3,5,5,5,adquirido
+CAND-E9,intensivo,37,7,capacitacion_2,5,5,5,adquirido
+CAND-E9,intensivo,37,7,n_auxiliar_1,5,5,6,adquirido
+CAND-E9,intensivo,37,7,africa_1,5,,,requisitos o saldo
+CAND-E9,intensivo,37,7,n_cart_af,7,7,,requisitos o saldo
+CAND-E9,intensivo,37,7,n_caravana_1,5,5,7,adquirido
+CAND-E9,intensivo,37,7,n_equip_2,5,5,7,adquirido
+CAND-E9,intensivo,37,7,etologia_1,5,5,7,adquirido
+CAND-E9,intensivo,37,7,n_conducta_1,7,7,,requisitos o saldo
+CAND-E9,intensivo,37,7,n_herbario_1,5,5,,requisitos o saldo
+CAND-E9,intensivo,37,7,flota_1,5,5,5,adquirido
+CAND-E9,intensivo,37,7,n_logistica_1,5,5,,requisitos o saldo
+CAND-E9,intensivo,37,7,economia_museo_1,5,5,5,adquirido
+CAND-E9,intensivo,37,7,n_paleo_cons,5,5,7,adquirido
+CAND-E9,intensivo,37,7,grupos_2,5,5,7,adquirido
+CAND-E9,intensivo,37,7,fondos_x10,,,,bloqueado
+CAND-E9,intensivo,37,7,metodo_4,,,,bloqueado
+CAND-E9,intensivo,37,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,intensivo,37,7,norteamerica_1,,,,bloqueado
+CAND-E9,intensivo,37,7,censo_campo_2,,,,bloqueado
+CAND-E9,intensivo,37,7,n_equip_3,,,,bloqueado
+CAND-E9,intensivo,37,7,etologia_2,,,,bloqueado
+CAND-E9,intensivo,37,7,herpeto_1,,,,bloqueado
+CAND-E9,intensivo,37,7,masto_2,,,,bloqueado
+CAND-E9,intensivo,37,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_turnos_1,,,,bloqueado
+CAND-E9,intensivo,37,7,grupos_3,,,,bloqueado
+CAND-E9,intensivo,37,7,n_prosp_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_prosp_2,,,,bloqueado
+CAND-E9,intensivo,37,7,relictos_1,,,,bloqueado
+CAND-E9,intensivo,37,7,relictos_2,,,,bloqueado
+CAND-E9,intensivo,37,7,fondos_x100,,,,bloqueado
+CAND-E9,intensivo,37,7,grupos_auto_1,,,,bloqueado
+CAND-E9,intensivo,37,7,metodo_5,,,,bloqueado
+CAND-E9,intensivo,37,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,intensivo,37,7,n_cart_sa,,,,bloqueado
+CAND-E9,intensivo,37,7,sudamerica_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_equip_4,,,,bloqueado
+CAND-E9,intensivo,37,7,n_series_1,,,,bloqueado
+CAND-E9,intensivo,37,7,excavaciones_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_montaje_na,,,,bloqueado
+CAND-E9,intensivo,37,7,paleontologia_2,,,,bloqueado
+CAND-E9,intensivo,37,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,intensivo,37,7,censo_auto_1,,,,bloqueado
+CAND-E9,intensivo,37,7,metodo_6,,,,bloqueado
+CAND-E9,intensivo,37,7,n_cart_oc,,,,bloqueado
+CAND-E9,intensivo,37,7,oceania_1,,,,bloqueado
+CAND-E9,intensivo,37,7,herpeto_2,,,,bloqueado
+CAND-E9,intensivo,37,7,ornito_2,,,,bloqueado
+CAND-E9,intensivo,37,7,paleontologia_3,,,,bloqueado
+CAND-E9,intensivo,37,7,n_prosp_3,,,,bloqueado
+CAND-E9,intensivo,37,7,n_cart_po,,,,bloqueado
+CAND-E9,intensivo,37,7,n_exp_oc,,,,bloqueado
+CAND-E9,intensivo,37,7,n_isla_1,,,,bloqueado
+CAND-E9,intensivo,37,7,polos_1,,,,bloqueado
+CAND-E9,intensivo,37,7,ictio_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_polo_equip,,,,bloqueado
+CAND-E9,intensivo,37,7,n_hielo_1,,,,bloqueado
+CAND-E9,intensivo,37,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,intensivo,37,7,ictio_2,,,,bloqueado
+CAND-E9,intensivo,37,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_ocean_1,,,,bloqueado
+CAND-E9,intensivo,37,7,fondos_x1000,,,,bloqueado
+CAND-E9,intensivo,37,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_dragado_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_hadal_1,,,,bloqueado
+CAND-E9,intensivo,37,7,n_registro,,,,bloqueado
+CAND-E9,intensivo,37,7,d4_campanas,2,2,4,adquirido
+CAND-E9,intensivo,37,7,d4_largo,,,,bloqueado
+CAND-E9,intensivo,37,7,d4_gran,,,,bloqueado
+CAND-E9,intensivo,37,7,shipyard1,1,1,1,inicial
+CAND-E9,intensivo,37,7,shipyard2,2,2,3,adquirido
+CAND-E9,intensivo,37,7,shipyard3,5,5,6,adquirido
+CAND-E9,intensivo,37,7,shipyard4,,,,bloqueado
+CAND-E9,intensivo,37,7,shipyard5,,,,bloqueado
+CAND-E9,intensivo,37,7,caravan1,2,2,2,inicial
+CAND-E9,intensivo,37,7,caravan2,5,5,6,adquirido
+CAND-E9,intensivo,37,7,caravan3,6,6,7,adquirido
+CAND-E9,intensivo,37,7,caravan4,,,,bloqueado
+CAND-E9,intensivo,37,7,caravan5,,,,bloqueado
+CAND-E9,intensivo,37,7,workshop1,2,2,2,inicial
+CAND-E9,intensivo,37,7,workshop2,2,2,4,adquirido
+CAND-E9,intensivo,37,7,workshop3,5,5,7,adquirido
+CAND-E9,intensivo,37,7,workshop4,,,,bloqueado
+CAND-E9,intensivo,37,7,workshop5,,,,bloqueado
+CAND-E9,intensivo,37,7,surveys1,,,,bloqueado
+CAND-E9,intensivo,37,7,surveys2,,,,bloqueado
+CAND-E9,intensivo,37,7,surveys3,,,,bloqueado
+CAND-E9,intensivo,37,7,surveys4,,,,bloqueado
+CAND-E9,intensivo,37,7,surveys5,,,,bloqueado
+CAND-E9,intensivo,37,7,excavations1,,,,bloqueado
+CAND-E9,intensivo,37,7,excavations2,,,,bloqueado
+CAND-E9,intensivo,37,7,excavations3,,,,bloqueado
+CAND-E9,intensivo,37,7,excavations4,,,,bloqueado
+CAND-E9,intensivo,37,7,excavations5,,,,bloqueado
+CAND-E9,intensivo,37,7,binoculars,2,5,5,adquirido
+CAND-E9,intensivo,37,7,brass_compass,2,,,requisitos o saldo
+CAND-E9,intensivo,37,7,sturdy_pack,2,4,5,adquirido
+CAND-E9,intensivo,37,7,field_hat,2,2,2,adquirido
+CAND-E9,intensivo,37,7,feather_cap,2,5,5,adquirido
+CAND-E9,intensivo,37,7,rain_hood,2,3,5,adquirido
+CAND-E9,intensivo,37,7,amulet,2,,,requisitos o saldo
+CAND-E9,intensivo,37,7,amber_charm,2,5,,asequible sin prioridad
+CAND-E9,intensivo,37,7,shell_necklace,2,,,requisitos o saldo
+CAND-E9,intensivo,37,7,field_telescope,2,7,7,adquirido
+CAND-E9,intensivo,37,7,scholar_hat,2,5,5,adquirido
+CAND-E9,intensivo,37,7,museum_medallion,2,,,requisitos o saldo
+CAND-E9,intensivo,37,7,naturalist_vest,2,6,6,adquirido
+CAND-E9,intensivo,37,7,exploration_jacket,2,,,requisitos o saldo
+CAND-E9,intensivo,37,7,advanced_expedition_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,37,7,waterproof_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,41,14,metodo_1,1,1,1,adquirido
+CAND-E9,intensivo,41,14,capacitacion_1,1,1,1,adquirido
+CAND-E9,intensivo,41,14,novato,1,1,1,adquirido
+CAND-E9,intensivo,41,14,astillero,1,1,1,adquirido
+CAND-E9,intensivo,41,14,cuaderno_1,1,1,1,adquirido
+CAND-E9,intensivo,41,14,rutas_1,1,1,1,adquirido
+CAND-E9,intensivo,41,14,prismaticos_1,1,1,1,adquirido
+CAND-E9,intensivo,41,14,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,intensivo,41,14,metodo_2,2,2,2,adquirido
+CAND-E9,intensivo,41,14,n_auxiliar_0,2,2,3,adquirido
+CAND-E9,intensivo,41,14,asia_1,2,4,4,adquirido
+CAND-E9,intensivo,41,14,n_cart_as,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,14,censo_campo_1,2,2,4,adquirido
+CAND-E9,intensivo,41,14,n_equip_1,5,5,5,adquirido
+CAND-E9,intensivo,41,14,casco_1,2,2,3,adquirido
+CAND-E9,intensivo,41,14,n_taller_1,2,2,5,adquirido
+CAND-E9,intensivo,41,14,masto_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,14,gabinete_1,2,2,3,adquirido
+CAND-E9,intensivo,41,14,n_museo_1,3,3,5,adquirido
+CAND-E9,intensivo,41,14,n_metodo_1,2,3,5,adquirido
+CAND-E9,intensivo,41,14,rutas_2,2,2,2,adquirido
+CAND-E9,intensivo,41,14,prismaticos_2,2,2,4,adquirido
+CAND-E9,intensivo,41,14,ornito_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,14,paleontologia_1,2,2,5,adquirido
+CAND-E9,intensivo,41,14,grupos_1,2,2,4,adquirido
+CAND-E9,intensivo,41,14,sociedad_1,2,2,2,adquirido
+CAND-E9,intensivo,41,14,sociedad_2,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,14,metodo_3,6,6,7,adquirido
+CAND-E9,intensivo,41,14,capacitacion_2,6,6,6,adquirido
+CAND-E9,intensivo,41,14,n_auxiliar_1,6,6,7,adquirido
+CAND-E9,intensivo,41,14,africa_1,6,7,7,adquirido
+CAND-E9,intensivo,41,14,n_cart_af,8,8,,asequible sin prioridad
+CAND-E9,intensivo,41,14,n_caravana_1,6,6,8,adquirido
+CAND-E9,intensivo,41,14,n_equip_2,6,6,8,adquirido
+CAND-E9,intensivo,41,14,etologia_1,6,6,7,adquirido
+CAND-E9,intensivo,41,14,n_conducta_1,7,7,8,adquirido
+CAND-E9,intensivo,41,14,n_herbario_1,6,6,,asequible sin prioridad
+CAND-E9,intensivo,41,14,flota_1,6,6,6,adquirido
+CAND-E9,intensivo,41,14,n_logistica_1,6,6,8,adquirido
+CAND-E9,intensivo,41,14,economia_museo_1,6,6,6,adquirido
+CAND-E9,intensivo,41,14,n_paleo_cons,6,6,8,adquirido
+CAND-E9,intensivo,41,14,grupos_2,6,6,8,adquirido
+CAND-E9,intensivo,41,14,fondos_x10,,,,bloqueado
+CAND-E9,intensivo,41,14,metodo_4,,,,bloqueado
+CAND-E9,intensivo,41,14,n_auxiliar_2,,,,bloqueado
+CAND-E9,intensivo,41,14,norteamerica_1,,,,bloqueado
+CAND-E9,intensivo,41,14,censo_campo_2,,,,bloqueado
+CAND-E9,intensivo,41,14,n_equip_3,,,,bloqueado
+CAND-E9,intensivo,41,14,etologia_2,,,,bloqueado
+CAND-E9,intensivo,41,14,herpeto_1,,,,bloqueado
+CAND-E9,intensivo,41,14,masto_2,,,,bloqueado
+CAND-E9,intensivo,41,14,nuevo_mundo_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_turnos_1,,,,bloqueado
+CAND-E9,intensivo,41,14,grupos_3,,,,bloqueado
+CAND-E9,intensivo,41,14,n_prosp_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_prosp_2,,,,bloqueado
+CAND-E9,intensivo,41,14,relictos_1,,,,bloqueado
+CAND-E9,intensivo,41,14,relictos_2,,,,bloqueado
+CAND-E9,intensivo,41,14,fondos_x100,,,,bloqueado
+CAND-E9,intensivo,41,14,grupos_auto_1,,,,bloqueado
+CAND-E9,intensivo,41,14,metodo_5,,,,bloqueado
+CAND-E9,intensivo,41,14,n_auxiliar_3,,,,bloqueado
+CAND-E9,intensivo,41,14,n_cart_sa,,,,bloqueado
+CAND-E9,intensivo,41,14,sudamerica_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_equip_4,,,,bloqueado
+CAND-E9,intensivo,41,14,n_series_1,,,,bloqueado
+CAND-E9,intensivo,41,14,excavaciones_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_montaje_na,,,,bloqueado
+CAND-E9,intensivo,41,14,paleontologia_2,,,,bloqueado
+CAND-E9,intensivo,41,14,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,intensivo,41,14,censo_auto_1,,,,bloqueado
+CAND-E9,intensivo,41,14,metodo_6,,,,bloqueado
+CAND-E9,intensivo,41,14,n_cart_oc,,,,bloqueado
+CAND-E9,intensivo,41,14,oceania_1,,,,bloqueado
+CAND-E9,intensivo,41,14,herpeto_2,,,,bloqueado
+CAND-E9,intensivo,41,14,ornito_2,,,,bloqueado
+CAND-E9,intensivo,41,14,paleontologia_3,,,,bloqueado
+CAND-E9,intensivo,41,14,n_prosp_3,,,,bloqueado
+CAND-E9,intensivo,41,14,n_cart_po,,,,bloqueado
+CAND-E9,intensivo,41,14,n_exp_oc,,,,bloqueado
+CAND-E9,intensivo,41,14,n_isla_1,,,,bloqueado
+CAND-E9,intensivo,41,14,polos_1,,,,bloqueado
+CAND-E9,intensivo,41,14,ictio_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_polo_equip,,,,bloqueado
+CAND-E9,intensivo,41,14,n_hielo_1,,,,bloqueado
+CAND-E9,intensivo,41,14,mares_superficiales_1,,,,bloqueado
+CAND-E9,intensivo,41,14,ictio_2,,,,bloqueado
+CAND-E9,intensivo,41,14,exploracion_profunda_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_ocean_1,,,,bloqueado
+CAND-E9,intensivo,41,14,fondos_x1000,,,,bloqueado
+CAND-E9,intensivo,41,14,exploracion_abisal_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_dragado_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_hadal_1,,,,bloqueado
+CAND-E9,intensivo,41,14,n_registro,,,,bloqueado
+CAND-E9,intensivo,41,14,d4_campanas,2,2,5,adquirido
+CAND-E9,intensivo,41,14,d4_largo,,,,bloqueado
+CAND-E9,intensivo,41,14,d4_gran,,,,bloqueado
+CAND-E9,intensivo,41,14,shipyard1,1,1,1,inicial
+CAND-E9,intensivo,41,14,shipyard2,2,3,3,adquirido
+CAND-E9,intensivo,41,14,shipyard3,6,6,7,adquirido
+CAND-E9,intensivo,41,14,shipyard4,,,,bloqueado
+CAND-E9,intensivo,41,14,shipyard5,,,,bloqueado
+CAND-E9,intensivo,41,14,caravan1,2,2,2,inicial
+CAND-E9,intensivo,41,14,caravan2,6,6,7,adquirido
+CAND-E9,intensivo,41,14,caravan3,7,7,7,adquirido
+CAND-E9,intensivo,41,14,caravan4,,,,bloqueado
+CAND-E9,intensivo,41,14,caravan5,,,,bloqueado
+CAND-E9,intensivo,41,14,workshop1,2,2,2,inicial
+CAND-E9,intensivo,41,14,workshop2,2,3,3,adquirido
+CAND-E9,intensivo,41,14,workshop3,6,6,8,adquirido
+CAND-E9,intensivo,41,14,workshop4,,,,bloqueado
+CAND-E9,intensivo,41,14,workshop5,,,,bloqueado
+CAND-E9,intensivo,41,14,surveys1,,,,bloqueado
+CAND-E9,intensivo,41,14,surveys2,,,,bloqueado
+CAND-E9,intensivo,41,14,surveys3,,,,bloqueado
+CAND-E9,intensivo,41,14,surveys4,,,,bloqueado
+CAND-E9,intensivo,41,14,surveys5,,,,bloqueado
+CAND-E9,intensivo,41,14,excavations1,,,,bloqueado
+CAND-E9,intensivo,41,14,excavations2,,,,bloqueado
+CAND-E9,intensivo,41,14,excavations3,,,,bloqueado
+CAND-E9,intensivo,41,14,excavations4,,,,bloqueado
+CAND-E9,intensivo,41,14,excavations5,,,,bloqueado
+CAND-E9,intensivo,41,14,binoculars,2,2,2,adquirido
+CAND-E9,intensivo,41,14,brass_compass,2,4,4,adquirido
+CAND-E9,intensivo,41,14,sturdy_pack,2,5,6,adquirido
+CAND-E9,intensivo,41,14,field_hat,2,2,2,adquirido
+CAND-E9,intensivo,41,14,feather_cap,2,6,6,adquirido
+CAND-E9,intensivo,41,14,rain_hood,2,4,6,adquirido
+CAND-E9,intensivo,41,14,amulet,2,5,5,adquirido
+CAND-E9,intensivo,41,14,amber_charm,2,4,,asequible sin prioridad
+CAND-E9,intensivo,41,14,shell_necklace,2,4,,asequible sin prioridad
+CAND-E9,intensivo,41,14,field_telescope,2,4,6,adquirido
+CAND-E9,intensivo,41,14,scholar_hat,2,6,6,adquirido
+CAND-E9,intensivo,41,14,museum_medallion,2,,,requisitos o saldo
+CAND-E9,intensivo,41,14,naturalist_vest,2,6,6,adquirido
+CAND-E9,intensivo,41,14,exploration_jacket,2,,,requisitos o saldo
+CAND-E9,intensivo,41,14,advanced_expedition_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,41,14,waterproof_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,41,30,metodo_1,1,1,1,adquirido
+CAND-E9,intensivo,41,30,capacitacion_1,1,1,1,adquirido
+CAND-E9,intensivo,41,30,novato,1,1,1,adquirido
+CAND-E9,intensivo,41,30,astillero,1,1,1,adquirido
+CAND-E9,intensivo,41,30,cuaderno_1,1,1,1,adquirido
+CAND-E9,intensivo,41,30,rutas_1,1,1,1,adquirido
+CAND-E9,intensivo,41,30,prismaticos_1,1,1,1,adquirido
+CAND-E9,intensivo,41,30,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,intensivo,41,30,metodo_2,2,2,2,adquirido
+CAND-E9,intensivo,41,30,n_auxiliar_0,2,2,3,adquirido
+CAND-E9,intensivo,41,30,asia_1,2,4,4,adquirido
+CAND-E9,intensivo,41,30,n_cart_as,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,30,censo_campo_1,2,2,4,adquirido
+CAND-E9,intensivo,41,30,n_equip_1,5,5,5,adquirido
+CAND-E9,intensivo,41,30,casco_1,2,2,3,adquirido
+CAND-E9,intensivo,41,30,n_taller_1,2,2,5,adquirido
+CAND-E9,intensivo,41,30,masto_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,30,gabinete_1,2,2,3,adquirido
+CAND-E9,intensivo,41,30,n_museo_1,3,3,5,adquirido
+CAND-E9,intensivo,41,30,n_metodo_1,2,3,5,adquirido
+CAND-E9,intensivo,41,30,rutas_2,2,2,2,adquirido
+CAND-E9,intensivo,41,30,prismaticos_2,2,2,4,adquirido
+CAND-E9,intensivo,41,30,ornito_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,30,paleontologia_1,2,2,5,adquirido
+CAND-E9,intensivo,41,30,grupos_1,2,2,4,adquirido
+CAND-E9,intensivo,41,30,sociedad_1,2,2,2,adquirido
+CAND-E9,intensivo,41,30,sociedad_2,2,2,,asequible sin prioridad
+CAND-E9,intensivo,41,30,metodo_3,6,6,7,adquirido
+CAND-E9,intensivo,41,30,capacitacion_2,6,6,6,adquirido
+CAND-E9,intensivo,41,30,n_auxiliar_1,6,6,7,adquirido
+CAND-E9,intensivo,41,30,africa_1,6,7,7,adquirido
+CAND-E9,intensivo,41,30,n_cart_af,8,8,,asequible sin prioridad
+CAND-E9,intensivo,41,30,n_caravana_1,6,6,8,adquirido
+CAND-E9,intensivo,41,30,n_equip_2,6,6,8,adquirido
+CAND-E9,intensivo,41,30,etologia_1,6,6,7,adquirido
+CAND-E9,intensivo,41,30,n_conducta_1,7,7,8,adquirido
+CAND-E9,intensivo,41,30,n_herbario_1,6,6,,asequible sin prioridad
+CAND-E9,intensivo,41,30,flota_1,6,6,6,adquirido
+CAND-E9,intensivo,41,30,n_logistica_1,6,6,8,adquirido
+CAND-E9,intensivo,41,30,economia_museo_1,6,6,6,adquirido
+CAND-E9,intensivo,41,30,n_paleo_cons,6,6,8,adquirido
+CAND-E9,intensivo,41,30,grupos_2,6,6,8,adquirido
+CAND-E9,intensivo,41,30,fondos_x10,,,,bloqueado
+CAND-E9,intensivo,41,30,metodo_4,,,,bloqueado
+CAND-E9,intensivo,41,30,n_auxiliar_2,,,,bloqueado
+CAND-E9,intensivo,41,30,norteamerica_1,,,,bloqueado
+CAND-E9,intensivo,41,30,censo_campo_2,,,,bloqueado
+CAND-E9,intensivo,41,30,n_equip_3,,,,bloqueado
+CAND-E9,intensivo,41,30,etologia_2,,,,bloqueado
+CAND-E9,intensivo,41,30,herpeto_1,,,,bloqueado
+CAND-E9,intensivo,41,30,masto_2,,,,bloqueado
+CAND-E9,intensivo,41,30,nuevo_mundo_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_turnos_1,,,,bloqueado
+CAND-E9,intensivo,41,30,grupos_3,,,,bloqueado
+CAND-E9,intensivo,41,30,n_prosp_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_prosp_2,,,,bloqueado
+CAND-E9,intensivo,41,30,relictos_1,,,,bloqueado
+CAND-E9,intensivo,41,30,relictos_2,,,,bloqueado
+CAND-E9,intensivo,41,30,fondos_x100,,,,bloqueado
+CAND-E9,intensivo,41,30,grupos_auto_1,,,,bloqueado
+CAND-E9,intensivo,41,30,metodo_5,,,,bloqueado
+CAND-E9,intensivo,41,30,n_auxiliar_3,,,,bloqueado
+CAND-E9,intensivo,41,30,n_cart_sa,,,,bloqueado
+CAND-E9,intensivo,41,30,sudamerica_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_equip_4,,,,bloqueado
+CAND-E9,intensivo,41,30,n_series_1,,,,bloqueado
+CAND-E9,intensivo,41,30,excavaciones_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_montaje_na,,,,bloqueado
+CAND-E9,intensivo,41,30,paleontologia_2,,,,bloqueado
+CAND-E9,intensivo,41,30,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,intensivo,41,30,censo_auto_1,,,,bloqueado
+CAND-E9,intensivo,41,30,metodo_6,,,,bloqueado
+CAND-E9,intensivo,41,30,n_cart_oc,,,,bloqueado
+CAND-E9,intensivo,41,30,oceania_1,,,,bloqueado
+CAND-E9,intensivo,41,30,herpeto_2,,,,bloqueado
+CAND-E9,intensivo,41,30,ornito_2,,,,bloqueado
+CAND-E9,intensivo,41,30,paleontologia_3,,,,bloqueado
+CAND-E9,intensivo,41,30,n_prosp_3,,,,bloqueado
+CAND-E9,intensivo,41,30,n_cart_po,,,,bloqueado
+CAND-E9,intensivo,41,30,n_exp_oc,,,,bloqueado
+CAND-E9,intensivo,41,30,n_isla_1,,,,bloqueado
+CAND-E9,intensivo,41,30,polos_1,,,,bloqueado
+CAND-E9,intensivo,41,30,ictio_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_polo_equip,,,,bloqueado
+CAND-E9,intensivo,41,30,n_hielo_1,,,,bloqueado
+CAND-E9,intensivo,41,30,mares_superficiales_1,,,,bloqueado
+CAND-E9,intensivo,41,30,ictio_2,,,,bloqueado
+CAND-E9,intensivo,41,30,exploracion_profunda_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_ocean_1,,,,bloqueado
+CAND-E9,intensivo,41,30,fondos_x1000,,,,bloqueado
+CAND-E9,intensivo,41,30,exploracion_abisal_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_dragado_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_hadal_1,,,,bloqueado
+CAND-E9,intensivo,41,30,n_registro,,,,bloqueado
+CAND-E9,intensivo,41,30,d4_campanas,2,2,5,adquirido
+CAND-E9,intensivo,41,30,d4_largo,,,,bloqueado
+CAND-E9,intensivo,41,30,d4_gran,,,,bloqueado
+CAND-E9,intensivo,41,30,shipyard1,1,1,1,inicial
+CAND-E9,intensivo,41,30,shipyard2,2,3,3,adquirido
+CAND-E9,intensivo,41,30,shipyard3,6,6,7,adquirido
+CAND-E9,intensivo,41,30,shipyard4,,,,bloqueado
+CAND-E9,intensivo,41,30,shipyard5,,,,bloqueado
+CAND-E9,intensivo,41,30,caravan1,2,2,2,inicial
+CAND-E9,intensivo,41,30,caravan2,6,6,7,adquirido
+CAND-E9,intensivo,41,30,caravan3,7,7,7,adquirido
+CAND-E9,intensivo,41,30,caravan4,,,,bloqueado
+CAND-E9,intensivo,41,30,caravan5,,,,bloqueado
+CAND-E9,intensivo,41,30,workshop1,2,2,2,inicial
+CAND-E9,intensivo,41,30,workshop2,2,3,3,adquirido
+CAND-E9,intensivo,41,30,workshop3,6,6,8,adquirido
+CAND-E9,intensivo,41,30,workshop4,,,,bloqueado
+CAND-E9,intensivo,41,30,workshop5,,,,bloqueado
+CAND-E9,intensivo,41,30,surveys1,,,,bloqueado
+CAND-E9,intensivo,41,30,surveys2,,,,bloqueado
+CAND-E9,intensivo,41,30,surveys3,,,,bloqueado
+CAND-E9,intensivo,41,30,surveys4,,,,bloqueado
+CAND-E9,intensivo,41,30,surveys5,,,,bloqueado
+CAND-E9,intensivo,41,30,excavations1,,,,bloqueado
+CAND-E9,intensivo,41,30,excavations2,,,,bloqueado
+CAND-E9,intensivo,41,30,excavations3,,,,bloqueado
+CAND-E9,intensivo,41,30,excavations4,,,,bloqueado
+CAND-E9,intensivo,41,30,excavations5,,,,bloqueado
+CAND-E9,intensivo,41,30,binoculars,2,2,2,adquirido
+CAND-E9,intensivo,41,30,brass_compass,2,4,4,adquirido
+CAND-E9,intensivo,41,30,sturdy_pack,2,5,6,adquirido
+CAND-E9,intensivo,41,30,field_hat,2,2,2,adquirido
+CAND-E9,intensivo,41,30,feather_cap,2,6,6,adquirido
+CAND-E9,intensivo,41,30,rain_hood,2,4,6,adquirido
+CAND-E9,intensivo,41,30,amulet,2,5,5,adquirido
+CAND-E9,intensivo,41,30,amber_charm,2,4,,asequible sin prioridad
+CAND-E9,intensivo,41,30,shell_necklace,2,4,,asequible sin prioridad
+CAND-E9,intensivo,41,30,field_telescope,2,4,6,adquirido
+CAND-E9,intensivo,41,30,scholar_hat,2,6,6,adquirido
+CAND-E9,intensivo,41,30,museum_medallion,2,,,requisitos o saldo
+CAND-E9,intensivo,41,30,naturalist_vest,2,6,6,adquirido
+CAND-E9,intensivo,41,30,exploration_jacket,2,,,requisitos o saldo
+CAND-E9,intensivo,41,30,advanced_expedition_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,41,30,waterproof_coat,2,,,requisitos o saldo
 CAND-E9,intensivo,41,7,metodo_1,1,1,1,adquirido
 CAND-E9,intensivo,41,7,capacitacion_1,1,1,1,adquirido
 CAND-E9,intensivo,41,7,novato,1,1,1,adquirido
@@ -2069,6 +3173,420 @@ CAND-E9,intensivo,41,7,naturalist_vest,2,6,6,adquirido
 CAND-E9,intensivo,41,7,exploration_jacket,2,,,requisitos o saldo
 CAND-E9,intensivo,41,7,advanced_expedition_coat,2,,,requisitos o saldo
 CAND-E9,intensivo,41,7,waterproof_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,43,7,metodo_1,1,1,1,adquirido
+CAND-E9,intensivo,43,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,intensivo,43,7,novato,1,1,1,adquirido
+CAND-E9,intensivo,43,7,astillero,1,1,1,adquirido
+CAND-E9,intensivo,43,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,intensivo,43,7,rutas_1,1,1,1,adquirido
+CAND-E9,intensivo,43,7,prismaticos_1,1,1,1,adquirido
+CAND-E9,intensivo,43,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,intensivo,43,7,metodo_2,2,2,2,adquirido
+CAND-E9,intensivo,43,7,n_auxiliar_0,2,2,3,adquirido
+CAND-E9,intensivo,43,7,asia_1,2,4,4,adquirido
+CAND-E9,intensivo,43,7,n_cart_as,2,2,,asequible sin prioridad
+CAND-E9,intensivo,43,7,censo_campo_1,2,2,3,adquirido
+CAND-E9,intensivo,43,7,n_equip_1,4,4,4,adquirido
+CAND-E9,intensivo,43,7,casco_1,2,2,3,adquirido
+CAND-E9,intensivo,43,7,n_taller_1,2,2,4,adquirido
+CAND-E9,intensivo,43,7,masto_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,43,7,gabinete_1,2,2,2,adquirido
+CAND-E9,intensivo,43,7,n_museo_1,2,3,4,adquirido
+CAND-E9,intensivo,43,7,n_metodo_1,2,2,5,adquirido
+CAND-E9,intensivo,43,7,rutas_2,2,2,2,adquirido
+CAND-E9,intensivo,43,7,prismaticos_2,2,2,2,adquirido
+CAND-E9,intensivo,43,7,ornito_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,43,7,paleontologia_1,2,2,4,adquirido
+CAND-E9,intensivo,43,7,grupos_1,2,2,4,adquirido
+CAND-E9,intensivo,43,7,sociedad_1,2,2,2,adquirido
+CAND-E9,intensivo,43,7,sociedad_2,2,2,,asequible sin prioridad
+CAND-E9,intensivo,43,7,metodo_3,6,6,7,adquirido
+CAND-E9,intensivo,43,7,capacitacion_2,6,6,7,adquirido
+CAND-E9,intensivo,43,7,n_auxiliar_1,7,7,7,adquirido
+CAND-E9,intensivo,43,7,africa_1,6,,,requisitos o saldo
+CAND-E9,intensivo,43,7,n_cart_af,,,,bloqueado
+CAND-E9,intensivo,43,7,n_caravana_1,6,6,,asequible sin prioridad
+CAND-E9,intensivo,43,7,n_equip_2,6,6,,asequible sin prioridad
+CAND-E9,intensivo,43,7,etologia_1,6,6,7,adquirido
+CAND-E9,intensivo,43,7,n_conducta_1,7,7,,requisitos o saldo
+CAND-E9,intensivo,43,7,n_herbario_1,6,6,,asequible sin prioridad
+CAND-E9,intensivo,43,7,flota_1,6,6,6,adquirido
+CAND-E9,intensivo,43,7,n_logistica_1,6,6,,requisitos o saldo
+CAND-E9,intensivo,43,7,economia_museo_1,6,6,6,adquirido
+CAND-E9,intensivo,43,7,n_paleo_cons,6,6,,asequible sin prioridad
+CAND-E9,intensivo,43,7,grupos_2,6,6,7,adquirido
+CAND-E9,intensivo,43,7,fondos_x10,,,,bloqueado
+CAND-E9,intensivo,43,7,metodo_4,,,,bloqueado
+CAND-E9,intensivo,43,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,intensivo,43,7,norteamerica_1,,,,bloqueado
+CAND-E9,intensivo,43,7,censo_campo_2,,,,bloqueado
+CAND-E9,intensivo,43,7,n_equip_3,,,,bloqueado
+CAND-E9,intensivo,43,7,etologia_2,,,,bloqueado
+CAND-E9,intensivo,43,7,herpeto_1,,,,bloqueado
+CAND-E9,intensivo,43,7,masto_2,,,,bloqueado
+CAND-E9,intensivo,43,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_turnos_1,,,,bloqueado
+CAND-E9,intensivo,43,7,grupos_3,,,,bloqueado
+CAND-E9,intensivo,43,7,n_prosp_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_prosp_2,,,,bloqueado
+CAND-E9,intensivo,43,7,relictos_1,,,,bloqueado
+CAND-E9,intensivo,43,7,relictos_2,,,,bloqueado
+CAND-E9,intensivo,43,7,fondos_x100,,,,bloqueado
+CAND-E9,intensivo,43,7,grupos_auto_1,,,,bloqueado
+CAND-E9,intensivo,43,7,metodo_5,,,,bloqueado
+CAND-E9,intensivo,43,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,intensivo,43,7,n_cart_sa,,,,bloqueado
+CAND-E9,intensivo,43,7,sudamerica_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_equip_4,,,,bloqueado
+CAND-E9,intensivo,43,7,n_series_1,,,,bloqueado
+CAND-E9,intensivo,43,7,excavaciones_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_montaje_na,,,,bloqueado
+CAND-E9,intensivo,43,7,paleontologia_2,,,,bloqueado
+CAND-E9,intensivo,43,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,intensivo,43,7,censo_auto_1,,,,bloqueado
+CAND-E9,intensivo,43,7,metodo_6,,,,bloqueado
+CAND-E9,intensivo,43,7,n_cart_oc,,,,bloqueado
+CAND-E9,intensivo,43,7,oceania_1,,,,bloqueado
+CAND-E9,intensivo,43,7,herpeto_2,,,,bloqueado
+CAND-E9,intensivo,43,7,ornito_2,,,,bloqueado
+CAND-E9,intensivo,43,7,paleontologia_3,,,,bloqueado
+CAND-E9,intensivo,43,7,n_prosp_3,,,,bloqueado
+CAND-E9,intensivo,43,7,n_cart_po,,,,bloqueado
+CAND-E9,intensivo,43,7,n_exp_oc,,,,bloqueado
+CAND-E9,intensivo,43,7,n_isla_1,,,,bloqueado
+CAND-E9,intensivo,43,7,polos_1,,,,bloqueado
+CAND-E9,intensivo,43,7,ictio_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_polo_equip,,,,bloqueado
+CAND-E9,intensivo,43,7,n_hielo_1,,,,bloqueado
+CAND-E9,intensivo,43,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,intensivo,43,7,ictio_2,,,,bloqueado
+CAND-E9,intensivo,43,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_ocean_1,,,,bloqueado
+CAND-E9,intensivo,43,7,fondos_x1000,,,,bloqueado
+CAND-E9,intensivo,43,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_dragado_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_hadal_1,,,,bloqueado
+CAND-E9,intensivo,43,7,n_registro,,,,bloqueado
+CAND-E9,intensivo,43,7,d4_campanas,2,2,4,adquirido
+CAND-E9,intensivo,43,7,d4_largo,,,,bloqueado
+CAND-E9,intensivo,43,7,d4_gran,,,,bloqueado
+CAND-E9,intensivo,43,7,shipyard1,1,1,1,inicial
+CAND-E9,intensivo,43,7,shipyard2,2,2,3,adquirido
+CAND-E9,intensivo,43,7,shipyard3,6,6,7,adquirido
+CAND-E9,intensivo,43,7,shipyard4,,,,bloqueado
+CAND-E9,intensivo,43,7,shipyard5,,,,bloqueado
+CAND-E9,intensivo,43,7,caravan1,2,2,2,inicial
+CAND-E9,intensivo,43,7,caravan2,6,6,7,adquirido
+CAND-E9,intensivo,43,7,caravan3,7,7,,requisitos o saldo
+CAND-E9,intensivo,43,7,caravan4,,,,bloqueado
+CAND-E9,intensivo,43,7,caravan5,,,,bloqueado
+CAND-E9,intensivo,43,7,workshop1,2,2,2,inicial
+CAND-E9,intensivo,43,7,workshop2,2,2,4,adquirido
+CAND-E9,intensivo,43,7,workshop3,6,6,,requisitos o saldo
+CAND-E9,intensivo,43,7,workshop4,,,,bloqueado
+CAND-E9,intensivo,43,7,workshop5,,,,bloqueado
+CAND-E9,intensivo,43,7,surveys1,,,,bloqueado
+CAND-E9,intensivo,43,7,surveys2,,,,bloqueado
+CAND-E9,intensivo,43,7,surveys3,,,,bloqueado
+CAND-E9,intensivo,43,7,surveys4,,,,bloqueado
+CAND-E9,intensivo,43,7,surveys5,,,,bloqueado
+CAND-E9,intensivo,43,7,excavations1,,,,bloqueado
+CAND-E9,intensivo,43,7,excavations2,,,,bloqueado
+CAND-E9,intensivo,43,7,excavations3,,,,bloqueado
+CAND-E9,intensivo,43,7,excavations4,,,,bloqueado
+CAND-E9,intensivo,43,7,excavations5,,,,bloqueado
+CAND-E9,intensivo,43,7,binoculars,2,4,4,adquirido
+CAND-E9,intensivo,43,7,brass_compass,2,,,requisitos o saldo
+CAND-E9,intensivo,43,7,sturdy_pack,2,6,6,adquirido
+CAND-E9,intensivo,43,7,field_hat,2,2,2,adquirido
+CAND-E9,intensivo,43,7,feather_cap,2,6,6,adquirido
+CAND-E9,intensivo,43,7,rain_hood,2,4,7,adquirido
+CAND-E9,intensivo,43,7,amulet,2,6,6,adquirido
+CAND-E9,intensivo,43,7,amber_charm,2,3,,asequible sin prioridad
+CAND-E9,intensivo,43,7,shell_necklace,2,6,,requisitos o saldo
+CAND-E9,intensivo,43,7,field_telescope,2,4,7,adquirido
+CAND-E9,intensivo,43,7,scholar_hat,2,6,7,adquirido
+CAND-E9,intensivo,43,7,museum_medallion,2,,,requisitos o saldo
+CAND-E9,intensivo,43,7,naturalist_vest,2,7,7,adquirido
+CAND-E9,intensivo,43,7,exploration_jacket,2,,,requisitos o saldo
+CAND-E9,intensivo,43,7,advanced_expedition_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,43,7,waterproof_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,47,7,metodo_1,1,1,1,adquirido
+CAND-E9,intensivo,47,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,intensivo,47,7,novato,1,1,1,adquirido
+CAND-E9,intensivo,47,7,astillero,1,1,1,adquirido
+CAND-E9,intensivo,47,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,intensivo,47,7,rutas_1,1,1,1,adquirido
+CAND-E9,intensivo,47,7,prismaticos_1,1,1,1,adquirido
+CAND-E9,intensivo,47,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,intensivo,47,7,metodo_2,2,2,2,adquirido
+CAND-E9,intensivo,47,7,n_auxiliar_0,2,2,3,adquirido
+CAND-E9,intensivo,47,7,asia_1,2,4,4,adquirido
+CAND-E9,intensivo,47,7,n_cart_as,2,2,,asequible sin prioridad
+CAND-E9,intensivo,47,7,censo_campo_1,2,2,3,adquirido
+CAND-E9,intensivo,47,7,n_equip_1,4,4,4,adquirido
+CAND-E9,intensivo,47,7,casco_1,2,2,2,adquirido
+CAND-E9,intensivo,47,7,n_taller_1,2,2,4,adquirido
+CAND-E9,intensivo,47,7,masto_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,47,7,gabinete_1,2,2,2,adquirido
+CAND-E9,intensivo,47,7,n_museo_1,2,2,4,adquirido
+CAND-E9,intensivo,47,7,n_metodo_1,2,2,7,adquirido
+CAND-E9,intensivo,47,7,rutas_2,2,2,2,adquirido
+CAND-E9,intensivo,47,7,prismaticos_2,2,2,3,adquirido
+CAND-E9,intensivo,47,7,ornito_1,2,2,,asequible sin prioridad
+CAND-E9,intensivo,47,7,paleontologia_1,2,2,4,adquirido
+CAND-E9,intensivo,47,7,grupos_1,2,2,4,adquirido
+CAND-E9,intensivo,47,7,sociedad_1,2,2,2,adquirido
+CAND-E9,intensivo,47,7,sociedad_2,2,2,,asequible sin prioridad
+CAND-E9,intensivo,47,7,metodo_3,5,5,6,adquirido
+CAND-E9,intensivo,47,7,capacitacion_2,5,5,6,adquirido
+CAND-E9,intensivo,47,7,n_auxiliar_1,6,6,6,adquirido
+CAND-E9,intensivo,47,7,africa_1,5,6,6,adquirido
+CAND-E9,intensivo,47,7,n_cart_af,7,7,,asequible sin prioridad
+CAND-E9,intensivo,47,7,n_caravana_1,5,5,7,adquirido
+CAND-E9,intensivo,47,7,n_equip_2,5,5,7,adquirido
+CAND-E9,intensivo,47,7,etologia_1,5,5,6,adquirido
+CAND-E9,intensivo,47,7,n_conducta_1,6,6,7,adquirido
+CAND-E9,intensivo,47,7,n_herbario_1,5,5,,requisitos o saldo
+CAND-E9,intensivo,47,7,flota_1,5,5,5,adquirido
+CAND-E9,intensivo,47,7,n_logistica_1,5,5,7,adquirido
+CAND-E9,intensivo,47,7,economia_museo_1,5,5,5,adquirido
+CAND-E9,intensivo,47,7,n_paleo_cons,5,5,7,adquirido
+CAND-E9,intensivo,47,7,grupos_2,5,5,6,adquirido
+CAND-E9,intensivo,47,7,fondos_x10,,,,bloqueado
+CAND-E9,intensivo,47,7,metodo_4,,,,bloqueado
+CAND-E9,intensivo,47,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,intensivo,47,7,norteamerica_1,,,,bloqueado
+CAND-E9,intensivo,47,7,censo_campo_2,,,,bloqueado
+CAND-E9,intensivo,47,7,n_equip_3,,,,bloqueado
+CAND-E9,intensivo,47,7,etologia_2,,,,bloqueado
+CAND-E9,intensivo,47,7,herpeto_1,,,,bloqueado
+CAND-E9,intensivo,47,7,masto_2,,,,bloqueado
+CAND-E9,intensivo,47,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_turnos_1,,,,bloqueado
+CAND-E9,intensivo,47,7,grupos_3,,,,bloqueado
+CAND-E9,intensivo,47,7,n_prosp_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_prosp_2,,,,bloqueado
+CAND-E9,intensivo,47,7,relictos_1,,,,bloqueado
+CAND-E9,intensivo,47,7,relictos_2,,,,bloqueado
+CAND-E9,intensivo,47,7,fondos_x100,,,,bloqueado
+CAND-E9,intensivo,47,7,grupos_auto_1,,,,bloqueado
+CAND-E9,intensivo,47,7,metodo_5,,,,bloqueado
+CAND-E9,intensivo,47,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,intensivo,47,7,n_cart_sa,,,,bloqueado
+CAND-E9,intensivo,47,7,sudamerica_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_equip_4,,,,bloqueado
+CAND-E9,intensivo,47,7,n_series_1,,,,bloqueado
+CAND-E9,intensivo,47,7,excavaciones_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_montaje_na,,,,bloqueado
+CAND-E9,intensivo,47,7,paleontologia_2,,,,bloqueado
+CAND-E9,intensivo,47,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,intensivo,47,7,censo_auto_1,,,,bloqueado
+CAND-E9,intensivo,47,7,metodo_6,,,,bloqueado
+CAND-E9,intensivo,47,7,n_cart_oc,,,,bloqueado
+CAND-E9,intensivo,47,7,oceania_1,,,,bloqueado
+CAND-E9,intensivo,47,7,herpeto_2,,,,bloqueado
+CAND-E9,intensivo,47,7,ornito_2,,,,bloqueado
+CAND-E9,intensivo,47,7,paleontologia_3,,,,bloqueado
+CAND-E9,intensivo,47,7,n_prosp_3,,,,bloqueado
+CAND-E9,intensivo,47,7,n_cart_po,,,,bloqueado
+CAND-E9,intensivo,47,7,n_exp_oc,,,,bloqueado
+CAND-E9,intensivo,47,7,n_isla_1,,,,bloqueado
+CAND-E9,intensivo,47,7,polos_1,,,,bloqueado
+CAND-E9,intensivo,47,7,ictio_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_polo_equip,,,,bloqueado
+CAND-E9,intensivo,47,7,n_hielo_1,,,,bloqueado
+CAND-E9,intensivo,47,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,intensivo,47,7,ictio_2,,,,bloqueado
+CAND-E9,intensivo,47,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_ocean_1,,,,bloqueado
+CAND-E9,intensivo,47,7,fondos_x1000,,,,bloqueado
+CAND-E9,intensivo,47,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_dragado_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_hadal_1,,,,bloqueado
+CAND-E9,intensivo,47,7,n_registro,,,,bloqueado
+CAND-E9,intensivo,47,7,d4_campanas,2,2,4,adquirido
+CAND-E9,intensivo,47,7,d4_largo,,,,bloqueado
+CAND-E9,intensivo,47,7,d4_gran,,,,bloqueado
+CAND-E9,intensivo,47,7,shipyard1,1,1,1,inicial
+CAND-E9,intensivo,47,7,shipyard2,2,2,3,adquirido
+CAND-E9,intensivo,47,7,shipyard3,5,5,6,adquirido
+CAND-E9,intensivo,47,7,shipyard4,,,,bloqueado
+CAND-E9,intensivo,47,7,shipyard5,,,,bloqueado
+CAND-E9,intensivo,47,7,caravan1,2,2,2,inicial
+CAND-E9,intensivo,47,7,caravan2,5,5,6,adquirido
+CAND-E9,intensivo,47,7,caravan3,6,6,7,adquirido
+CAND-E9,intensivo,47,7,caravan4,,,,bloqueado
+CAND-E9,intensivo,47,7,caravan5,,,,bloqueado
+CAND-E9,intensivo,47,7,workshop1,2,2,2,inicial
+CAND-E9,intensivo,47,7,workshop2,2,2,3,adquirido
+CAND-E9,intensivo,47,7,workshop3,5,5,7,adquirido
+CAND-E9,intensivo,47,7,workshop4,,,,bloqueado
+CAND-E9,intensivo,47,7,workshop5,,,,bloqueado
+CAND-E9,intensivo,47,7,surveys1,,,,bloqueado
+CAND-E9,intensivo,47,7,surveys2,,,,bloqueado
+CAND-E9,intensivo,47,7,surveys3,,,,bloqueado
+CAND-E9,intensivo,47,7,surveys4,,,,bloqueado
+CAND-E9,intensivo,47,7,surveys5,,,,bloqueado
+CAND-E9,intensivo,47,7,excavations1,,,,bloqueado
+CAND-E9,intensivo,47,7,excavations2,,,,bloqueado
+CAND-E9,intensivo,47,7,excavations3,,,,bloqueado
+CAND-E9,intensivo,47,7,excavations4,,,,bloqueado
+CAND-E9,intensivo,47,7,excavations5,,,,bloqueado
+CAND-E9,intensivo,47,7,binoculars,2,3,3,adquirido
+CAND-E9,intensivo,47,7,brass_compass,2,2,2,adquirido
+CAND-E9,intensivo,47,7,sturdy_pack,2,4,5,adquirido
+CAND-E9,intensivo,47,7,field_hat,2,2,2,adquirido
+CAND-E9,intensivo,47,7,feather_cap,2,5,5,adquirido
+CAND-E9,intensivo,47,7,rain_hood,2,3,5,adquirido
+CAND-E9,intensivo,47,7,amulet,2,,,requisitos o saldo
+CAND-E9,intensivo,47,7,amber_charm,2,3,,asequible sin prioridad
+CAND-E9,intensivo,47,7,shell_necklace,2,2,,requisitos o saldo
+CAND-E9,intensivo,47,7,field_telescope,2,5,6,adquirido
+CAND-E9,intensivo,47,7,scholar_hat,2,5,6,adquirido
+CAND-E9,intensivo,47,7,museum_medallion,2,,,requisitos o saldo
+CAND-E9,intensivo,47,7,naturalist_vest,2,4,4,adquirido
+CAND-E9,intensivo,47,7,exploration_jacket,2,,,requisitos o saldo
+CAND-E9,intensivo,47,7,advanced_expedition_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,47,7,waterproof_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,53,7,metodo_1,1,1,1,adquirido
+CAND-E9,intensivo,53,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,intensivo,53,7,novato,1,1,1,adquirido
+CAND-E9,intensivo,53,7,astillero,1,1,1,adquirido
+CAND-E9,intensivo,53,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,intensivo,53,7,rutas_1,1,1,1,adquirido
+CAND-E9,intensivo,53,7,prismaticos_1,1,1,1,adquirido
+CAND-E9,intensivo,53,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,intensivo,53,7,metodo_2,2,2,2,adquirido
+CAND-E9,intensivo,53,7,n_auxiliar_0,2,2,4,adquirido
+CAND-E9,intensivo,53,7,asia_1,2,4,4,adquirido
+CAND-E9,intensivo,53,7,n_cart_as,2,2,,requisitos o saldo
+CAND-E9,intensivo,53,7,censo_campo_1,2,2,3,adquirido
+CAND-E9,intensivo,53,7,n_equip_1,7,7,7,adquirido
+CAND-E9,intensivo,53,7,casco_1,2,2,2,adquirido
+CAND-E9,intensivo,53,7,n_taller_1,2,2,7,adquirido
+CAND-E9,intensivo,53,7,masto_1,2,2,,requisitos o saldo
+CAND-E9,intensivo,53,7,gabinete_1,2,2,3,adquirido
+CAND-E9,intensivo,53,7,n_museo_1,3,3,7,adquirido
+CAND-E9,intensivo,53,7,n_metodo_1,2,2,7,adquirido
+CAND-E9,intensivo,53,7,rutas_2,2,2,2,adquirido
+CAND-E9,intensivo,53,7,prismaticos_2,2,2,3,adquirido
+CAND-E9,intensivo,53,7,ornito_1,2,2,,requisitos o saldo
+CAND-E9,intensivo,53,7,paleontologia_1,2,2,6,adquirido
+CAND-E9,intensivo,53,7,grupos_1,2,2,3,adquirido
+CAND-E9,intensivo,53,7,sociedad_1,2,2,2,adquirido
+CAND-E9,intensivo,53,7,sociedad_2,2,2,,requisitos o saldo
+CAND-E9,intensivo,53,7,metodo_3,4,4,6,adquirido
+CAND-E9,intensivo,53,7,capacitacion_2,4,4,5,adquirido
+CAND-E9,intensivo,53,7,n_auxiliar_1,5,5,6,adquirido
+CAND-E9,intensivo,53,7,africa_1,4,6,6,adquirido
+CAND-E9,intensivo,53,7,n_cart_af,,,,bloqueado
+CAND-E9,intensivo,53,7,n_caravana_1,4,4,,requisitos o saldo
+CAND-E9,intensivo,53,7,n_equip_2,7,7,,requisitos o saldo
+CAND-E9,intensivo,53,7,etologia_1,4,4,6,adquirido
+CAND-E9,intensivo,53,7,n_conducta_1,6,6,,requisitos o saldo
+CAND-E9,intensivo,53,7,n_herbario_1,4,4,,requisitos o saldo
+CAND-E9,intensivo,53,7,flota_1,4,4,4,adquirido
+CAND-E9,intensivo,53,7,n_logistica_1,7,7,,requisitos o saldo
+CAND-E9,intensivo,53,7,economia_museo_1,4,4,4,adquirido
+CAND-E9,intensivo,53,7,n_paleo_cons,6,6,,requisitos o saldo
+CAND-E9,intensivo,53,7,grupos_2,4,4,6,adquirido
+CAND-E9,intensivo,53,7,fondos_x10,,,,bloqueado
+CAND-E9,intensivo,53,7,metodo_4,,,,bloqueado
+CAND-E9,intensivo,53,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,intensivo,53,7,norteamerica_1,,,,bloqueado
+CAND-E9,intensivo,53,7,censo_campo_2,,,,bloqueado
+CAND-E9,intensivo,53,7,n_equip_3,,,,bloqueado
+CAND-E9,intensivo,53,7,etologia_2,,,,bloqueado
+CAND-E9,intensivo,53,7,herpeto_1,,,,bloqueado
+CAND-E9,intensivo,53,7,masto_2,,,,bloqueado
+CAND-E9,intensivo,53,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_turnos_1,,,,bloqueado
+CAND-E9,intensivo,53,7,grupos_3,,,,bloqueado
+CAND-E9,intensivo,53,7,n_prosp_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_prosp_2,,,,bloqueado
+CAND-E9,intensivo,53,7,relictos_1,,,,bloqueado
+CAND-E9,intensivo,53,7,relictos_2,,,,bloqueado
+CAND-E9,intensivo,53,7,fondos_x100,,,,bloqueado
+CAND-E9,intensivo,53,7,grupos_auto_1,,,,bloqueado
+CAND-E9,intensivo,53,7,metodo_5,,,,bloqueado
+CAND-E9,intensivo,53,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,intensivo,53,7,n_cart_sa,,,,bloqueado
+CAND-E9,intensivo,53,7,sudamerica_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_equip_4,,,,bloqueado
+CAND-E9,intensivo,53,7,n_series_1,,,,bloqueado
+CAND-E9,intensivo,53,7,excavaciones_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_montaje_na,,,,bloqueado
+CAND-E9,intensivo,53,7,paleontologia_2,,,,bloqueado
+CAND-E9,intensivo,53,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,intensivo,53,7,censo_auto_1,,,,bloqueado
+CAND-E9,intensivo,53,7,metodo_6,,,,bloqueado
+CAND-E9,intensivo,53,7,n_cart_oc,,,,bloqueado
+CAND-E9,intensivo,53,7,oceania_1,,,,bloqueado
+CAND-E9,intensivo,53,7,herpeto_2,,,,bloqueado
+CAND-E9,intensivo,53,7,ornito_2,,,,bloqueado
+CAND-E9,intensivo,53,7,paleontologia_3,,,,bloqueado
+CAND-E9,intensivo,53,7,n_prosp_3,,,,bloqueado
+CAND-E9,intensivo,53,7,n_cart_po,,,,bloqueado
+CAND-E9,intensivo,53,7,n_exp_oc,,,,bloqueado
+CAND-E9,intensivo,53,7,n_isla_1,,,,bloqueado
+CAND-E9,intensivo,53,7,polos_1,,,,bloqueado
+CAND-E9,intensivo,53,7,ictio_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_polo_equip,,,,bloqueado
+CAND-E9,intensivo,53,7,n_hielo_1,,,,bloqueado
+CAND-E9,intensivo,53,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,intensivo,53,7,ictio_2,,,,bloqueado
+CAND-E9,intensivo,53,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_ocean_1,,,,bloqueado
+CAND-E9,intensivo,53,7,fondos_x1000,,,,bloqueado
+CAND-E9,intensivo,53,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_dragado_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_hadal_1,,,,bloqueado
+CAND-E9,intensivo,53,7,n_registro,,,,bloqueado
+CAND-E9,intensivo,53,7,d4_campanas,2,2,7,adquirido
+CAND-E9,intensivo,53,7,d4_largo,,,,bloqueado
+CAND-E9,intensivo,53,7,d4_gran,,,,bloqueado
+CAND-E9,intensivo,53,7,shipyard1,1,1,1,inicial
+CAND-E9,intensivo,53,7,shipyard2,2,2,3,adquirido
+CAND-E9,intensivo,53,7,shipyard3,4,4,6,adquirido
+CAND-E9,intensivo,53,7,shipyard4,,,,bloqueado
+CAND-E9,intensivo,53,7,shipyard5,,,,bloqueado
+CAND-E9,intensivo,53,7,caravan1,2,2,2,inicial
+CAND-E9,intensivo,53,7,caravan2,4,4,6,adquirido
+CAND-E9,intensivo,53,7,caravan3,6,6,6,adquirido
+CAND-E9,intensivo,53,7,caravan4,,,,bloqueado
+CAND-E9,intensivo,53,7,caravan5,,,,bloqueado
+CAND-E9,intensivo,53,7,workshop1,2,2,2,inicial
+CAND-E9,intensivo,53,7,workshop2,2,2,4,adquirido
+CAND-E9,intensivo,53,7,workshop3,4,4,6,adquirido
+CAND-E9,intensivo,53,7,workshop4,,,,bloqueado
+CAND-E9,intensivo,53,7,workshop5,,,,bloqueado
+CAND-E9,intensivo,53,7,surveys1,,,,bloqueado
+CAND-E9,intensivo,53,7,surveys2,,,,bloqueado
+CAND-E9,intensivo,53,7,surveys3,,,,bloqueado
+CAND-E9,intensivo,53,7,surveys4,,,,bloqueado
+CAND-E9,intensivo,53,7,surveys5,,,,bloqueado
+CAND-E9,intensivo,53,7,excavations1,,,,bloqueado
+CAND-E9,intensivo,53,7,excavations2,,,,bloqueado
+CAND-E9,intensivo,53,7,excavations3,,,,bloqueado
+CAND-E9,intensivo,53,7,excavations4,,,,bloqueado
+CAND-E9,intensivo,53,7,excavations5,,,,bloqueado
+CAND-E9,intensivo,53,7,binoculars,2,4,5,adquirido
+CAND-E9,intensivo,53,7,brass_compass,2,3,3,adquirido
+CAND-E9,intensivo,53,7,sturdy_pack,2,4,5,adquirido
+CAND-E9,intensivo,53,7,field_hat,2,2,2,adquirido
+CAND-E9,intensivo,53,7,feather_cap,2,4,5,adquirido
+CAND-E9,intensivo,53,7,rain_hood,2,4,5,adquirido
+CAND-E9,intensivo,53,7,amulet,2,,,requisitos o saldo
+CAND-E9,intensivo,53,7,amber_charm,2,3,,asequible sin prioridad
+CAND-E9,intensivo,53,7,shell_necklace,2,3,,requisitos o saldo
+CAND-E9,intensivo,53,7,field_telescope,2,7,7,adquirido
+CAND-E9,intensivo,53,7,scholar_hat,2,5,5,adquirido
+CAND-E9,intensivo,53,7,museum_medallion,2,,,requisitos o saldo
+CAND-E9,intensivo,53,7,naturalist_vest,2,7,7,adquirido
+CAND-E9,intensivo,53,7,exploration_jacket,2,,,requisitos o saldo
+CAND-E9,intensivo,53,7,advanced_expedition_coat,2,,,requisitos o saldo
+CAND-E9,intensivo,53,7,waterproof_coat,2,,,requisitos o saldo
 CAND-E9,regular,29,14,metodo_1,1,1,1,adquirido
 CAND-E9,regular,29,14,capacitacion_1,1,1,1,adquirido
 CAND-E9,regular,29,14,novato,1,1,1,adquirido
@@ -2345,6 +3863,144 @@ CAND-E9,regular,29,30,naturalist_vest,3,17,17,adquirido
 CAND-E9,regular,29,30,exploration_jacket,3,,,requisitos o saldo
 CAND-E9,regular,29,30,advanced_expedition_coat,3,,,requisitos o saldo
 CAND-E9,regular,29,30,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,29,45,metodo_1,1,1,1,adquirido
+CAND-E9,regular,29,45,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,29,45,novato,1,1,1,adquirido
+CAND-E9,regular,29,45,astillero,1,1,1,adquirido
+CAND-E9,regular,29,45,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,29,45,rutas_1,1,1,1,adquirido
+CAND-E9,regular,29,45,prismaticos_1,1,1,1,adquirido
+CAND-E9,regular,29,45,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,29,45,metodo_2,3,3,4,adquirido
+CAND-E9,regular,29,45,n_auxiliar_0,4,4,10,adquirido
+CAND-E9,regular,29,45,asia_1,3,6,6,adquirido
+CAND-E9,regular,29,45,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,29,45,censo_campo_1,3,3,13,adquirido
+CAND-E9,regular,29,45,n_equip_1,17,17,17,adquirido
+CAND-E9,regular,29,45,casco_1,3,3,5,adquirido
+CAND-E9,regular,29,45,n_taller_1,3,3,17,adquirido
+CAND-E9,regular,29,45,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,29,45,gabinete_1,4,4,4,adquirido
+CAND-E9,regular,29,45,n_museo_1,4,4,18,adquirido
+CAND-E9,regular,29,45,n_metodo_1,3,3,18,adquirido
+CAND-E9,regular,29,45,rutas_2,3,3,3,adquirido
+CAND-E9,regular,29,45,prismaticos_2,3,3,12,adquirido
+CAND-E9,regular,29,45,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,29,45,paleontologia_1,3,3,16,adquirido
+CAND-E9,regular,29,45,grupos_1,3,3,14,adquirido
+CAND-E9,regular,29,45,sociedad_1,3,3,4,adquirido
+CAND-E9,regular,29,45,sociedad_2,4,4,,asequible sin prioridad
+CAND-E9,regular,29,45,metodo_3,6,6,9,adquirido
+CAND-E9,regular,29,45,capacitacion_2,6,6,8,adquirido
+CAND-E9,regular,29,45,n_auxiliar_1,10,10,10,adquirido
+CAND-E9,regular,29,45,africa_1,6,10,10,adquirido
+CAND-E9,regular,29,45,n_cart_af,18,18,,asequible sin prioridad
+CAND-E9,regular,29,45,n_caravana_1,6,6,18,adquirido
+CAND-E9,regular,29,45,n_equip_2,17,17,19,adquirido
+CAND-E9,regular,29,45,etologia_1,6,6,15,adquirido
+CAND-E9,regular,29,45,n_conducta_1,15,15,19,adquirido
+CAND-E9,regular,29,45,n_herbario_1,6,6,,asequible sin prioridad
+CAND-E9,regular,29,45,flota_1,6,6,6,adquirido
+CAND-E9,regular,29,45,n_logistica_1,16,16,20,adquirido
+CAND-E9,regular,29,45,economia_museo_1,6,6,7,adquirido
+CAND-E9,regular,29,45,n_paleo_cons,16,16,20,adquirido
+CAND-E9,regular,29,45,grupos_2,14,14,14,adquirido
+CAND-E9,regular,29,45,fondos_x10,,,,bloqueado
+CAND-E9,regular,29,45,metodo_4,28,28,,asequible sin prioridad
+CAND-E9,regular,29,45,n_auxiliar_2,28,28,30,adquirido
+CAND-E9,regular,29,45,norteamerica_1,28,43,43,adquirido
+CAND-E9,regular,29,45,censo_campo_2,28,28,,asequible sin prioridad
+CAND-E9,regular,29,45,n_equip_3,28,28,30,adquirido
+CAND-E9,regular,29,45,etologia_2,28,28,29,adquirido
+CAND-E9,regular,29,45,herpeto_1,28,28,,asequible sin prioridad
+CAND-E9,regular,29,45,masto_2,,,,bloqueado
+CAND-E9,regular,29,45,nuevo_mundo_1,28,28,28,adquirido
+CAND-E9,regular,29,45,n_turnos_1,28,28,30,adquirido
+CAND-E9,regular,29,45,grupos_3,28,28,30,adquirido
+CAND-E9,regular,29,45,n_prosp_1,28,28,31,adquirido
+CAND-E9,regular,29,45,n_prosp_2,31,31,,asequible sin prioridad
+CAND-E9,regular,29,45,relictos_1,28,28,,asequible sin prioridad
+CAND-E9,regular,29,45,relictos_2,,,,bloqueado
+CAND-E9,regular,29,45,fondos_x100,,,,bloqueado
+CAND-E9,regular,29,45,grupos_auto_1,,,,bloqueado
+CAND-E9,regular,29,45,metodo_5,,,,bloqueado
+CAND-E9,regular,29,45,n_auxiliar_3,,,,bloqueado
+CAND-E9,regular,29,45,n_cart_sa,,,,bloqueado
+CAND-E9,regular,29,45,sudamerica_1,,,,bloqueado
+CAND-E9,regular,29,45,n_equip_4,,,,bloqueado
+CAND-E9,regular,29,45,n_series_1,,,,bloqueado
+CAND-E9,regular,29,45,excavaciones_1,,,,bloqueado
+CAND-E9,regular,29,45,n_montaje_na,,,,bloqueado
+CAND-E9,regular,29,45,paleontologia_2,,,,bloqueado
+CAND-E9,regular,29,45,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,regular,29,45,censo_auto_1,,,,bloqueado
+CAND-E9,regular,29,45,metodo_6,,,,bloqueado
+CAND-E9,regular,29,45,n_cart_oc,,,,bloqueado
+CAND-E9,regular,29,45,oceania_1,,,,bloqueado
+CAND-E9,regular,29,45,herpeto_2,,,,bloqueado
+CAND-E9,regular,29,45,ornito_2,,,,bloqueado
+CAND-E9,regular,29,45,paleontologia_3,,,,bloqueado
+CAND-E9,regular,29,45,n_prosp_3,,,,bloqueado
+CAND-E9,regular,29,45,n_cart_po,,,,bloqueado
+CAND-E9,regular,29,45,n_exp_oc,,,,bloqueado
+CAND-E9,regular,29,45,n_isla_1,,,,bloqueado
+CAND-E9,regular,29,45,polos_1,,,,bloqueado
+CAND-E9,regular,29,45,ictio_1,,,,bloqueado
+CAND-E9,regular,29,45,n_polo_equip,,,,bloqueado
+CAND-E9,regular,29,45,n_hielo_1,,,,bloqueado
+CAND-E9,regular,29,45,mares_superficiales_1,,,,bloqueado
+CAND-E9,regular,29,45,ictio_2,,,,bloqueado
+CAND-E9,regular,29,45,exploracion_profunda_1,,,,bloqueado
+CAND-E9,regular,29,45,n_ocean_1,,,,bloqueado
+CAND-E9,regular,29,45,fondos_x1000,,,,bloqueado
+CAND-E9,regular,29,45,exploracion_abisal_1,,,,bloqueado
+CAND-E9,regular,29,45,n_dragado_1,,,,bloqueado
+CAND-E9,regular,29,45,n_hadal_1,,,,bloqueado
+CAND-E9,regular,29,45,n_registro,,,,bloqueado
+CAND-E9,regular,29,45,d4_campanas,3,3,16,adquirido
+CAND-E9,regular,29,45,d4_largo,,,,bloqueado
+CAND-E9,regular,29,45,d4_gran,,,,bloqueado
+CAND-E9,regular,29,45,shipyard1,1,1,1,inicial
+CAND-E9,regular,29,45,shipyard2,3,4,6,adquirido
+CAND-E9,regular,29,45,shipyard3,6,6,11,adquirido
+CAND-E9,regular,29,45,shipyard4,28,28,29,adquirido
+CAND-E9,regular,29,45,shipyard5,,,,bloqueado
+CAND-E9,regular,29,45,caravan1,3,3,3,inicial
+CAND-E9,regular,29,45,caravan2,6,6,9,adquirido
+CAND-E9,regular,29,45,caravan3,9,9,11,adquirido
+CAND-E9,regular,29,45,caravan4,28,33,33,adquirido
+CAND-E9,regular,29,45,caravan5,,,,bloqueado
+CAND-E9,regular,29,45,workshop1,3,3,3,inicial
+CAND-E9,regular,29,45,workshop2,3,4,9,adquirido
+CAND-E9,regular,29,45,workshop3,9,9,11,adquirido
+CAND-E9,regular,29,45,workshop4,,,,bloqueado
+CAND-E9,regular,29,45,workshop5,,,,bloqueado
+CAND-E9,regular,29,45,surveys1,28,28,28,inicial
+CAND-E9,regular,29,45,surveys2,28,28,28,adquirido
+CAND-E9,regular,29,45,surveys3,,,,bloqueado
+CAND-E9,regular,29,45,surveys4,,,,bloqueado
+CAND-E9,regular,29,45,surveys5,,,,bloqueado
+CAND-E9,regular,29,45,excavations1,,,,bloqueado
+CAND-E9,regular,29,45,excavations2,,,,bloqueado
+CAND-E9,regular,29,45,excavations3,,,,bloqueado
+CAND-E9,regular,29,45,excavations4,,,,bloqueado
+CAND-E9,regular,29,45,excavations5,,,,bloqueado
+CAND-E9,regular,29,45,binoculars,3,6,6,adquirido
+CAND-E9,regular,29,45,brass_compass,3,7,7,adquirido
+CAND-E9,regular,29,45,sturdy_pack,3,6,7,adquirido
+CAND-E9,regular,29,45,field_hat,3,3,5,adquirido
+CAND-E9,regular,29,45,feather_cap,3,6,7,adquirido
+CAND-E9,regular,29,45,rain_hood,3,5,9,adquirido
+CAND-E9,regular,29,45,amulet,3,7,8,adquirido
+CAND-E9,regular,29,45,amber_charm,3,5,,asequible sin prioridad
+CAND-E9,regular,29,45,shell_necklace,3,7,,asequible sin prioridad
+CAND-E9,regular,29,45,field_telescope,3,14,14,adquirido
+CAND-E9,regular,29,45,scholar_hat,3,7,8,adquirido
+CAND-E9,regular,29,45,museum_medallion,3,31,,asequible sin prioridad
+CAND-E9,regular,29,45,naturalist_vest,3,17,17,adquirido
+CAND-E9,regular,29,45,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,29,45,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,29,45,waterproof_coat,3,,,requisitos o saldo
 CAND-E9,regular,29,7,metodo_1,1,1,1,adquirido
 CAND-E9,regular,29,7,capacitacion_1,1,1,1,adquirido
 CAND-E9,regular,29,7,novato,1,1,1,reserva
@@ -2897,6 +4553,144 @@ CAND-E9,regular,31,7,naturalist_vest,3,,,requisitos o saldo
 CAND-E9,regular,31,7,exploration_jacket,3,,,requisitos o saldo
 CAND-E9,regular,31,7,advanced_expedition_coat,3,,,requisitos o saldo
 CAND-E9,regular,31,7,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,37,7,metodo_1,1,1,1,adquirido
+CAND-E9,regular,37,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,37,7,novato,1,1,1,adquirido
+CAND-E9,regular,37,7,astillero,1,1,1,adquirido
+CAND-E9,regular,37,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,37,7,rutas_1,1,1,1,adquirido
+CAND-E9,regular,37,7,prismaticos_1,1,1,1,adquirido
+CAND-E9,regular,37,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,37,7,metodo_2,3,3,3,adquirido
+CAND-E9,regular,37,7,n_auxiliar_0,4,4,7,adquirido
+CAND-E9,regular,37,7,asia_1,3,6,6,adquirido
+CAND-E9,regular,37,7,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,censo_campo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,n_equip_1,,,,bloqueado
+CAND-E9,regular,37,7,casco_1,3,3,5,adquirido
+CAND-E9,regular,37,7,n_taller_1,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,gabinete_1,4,4,5,adquirido
+CAND-E9,regular,37,7,n_museo_1,5,5,,asequible sin prioridad
+CAND-E9,regular,37,7,n_metodo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,rutas_2,3,3,3,adquirido
+CAND-E9,regular,37,7,prismaticos_2,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,paleontologia_1,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,grupos_1,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,sociedad_1,3,3,4,adquirido
+CAND-E9,regular,37,7,sociedad_2,4,4,,asequible sin prioridad
+CAND-E9,regular,37,7,metodo_3,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,capacitacion_2,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,regular,37,7,africa_1,7,,,requisitos o saldo
+CAND-E9,regular,37,7,n_cart_af,,,,bloqueado
+CAND-E9,regular,37,7,n_caravana_1,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,n_equip_2,,,,bloqueado
+CAND-E9,regular,37,7,etologia_1,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,n_conducta_1,,,,bloqueado
+CAND-E9,regular,37,7,n_herbario_1,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,flota_1,7,7,7,adquirido
+CAND-E9,regular,37,7,n_logistica_1,,,,bloqueado
+CAND-E9,regular,37,7,economia_museo_1,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,n_paleo_cons,,,,bloqueado
+CAND-E9,regular,37,7,grupos_2,,,,bloqueado
+CAND-E9,regular,37,7,fondos_x10,,,,bloqueado
+CAND-E9,regular,37,7,metodo_4,,,,bloqueado
+CAND-E9,regular,37,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,regular,37,7,norteamerica_1,,,,bloqueado
+CAND-E9,regular,37,7,censo_campo_2,,,,bloqueado
+CAND-E9,regular,37,7,n_equip_3,,,,bloqueado
+CAND-E9,regular,37,7,etologia_2,,,,bloqueado
+CAND-E9,regular,37,7,herpeto_1,,,,bloqueado
+CAND-E9,regular,37,7,masto_2,,,,bloqueado
+CAND-E9,regular,37,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,regular,37,7,n_turnos_1,,,,bloqueado
+CAND-E9,regular,37,7,grupos_3,,,,bloqueado
+CAND-E9,regular,37,7,n_prosp_1,,,,bloqueado
+CAND-E9,regular,37,7,n_prosp_2,,,,bloqueado
+CAND-E9,regular,37,7,relictos_1,,,,bloqueado
+CAND-E9,regular,37,7,relictos_2,,,,bloqueado
+CAND-E9,regular,37,7,fondos_x100,,,,bloqueado
+CAND-E9,regular,37,7,grupos_auto_1,,,,bloqueado
+CAND-E9,regular,37,7,metodo_5,,,,bloqueado
+CAND-E9,regular,37,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,regular,37,7,n_cart_sa,,,,bloqueado
+CAND-E9,regular,37,7,sudamerica_1,,,,bloqueado
+CAND-E9,regular,37,7,n_equip_4,,,,bloqueado
+CAND-E9,regular,37,7,n_series_1,,,,bloqueado
+CAND-E9,regular,37,7,excavaciones_1,,,,bloqueado
+CAND-E9,regular,37,7,n_montaje_na,,,,bloqueado
+CAND-E9,regular,37,7,paleontologia_2,,,,bloqueado
+CAND-E9,regular,37,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,regular,37,7,censo_auto_1,,,,bloqueado
+CAND-E9,regular,37,7,metodo_6,,,,bloqueado
+CAND-E9,regular,37,7,n_cart_oc,,,,bloqueado
+CAND-E9,regular,37,7,oceania_1,,,,bloqueado
+CAND-E9,regular,37,7,herpeto_2,,,,bloqueado
+CAND-E9,regular,37,7,ornito_2,,,,bloqueado
+CAND-E9,regular,37,7,paleontologia_3,,,,bloqueado
+CAND-E9,regular,37,7,n_prosp_3,,,,bloqueado
+CAND-E9,regular,37,7,n_cart_po,,,,bloqueado
+CAND-E9,regular,37,7,n_exp_oc,,,,bloqueado
+CAND-E9,regular,37,7,n_isla_1,,,,bloqueado
+CAND-E9,regular,37,7,polos_1,,,,bloqueado
+CAND-E9,regular,37,7,ictio_1,,,,bloqueado
+CAND-E9,regular,37,7,n_polo_equip,,,,bloqueado
+CAND-E9,regular,37,7,n_hielo_1,,,,bloqueado
+CAND-E9,regular,37,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,regular,37,7,ictio_2,,,,bloqueado
+CAND-E9,regular,37,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,regular,37,7,n_ocean_1,,,,bloqueado
+CAND-E9,regular,37,7,fondos_x1000,,,,bloqueado
+CAND-E9,regular,37,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,regular,37,7,n_dragado_1,,,,bloqueado
+CAND-E9,regular,37,7,n_hadal_1,,,,bloqueado
+CAND-E9,regular,37,7,n_registro,,,,bloqueado
+CAND-E9,regular,37,7,d4_campanas,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,d4_largo,,,,bloqueado
+CAND-E9,regular,37,7,d4_gran,,,,bloqueado
+CAND-E9,regular,37,7,shipyard1,1,1,1,inicial
+CAND-E9,regular,37,7,shipyard2,3,4,6,adquirido
+CAND-E9,regular,37,7,shipyard3,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,shipyard4,,,,bloqueado
+CAND-E9,regular,37,7,shipyard5,,,,bloqueado
+CAND-E9,regular,37,7,caravan1,3,3,3,inicial
+CAND-E9,regular,37,7,caravan2,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,caravan3,,,,bloqueado
+CAND-E9,regular,37,7,caravan4,,,,bloqueado
+CAND-E9,regular,37,7,caravan5,,,,bloqueado
+CAND-E9,regular,37,7,workshop1,3,3,3,inicial
+CAND-E9,regular,37,7,workshop2,3,4,6,adquirido
+CAND-E9,regular,37,7,workshop3,7,7,,asequible sin prioridad
+CAND-E9,regular,37,7,workshop4,,,,bloqueado
+CAND-E9,regular,37,7,workshop5,,,,bloqueado
+CAND-E9,regular,37,7,surveys1,,,,bloqueado
+CAND-E9,regular,37,7,surveys2,,,,bloqueado
+CAND-E9,regular,37,7,surveys3,,,,bloqueado
+CAND-E9,regular,37,7,surveys4,,,,bloqueado
+CAND-E9,regular,37,7,surveys5,,,,bloqueado
+CAND-E9,regular,37,7,excavations1,,,,bloqueado
+CAND-E9,regular,37,7,excavations2,,,,bloqueado
+CAND-E9,regular,37,7,excavations3,,,,bloqueado
+CAND-E9,regular,37,7,excavations4,,,,bloqueado
+CAND-E9,regular,37,7,excavations5,,,,bloqueado
+CAND-E9,regular,37,7,binoculars,3,,,requisitos o saldo
+CAND-E9,regular,37,7,brass_compass,3,,,requisitos o saldo
+CAND-E9,regular,37,7,sturdy_pack,3,6,,asequible sin prioridad
+CAND-E9,regular,37,7,field_hat,3,4,5,adquirido
+CAND-E9,regular,37,7,feather_cap,3,,,requisitos o saldo
+CAND-E9,regular,37,7,rain_hood,3,3,,asequible sin prioridad
+CAND-E9,regular,37,7,amulet,3,,,requisitos o saldo
+CAND-E9,regular,37,7,amber_charm,3,,,requisitos o saldo
+CAND-E9,regular,37,7,shell_necklace,3,,,requisitos o saldo
+CAND-E9,regular,37,7,field_telescope,3,,,requisitos o saldo
+CAND-E9,regular,37,7,scholar_hat,3,,,requisitos o saldo
+CAND-E9,regular,37,7,museum_medallion,3,,,requisitos o saldo
+CAND-E9,regular,37,7,naturalist_vest,3,,,requisitos o saldo
+CAND-E9,regular,37,7,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,37,7,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,37,7,waterproof_coat,3,,,requisitos o saldo
 CAND-E9,regular,41,14,metodo_1,1,1,1,adquirido
 CAND-E9,regular,41,14,capacitacion_1,1,1,1,adquirido
 CAND-E9,regular,41,14,novato,1,1,1,adquirido
@@ -3311,6 +5105,696 @@ CAND-E9,regular,41,7,naturalist_vest,3,,,requisitos o saldo
 CAND-E9,regular,41,7,exploration_jacket,3,,,requisitos o saldo
 CAND-E9,regular,41,7,advanced_expedition_coat,3,,,requisitos o saldo
 CAND-E9,regular,41,7,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,43,7,metodo_1,1,1,1,adquirido
+CAND-E9,regular,43,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,43,7,novato,1,1,1,adquirido
+CAND-E9,regular,43,7,astillero,1,1,1,adquirido
+CAND-E9,regular,43,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,43,7,rutas_1,1,1,1,adquirido
+CAND-E9,regular,43,7,prismaticos_1,1,1,2,adquirido
+CAND-E9,regular,43,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,43,7,metodo_2,3,3,4,adquirido
+CAND-E9,regular,43,7,n_auxiliar_0,4,4,6,adquirido
+CAND-E9,regular,43,7,asia_1,3,7,7,adquirido
+CAND-E9,regular,43,7,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,censo_campo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,n_equip_1,,,,bloqueado
+CAND-E9,regular,43,7,casco_1,3,3,5,adquirido
+CAND-E9,regular,43,7,n_taller_1,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,gabinete_1,4,4,5,adquirido
+CAND-E9,regular,43,7,n_museo_1,5,5,,asequible sin prioridad
+CAND-E9,regular,43,7,n_metodo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,rutas_2,3,3,3,adquirido
+CAND-E9,regular,43,7,prismaticos_2,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,paleontologia_1,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,grupos_1,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,sociedad_1,3,3,4,adquirido
+CAND-E9,regular,43,7,sociedad_2,4,4,,asequible sin prioridad
+CAND-E9,regular,43,7,metodo_3,,,,bloqueado
+CAND-E9,regular,43,7,capacitacion_2,,,,bloqueado
+CAND-E9,regular,43,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,regular,43,7,africa_1,,,,bloqueado
+CAND-E9,regular,43,7,n_cart_af,,,,bloqueado
+CAND-E9,regular,43,7,n_caravana_1,,,,bloqueado
+CAND-E9,regular,43,7,n_equip_2,,,,bloqueado
+CAND-E9,regular,43,7,etologia_1,,,,bloqueado
+CAND-E9,regular,43,7,n_conducta_1,,,,bloqueado
+CAND-E9,regular,43,7,n_herbario_1,,,,bloqueado
+CAND-E9,regular,43,7,flota_1,,,,bloqueado
+CAND-E9,regular,43,7,n_logistica_1,,,,bloqueado
+CAND-E9,regular,43,7,economia_museo_1,,,,bloqueado
+CAND-E9,regular,43,7,n_paleo_cons,,,,bloqueado
+CAND-E9,regular,43,7,grupos_2,,,,bloqueado
+CAND-E9,regular,43,7,fondos_x10,,,,bloqueado
+CAND-E9,regular,43,7,metodo_4,,,,bloqueado
+CAND-E9,regular,43,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,regular,43,7,norteamerica_1,,,,bloqueado
+CAND-E9,regular,43,7,censo_campo_2,,,,bloqueado
+CAND-E9,regular,43,7,n_equip_3,,,,bloqueado
+CAND-E9,regular,43,7,etologia_2,,,,bloqueado
+CAND-E9,regular,43,7,herpeto_1,,,,bloqueado
+CAND-E9,regular,43,7,masto_2,,,,bloqueado
+CAND-E9,regular,43,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,regular,43,7,n_turnos_1,,,,bloqueado
+CAND-E9,regular,43,7,grupos_3,,,,bloqueado
+CAND-E9,regular,43,7,n_prosp_1,,,,bloqueado
+CAND-E9,regular,43,7,n_prosp_2,,,,bloqueado
+CAND-E9,regular,43,7,relictos_1,,,,bloqueado
+CAND-E9,regular,43,7,relictos_2,,,,bloqueado
+CAND-E9,regular,43,7,fondos_x100,,,,bloqueado
+CAND-E9,regular,43,7,grupos_auto_1,,,,bloqueado
+CAND-E9,regular,43,7,metodo_5,,,,bloqueado
+CAND-E9,regular,43,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,regular,43,7,n_cart_sa,,,,bloqueado
+CAND-E9,regular,43,7,sudamerica_1,,,,bloqueado
+CAND-E9,regular,43,7,n_equip_4,,,,bloqueado
+CAND-E9,regular,43,7,n_series_1,,,,bloqueado
+CAND-E9,regular,43,7,excavaciones_1,,,,bloqueado
+CAND-E9,regular,43,7,n_montaje_na,,,,bloqueado
+CAND-E9,regular,43,7,paleontologia_2,,,,bloqueado
+CAND-E9,regular,43,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,regular,43,7,censo_auto_1,,,,bloqueado
+CAND-E9,regular,43,7,metodo_6,,,,bloqueado
+CAND-E9,regular,43,7,n_cart_oc,,,,bloqueado
+CAND-E9,regular,43,7,oceania_1,,,,bloqueado
+CAND-E9,regular,43,7,herpeto_2,,,,bloqueado
+CAND-E9,regular,43,7,ornito_2,,,,bloqueado
+CAND-E9,regular,43,7,paleontologia_3,,,,bloqueado
+CAND-E9,regular,43,7,n_prosp_3,,,,bloqueado
+CAND-E9,regular,43,7,n_cart_po,,,,bloqueado
+CAND-E9,regular,43,7,n_exp_oc,,,,bloqueado
+CAND-E9,regular,43,7,n_isla_1,,,,bloqueado
+CAND-E9,regular,43,7,polos_1,,,,bloqueado
+CAND-E9,regular,43,7,ictio_1,,,,bloqueado
+CAND-E9,regular,43,7,n_polo_equip,,,,bloqueado
+CAND-E9,regular,43,7,n_hielo_1,,,,bloqueado
+CAND-E9,regular,43,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,regular,43,7,ictio_2,,,,bloqueado
+CAND-E9,regular,43,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,regular,43,7,n_ocean_1,,,,bloqueado
+CAND-E9,regular,43,7,fondos_x1000,,,,bloqueado
+CAND-E9,regular,43,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,regular,43,7,n_dragado_1,,,,bloqueado
+CAND-E9,regular,43,7,n_hadal_1,,,,bloqueado
+CAND-E9,regular,43,7,n_registro,,,,bloqueado
+CAND-E9,regular,43,7,d4_campanas,3,3,,asequible sin prioridad
+CAND-E9,regular,43,7,d4_largo,,,,bloqueado
+CAND-E9,regular,43,7,d4_gran,,,,bloqueado
+CAND-E9,regular,43,7,shipyard1,1,1,1,inicial
+CAND-E9,regular,43,7,shipyard2,3,4,6,adquirido
+CAND-E9,regular,43,7,shipyard3,,,,bloqueado
+CAND-E9,regular,43,7,shipyard4,,,,bloqueado
+CAND-E9,regular,43,7,shipyard5,,,,bloqueado
+CAND-E9,regular,43,7,caravan1,3,3,3,inicial
+CAND-E9,regular,43,7,caravan2,,,,bloqueado
+CAND-E9,regular,43,7,caravan3,,,,bloqueado
+CAND-E9,regular,43,7,caravan4,,,,bloqueado
+CAND-E9,regular,43,7,caravan5,,,,bloqueado
+CAND-E9,regular,43,7,workshop1,3,3,3,inicial
+CAND-E9,regular,43,7,workshop2,3,4,6,adquirido
+CAND-E9,regular,43,7,workshop3,,,,bloqueado
+CAND-E9,regular,43,7,workshop4,,,,bloqueado
+CAND-E9,regular,43,7,workshop5,,,,bloqueado
+CAND-E9,regular,43,7,surveys1,,,,bloqueado
+CAND-E9,regular,43,7,surveys2,,,,bloqueado
+CAND-E9,regular,43,7,surveys3,,,,bloqueado
+CAND-E9,regular,43,7,surveys4,,,,bloqueado
+CAND-E9,regular,43,7,surveys5,,,,bloqueado
+CAND-E9,regular,43,7,excavations1,,,,bloqueado
+CAND-E9,regular,43,7,excavations2,,,,bloqueado
+CAND-E9,regular,43,7,excavations3,,,,bloqueado
+CAND-E9,regular,43,7,excavations4,,,,bloqueado
+CAND-E9,regular,43,7,excavations5,,,,bloqueado
+CAND-E9,regular,43,7,binoculars,3,6,6,adquirido
+CAND-E9,regular,43,7,brass_compass,3,6,6,adquirido
+CAND-E9,regular,43,7,sturdy_pack,3,7,,asequible sin prioridad
+CAND-E9,regular,43,7,field_hat,3,4,5,adquirido
+CAND-E9,regular,43,7,feather_cap,3,,,requisitos o saldo
+CAND-E9,regular,43,7,rain_hood,3,7,,asequible sin prioridad
+CAND-E9,regular,43,7,amulet,3,6,7,adquirido
+CAND-E9,regular,43,7,amber_charm,3,7,,asequible sin prioridad
+CAND-E9,regular,43,7,shell_necklace,3,6,,requisitos o saldo
+CAND-E9,regular,43,7,field_telescope,3,,,requisitos o saldo
+CAND-E9,regular,43,7,scholar_hat,3,,,requisitos o saldo
+CAND-E9,regular,43,7,museum_medallion,3,,,requisitos o saldo
+CAND-E9,regular,43,7,naturalist_vest,3,,,requisitos o saldo
+CAND-E9,regular,43,7,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,43,7,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,43,7,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,47,7,metodo_1,1,1,1,adquirido
+CAND-E9,regular,47,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,47,7,novato,1,1,1,reserva
+CAND-E9,regular,47,7,astillero,1,1,1,adquirido
+CAND-E9,regular,47,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,47,7,rutas_1,1,1,1,adquirido
+CAND-E9,regular,47,7,prismaticos_1,1,1,2,adquirido
+CAND-E9,regular,47,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,47,7,metodo_2,3,3,4,adquirido
+CAND-E9,regular,47,7,n_auxiliar_0,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,asia_1,3,7,7,adquirido
+CAND-E9,regular,47,7,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,censo_campo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,n_equip_1,,,,bloqueado
+CAND-E9,regular,47,7,casco_1,3,3,5,adquirido
+CAND-E9,regular,47,7,n_taller_1,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,gabinete_1,3,3,4,adquirido
+CAND-E9,regular,47,7,n_museo_1,4,4,,asequible sin prioridad
+CAND-E9,regular,47,7,n_metodo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,rutas_2,3,3,3,adquirido
+CAND-E9,regular,47,7,prismaticos_2,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,paleontologia_1,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,grupos_1,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,sociedad_1,3,3,3,adquirido
+CAND-E9,regular,47,7,sociedad_2,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,metodo_3,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,capacitacion_2,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,regular,47,7,africa_1,7,,,requisitos o saldo
+CAND-E9,regular,47,7,n_cart_af,,,,bloqueado
+CAND-E9,regular,47,7,n_caravana_1,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,n_equip_2,,,,bloqueado
+CAND-E9,regular,47,7,etologia_1,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,n_conducta_1,,,,bloqueado
+CAND-E9,regular,47,7,n_herbario_1,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,flota_1,7,7,7,adquirido
+CAND-E9,regular,47,7,n_logistica_1,,,,bloqueado
+CAND-E9,regular,47,7,economia_museo_1,7,7,7,adquirido
+CAND-E9,regular,47,7,n_paleo_cons,,,,bloqueado
+CAND-E9,regular,47,7,grupos_2,,,,bloqueado
+CAND-E9,regular,47,7,fondos_x10,,,,bloqueado
+CAND-E9,regular,47,7,metodo_4,,,,bloqueado
+CAND-E9,regular,47,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,regular,47,7,norteamerica_1,,,,bloqueado
+CAND-E9,regular,47,7,censo_campo_2,,,,bloqueado
+CAND-E9,regular,47,7,n_equip_3,,,,bloqueado
+CAND-E9,regular,47,7,etologia_2,,,,bloqueado
+CAND-E9,regular,47,7,herpeto_1,,,,bloqueado
+CAND-E9,regular,47,7,masto_2,,,,bloqueado
+CAND-E9,regular,47,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,regular,47,7,n_turnos_1,,,,bloqueado
+CAND-E9,regular,47,7,grupos_3,,,,bloqueado
+CAND-E9,regular,47,7,n_prosp_1,,,,bloqueado
+CAND-E9,regular,47,7,n_prosp_2,,,,bloqueado
+CAND-E9,regular,47,7,relictos_1,,,,bloqueado
+CAND-E9,regular,47,7,relictos_2,,,,bloqueado
+CAND-E9,regular,47,7,fondos_x100,,,,bloqueado
+CAND-E9,regular,47,7,grupos_auto_1,,,,bloqueado
+CAND-E9,regular,47,7,metodo_5,,,,bloqueado
+CAND-E9,regular,47,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,regular,47,7,n_cart_sa,,,,bloqueado
+CAND-E9,regular,47,7,sudamerica_1,,,,bloqueado
+CAND-E9,regular,47,7,n_equip_4,,,,bloqueado
+CAND-E9,regular,47,7,n_series_1,,,,bloqueado
+CAND-E9,regular,47,7,excavaciones_1,,,,bloqueado
+CAND-E9,regular,47,7,n_montaje_na,,,,bloqueado
+CAND-E9,regular,47,7,paleontologia_2,,,,bloqueado
+CAND-E9,regular,47,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,regular,47,7,censo_auto_1,,,,bloqueado
+CAND-E9,regular,47,7,metodo_6,,,,bloqueado
+CAND-E9,regular,47,7,n_cart_oc,,,,bloqueado
+CAND-E9,regular,47,7,oceania_1,,,,bloqueado
+CAND-E9,regular,47,7,herpeto_2,,,,bloqueado
+CAND-E9,regular,47,7,ornito_2,,,,bloqueado
+CAND-E9,regular,47,7,paleontologia_3,,,,bloqueado
+CAND-E9,regular,47,7,n_prosp_3,,,,bloqueado
+CAND-E9,regular,47,7,n_cart_po,,,,bloqueado
+CAND-E9,regular,47,7,n_exp_oc,,,,bloqueado
+CAND-E9,regular,47,7,n_isla_1,,,,bloqueado
+CAND-E9,regular,47,7,polos_1,,,,bloqueado
+CAND-E9,regular,47,7,ictio_1,,,,bloqueado
+CAND-E9,regular,47,7,n_polo_equip,,,,bloqueado
+CAND-E9,regular,47,7,n_hielo_1,,,,bloqueado
+CAND-E9,regular,47,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,regular,47,7,ictio_2,,,,bloqueado
+CAND-E9,regular,47,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,regular,47,7,n_ocean_1,,,,bloqueado
+CAND-E9,regular,47,7,fondos_x1000,,,,bloqueado
+CAND-E9,regular,47,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,regular,47,7,n_dragado_1,,,,bloqueado
+CAND-E9,regular,47,7,n_hadal_1,,,,bloqueado
+CAND-E9,regular,47,7,n_registro,,,,bloqueado
+CAND-E9,regular,47,7,d4_campanas,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,d4_largo,,,,bloqueado
+CAND-E9,regular,47,7,d4_gran,,,,bloqueado
+CAND-E9,regular,47,7,shipyard1,1,1,1,inicial
+CAND-E9,regular,47,7,shipyard2,3,4,5,adquirido
+CAND-E9,regular,47,7,shipyard3,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,shipyard4,,,,bloqueado
+CAND-E9,regular,47,7,shipyard5,,,,bloqueado
+CAND-E9,regular,47,7,caravan1,3,3,3,inicial
+CAND-E9,regular,47,7,caravan2,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,caravan3,,,,bloqueado
+CAND-E9,regular,47,7,caravan4,,,,bloqueado
+CAND-E9,regular,47,7,caravan5,,,,bloqueado
+CAND-E9,regular,47,7,workshop1,3,3,3,inicial
+CAND-E9,regular,47,7,workshop2,3,4,6,adquirido
+CAND-E9,regular,47,7,workshop3,7,7,,asequible sin prioridad
+CAND-E9,regular,47,7,workshop4,,,,bloqueado
+CAND-E9,regular,47,7,workshop5,,,,bloqueado
+CAND-E9,regular,47,7,surveys1,,,,bloqueado
+CAND-E9,regular,47,7,surveys2,,,,bloqueado
+CAND-E9,regular,47,7,surveys3,,,,bloqueado
+CAND-E9,regular,47,7,surveys4,,,,bloqueado
+CAND-E9,regular,47,7,surveys5,,,,bloqueado
+CAND-E9,regular,47,7,excavations1,,,,bloqueado
+CAND-E9,regular,47,7,excavations2,,,,bloqueado
+CAND-E9,regular,47,7,excavations3,,,,bloqueado
+CAND-E9,regular,47,7,excavations4,,,,bloqueado
+CAND-E9,regular,47,7,excavations5,,,,bloqueado
+CAND-E9,regular,47,7,binoculars,3,6,6,adquirido
+CAND-E9,regular,47,7,brass_compass,3,5,5,adquirido
+CAND-E9,regular,47,7,sturdy_pack,3,5,,asequible sin prioridad
+CAND-E9,regular,47,7,field_hat,3,3,5,adquirido
+CAND-E9,regular,47,7,feather_cap,3,7,7,adquirido
+CAND-E9,regular,47,7,rain_hood,3,3,,asequible sin prioridad
+CAND-E9,regular,47,7,amulet,3,6,6,adquirido
+CAND-E9,regular,47,7,amber_charm,3,6,,asequible sin prioridad
+CAND-E9,regular,47,7,shell_necklace,3,5,,requisitos o saldo
+CAND-E9,regular,47,7,field_telescope,3,,,requisitos o saldo
+CAND-E9,regular,47,7,scholar_hat,3,7,,asequible sin prioridad
+CAND-E9,regular,47,7,museum_medallion,3,,,requisitos o saldo
+CAND-E9,regular,47,7,naturalist_vest,3,,,requisitos o saldo
+CAND-E9,regular,47,7,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,47,7,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,47,7,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,53,7,metodo_1,1,1,1,adquirido
+CAND-E9,regular,53,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,53,7,novato,1,1,1,adquirido
+CAND-E9,regular,53,7,astillero,1,1,1,adquirido
+CAND-E9,regular,53,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,53,7,rutas_1,1,1,1,adquirido
+CAND-E9,regular,53,7,prismaticos_1,1,1,2,adquirido
+CAND-E9,regular,53,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,53,7,metodo_2,3,3,3,adquirido
+CAND-E9,regular,53,7,n_auxiliar_0,3,3,5,adquirido
+CAND-E9,regular,53,7,asia_1,3,6,6,adquirido
+CAND-E9,regular,53,7,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,censo_campo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,n_equip_1,,,,bloqueado
+CAND-E9,regular,53,7,casco_1,3,3,4,adquirido
+CAND-E9,regular,53,7,n_taller_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,gabinete_1,3,3,3,adquirido
+CAND-E9,regular,53,7,n_museo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,n_metodo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,rutas_2,3,3,3,adquirido
+CAND-E9,regular,53,7,prismaticos_2,3,3,7,adquirido
+CAND-E9,regular,53,7,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,paleontologia_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,grupos_1,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,sociedad_1,3,3,3,adquirido
+CAND-E9,regular,53,7,sociedad_2,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,metodo_3,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,capacitacion_2,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,regular,53,7,africa_1,7,,,requisitos o saldo
+CAND-E9,regular,53,7,n_cart_af,,,,bloqueado
+CAND-E9,regular,53,7,n_caravana_1,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,n_equip_2,,,,bloqueado
+CAND-E9,regular,53,7,etologia_1,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,n_conducta_1,,,,bloqueado
+CAND-E9,regular,53,7,n_herbario_1,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,flota_1,7,7,7,adquirido
+CAND-E9,regular,53,7,n_logistica_1,,,,bloqueado
+CAND-E9,regular,53,7,economia_museo_1,7,7,7,adquirido
+CAND-E9,regular,53,7,n_paleo_cons,,,,bloqueado
+CAND-E9,regular,53,7,grupos_2,,,,bloqueado
+CAND-E9,regular,53,7,fondos_x10,,,,bloqueado
+CAND-E9,regular,53,7,metodo_4,,,,bloqueado
+CAND-E9,regular,53,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,regular,53,7,norteamerica_1,,,,bloqueado
+CAND-E9,regular,53,7,censo_campo_2,,,,bloqueado
+CAND-E9,regular,53,7,n_equip_3,,,,bloqueado
+CAND-E9,regular,53,7,etologia_2,,,,bloqueado
+CAND-E9,regular,53,7,herpeto_1,,,,bloqueado
+CAND-E9,regular,53,7,masto_2,,,,bloqueado
+CAND-E9,regular,53,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,regular,53,7,n_turnos_1,,,,bloqueado
+CAND-E9,regular,53,7,grupos_3,,,,bloqueado
+CAND-E9,regular,53,7,n_prosp_1,,,,bloqueado
+CAND-E9,regular,53,7,n_prosp_2,,,,bloqueado
+CAND-E9,regular,53,7,relictos_1,,,,bloqueado
+CAND-E9,regular,53,7,relictos_2,,,,bloqueado
+CAND-E9,regular,53,7,fondos_x100,,,,bloqueado
+CAND-E9,regular,53,7,grupos_auto_1,,,,bloqueado
+CAND-E9,regular,53,7,metodo_5,,,,bloqueado
+CAND-E9,regular,53,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,regular,53,7,n_cart_sa,,,,bloqueado
+CAND-E9,regular,53,7,sudamerica_1,,,,bloqueado
+CAND-E9,regular,53,7,n_equip_4,,,,bloqueado
+CAND-E9,regular,53,7,n_series_1,,,,bloqueado
+CAND-E9,regular,53,7,excavaciones_1,,,,bloqueado
+CAND-E9,regular,53,7,n_montaje_na,,,,bloqueado
+CAND-E9,regular,53,7,paleontologia_2,,,,bloqueado
+CAND-E9,regular,53,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,regular,53,7,censo_auto_1,,,,bloqueado
+CAND-E9,regular,53,7,metodo_6,,,,bloqueado
+CAND-E9,regular,53,7,n_cart_oc,,,,bloqueado
+CAND-E9,regular,53,7,oceania_1,,,,bloqueado
+CAND-E9,regular,53,7,herpeto_2,,,,bloqueado
+CAND-E9,regular,53,7,ornito_2,,,,bloqueado
+CAND-E9,regular,53,7,paleontologia_3,,,,bloqueado
+CAND-E9,regular,53,7,n_prosp_3,,,,bloqueado
+CAND-E9,regular,53,7,n_cart_po,,,,bloqueado
+CAND-E9,regular,53,7,n_exp_oc,,,,bloqueado
+CAND-E9,regular,53,7,n_isla_1,,,,bloqueado
+CAND-E9,regular,53,7,polos_1,,,,bloqueado
+CAND-E9,regular,53,7,ictio_1,,,,bloqueado
+CAND-E9,regular,53,7,n_polo_equip,,,,bloqueado
+CAND-E9,regular,53,7,n_hielo_1,,,,bloqueado
+CAND-E9,regular,53,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,regular,53,7,ictio_2,,,,bloqueado
+CAND-E9,regular,53,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,regular,53,7,n_ocean_1,,,,bloqueado
+CAND-E9,regular,53,7,fondos_x1000,,,,bloqueado
+CAND-E9,regular,53,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,regular,53,7,n_dragado_1,,,,bloqueado
+CAND-E9,regular,53,7,n_hadal_1,,,,bloqueado
+CAND-E9,regular,53,7,n_registro,,,,bloqueado
+CAND-E9,regular,53,7,d4_campanas,3,3,,asequible sin prioridad
+CAND-E9,regular,53,7,d4_largo,,,,bloqueado
+CAND-E9,regular,53,7,d4_gran,,,,bloqueado
+CAND-E9,regular,53,7,shipyard1,1,1,1,inicial
+CAND-E9,regular,53,7,shipyard2,3,3,5,adquirido
+CAND-E9,regular,53,7,shipyard3,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,shipyard4,,,,bloqueado
+CAND-E9,regular,53,7,shipyard5,,,,bloqueado
+CAND-E9,regular,53,7,caravan1,3,3,3,inicial
+CAND-E9,regular,53,7,caravan2,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,caravan3,,,,bloqueado
+CAND-E9,regular,53,7,caravan4,,,,bloqueado
+CAND-E9,regular,53,7,caravan5,,,,bloqueado
+CAND-E9,regular,53,7,workshop1,3,3,3,inicial
+CAND-E9,regular,53,7,workshop2,3,3,6,adquirido
+CAND-E9,regular,53,7,workshop3,7,7,,asequible sin prioridad
+CAND-E9,regular,53,7,workshop4,,,,bloqueado
+CAND-E9,regular,53,7,workshop5,,,,bloqueado
+CAND-E9,regular,53,7,surveys1,,,,bloqueado
+CAND-E9,regular,53,7,surveys2,,,,bloqueado
+CAND-E9,regular,53,7,surveys3,,,,bloqueado
+CAND-E9,regular,53,7,surveys4,,,,bloqueado
+CAND-E9,regular,53,7,surveys5,,,,bloqueado
+CAND-E9,regular,53,7,excavations1,,,,bloqueado
+CAND-E9,regular,53,7,excavations2,,,,bloqueado
+CAND-E9,regular,53,7,excavations3,,,,bloqueado
+CAND-E9,regular,53,7,excavations4,,,,bloqueado
+CAND-E9,regular,53,7,excavations5,,,,bloqueado
+CAND-E9,regular,53,7,binoculars,3,6,6,adquirido
+CAND-E9,regular,53,7,brass_compass,3,6,6,adquirido
+CAND-E9,regular,53,7,sturdy_pack,3,7,,asequible sin prioridad
+CAND-E9,regular,53,7,field_hat,3,3,4,adquirido
+CAND-E9,regular,53,7,feather_cap,3,7,,asequible sin prioridad
+CAND-E9,regular,53,7,rain_hood,3,5,,asequible sin prioridad
+CAND-E9,regular,53,7,amulet,3,,,requisitos o saldo
+CAND-E9,regular,53,7,amber_charm,3,4,,asequible sin prioridad
+CAND-E9,regular,53,7,shell_necklace,3,3,,requisitos o saldo
+CAND-E9,regular,53,7,field_telescope,3,,,requisitos o saldo
+CAND-E9,regular,53,7,scholar_hat,3,,,requisitos o saldo
+CAND-E9,regular,53,7,museum_medallion,3,,,requisitos o saldo
+CAND-E9,regular,53,7,naturalist_vest,3,,,requisitos o saldo
+CAND-E9,regular,53,7,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,53,7,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,53,7,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,59,7,metodo_1,1,1,1,adquirido
+CAND-E9,regular,59,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,59,7,novato,1,1,1,adquirido
+CAND-E9,regular,59,7,astillero,1,1,1,adquirido
+CAND-E9,regular,59,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,59,7,rutas_1,1,1,1,adquirido
+CAND-E9,regular,59,7,prismaticos_1,1,1,1,adquirido
+CAND-E9,regular,59,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,59,7,metodo_2,3,3,4,adquirido
+CAND-E9,regular,59,7,n_auxiliar_0,4,4,6,adquirido
+CAND-E9,regular,59,7,asia_1,3,7,7,adquirido
+CAND-E9,regular,59,7,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,censo_campo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,n_equip_1,,,,bloqueado
+CAND-E9,regular,59,7,casco_1,3,3,5,adquirido
+CAND-E9,regular,59,7,n_taller_1,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,gabinete_1,4,4,5,adquirido
+CAND-E9,regular,59,7,n_museo_1,5,5,,asequible sin prioridad
+CAND-E9,regular,59,7,n_metodo_1,3,4,,asequible sin prioridad
+CAND-E9,regular,59,7,rutas_2,3,3,3,adquirido
+CAND-E9,regular,59,7,prismaticos_2,3,3,7,adquirido
+CAND-E9,regular,59,7,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,paleontologia_1,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,grupos_1,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,sociedad_1,3,3,4,adquirido
+CAND-E9,regular,59,7,sociedad_2,4,4,,asequible sin prioridad
+CAND-E9,regular,59,7,metodo_3,,,,bloqueado
+CAND-E9,regular,59,7,capacitacion_2,,,,bloqueado
+CAND-E9,regular,59,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,regular,59,7,africa_1,,,,bloqueado
+CAND-E9,regular,59,7,n_cart_af,,,,bloqueado
+CAND-E9,regular,59,7,n_caravana_1,,,,bloqueado
+CAND-E9,regular,59,7,n_equip_2,,,,bloqueado
+CAND-E9,regular,59,7,etologia_1,,,,bloqueado
+CAND-E9,regular,59,7,n_conducta_1,,,,bloqueado
+CAND-E9,regular,59,7,n_herbario_1,,,,bloqueado
+CAND-E9,regular,59,7,flota_1,,,,bloqueado
+CAND-E9,regular,59,7,n_logistica_1,,,,bloqueado
+CAND-E9,regular,59,7,economia_museo_1,,,,bloqueado
+CAND-E9,regular,59,7,n_paleo_cons,,,,bloqueado
+CAND-E9,regular,59,7,grupos_2,,,,bloqueado
+CAND-E9,regular,59,7,fondos_x10,,,,bloqueado
+CAND-E9,regular,59,7,metodo_4,,,,bloqueado
+CAND-E9,regular,59,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,regular,59,7,norteamerica_1,,,,bloqueado
+CAND-E9,regular,59,7,censo_campo_2,,,,bloqueado
+CAND-E9,regular,59,7,n_equip_3,,,,bloqueado
+CAND-E9,regular,59,7,etologia_2,,,,bloqueado
+CAND-E9,regular,59,7,herpeto_1,,,,bloqueado
+CAND-E9,regular,59,7,masto_2,,,,bloqueado
+CAND-E9,regular,59,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,regular,59,7,n_turnos_1,,,,bloqueado
+CAND-E9,regular,59,7,grupos_3,,,,bloqueado
+CAND-E9,regular,59,7,n_prosp_1,,,,bloqueado
+CAND-E9,regular,59,7,n_prosp_2,,,,bloqueado
+CAND-E9,regular,59,7,relictos_1,,,,bloqueado
+CAND-E9,regular,59,7,relictos_2,,,,bloqueado
+CAND-E9,regular,59,7,fondos_x100,,,,bloqueado
+CAND-E9,regular,59,7,grupos_auto_1,,,,bloqueado
+CAND-E9,regular,59,7,metodo_5,,,,bloqueado
+CAND-E9,regular,59,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,regular,59,7,n_cart_sa,,,,bloqueado
+CAND-E9,regular,59,7,sudamerica_1,,,,bloqueado
+CAND-E9,regular,59,7,n_equip_4,,,,bloqueado
+CAND-E9,regular,59,7,n_series_1,,,,bloqueado
+CAND-E9,regular,59,7,excavaciones_1,,,,bloqueado
+CAND-E9,regular,59,7,n_montaje_na,,,,bloqueado
+CAND-E9,regular,59,7,paleontologia_2,,,,bloqueado
+CAND-E9,regular,59,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,regular,59,7,censo_auto_1,,,,bloqueado
+CAND-E9,regular,59,7,metodo_6,,,,bloqueado
+CAND-E9,regular,59,7,n_cart_oc,,,,bloqueado
+CAND-E9,regular,59,7,oceania_1,,,,bloqueado
+CAND-E9,regular,59,7,herpeto_2,,,,bloqueado
+CAND-E9,regular,59,7,ornito_2,,,,bloqueado
+CAND-E9,regular,59,7,paleontologia_3,,,,bloqueado
+CAND-E9,regular,59,7,n_prosp_3,,,,bloqueado
+CAND-E9,regular,59,7,n_cart_po,,,,bloqueado
+CAND-E9,regular,59,7,n_exp_oc,,,,bloqueado
+CAND-E9,regular,59,7,n_isla_1,,,,bloqueado
+CAND-E9,regular,59,7,polos_1,,,,bloqueado
+CAND-E9,regular,59,7,ictio_1,,,,bloqueado
+CAND-E9,regular,59,7,n_polo_equip,,,,bloqueado
+CAND-E9,regular,59,7,n_hielo_1,,,,bloqueado
+CAND-E9,regular,59,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,regular,59,7,ictio_2,,,,bloqueado
+CAND-E9,regular,59,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,regular,59,7,n_ocean_1,,,,bloqueado
+CAND-E9,regular,59,7,fondos_x1000,,,,bloqueado
+CAND-E9,regular,59,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,regular,59,7,n_dragado_1,,,,bloqueado
+CAND-E9,regular,59,7,n_hadal_1,,,,bloqueado
+CAND-E9,regular,59,7,n_registro,,,,bloqueado
+CAND-E9,regular,59,7,d4_campanas,3,3,,asequible sin prioridad
+CAND-E9,regular,59,7,d4_largo,,,,bloqueado
+CAND-E9,regular,59,7,d4_gran,,,,bloqueado
+CAND-E9,regular,59,7,shipyard1,1,1,1,inicial
+CAND-E9,regular,59,7,shipyard2,3,4,6,adquirido
+CAND-E9,regular,59,7,shipyard3,,,,bloqueado
+CAND-E9,regular,59,7,shipyard4,,,,bloqueado
+CAND-E9,regular,59,7,shipyard5,,,,bloqueado
+CAND-E9,regular,59,7,caravan1,3,3,3,inicial
+CAND-E9,regular,59,7,caravan2,,,,bloqueado
+CAND-E9,regular,59,7,caravan3,,,,bloqueado
+CAND-E9,regular,59,7,caravan4,,,,bloqueado
+CAND-E9,regular,59,7,caravan5,,,,bloqueado
+CAND-E9,regular,59,7,workshop1,3,3,3,inicial
+CAND-E9,regular,59,7,workshop2,3,4,6,adquirido
+CAND-E9,regular,59,7,workshop3,,,,bloqueado
+CAND-E9,regular,59,7,workshop4,,,,bloqueado
+CAND-E9,regular,59,7,workshop5,,,,bloqueado
+CAND-E9,regular,59,7,surveys1,,,,bloqueado
+CAND-E9,regular,59,7,surveys2,,,,bloqueado
+CAND-E9,regular,59,7,surveys3,,,,bloqueado
+CAND-E9,regular,59,7,surveys4,,,,bloqueado
+CAND-E9,regular,59,7,surveys5,,,,bloqueado
+CAND-E9,regular,59,7,excavations1,,,,bloqueado
+CAND-E9,regular,59,7,excavations2,,,,bloqueado
+CAND-E9,regular,59,7,excavations3,,,,bloqueado
+CAND-E9,regular,59,7,excavations4,,,,bloqueado
+CAND-E9,regular,59,7,excavations5,,,,bloqueado
+CAND-E9,regular,59,7,binoculars,3,4,,requisitos o saldo
+CAND-E9,regular,59,7,brass_compass,3,4,4,adquirido
+CAND-E9,regular,59,7,sturdy_pack,3,7,,asequible sin prioridad
+CAND-E9,regular,59,7,field_hat,3,5,5,adquirido
+CAND-E9,regular,59,7,feather_cap,3,,,requisitos o saldo
+CAND-E9,regular,59,7,rain_hood,3,5,,asequible sin prioridad
+CAND-E9,regular,59,7,amulet,3,,,requisitos o saldo
+CAND-E9,regular,59,7,amber_charm,3,7,,asequible sin prioridad
+CAND-E9,regular,59,7,shell_necklace,3,4,,asequible sin prioridad
+CAND-E9,regular,59,7,field_telescope,3,,,requisitos o saldo
+CAND-E9,regular,59,7,scholar_hat,3,,,requisitos o saldo
+CAND-E9,regular,59,7,museum_medallion,3,,,requisitos o saldo
+CAND-E9,regular,59,7,naturalist_vest,3,,,requisitos o saldo
+CAND-E9,regular,59,7,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,59,7,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,59,7,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,61,7,metodo_1,1,1,1,adquirido
+CAND-E9,regular,61,7,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,61,7,novato,1,1,1,adquirido
+CAND-E9,regular,61,7,astillero,1,1,1,adquirido
+CAND-E9,regular,61,7,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,61,7,rutas_1,1,1,1,adquirido
+CAND-E9,regular,61,7,prismaticos_1,1,1,2,adquirido
+CAND-E9,regular,61,7,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,61,7,metodo_2,3,3,3,adquirido
+CAND-E9,regular,61,7,n_auxiliar_0,3,3,6,adquirido
+CAND-E9,regular,61,7,asia_1,3,6,6,adquirido
+CAND-E9,regular,61,7,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,censo_campo_1,3,3,7,adquirido
+CAND-E9,regular,61,7,n_equip_1,,,,bloqueado
+CAND-E9,regular,61,7,casco_1,3,3,4,adquirido
+CAND-E9,regular,61,7,n_taller_1,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,gabinete_1,3,3,4,adquirido
+CAND-E9,regular,61,7,n_museo_1,4,4,,asequible sin prioridad
+CAND-E9,regular,61,7,n_metodo_1,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,rutas_2,3,3,3,adquirido
+CAND-E9,regular,61,7,prismaticos_2,3,3,7,adquirido
+CAND-E9,regular,61,7,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,paleontologia_1,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,grupos_1,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,sociedad_1,3,3,3,adquirido
+CAND-E9,regular,61,7,sociedad_2,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,metodo_3,,,,bloqueado
+CAND-E9,regular,61,7,capacitacion_2,,,,bloqueado
+CAND-E9,regular,61,7,n_auxiliar_1,,,,bloqueado
+CAND-E9,regular,61,7,africa_1,,,,bloqueado
+CAND-E9,regular,61,7,n_cart_af,,,,bloqueado
+CAND-E9,regular,61,7,n_caravana_1,,,,bloqueado
+CAND-E9,regular,61,7,n_equip_2,,,,bloqueado
+CAND-E9,regular,61,7,etologia_1,,,,bloqueado
+CAND-E9,regular,61,7,n_conducta_1,,,,bloqueado
+CAND-E9,regular,61,7,n_herbario_1,,,,bloqueado
+CAND-E9,regular,61,7,flota_1,,,,bloqueado
+CAND-E9,regular,61,7,n_logistica_1,,,,bloqueado
+CAND-E9,regular,61,7,economia_museo_1,,,,bloqueado
+CAND-E9,regular,61,7,n_paleo_cons,,,,bloqueado
+CAND-E9,regular,61,7,grupos_2,,,,bloqueado
+CAND-E9,regular,61,7,fondos_x10,,,,bloqueado
+CAND-E9,regular,61,7,metodo_4,,,,bloqueado
+CAND-E9,regular,61,7,n_auxiliar_2,,,,bloqueado
+CAND-E9,regular,61,7,norteamerica_1,,,,bloqueado
+CAND-E9,regular,61,7,censo_campo_2,,,,bloqueado
+CAND-E9,regular,61,7,n_equip_3,,,,bloqueado
+CAND-E9,regular,61,7,etologia_2,,,,bloqueado
+CAND-E9,regular,61,7,herpeto_1,,,,bloqueado
+CAND-E9,regular,61,7,masto_2,,,,bloqueado
+CAND-E9,regular,61,7,nuevo_mundo_1,,,,bloqueado
+CAND-E9,regular,61,7,n_turnos_1,,,,bloqueado
+CAND-E9,regular,61,7,grupos_3,,,,bloqueado
+CAND-E9,regular,61,7,n_prosp_1,,,,bloqueado
+CAND-E9,regular,61,7,n_prosp_2,,,,bloqueado
+CAND-E9,regular,61,7,relictos_1,,,,bloqueado
+CAND-E9,regular,61,7,relictos_2,,,,bloqueado
+CAND-E9,regular,61,7,fondos_x100,,,,bloqueado
+CAND-E9,regular,61,7,grupos_auto_1,,,,bloqueado
+CAND-E9,regular,61,7,metodo_5,,,,bloqueado
+CAND-E9,regular,61,7,n_auxiliar_3,,,,bloqueado
+CAND-E9,regular,61,7,n_cart_sa,,,,bloqueado
+CAND-E9,regular,61,7,sudamerica_1,,,,bloqueado
+CAND-E9,regular,61,7,n_equip_4,,,,bloqueado
+CAND-E9,regular,61,7,n_series_1,,,,bloqueado
+CAND-E9,regular,61,7,excavaciones_1,,,,bloqueado
+CAND-E9,regular,61,7,n_montaje_na,,,,bloqueado
+CAND-E9,regular,61,7,paleontologia_2,,,,bloqueado
+CAND-E9,regular,61,7,preparacion_fosiles_1,,,,bloqueado
+CAND-E9,regular,61,7,censo_auto_1,,,,bloqueado
+CAND-E9,regular,61,7,metodo_6,,,,bloqueado
+CAND-E9,regular,61,7,n_cart_oc,,,,bloqueado
+CAND-E9,regular,61,7,oceania_1,,,,bloqueado
+CAND-E9,regular,61,7,herpeto_2,,,,bloqueado
+CAND-E9,regular,61,7,ornito_2,,,,bloqueado
+CAND-E9,regular,61,7,paleontologia_3,,,,bloqueado
+CAND-E9,regular,61,7,n_prosp_3,,,,bloqueado
+CAND-E9,regular,61,7,n_cart_po,,,,bloqueado
+CAND-E9,regular,61,7,n_exp_oc,,,,bloqueado
+CAND-E9,regular,61,7,n_isla_1,,,,bloqueado
+CAND-E9,regular,61,7,polos_1,,,,bloqueado
+CAND-E9,regular,61,7,ictio_1,,,,bloqueado
+CAND-E9,regular,61,7,n_polo_equip,,,,bloqueado
+CAND-E9,regular,61,7,n_hielo_1,,,,bloqueado
+CAND-E9,regular,61,7,mares_superficiales_1,,,,bloqueado
+CAND-E9,regular,61,7,ictio_2,,,,bloqueado
+CAND-E9,regular,61,7,exploracion_profunda_1,,,,bloqueado
+CAND-E9,regular,61,7,n_ocean_1,,,,bloqueado
+CAND-E9,regular,61,7,fondos_x1000,,,,bloqueado
+CAND-E9,regular,61,7,exploracion_abisal_1,,,,bloqueado
+CAND-E9,regular,61,7,n_dragado_1,,,,bloqueado
+CAND-E9,regular,61,7,n_hadal_1,,,,bloqueado
+CAND-E9,regular,61,7,n_registro,,,,bloqueado
+CAND-E9,regular,61,7,d4_campanas,3,3,,asequible sin prioridad
+CAND-E9,regular,61,7,d4_largo,,,,bloqueado
+CAND-E9,regular,61,7,d4_gran,,,,bloqueado
+CAND-E9,regular,61,7,shipyard1,1,1,1,inicial
+CAND-E9,regular,61,7,shipyard2,3,3,4,adquirido
+CAND-E9,regular,61,7,shipyard3,,,,bloqueado
+CAND-E9,regular,61,7,shipyard4,,,,bloqueado
+CAND-E9,regular,61,7,shipyard5,,,,bloqueado
+CAND-E9,regular,61,7,caravan1,3,3,3,inicial
+CAND-E9,regular,61,7,caravan2,,,,bloqueado
+CAND-E9,regular,61,7,caravan3,,,,bloqueado
+CAND-E9,regular,61,7,caravan4,,,,bloqueado
+CAND-E9,regular,61,7,caravan5,,,,bloqueado
+CAND-E9,regular,61,7,workshop1,3,3,3,inicial
+CAND-E9,regular,61,7,workshop2,3,3,5,adquirido
+CAND-E9,regular,61,7,workshop3,,,,bloqueado
+CAND-E9,regular,61,7,workshop4,,,,bloqueado
+CAND-E9,regular,61,7,workshop5,,,,bloqueado
+CAND-E9,regular,61,7,surveys1,,,,bloqueado
+CAND-E9,regular,61,7,surveys2,,,,bloqueado
+CAND-E9,regular,61,7,surveys3,,,,bloqueado
+CAND-E9,regular,61,7,surveys4,,,,bloqueado
+CAND-E9,regular,61,7,surveys5,,,,bloqueado
+CAND-E9,regular,61,7,excavations1,,,,bloqueado
+CAND-E9,regular,61,7,excavations2,,,,bloqueado
+CAND-E9,regular,61,7,excavations3,,,,bloqueado
+CAND-E9,regular,61,7,excavations4,,,,bloqueado
+CAND-E9,regular,61,7,excavations5,,,,bloqueado
+CAND-E9,regular,61,7,binoculars,3,,,requisitos o saldo
+CAND-E9,regular,61,7,brass_compass,3,5,5,adquirido
+CAND-E9,regular,61,7,sturdy_pack,3,7,,asequible sin prioridad
+CAND-E9,regular,61,7,field_hat,3,3,3,adquirido
+CAND-E9,regular,61,7,feather_cap,3,7,7,adquirido
+CAND-E9,regular,61,7,rain_hood,3,4,,asequible sin prioridad
+CAND-E9,regular,61,7,amulet,3,,,requisitos o saldo
+CAND-E9,regular,61,7,amber_charm,3,5,,asequible sin prioridad
+CAND-E9,regular,61,7,shell_necklace,3,5,,requisitos o saldo
+CAND-E9,regular,61,7,field_telescope,3,,,requisitos o saldo
+CAND-E9,regular,61,7,scholar_hat,3,7,,asequible sin prioridad
+CAND-E9,regular,61,7,museum_medallion,3,,,requisitos o saldo
+CAND-E9,regular,61,7,naturalist_vest,3,,,requisitos o saldo
+CAND-E9,regular,61,7,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,61,7,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,61,7,waterproof_coat,3,,,requisitos o saldo
 CTRL-V5.7.2,casual,29,14,prismaticos_1,1,1,,asequible sin prioridad
 CTRL-V5.7.2,casual,29,14,prismaticos_2,1,,,requisitos o saldo
 CTRL-V5.7.2,casual,29,14,cuaderno_1,1,1,1,adquirido
@@ -3687,6 +6171,100 @@ CTRL-V5.7.2,intensivo,29,14,shell_necklace,2,2,,asequible sin prioridad
 CTRL-V5.7.2,intensivo,29,14,field_telescope,2,5,11,adquirido
 CTRL-V5.7.2,intensivo,29,14,scholar_hat,2,4,7,adquirido
 CTRL-V5.7.2,intensivo,29,14,museum_medallion,2,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,prismaticos_1,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,prismaticos_2,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,cuaderno_1,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,metodo_1,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,metodo_2,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,metodo_3,1,1,3,adquirido
+CTRL-V5.7.2,intensivo,29,30,metodo_4,1,3,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,novato,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,capacitacion_1,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,capacitacion_2,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,astillero,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,sociedad_1,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,sociedad_2,1,1,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,rutas_1,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,rutas_2,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,casco_1,1,1,1,adquirido
+CTRL-V5.7.2,intensivo,29,30,flota_1,1,1,2,adquirido
+CTRL-V5.7.2,intensivo,29,30,gabinete_1,1,1,2,adquirido
+CTRL-V5.7.2,intensivo,29,30,asia_1,1,6,6,adquirido
+CTRL-V5.7.2,intensivo,29,30,fondos_x1,1,1,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,fondos_x10,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,fondos_x100,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,fondos_x1000,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,africa_1,1,23,23,adquirido
+CTRL-V5.7.2,intensivo,29,30,nuevo_mundo_1,1,23,23,adquirido
+CTRL-V5.7.2,intensivo,29,30,norteamerica_1,1,25,25,adquirido
+CTRL-V5.7.2,intensivo,29,30,sudamerica_1,1,26,26,adquirido
+CTRL-V5.7.2,intensivo,29,30,oceania_1,1,27,27,adquirido
+CTRL-V5.7.2,intensivo,29,30,grupos_1,1,1,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,grupos_2,1,4,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,grupos_3,1,4,5,adquirido
+CTRL-V5.7.2,intensivo,29,30,censo_campo_1,1,1,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,censo_campo_2,1,4,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,grupos_auto_1,1,5,5,adquirido
+CTRL-V5.7.2,intensivo,29,30,censo_auto_1,3,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,masto_1,1,1,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,masto_2,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,ornito_1,1,1,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,ornito_2,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,herpeto_1,1,1,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,herpeto_2,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,ictio_1,1,1,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,ictio_2,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,etologia_1,1,1,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,etologia_2,1,4,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,paleontologia_1,1,1,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,paleontologia_2,1,4,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,paleontologia_3,1,4,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,economia_museo_1,1,2,3,adquirido
+CTRL-V5.7.2,intensivo,29,30,excavaciones_1,1,4,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,preparacion_fosiles_1,4,4,5,adquirido
+CTRL-V5.7.2,intensivo,29,30,relictos_1,1,2,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,relictos_2,4,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,polos_1,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,mares_superficiales_1,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,exploracion_profunda_1,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,exploracion_abisal_1,1,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,shipyard1,1,1,1,inicial
+CTRL-V5.7.2,intensivo,29,30,shipyard2,2,2,3,adquirido
+CTRL-V5.7.2,intensivo,29,30,shipyard3,6,6,7,adquirido
+CTRL-V5.7.2,intensivo,29,30,shipyard4,23,23,23,adquirido
+CTRL-V5.7.2,intensivo,29,30,shipyard5,26,,,requisitos o saldo
+CTRL-V5.7.2,intensivo,29,30,caravan1,2,2,2,inicial
+CTRL-V5.7.2,intensivo,29,30,caravan2,6,6,7,adquirido
+CTRL-V5.7.2,intensivo,29,30,caravan3,7,7,7,adquirido
+CTRL-V5.7.2,intensivo,29,30,caravan4,23,23,23,adquirido
+CTRL-V5.7.2,intensivo,29,30,caravan5,,,,bloqueado
+CTRL-V5.7.2,intensivo,29,30,workshop1,2,2,2,inicial
+CTRL-V5.7.2,intensivo,29,30,workshop2,2,2,3,adquirido
+CTRL-V5.7.2,intensivo,29,30,workshop3,6,6,7,adquirido
+CTRL-V5.7.2,intensivo,29,30,workshop4,26,26,26,adquirido
+CTRL-V5.7.2,intensivo,29,30,workshop5,,,,bloqueado
+CTRL-V5.7.2,intensivo,29,30,surveys1,23,23,23,inicial
+CTRL-V5.7.2,intensivo,29,30,surveys2,23,23,24,adquirido
+CTRL-V5.7.2,intensivo,29,30,surveys3,26,26,26,adquirido
+CTRL-V5.7.2,intensivo,29,30,surveys4,,,,bloqueado
+CTRL-V5.7.2,intensivo,29,30,surveys5,,,,bloqueado
+CTRL-V5.7.2,intensivo,29,30,excavations1,26,26,26,inicial
+CTRL-V5.7.2,intensivo,29,30,excavations2,26,26,26,adquirido
+CTRL-V5.7.2,intensivo,29,30,excavations3,,,,bloqueado
+CTRL-V5.7.2,intensivo,29,30,excavations4,,,,bloqueado
+CTRL-V5.7.2,intensivo,29,30,excavations5,,,,bloqueado
+CTRL-V5.7.2,intensivo,29,30,binoculars,2,3,3,adquirido
+CTRL-V5.7.2,intensivo,29,30,brass_compass,,2,2,adquirido
+CTRL-V5.7.2,intensivo,29,30,sturdy_pack,2,3,6,adquirido
+CTRL-V5.7.2,intensivo,29,30,field_hat,,2,2,adquirido
+CTRL-V5.7.2,intensivo,29,30,feather_cap,2,4,4,adquirido
+CTRL-V5.7.2,intensivo,29,30,rain_hood,2,3,7,adquirido
+CTRL-V5.7.2,intensivo,29,30,amulet,2,3,3,adquirido
+CTRL-V5.7.2,intensivo,29,30,amber_charm,2,3,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,shell_necklace,2,2,,asequible sin prioridad
+CTRL-V5.7.2,intensivo,29,30,field_telescope,2,5,11,adquirido
+CTRL-V5.7.2,intensivo,29,30,scholar_hat,2,4,7,adquirido
+CTRL-V5.7.2,intensivo,29,30,museum_medallion,2,24,,asequible sin prioridad
 CTRL-V5.7.2,intensivo,29,7,prismaticos_1,1,1,1,adquirido
 CTRL-V5.7.2,intensivo,29,7,prismaticos_2,1,1,1,adquirido
 CTRL-V5.7.2,intensivo,29,7,cuaderno_1,1,1,1,adquirido

@@ -10,11 +10,11 @@ def run(args):
  v=cfg['variants'][int(idx)]
  name=f'{v}-{p}-{n}'
  path=lambda d:root/f'{name}-{d}.gz'
- done=[d for d in cfg['cuts'] if d<=int(target) and path(d).exists() and path(d).with_suffix('.json').exists()]
+ done=[d for d in sorted(cfg['cuts']+[45]) if d<=int(target) and path(d).exists() and path(d).with_suffix('.json').exists()]
  if int(target) in done:return
  prefix=[str(path(max(done)))] if done else []
  if not prefix and idx=='2':
-  for d in reversed(cfg['cuts']):
+  for d in reversed(sorted(cfg['cuts']+[45])):
    a=root/f'CAND-E9-{p}-{n}-{d}.json'
    if d<int(target) and a.exists() and not json.loads(a.read_text())['marks'].get('Norteamérica'):
     prefix=[str(a.with_suffix('.gz'))];break

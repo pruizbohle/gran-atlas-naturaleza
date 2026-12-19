@@ -88,7 +88,7 @@ replace('if(variant)(h.window.b.windows','if(!ctrl)(h.window.b.windows');
 replace('sessions.push({day,session,limit,chosen,ops});',`sessionEnd(h,day,marks,ops);stats.decisions+=chosen;sessions.push({day,session,limit,chosen,ops});`);
 replace('const ok=(', 'if(key==="campo")stats.manual++;const ok=(');
 replace('if(h.e6&&day===days)fs.writeFileSync', 'cut(h,v,{session,phase,marks,exposure,sessions});sessions.length=0;continue; if(h.e6&&day===days)fs.writeFileSync');
-replace('[1,3,7,10,14,21,30,40,45,60,90]','cfg.cuts');
+replace('[1,3,7,10,14,21,30,40,45,60,90]','[...cfg.cuts,45]');
 const pol=fs.readFileSync('scripts/e5-policy.cjs','utf8').replace('stage>=n.e4Stage&&n.reqAll.every','stage>=(n.e4Stage||0)&&(n.reqAll||[]).every').replace('"n_equip_1"','"n_equip_1","n_equip_2","n_equip_3","n_equip_4","n_montaje_na","paleontologia_3"').replace("const desired=[","const desired=[...require('./e8-gear.cjs').tops.map(x=>x.id),");
 const P={};new Function('require','module',pol)(require,P);
 const custom=k=>k==='./e5-policy.cjs'?P.exports:require(k);
