@@ -69,4 +69,4 @@ function reconcile(s,log){
   assert.ok(Math.abs(expected-s[k])<.0001,k+' '+expected+' '+s[k]);
  }
 }
-module.exports={game,reconcile,configurations};
+module.exports={game,reconcile,configurations,ledger};

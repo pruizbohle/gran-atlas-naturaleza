@@ -1,0 +1,51 @@
+from pathlib import Path
+import json,gzip,hashlib,csv,statistics,sys,shutil
+root=Path(sys.argv[1])
+dest=Path('docs/bal01e10')
+runs=dest/'runs'
+runs.mkdir(exist_ok=True)
+cfg=json.loads((dest/'config.json').read_text())
+def table(name,rows):
+ if not rows:return
+ with (dest/(name+'.csv')).open('w',encoding='utf-8-sig') as f:
+  out=csv.DictWriter(f,list(dict.fromkeys(k for r in rows for k in r)),lineterminator='\n')
+  out.writeheader();out.writerows(rows)
+def dist(vals):
+ a=sorted(vals)
+ if not a:return {}
+ return dict(n=len(a),p10=a[(len(a)-1)//10],p50=statistics.median(a),p90=a[(9*len(a)-1)//10],min=a[0],max=a[-1],sd=round(statistics.pstdev(a),5))
+results=[];flows=[];assets=[];files=[];occupancy=[]
+for src in sorted(root.glob('*.json')):
+ if not src.with_suffix('.gz').exists():continue
+ x=json.loads(src.read_text());v=x['id'];profile=x['profile'];day=x['day'];seed=x['seed']
+ b=dict(variante=v,perfil=profile,semilla=seed,dia=day)
+ data=src.with_suffix('.gz').read_bytes()
+ snap=json.loads(gzip.decompress(data))
+ assert all(snap[k]==x[k] for k in ['id','profile','seed','day'])
+ s=snap['save']['game']
+ assert s['money']==x['money'] and s['knowledge']==x['knowledge'] and min(s['inventory'].values(),default=0)>=0
+ for f in [src,src.with_suffix('.gz')]:
+  if f.parent!=runs and not (runs/f.name).exists():shutil.copyfile(f,runs/f.name)
+ files.append(dict(**b,sha256=hashlib.sha256(data).hexdigest(),segundos=x['elapsed'],checkpointOnly=day<30))
+ a=x['stats'];m=x['marks'];p=x.get('parts',{});L=x['ledger']
+ def total(k,d):return sum(n for key,n in L.items() if key.startswith(k+'|'+d+'|'))
+ for k,n in L.items():
+  currency,d,source=k.split('|',2);flows.append(dict(**b,unidad=currency,flujo=d,origen=source,importe=n))
+ for key,t in x['exposure'].items():
+  assets.append(dict(**b,id=key,visible=t.get('available'),asequible=t.get('possible'),compra=t.get('buy'),motivo=t['reason']))
+ for f,h in a['hours'].items():
+  if h>0:occupancy.append(dict(**b,instalacion=f,horas=h,uso=x['hours'].get(f,0),fraccion=x['hours'].get(f,0)/h,reservas=x['queued'].get(f,0)))
+ gross=total('money','entrada');spent=total('money','salida');mus=L.get('money|entrada|museo',0)
+ row=dict(**b,sesiones=x['session'],acciones=a['actions'],decisiones=a['decisions'],**{k:m.get(k) for k in ['book','rank','exit','Asia','África','Norteamérica','Sudamérica','Oceanía','dig','firstV','allV','gear','four']},
+  diasPaleo=day-m['dig']+1 if 'dig' in m else None,
+  libras=x['money'],entra=gross,gasta=spent,ratio=x['money']/spent if spent else None,K=x['knowledge'],entraK=total('knowledge','entrada'),gastaK=total('knowledge','salida'),P=x['prestige'],obras=x['books'],nodos=x['research'],disponibles=a['blocks'].get('disponible',0),faltanK=a['blocks'].get('K',0),viajes=x['voyages'],largas=sum(n for k,n in x['jobs'].items() if k.startswith('mod_')),cambios=a['gear'],piezas=x['pieces'],poseidas=x['owned'],expuestas=x['shown'],duplicados=x['duplicates'],sellos=x['seals'],I=x['I'],III=x['III'],V=x['V'],replicas=x['replicas'],librosPaleo=x['paleoBooks'],**{k:x['stock'].get('fossil_'+k,0) for k in ['fragment','tooth','skull','track','claw']},museo=mus,pesoMuseo=mus/gross if gross else None,pp=p.get('total'),historico=p.get('historical'),relictos=x['relics'],legendarios=x['legendary'],indicios=x['leads'],pendientes=x['pending'])
+ results.append(row)
+table('cortes',results);table('fuentes',flows);table('activos',assets);table('ocupacion',occupancy);table('manifest',files)
+out=[]
+for key in sorted(set((x['variante'],x['perfil'],x['dia']) for x in results)):
+ r=[x for x in results if (x['variante'],x['perfil'],x['dia'])==key]
+ for k in list(r[0])[4:]:
+  vs=[x[k] for x in r if x[k]!=None]
+  out.append(dict(variante=key[0],perfil=key[1],dia=key[2],medida=k,casos=len(r),sinDato=len(r)-len(vs),**dist(vs)))
+table('distribucion',out)
+print(len(results),[(x['perfil'],x['semilla'],x['dia'],x['Asia'],x['África'],x['Norteamérica']) for x in results if x['dia']>=30])
