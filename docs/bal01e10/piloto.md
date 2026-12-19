@@ -16,3 +16,9 @@ python3 scripts/e10-pack.py ../work/prueba
 ```
 
 El empaquetador regenera las tablas en docs/bal01e10. Para reproducir un subconjunto utilizar una copia de trabajo aislada.
+
+## Bloque casual y regular
+
+Tres candidatas de cada perfil alcanzaron 30 días. En orden 29, 31 y 41, las primeras visitas regulares fueron 6, 8 y 9 a Asia y 28, 26 y 26 a África. Las tres casuales visitaron Asia los días 29, 28 y 28. Son resultados descriptivos. Las tres intensivas ya tienen un primer corte a siete días. Los bloques más lentos siguen su propio calendario de cierre.
+
+El escenario sin paleontología puede partir del mismo archivo de control candidato mientras no haya visita a Norteamérica. En el controlador la primera divergencia posible es lanzar una actividad en esa etapa. La comparación conserva las compras ordinarias y los hallazgos incidentales. El tratamiento activo usa las cotizaciones AT26, da prioridad al nivel menor y ofrece sala, réplica o publicación si sobran materiales. Los dos recorridos permiten cambios de torso y exhibición de piezas al alcanzar Norteamérica. La concentración de estas decisiones en el tramo avanzado limita la inferencia sobre uso temprano del Museo.

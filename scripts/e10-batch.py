@@ -12,8 +12,14 @@ def run(args):
  path=lambda d:root/f'{name}-{d}.gz'
  done=[d for d in cfg['cuts'] if d<=int(target) and path(d).exists() and path(d).with_suffix('.json').exists()]
  if int(target) in done:return
+ prefix=[str(path(max(done)))] if done else []
+ if not prefix and idx=='2':
+  for d in reversed(cfg['cuts']):
+   a=root/f'CAND-E9-{p}-{n}-{d}.json'
+   if d<int(target) and a.exists() and not json.loads(a.read_text())['marks'].get('Norteamérica'):
+    prefix=[str(a.with_suffix('.gz'))];break
  with (root/(name+'.log')).open('a') as out:
-  code=sp.call(['node','scripts/e10-run.cjs',v,n,target,p,str(root)]+([str(path(max(done)))] if done else []),stdout=out,stderr=out)
+  code=sp.call(['node','scripts/e10-run.cjs',v,n,target,p,str(root)]+prefix,stdout=out,stderr=out)
  print(args,code,flush=True)
  if code:raise RuntimeError(name)
 with ThreadPoolExecutor(2) as pool:list(pool.map(run,sys.argv[2:]))

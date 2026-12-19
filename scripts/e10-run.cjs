@@ -7,7 +7,7 @@ assert(cfg.variants.includes(id)&&cfg.profiles[profile].includes(seed));
 for(const [file,hash] of Object.entries(cfg.inputs))assert.equal(require('crypto').createHash('sha256').update(fs.readFileSync(file)).digest('hex'),hash);
 const start=Date.now(),name=dir+'/'+[id,profile,seed].join('-');
 const prev=resume?JSON.parse(z.gunzipSync(fs.readFileSync(resume))):null;
-if(prev)assert(prev.id===id&&prev.seed===seed&&prev.profile===profile&&prev.day<+horizon);
+if(prev)assert((prev.id===id||id===cfg.variants[2]&&prev.id===cfg.variants[1]&&!prev.marks.Norteamérica)&&prev.seed===seed&&prev.profile===profile&&prev.day<+horizon);
 const n=o=>Object.values(o||{}).filter(Boolean).length;
 const stats=prev?.stats||{hours:{},visits:{},orders:{},blocks:{},streak:{},maxK:{},absences:{},gear:0,actions:0,manual:0,negative:0,paid:0,decisions:0};
 const write=(path,bytes)=>{fs.writeFileSync(path+'.partial',bytes);fs.renameSync(path+'.partial',path)};
@@ -44,7 +44,7 @@ function sessionEnd(h,day,marks,ops){
   if(s.purchases[r.id])continue;
   const reason=g.canBuy(r)?'disponible':!ctrl&&(h.window.e4Stage()<r.e4Stage||r.reqAll.some(k=>!s.purchases[k]))?'etapa/dependencia':s.money<r.money?'£':s.knowledge<r.knowledge?'K':'rango/material/otro';
   b[reason]=(b[reason]||0)+1;
-  if(reason==='K'){stats.streak[r.id]??=day;stats.maxK[r.id]=Math.max(stats.maxK[r.id]||0,day-stats.streak[r.id]+1)}else delete stats.streak[r.id];
+  if(reason==='K'&&(!r.reqItem||s.inventory[r.reqItem]>=(r.reqItemQty||1))){stats.streak[r.id]??=day;stats.maxK[r.id]=Math.max(stats.maxK[r.id]||0,day-stats.streak[r.id]+1)}else delete stats.streak[r.id];
  }
  stats.blocks=b;
 }
@@ -78,13 +78,15 @@ replace('function advance(at){',`function advance(at){
  if(at-h.now>3600000){const cap=ctrl?8:require('./e6-queue.cjs').hours(s);stats.absences[cap]=(stats.absences[cap]||0)+Math.min(cap,(at-h.now)/36e5)}
  `);
 replace('}else g.tick();','}else {do{g.tick()}while(s.autoPending.length)}');
-replace('if(h.build&&e.geo.stage()>=4)','if(paleo&&e.geo.stage()>=4)');
+replace("if(h.build&&e.geo.stage()>=4)require('./e7-plan.cjs').session(h,act,marks,day);","if(!ctrl&&e.geo.stage()>=4)require('./e10-session.cjs')(h,act,marks,day,session,paleo);");
+replace(" const ok=key==='campo'", " const ok=(key.startsWith('muestra:')||key.startsWith('vitrina:')||/^X[1-8]$/.test(key)?!!outcome||key.startsWith('vitrina:')&&h.e9.status(key.slice(8)).exhibited:false)||key==='campo'");
+replace('audit.action=key;fn();','audit.action=key;const outcome=fn();');
 replace('else if(e.geo.stage()>=4)','else if(ctrl&&e.geo.stage()>=4)');
 replace("if(stage>=4&&session%4===0)","if(paleo&&stage>=4&&session%4===0)");
 replace('for(day=(variant?.day||0)+1','for(day=(prev?.day||0)+1');
 replace('if(variant)(h.window.b.windows','if(!ctrl)(h.window.b.windows');
 replace('sessions.push({day,session,limit,chosen,ops});',`sessionEnd(h,day,marks,ops);stats.decisions+=chosen;sessions.push({day,session,limit,chosen,ops});`);
-replace('const ok=key===','if(key==="campo")stats.manual++;const ok=key===');
+replace('const ok=(', 'if(key==="campo")stats.manual++;const ok=(');
 replace('if(h.e6&&day===days)fs.writeFileSync', 'cut(h,v,{session,phase,marks,exposure,sessions});sessions.length=0;continue; if(h.e6&&day===days)fs.writeFileSync');
 replace('[1,3,7,10,14,21,30,40,45,60,90]','cfg.cuts');
 const pol=fs.readFileSync('scripts/e5-policy.cjs','utf8').replace('stage>=n.e4Stage&&n.reqAll.every','stage>=(n.e4Stage||0)&&(n.reqAll||[]).every').replace('"n_equip_1"','"n_equip_1","n_equip_2","n_equip_3","n_equip_4","n_montaje_na","paleontologia_3"').replace("const desired=[","const desired=[...require('./e8-gear.cjs').tops.map(x=>x.id),");

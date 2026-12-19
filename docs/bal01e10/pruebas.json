@@ -1,0 +1,107 @@
+[
+ {
+  "test": "Árbol",
+  "detail": "bb48083b9eab24f946936ee74f481cff6979b026",
+  "result": "OK"
+ },
+ {
+  "test": "e5b-f-test",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e6-test-contracts",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e6-test-ledger",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e6-test-queue",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e6-test-facilities",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e6-test-migration",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e6-test-save",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e7-test",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e8-check",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "e9-test",
+  "detail": "Aserciones ejecutadas",
+  "result": "OK"
+ },
+ {
+  "test": "Ausencia 8 h",
+  "detail": "24 h de reloj, 8 h de Campo, 8 h de Museo, recarga tras 500 intentos y segundo tick sin duplicación",
+  "result": "OK"
+ },
+ {
+  "test": "Ausencia 10 h",
+  "detail": "24 h de reloj, 10 h de Campo, 8 h de Museo, recarga tras 500 intentos y segundo tick sin duplicación",
+  "result": "OK"
+ },
+ {
+  "test": "Ausencia 12 h",
+  "detail": "24 h de reloj, 12 h de Campo, 8 h de Museo, recarga tras 500 intentos y segundo tick sin duplicación",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-casual-29-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-casual-31-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-casual-41-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-intensivo-29-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-regular-29-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-regular-31-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-regular-41-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ }
+]
