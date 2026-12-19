@@ -1,0 +1,166 @@
+[
+ {
+  "id": "carta_historica",
+  "nombre": "Carta histórica",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "medallon_viajero",
+  "nombre": "Medallón viajero",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "astrolabio_laton",
+  "nombre": "Astrolabio de latón",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Expuesto · +3 % K al reservar expedición programada"
+ },
+ {
+  "id": "diario_explorador",
+  "nombre": "Diario del explorador",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "globo_cartografico",
+  "nombre": "Globo cartográfico",
+  "atractivo": 0.02,
+  "vigente": "MEC06",
+  "lugares": "museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "microscopio_compuesto",
+  "nombre": "Microscopio compuesto",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "En taller · −20 % espera X4"
+ },
+ {
+  "id": "telescopio_astronomico",
+  "nombre": "Telescopio astronómico",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "globo_celeste",
+  "nombre": "Globo celeste",
+  "atractivo": 0.01,
+  "vigente": {
+   "expedicion:duracion": -0.1
+  },
+  "lugares": "campamento, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "esfera_armilar",
+  "nombre": "Esfera armilar",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "planetario_orrery",
+  "nombre": "Planetario orrery",
+  "atractivo": 0.04,
+  "vigente": "MEC06",
+  "lugares": "museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "automata_ave",
+  "nombre": "Autómata ave",
+  "atractivo": 0.05,
+  "vigente": "MEC06",
+  "lugares": "museo, almacen",
+  "experimental": "Expuesto con huevos en gabinete · +0,10 pp"
+ },
+ {
+  "id": "automata_escribiente",
+  "nombre": "Autómata escribiente",
+  "atractivo": 0.03,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "estereoscopio_espejos",
+  "nombre": "Estereoscopio de espejos",
+  "atractivo": 0.01,
+  "vigente": {
+   "fotografia:probabilidad": 0.15
+  },
+  "lugares": "taller, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "camara_daguerrotipos",
+  "nombre": "Cámara de daguerrotipos",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "campamento, museo, almacen",
+  "experimental": "Expuesta · +15 % K inicial de imágenes"
+ },
+ {
+  "id": "linterna_magica",
+  "nombre": "Linterna mágica",
+  "atractivo": 0.02,
+  "vigente": "MEC06",
+  "lugares": "museo, almacen",
+  "experimental": "Expuesta · +1 h a X6"
+ },
+ {
+  "id": "camara_oscura",
+  "nombre": "Cámara oscura",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "maquina_electrostatica",
+  "nombre": "Máquina electrostática",
+  "atractivo": 0.02,
+  "vigente": "MEC06",
+  "lugares": "museo, taller, almacen",
+  "experimental": "Expuesta · −10 % £ de X1"
+ },
+ {
+  "id": "pila_volta",
+  "nombre": "Pila de Volta",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "galvanometro",
+  "nombre": "Galvanómetro",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Solo función vigente"
+ },
+ {
+  "id": "induccion_farad",
+  "nombre": "Bobina de inducción",
+  "atractivo": 0.01,
+  "vigente": "MEC06",
+  "lugares": "taller, museo, almacen",
+  "experimental": "Expuesta · −4 % duración programada desde Extendida"
+ }
+]

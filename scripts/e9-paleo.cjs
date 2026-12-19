@@ -36,7 +36,7 @@ function activities(h,api){
  }
  function act(action,key){
   const now=h.now,lv=api.levels(),n=Object.keys(lv).length;
-  if(!api.enabled||now<s.lastTick||now<p.clock)return false;
+  if(!api.enabled||now!==s.lastTick||now<p.clock)return false;
   if(action==='X8')return !!h.window.e9Curate(key);
   if(stage()<4||!n)return false;
   switch(action){

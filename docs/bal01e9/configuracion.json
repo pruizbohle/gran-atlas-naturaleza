@@ -1,0 +1,12 @@
+{
+ "base":"24b9a3135027a9dd6904cc3f8ca3a9e618fdc178",
+ "design":"50b2dc3fe9ae39e87bf21431a627e0aa385cb6b4",
+ "recommended":"moderada",
+ "variants":{"historica":0,"D7":1,"moderada":0.5},
+ "equipment":"coste",
+ "scale":"La fracción de la variante se aplica a conocimiento nuevo, no a la capa histórica ni a X3. En moderada, familias y gabinetes reciben reconocimiento sin prestigio adicional.",
+ "donation":[1,0.5,0.25,0.1,0.1],
+ "replicas":"replicas.json",
+ "limits":"d7.json",
+ "monthlyDays":7
+}
