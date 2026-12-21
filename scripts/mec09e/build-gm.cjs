@@ -5,7 +5,7 @@ const {execFileSync} = require('node:child_process');
 const assert = require('node:assert/strict');
 
 const root = path.resolve(__dirname, '../..');
-const keys = ['gran_atlas_v05', 'gran_atlas_backup_before_update', 'gran_atlas_backup_pre_import_v301',
+const keys = ['gran_atlas_v05','gran_atlas_backup_pre_bal02_v1', 'gran_atlas_backup_before_update', 'gran_atlas_backup_pre_import_v301',
  'gran_atlas_restore_receipt_v34', 'gran_atlas_v07_backup_before_v08','gran_atlas_language_v570'];
 
 function replaceOnce(source, original, replacement) {

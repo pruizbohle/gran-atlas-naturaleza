@@ -100,6 +100,10 @@ test('the six historical save fixtures read and restore identically to the curre
       delete result.collectionId;
       // MEC-09D · Trazabilidad: conservar el guardado histórico y verificar el valor de Torso añadido en UX-01F.
       if (h === current) {
+        assert.equal(result.bal02.schema,1);
+        assert.equal(result.bal02.applied.b0.at,Clock.now());
+        assert.equal(result.bal02.prestigioPiso,result.prestige);
+        delete result.bal02;
         assert.deepEqual(Array.from(result.autoPending), []);
         assert.equal(result.autoRemainder, 0);
         delete result.autoPending;

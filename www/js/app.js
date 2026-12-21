@@ -2252,6 +2252,43 @@ function publishedMonographA04(id){
  return state.published[id]&&catalogA04?catalogA04.monograph(id):'';
 }
 
+// BAL-02. Configuration belongs to the build. Imported games cannot enable features.
+const BAL02=Object.freeze({
+ schema:1,
+ flags:Object.freeze({economy:false,science:false,prestige:false,research:false,camp:false,
+  expeditions:false,trade:false,paleo:false,gear:false,museum:false}),
+ backup:'gran_atlas_backup_pre_bal02_v1'
+});
+let bal02Pending=false;
+function normalizeBal02(game){
+ const b=game.bal02??={};
+ const record=v=>v&&typeof v==='object'&&!Array.isArray(v);
+ if(!record(b)||![undefined,0,1].includes(b.schema))throw Error('Versión de partida BAL-02 incompatible.');
+ for(const key of ['applied','retro']){
+  b[key]??={};
+  if(!record(b[key]))throw Error('Registro BAL-02 inválido.');
+ }
+ b.log??=[];
+ if(!Array.isArray(b.log))throw Error('Historial BAL-02 inválido.');
+ if(!b.applied.b0){
+  b.applied.b0={at:Date.now(),desde:b.schema||0};
+  b.log.push('b0');
+ }
+ b.schema=BAL02.schema;
+ b.prestigioPiso=Math.max(Number(b.prestigioPiso)||0,game.prestige||0);
+ b.log=b.log.slice(-50);
+ return game;
+}
+function backupBal02(raw){
+ const old=localStorage.getItem(BAL02.backup);
+ if(old!=null){
+  const data=JSON.parse(old);
+  if(!data||!acceptsSaveChannel(data)||!Number.isFinite(data.money))throw Error('Copia previa incompatible.');
+  return;
+ }
+ localStorage.setItem(BAL02.backup,raw);
+ if(localStorage.getItem(BAL02.backup)!==raw)throw Error('No se pudo verificar la copia previa.');
+}
 function initialState(){
   const region=REGIONS[0].id;
   return {
@@ -2434,10 +2471,12 @@ function load(){
   try{
     raw=localStorage.getItem(STORAGE_KEY);
     const base=initialState();
-    if(!raw) return normalizeSpecialDiscoveries(base);
+    if(!raw) return normalizeBal02(normalizeSpecialDiscoveries(base));
     const saved=JSON.parse(raw);
     if(!saved||typeof saved!=='object'||Array.isArray(saved))throw new Error('Formato de partida ilegible');
     if(!acceptsSaveChannel(saved))throw new Error('La partida pertenece a otro canal.');
+    bal02Pending=!saved.bal02?.applied?.b0;
+    if(bal02Pending)backupBal02(raw);
     const merged={...base,...saved,cartography3400:saved.cartography3400};
     merged.equipment={...base.equipment,...(saved.equipment||{})};
     merged.upgrades={...base.upgrades,...(saved.upgrades||{})};
@@ -2452,13 +2491,13 @@ function load(){
     normalizeAutomaticProgress(merged);
     normalizeScientificVoyages(merged);
     globalThis.AtlasCampProfile3430?.normalize(merged);
-    return normalizeSpecialDiscoveries(mergeHistoricalBeardedVulture(merged));
+    return normalizeBal02(normalizeSpecialDiscoveries(mergeHistoricalBeardedVulture(merged)));
   }catch(e){
     unreadableSave=true;
     corruptSave=typeof raw==='string'&&raw.length>0;
     console.error('El Gran Atlas: error al recuperar la partida guardada.',e);
     // El progreso defectuoso se conserva para intentar repararlo desde Respaldos.
-    return normalizeSpecialDiscoveries(initialState());
+    return normalizeBal02(normalizeSpecialDiscoveries(initialState()));
   }
 }
 function showStorageFault(message){
@@ -2474,6 +2513,7 @@ function persist({verify=false,skipUnchanged=false}={}){
  achievementFlush3360();commissionFlush3370();curationFlush3380();
  if(unreadableSave){showStorageFault('La partida almacenada no se pudo leer y se conserva sin reemplazar. Abre Respaldos para recuperarla.');return false;}
  try{
+  verify=verify||bal02Pending;
   const previous=verify?localStorage.getItem(STORAGE_KEY):null;
   const raw=JSON.stringify(state);
   if(!skipUnchanged||verify||storageFault||raw!==committedSave||localStorage.getItem(STORAGE_KEY)!==raw)localStorage.setItem(STORAGE_KEY,raw);
@@ -2487,6 +2527,7 @@ function persist({verify=false,skipUnchanged=false}={}){
    }
   }
   committedSave=raw;
+  bal02Pending=false;
  }catch(error){
   storageFault=true;
   showStorageFault('No se pudo guardar en este dispositivo. El progreso sigue en memoria: abre Respaldos y exporta la partida antes de cerrar.');
@@ -2594,6 +2635,7 @@ window.AtlasSaveBridge={
      normalizeScientificVoyages(state);
      normalizeMuseumJobs(state.museum);
      normalizeMEC01(state);
+     normalizeBal02(state);
      autoDiaryBuffer={searches:0,hits:0,knowledge:0};
      lastAutoDiaryFlush=0;lastPanelSignature='';currentAutoNotice='';
      tab='field';

@@ -222,6 +222,17 @@
       message('Se conservó tu partida actual. No se ha importado nada.', true);
     }
   }
+  const prior=document.getElementById('saveBal02Btn');
+  if(prior){
+    const key='gran_atlas_backup_pre_bal02_v1';
+    try{
+      const raw=localStorage.getItem(key);
+      if(raw&&acceptsSaveChannel(JSON.parse(raw))){
+        prior.hidden=false;
+        prior.addEventListener('click',()=>prepareImport(JSON.stringify({format:FORMAT,formatVersion:FORMAT_VERSION,game:JSON.parse(raw)}),'Copia anterior a BAL-02'));
+      }
+    }catch(_){prior.hidden=true;}
+  }
   async function readBrowserFile(file) {
     if (typeof file.text === 'function') return file.text();
     return new Promise((resolve, reject) => {
