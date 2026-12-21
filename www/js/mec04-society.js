@@ -67,7 +67,7 @@ const R=(level,id,name,description,requires,unlocks,reward)=>Object.freeze({
 // requisitos reparte la trayectoria entre actividades. Recompensa de ascenso: única.
 const RANKS=Object.freeze([
  R(1,'aficionado','Aficionado','Naturalista que inicia su cuaderno.',{prestige:0},['grant:apoyo'],null),
- R(2,'corresponsal','Corresponsal','Envía sus primeras observaciones a la Sociedad.',{prestige:5,species:10},[],{money:150,knowledge:60}),
+ R(2,'corresponsal','Corresponsal','Envía sus primeras observaciones a la Sociedad.',{prestige:4,species:10},[],{money:150,knowledge:60}),
  R(3,'aspirante','Aspirante','Candidato con trabajo de campo regular.',{prestige:12,research:3,income:1000},['grant:campo'],{money:300,knowledge:120}),
  R(4,'ayudante','Ayudante de campo','Colabora en campañas organizadas.',{prestige:25,species:40,collectibles:3},['commission:cancilleria'],{money:450,knowledge:180}),
  R(5,'observador','Observador','Reconocido por la calidad de sus registros.',{prestige:45,monographs:10,regions:5},['facility:L4'],{money:600,knowledge:240}),

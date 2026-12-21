@@ -114,7 +114,7 @@ test('MEC-04 · 6. existen los 20 rangos con configuración completa',()=>{
  const h=game(),R=S(h).RANKS;
  assert.equal(R.length,20);
  deq(R.map(r=>r.name),h.B.sociedad.map(r=>r[0]),'conserva los nombres de la beta');
- deq(R.map(r=>r.requires.prestige),h.B.sociedad.map(r=>r[1]),'y su prestigio');
+ deq(R.map(r=>r.requires.prestige),h.B.sociedad.map((r,i)=>i===1?4:r[1]),'BAL-02 B1 · rango II a 4 P, los otros 19 conservan su prestigio');
  assert.equal(new Set(R.map(r=>r.id)).size,20);assert.equal(new Set(R.map(r=>r.art.key)).size,20);
  for(const r of R){assert.ok(r.description&&r.requires&&Array.isArray(r.unlocks)&&r.balance==='provisional'&&r.art.file===null);for(const b of r.unlocks)assert.ok(S(h).BENEFITS[b],b);}
  const max=k=>Math.max(...R.map(r=>r.requires[k]||0));

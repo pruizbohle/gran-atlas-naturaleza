@@ -5,7 +5,7 @@ const MAX_OFFLINE_MS=8*60*60*1000;
 const MAX_AUTOMATIC_SIGHTINGS_PER_SPECIES_PER_HOUR=100;
 const THRESHOLDS=[10,50,100,200,500];
 const SPECIES_KNOWLEDGE_COSTS=[100,500,1000,5000,10000];
-const SPECIES_MONEY_COSTS=[10,50,100,500,1000];
+const SPECIES_MONEY_COSTS=[10,50,100,350,700];
 const STAGE_LABELS=[
   'Conocer la zona donde vive',
   'Identificar su nombre científico',
@@ -2255,11 +2255,103 @@ function publishedMonographA04(id){
 // BAL-02. Configuration belongs to the build. Imported games cannot enable features.
 const BAL02=Object.freeze({
  schema:1,
- flags:Object.freeze({economy:false,science:false,prestige:false,research:false,camp:false,
+ flags:Object.freeze({economy:true,science:true,prestige:true,research:false,camp:false,
   expeditions:false,trade:false,paleo:false,gear:false,museum:false}),
+ grantMs:900000,
+ animalMs:60000,
+ points:Object.freeze({map:2,visit:2,collection:2,relict:1,legendary:1}),
+ editions:Object.freeze([
+  {"id":"atlas-1","name":"Primer Atlas regional","books":20,"regions":4,"research":6,"cost":500,"points":2},
+  {"id":"atlas-2","name":"Atlas ampliado","books":50,"regions":8,"research":10,"cost":1500,"points":3},
+  {"id":"atlas-3","name":"Compendio continental","books":100,"regions":14,"research":14,"cost":4000,"points":4},
+  {"id":"atlas-4","name":"Atlas comparado","books":150,"regions":20,"research":18,"cost":8000,"points":5},
+  {"id":"atlas-5","name":"Gran síntesis naturalista","books":225,"regions":28,"research":22,"cost":14000,"points":6},
+  {"id":"atlas-6","name":"Edición mayor","books":300,"regions":36,"research":26,"cost":22000,"points":7}
+ ].map(Object.freeze)),
  backup:'gran_atlas_backup_pre_bal02_v1'
 });
-let bal02Pending=false;
+let bal02Pending=false,bal02Ready=false;
+// SCI counts selected species before applying the census multiplier.
+// Retain millionths between searches, including across an offline reload.
+function normalizeScienceB1(game){
+ const b=game.bal02;
+ if(!b.applied.b1){
+  b.science=Object.values(game.sightings||{}).reduce((n,x)=>n+(Number.isSafeInteger(x)&&x>0?x:0),0);
+  b.microK=0;
+  b.legacyUntil=(game.autoPending||[]).reduce((n,j)=>Math.max(n,j.end||0),0);
+  b.paid={};
+  b.applied.b1={at:Date.now(),desde:b.schema};
+  b.log.push('b1');
+ }
+ if(!Number.isSafeInteger(b.science)||b.science<0||!Number.isInteger(b.microK)||b.microK<0||b.microK>=1e6||
+    !b.paid||typeof b.paid!=='object'||Array.isArray(b.paid))throw Error('Registro científico incompatible.');
+}
+function scienceRate(n){return n<120000?.60:n<240000?.45:.35;}
+function speciesYield(id){
+ const n=sight(id);
+ const curve=n<=100?1:n<=500?1-(n-100)*.0005:n<=1000?.8-(n-500)*.0004:n<=5000?.6-(n-1000)*.00005:.4;
+ return Math.max(.4,curve*(stage(id)===5?.97:1));
+}
+function fieldKnowledge(manual,amount,ids,at){
+ const b=state.bal02;
+ if(!BAL02.flags.science)return amount;
+ if(!manual&&b.legacyUntil&&at<=b.legacyUntil){
+  if(ids)b.science+=ids.length;
+  return amount;
+ }
+ const rate=manual?1:scienceRate(b.science);
+ const value=ids?ids.reduce((sum,id)=>sum+amount/ids.length*rate*speciesYield(id),0):amount*rate;
+ if(ids)b.science+=ids.length;
+ const micro=b.microK+Math.round(value*1e6);
+ b.microK=micro%1e6;
+ return Math.floor(micro/1e6);
+}
+function subsidyB1(gross){
+ if(!BAL02.flags.economy||gross<=700)return gross;
+ return 700+Math.min(1300,gross-700)/2+Math.max(0,gross-2000)/4;
+}
+function grantQuote(){
+ const n=Object.keys(state.discovered).length;
+ return n?subsidyB1(Math.round((35+n*5)*(1+(state.upgrades.grantBonus||0)+(state.equipment.necklace==='amber_charm'?0.05:0)))):0;
+}
+// Seed existing rights only after MEC-01 and cartography have finished normalization.
+function syncPrestigeB1(){
+ if(!bal02Ready||!BAL02.flags.prestige)return;
+ const b=state.bal02,history=!b.applied.hitos;
+ const award=(kind,id)=>{
+  const key=kind+':'+id;
+  if(Object.hasOwn(b.paid,key))return;
+  const points=history?0:BAL02.points[kind];
+  b.paid[key]=points;
+  state.prestige+=points;
+ };
+ for(const d of CARTOGRAPHY3400)if(state.craftedItems?.[d.map])award('map',d.map);
+ for(const r of REGIONS)if(r.continent!=='Europa'&&state.regionsVisited?.[r.id])award('visit',cartographicContinent3400(r));
+ for(const [kind,list] of [['relict',state.museum.relicts],['legendary',state.legendaryFound]]){
+  for(const id of Object.keys(list||{}))if(list[id])award(kind,id);
+ }
+ const catalog=globalThis.AtlasBeta560Actions?.catalog?.collections;
+ if(catalog)for(const [id,c] of catalog){
+  if(!Object.hasOwn(b.paid,'collection:'+id)&&c.ids.every(k=>globalThis.AtlasMEC01.discovered(state,k)))award('collection',id);
+ }
+ if(history)b.applied.hitos={at:Date.now(),desde:b.schema};
+}
+function nextAtlasB1(){
+ const ed=BAL02.editions.find(r=>!Object.hasOwn(state.bal02.paid,r.id));
+ if(!ed)return null;
+ const count=o=>Object.values(o||{}).filter(Boolean).length;
+ const books=count(state.published),regions=count(state.regionsVisited),research=count(state.purchases);
+ return {...ed,ready:books>=ed.books&&regions>=ed.regions&&research>=ed.research&&state.knowledge>=ed.cost,
+  progress:books+'/'+ed.books+' monografías · '+regions+'/'+ed.regions+' regiones visitadas · '+research+'/'+ed.research+' investigaciones'};
+}
+function atlasEditionPanel(){
+ if(!BAL02.flags.prestige)return '';
+ const ed=nextAtlasB1();
+ if(!ed)return '<p>Se han publicado las seis ediciones del Atlas.</p>';
+ return '<div class="req"><strong>'+ed.name+'</strong><div class="small">'+ed.progress+'</div>'+
+  '<button class="btn gold" data-action="compile-atlas" data-id="'+ed.id+'" '+(ed.ready?'':'disabled')+'>Publicar por '+fmt(ed.cost)+' K · +'+ed.points+' prestigio</button></div>';
+}
+
 function normalizeBal02(game){
  const b=game.bal02??={};
  const record=v=>v&&typeof v==='object'&&!Array.isArray(v);
@@ -2276,6 +2368,7 @@ function normalizeBal02(game){
  }
  b.schema=BAL02.schema;
  b.prestigioPiso=Math.max(Number(b.prestigioPiso)||0,game.prestige||0);
+ normalizeScienceB1(game);
  b.log=b.log.slice(-50);
  return game;
 }
@@ -2475,7 +2568,7 @@ function load(){
     const saved=JSON.parse(raw);
     if(!saved||typeof saved!=='object'||Array.isArray(saved))throw new Error('Formato de partida ilegible');
     if(!acceptsSaveChannel(saved))throw new Error('La partida pertenece a otro canal.');
-    bal02Pending=!saved.bal02?.applied?.b0;
+    bal02Pending=!saved.bal02?.applied?.b1;
     if(bal02Pending)backupBal02(raw);
     const merged={...base,...saved,cartography3400:saved.cartography3400};
     merged.equipment={...base.equipment,...(saved.equipment||{})};
@@ -2513,6 +2606,7 @@ function persist({verify=false,skipUnchanged=false}={}){
  achievementFlush3360();commissionFlush3370();curationFlush3380();
  if(unreadableSave){showStorageFault('La partida almacenada no se pudo leer y se conserva sin reemplazar. Abre Respaldos para recuperarla.');return false;}
  try{
+  syncPrestigeB1();
   verify=verify||bal02Pending;
   const previous=verify?localStorage.getItem(STORAGE_KEY):null;
   const raw=JSON.stringify(state);
@@ -2636,6 +2730,7 @@ window.AtlasSaveBridge={
      normalizeMuseumJobs(state.museum);
      normalizeMEC01(state);
      normalizeBal02(state);
+     syncPrestigeB1();
      autoDiaryBuffer={searches:0,hits:0,knowledge:0};
      lastAutoDiaryFlush=0;lastPanelSignature='';currentAutoNotice='';
      tab='field';
@@ -2884,7 +2979,7 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
  const relicConditions=automatic?.segment??state;
  if(!choices.length||(!guaranteed&&Math.random()>chanceBase)){
   searchRelictInField(source,at,relicConditions);
-  const k=Math.round((manual?3:1.5)*knowledgeBonus());
+  const k=fieldKnowledge(manual,Math.round((manual?3:1.5)*knowledgeBonus()),null,at);
   state.knowledge+=k;
   // MEC-04: también una búsqueda sin avistamiento permite un hallazgo ambiental (una tirada).
   const ambientNoSighting=mec03AmbientFinds(ambientContextMEC04(source,automatic));
@@ -2903,7 +2998,7 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
  }
  // El conocimiento y los botines del Museo se generan UNA vez por búsqueda,
  // nunca una vez por individuo del censo (evita multiplicar objetos o variantes).
- const knowledgeGain=Math.round((manual?5:3)*knowledgeBonus());
+ const knowledgeGain=fieldKnowledge(manual,Math.round((manual?5:3)*knowledgeBonus()),selected,at);
  state.knowledge+=knowledgeGain;
  const museumFinds=maybeMuseumFieldDiscovery(source,relicConditions);
  const entries=[];
@@ -2993,7 +3088,7 @@ function pushLog(txt){
 function stageRequirements(id, nextIndex){
   const sp=SPECIES[id];
   const needSight=THRESHOLDS[nextIndex];
-  const money=SPECIES_MONEY_COSTS[nextIndex];
+  const money=BAL02.flags.economy?SPECIES_MONEY_COSTS[nextIndex]:[10,50,100,500,1000][nextIndex];
   const knowledge=SPECIES_KNOWLEDGE_COSTS[nextIndex];
   const req={needSight,money,knowledge,label:STAGE_LABELS[nextIndex], extra:'Ninguno'};
   if(nextIndex===3){ // stage 4 / index 3
@@ -3031,15 +3126,16 @@ if(state.prestige>=2) state.regionUnlocked[REGIONS[2].id]=true;
 }
 
 function requestGrant(){
-  const now=Date.now();
-  if(now-state.lastGrant < 60000) return;
-  const discovered=Object.keys(state.discovered).length;
-  if(discovered===0) return;
-  const grant=Math.round((35+discovered*5)*(1+(state.upgrades.grantBonus||0)+(state.equipment.necklace==='amber_charm'?0.05:0)));
+ const now=Date.now(),grant=grantQuote();
+ if(!grant||now-state.lastGrant<BAL02.grantMs)return false;
+ const ok=tradeTransaction3300(()=>{
   earnMoney(grant,'subvenciones');
   state.lastGrant=now;
-  pushLog(`La Sociedad concede una subvención de £${grant}.`);
-  render();
+  pushLog('La Sociedad concede una subvención de £'+grant+'.');
+  return true;
+ });
+ if(ok){renderCounters();renderPanel();}
+ return ok;
 }
 function exchangeNotes(){
   if(state.knowledge<40) return;
@@ -3326,10 +3422,18 @@ function spendMoneyForKnowledge(multiplier=1){
   pushLog('Aporte científico ×'+multiplier+': £'+fmt(cost)+' por '+fmt(gain)+' conocimiento.');
   render();
 }
-function compileAtlas(){
-  const total=Object.keys(state.published).length;
-  if(total<20 || state.knowledge<500) return;
-  state.knowledge-=500; state.prestige+=1; pushLog('Atlas general compilado: +1 prestigio.'); render();
+function compileAtlas(id){
+ const ed=nextAtlasB1();
+ if(!BAL02.flags.prestige||!ed?.ready||id!==ed.id)return false;
+ const ok=tradeTransaction3300(()=>{
+  state.knowledge-=ed.cost;
+  state.bal02.paid[ed.id]=ed.points;
+  state.prestige+=ed.points;
+  pushLog(ed.name+' · +'+ed.points+' prestigio.');
+  return true;
+ });
+ if(ok){renderCounters();renderPanel();}
+ return ok;
 }
 function removeExhibit(id){
   if(!state.museum.exhibits[id]) return;
@@ -3679,7 +3783,7 @@ function renderScientificMissions(){
 function societyHome02(publishable,identified){
  const actions=globalThis.AtlasMEC04Actions,rank=actions?.eligibility();
  const funding=actions?Object.keys(globalThis.AtlasMEC04.FUNDING).filter(key=>actions.funding(key).ok).length:0;
- const grantReady=identified>0&&Date.now()-state.lastGrant>=60000;
+ const grantReady=identified>0&&Date.now()-state.lastGrant>=BAL02.grantMs;
  const missions=(globalThis.AtlasCommissions3370?.catalog||[]).filter(d=>state.commissions?.ready?.[d.id]&&!state.commissions?.claimed?.[d.id]).length;
  const contracts=(state.mec08?.contracts||[]).filter(c=>c.status==='completado');
  const stats=[
@@ -3704,11 +3808,11 @@ function renderSociety(){
   }).join('');
   const grants=`
     <div class="choice-row">
-      <button class="btn gold" data-action="grant" ${Date.now()-state.lastGrant<60000 || !identified?'disabled':''}>Solicitar subvención</button>
+      <button class="btn gold" data-action="grant" ${Date.now()-state.lastGrant<BAL02.grantMs || !identified?'disabled':''}>Solicitar subvención · £${grantQuote()}</button>
       <button class="btn alt" data-action="exchange-notes" ${state.knowledge<40?'disabled':''}>Notas → Libras</button>
       ${[1,10,100,1000].map(mult=>'<button class="btn '+(mult===1?'gold':'alt')+'" data-action="money-to-knowledge" data-id="'+mult+'" '+(state.money<100*mult || (mult>1&&!state.purchases['fondos_x'+mult])?'disabled':'')+'>×'+mult+' · £'+fmt(100*mult)+' → '+fmt(70*mult)+' conoc.</button>').join('')}
     </div>
-    <div class="small">Subvención disponible cada 60 s · Intercambio de libras por conocimiento para financiar estudios.</div>
+    <div class="small">Subvención disponible cada 15 min · Intercambio de libras por conocimiento para financiar estudios.</div>
     <div class="req"><strong>Fondos disponibles</strong><div class="small">£${fmt(state.money)} · ${fmt(state.knowledge)} conocimiento</div></div>
     <div class="req"><strong>Bonos de la Sociedad</strong><div class="small">Subvenciones +${Math.round((state.upgrades.grantBonus||0)*100)}% · canje +${Math.round((state.upgrades.noteBonus||0)*100)}%</div></div>`;
   let pubContent='';
@@ -3718,7 +3822,7 @@ function renderSociety(){
   } else if(state.publicationView==='codex'){
     pubContent=`<div class="small">Códex: compilación de las monografías de cada continente.</div>${continentStats}`;
   } else {
-    pubContent=`<div class="req"><strong>Atlas mundial</strong><div class="small">${publications} / ${Object.keys(SPECIES).length} monografías publicadas.</div><div class="progress"><div style="width:${Math.round(100*publications/Object.keys(SPECIES).length)}%"></div></div></div><div class="small">El atlas total recopila todas las especies conocidas; los continentes pendientes se incorporarán en versiones posteriores.</div>`;
+    pubContent=`<div class="req"><strong>Atlas mundial</strong><div class="small">${publications} / ${Object.keys(SPECIES).length} monografías publicadas.</div><div class="progress"><div style="width:${Math.round(100*publications/Object.keys(SPECIES).length)}%"></div></div></div><div class="small">${atlasEditionPanel()}</div>`;
   }
   const publicationsPane=`<div class="subtabs compact">${[['monographs','Monografías','monografias','📜'],['codex','Códex','tomos','📚'],['atlas','Atlas total','atlas-total','🌐']].map(([id,label,icon,fallback])=>`<button class="subtab ${state.publicationView===id?'active':''}" data-action="publication-tab" data-id="${id}">${uiIcon530(icon,fallback)} ${label}</button>`).join('')}</div>${pubContent}`;
   const missions=renderScientificMissions();
@@ -4384,12 +4488,12 @@ function renderMuseumSamples(exhibits,count){
   .sort((a,b)=>exhibitIncome(b)-exhibitIncome(a)||SPECIES[a].name.localeCompare(SPECIES[b].name,'es'));
  return '<div class="small">Animales con investigación 5/5 y monografía, ordenados por ingresos £/s de mayor a menor. Las vitrinas ocupadas permanecen aquí para su consulta.</div>'+
  '<div class="req"><strong>Capacidad de muestras animales</strong><div class="small">'+count+'/'+museumCapacity()+
- ' · Ingreso total £'+museumRate().toFixed(2)+'/s</div></div>'+
+ ' · Ingreso total £'+animalRateB1().toFixed(2)+'/min</div></div>'+
  '<div class="list">'+(samples.map(id=>{
   const owned=!!exhibits[id],complete=stage(id)===5&&!!state.published[id],price=exhibitPrice(id);
   return '<div class="atlas-region museum-v311-sample"><div class="head" style="display:flex;gap:8px;align-items:center">'+
     '<div class="sprite-wrap">'+animalMarkup(id)+'</div><div><strong>'+visibleName(id)+'</strong>'+
-    '<div class="small">Etapa '+stage(id)+'/5 · muestra £'+price+' · £'+exhibitIncome(id).toFixed(2)+'/s</div></div></div>'+
+    '<div class="small">Etapa '+stage(id)+'/5 · muestra £'+price+' · £'+animalPriceB1(id).toFixed(2)+'/min</div></div></div>'+
     (owned?'<span class="badge">En sala</span>':
      '<button class="btn" data-action="exhibit" data-id="'+id+'" '+
       ((!complete||count>=museumCapacity()||state.money<price)?'disabled':'')+
@@ -4500,8 +4604,11 @@ const MUSEUM_LEVELS=[
 ];
 const MUSEUM_WINGS = MUSEUM_LEVELS.filter(l=>!l.beta).map(({level,name,cost,prestige})=>({level,name,cost,prestige}));
 function exhibitPrice(id){return ({'Común':45,'Poco común':70,'Raro':105,'Muy rara':150}[SPECIES[id].rare]||60);}
-function exhibitIncome(id){return ({'Común':0.16,'Poco común':0.24,'Raro':0.34,'Muy rara':0.5}[SPECIES[id].rare]||0.2);}
-function museumRate(){const base=Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+exhibitIncome(id),0);return base*(1+(state.upgrades.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus:0)+(state.equipment.necklace==='museum_medallion'?0.10:0)+museumFossilSetBonus()+museumCurationBonus()+museumRelictSetBonus());}
+// The historical API supplies £/s to combined totals. Animal prices are quoted in £/min.
+function exhibitIncome(id){return animalPriceB1(id)*1000/BAL02.animalMs;}
+function animalPriceB1(id){return ({'Común':0.16,'Poco común':0.24,'Raro':0.34,'Muy rara':0.5}[SPECIES[id].rare]||0.2);}
+function museumRate(){return animalRateB1()*1000/BAL02.animalMs;}
+function animalRateB1(){const base=Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+animalPriceB1(id),0);return base*(1+(state.upgrades.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus:0)+(state.equipment.necklace==='museum_medallion'?0.10:0)+museumFossilSetBonus()+museumCurationBonus()+museumRelictSetBonus());}
 // Orden de mayor precio de muestra a menor, sin cambiar la economía.
 function museumValueSort(a,b){return exhibitPrice(b)-exhibitPrice(a)||exhibitIncome(b)-exhibitIncome(a)||SPECIES[a].name.localeCompare(SPECIES[b].name,'es');}
 function museumCapacity(){return MUSEUM_LEVELS.find(l=>l.level===state.museum.wing)?.animalSlots || 12;}
@@ -4533,10 +4640,10 @@ function renderMuseum(){
     <div class="small">Galería de muestras, fósiles, relictos y artefactos en exposición. Las muestras animales conservan sus ingresos habituales.</div>
     <div class="req"><strong>Galería nivel ${state.museum.wing}</strong>
       <div class="small">Capacidad: ${count}/${museumCapacity()} exposiciones</div>
-      <div class="small">Ingresos: £${museumRate().toFixed(2)} por segundo (hasta 8 h offline)</div>
+      <div class="small">Ingresos: £${animalRateB1().toFixed(2)} por minuto (hasta 8 h offline)</div>
     </div>
     ${next?`<button class="btn" data-action="expand-museum" ${state.prestige<next.prestige||state.money<next.cost?'disabled':''}>Ampliar: ${next.name} · £${next.cost} y ${next.prestige} prestigio</button>`:`<div class="badge">Nivel máximo del prototipo</div>`}
-    <div class="showcase-grid museum-v33-showcases">${exhibitIds.length?exhibitIds.map(id=>`<div class="showpiece museum-v33-vitrine"><div class="museum-v33-frame"><div class="sprite-wrap">${animalMarkup(id)}</div></div><strong>${SPECIES[id].name}</strong><div class="small">${SPECIES[id].rare} · muestra £${exhibitPrice(id)}</div><div class="badge">£${exhibitIncome(id).toFixed(2)}/s</div><button class="btn alt" data-action="remove-exhibit" data-id="${id}">Cambiar especie</button></div>`).join(''):`<div class="small">Aún no has montado exposiciones.</div>`}</div>
+    <div class="showcase-grid museum-v33-showcases">${exhibitIds.length?exhibitIds.map(id=>`<div class="showpiece museum-v33-vitrine"><div class="museum-v33-frame"><div class="sprite-wrap">${animalMarkup(id)}</div></div><strong>${SPECIES[id].name}</strong><div class="small">${SPECIES[id].rare} · muestra £${exhibitPrice(id)}</div><div class="badge">£${animalPriceB1(id).toFixed(2)}/min</div><button class="btn alt" data-action="remove-exhibit" data-id="${id}">Cambiar especie</button></div>`).join(''):`<div class="small">Aún no has montado exposiciones.</div>`}</div>
     <div class="divider"></div><h3 class="section">Otras colecciones en exposición</h3>
     ${renderMuseumExtraGallery()}
   ` : state.museumView==='samples' ? renderMuseumSamples(exhibits,count) : state.museumView==='fossils' ? renderFossilWorkshop() : state.museumView==='relicts' ? renderMuseumRelicts() : renderMuseumArtifacts()}
@@ -4544,7 +4651,7 @@ function renderMuseum(){
    <div class="req"><strong>Exposiciones activas</strong><div class="small">${count}</div></div>
    <div class="req"><strong>Capacidad de muestras animales</strong><div class="small">${museumCapacity()}</div></div>
    <div class="req"><strong>Colecciones científicas</strong><div class="small">${Object.values(state.museum.collections||{}).filter(Boolean).length} piezas · ${Object.values(state.museum.relicts||{}).filter(Boolean).length} relictos</div></div>
-   <div class="req"><strong>Ingreso pasivo</strong><div class="small">£${museumRate().toFixed(2)} / segundo</div></div>
+   <div class="req"><strong>Ingreso pasivo</strong><div class="small">£${animalRateB1().toFixed(2)} / minuto</div></div>
    <div class="req"><strong>Paleontología</strong><div class="small">${state.museum.excavationsCompleted||0} excavaciones · ${museumFossilMountCount()} reconstrucciones · ${state.museum.curationPoints||0}/20 puntos de conservación</div></div>
    <div class="req"><strong>Notas</strong><div class="small">Los animales generan ingresos directos; las colecciones fósiles y de relictos ofrecen bonificaciones cuando se completan, sin ocupar vitrinas de animales. Administra todo desde las cinco pestañas.</div></div>
  </section></div>`;
@@ -4571,7 +4678,7 @@ function museumMaterials3270(requirements){return Object.entries(requirements||{
 function museumCanExhibit3270(id){return !!(SPECIES[id]&&stage(id)===5&&state.published[id]&&!state.museum.exhibits[id]&&Object.keys(state.museum.exhibits).length<museumCapacity()&&state.money>=exhibitPrice(id));}
 function museumAnimal3270(id){
  const sp=SPECIES[id],owned=!!state.museum.exhibits[id],token=museumToken3270('animal',id),available=museumCanExhibit3270(id),full=Object.keys(state.museum.exhibits).length>=museumCapacity();
- return {token,kind:'Muestra animal',name:visibleName(id),latin:visibleLatin(id),art:animalMarkup(id,{size:256,surface:'museum'}),owned,open:true,status:owned?'Actualmente expuesta':available?'Disponible para exponer':full?'Sin capacidad':'Recursos insuficientes',detail:`${sp.rare} · ${stage(id)}/5 · ${state.published[id]?'Monografía publicada':'Registro histórico'} · £${exhibitPrice(id)} · £${exhibitIncome(id).toFixed(2)}/s base`,description:'Las bonificaciones se aplican al ingreso total del Museo. Retirar una muestra no reembolsa su costo.',actions:owned?[{action:'remove-exhibit',token,label:'Retirar muestra',alt:true}]:[{action:'exhibit',token,label:'Exponer · £'+exhibitPrice(id),enabled:available}]};
+ return {token,kind:'Muestra animal',name:visibleName(id),latin:visibleLatin(id),art:animalMarkup(id,{size:256,surface:'museum'}),owned,open:true,status:owned?'Actualmente expuesta':available?'Disponible para exponer':full?'Sin capacidad':'Recursos insuficientes',detail:`${sp.rare} · ${stage(id)}/5 · ${state.published[id]?'Monografía publicada':'Registro histórico'} · £${exhibitPrice(id)} · £${animalPriceB1(id).toFixed(2)}/min base`,description:'Las bonificaciones se aplican al ingreso total del Museo. Retirar una muestra no reembolsa su costo.',actions:owned?[{action:'remove-exhibit',token,label:'Retirar muestra',alt:true}]:[{action:'exhibit',token,label:'Exponer · £'+exhibitPrice(id),enabled:available}]};
 }
 function museumRecipe3270(p){
  const owned=p.unique?!!state.museum.collections[p.id]:(state.inventory[p.id]||0)>0,displayed=!!(p.unique&&owned&&museumIsDisplayed('collection',p.id)),token=museumToken3270('recipe',p.id),ready=museumAssemblyReady(p);
@@ -4664,7 +4771,7 @@ function museumViewModel3270(loadFold=null){
   const pieces=LEGENDARY_SPECIMENS.map(museumLegendary3270);
   view={pieces,owned:pieces.filter(Boolean).length};
  }else{const pieces=MUSEUM_COLLECTIONS.filter(p=>p.tab==='artifacts').map(museumCollection3270);view={pieces,owned:pieces.filter(p=>p.owned).length};}
- return {room,view,level:state.museum.wing,wingName:MUSEUM_WINGS.find(w=>w.level===state.museum.wing)?.name||'Galería histórica',used,capacity,rate:museumRate(),collections:Object.values(state.museum.collections).filter(Boolean).length,relicts:relicMuseumCount(),cataloged:Object.values(state.museum.collections).filter(Boolean).length+relicMuseumCount(),otherCount:extra.length,expandInfo:next?'Ampliación: '+next.name+' · £'+next.cost+' · '+next.prestige+' prestigio (no se consume).':null,folds:museumUI3270.folds};
+ return {room,view,level:state.museum.wing,wingName:MUSEUM_WINGS.find(w=>w.level===state.museum.wing)?.name||'Galería histórica',used,capacity,rate:animalRateB1(),collections:Object.values(state.museum.collections).filter(Boolean).length,relicts:relicMuseumCount(),cataloged:Object.values(state.museum.collections).filter(Boolean).length+relicMuseumCount(),otherCount:extra.length,expandInfo:next?'Ampliación: '+next.name+' · £'+next.cost+' · '+next.prestige+' prestigio (no se consume).':null,folds:museumUI3270.folds};
 }
 function museumModalModel3270(token){
  const p=museumResolve3270(token);if(!p)return null;
@@ -5367,7 +5474,7 @@ function researchBuffs3280(){
  const u=state.upgrades,tier=Math.min(3,Math.max(0,u.groupTier||0));
  if(!specialtyExamples3280){specialtyExamples3280={};for(const id of Object.keys(SPECIES)){const sp=SPECIES[id],c=taxonomyInfo(id).className,key=c==='Mammalia'?'mammalogy':c==='Aves'?'ornithology':c==='Reptilia'||c==='Amphibia'?'herpetology':c==='Actinopterygii'||c==='Chondrichthyes'?'ichthyology':null;if(key)(specialtyExamples3280[key]||=(Object.create(null)))[sp.rare]??=id;}}
  const specialties=[['mammalogy','Mamíferos'],['ornithology','Aves'],['herpetology','Reptiles y anfibios'],['ichthyology','Peces']].map(([key,label])=>({label,level:u[key]||0,weights:['Poco común','Raro','Muy rara'].map(r=>{const id=specialtyExamples3280[key]?.[r];return r+': ×'+(id?(researchRarityWeight(id)/rarityWeight(SPECIES[id].rare)).toFixed(2):'—');}).join(' · ')}));
- return {manual:pctBuff(manualSearchChance()),automatic:state.helpers?pctBuff(automaticSearchChance()):'Inactivo: sin naturalistas',helpers:state.helpers||0,interval:autoInterval(),knowledge:'×'+knowledgeBonus().toFixed(2),manualCensus:researchCensusCount('manual'),autoCensus:researchCensusCount('auto'),manualGroup:tier?`${pctBuff(RESEARCH_V315_BALANCE.manualDouble[tier])} de dos · ${pctBuff(RESEARCH_V315_BALANCE.manualTriple[tier])} de tres`:'Una especie',autoGroup:tier&&u.autoGroup?`${pctBuff(RESEARCH_V315_BALANCE.autoDouble)} de dos · ${pctBuff(tier===3?RESEARCH_V315_BALANCE.autoTriple:0)} de tres`:'Una especie',specialties,museum:'£'+museumRate().toFixed(2)+'/s · conservación '+Math.round(museumCurationBonus()*100)+' % · conjuntos fósiles '+(museumFossilSetBonus()*100).toFixed(1)+' % · conjuntos de relictos '+(museumRelictSetBonus()*100).toFixed(1)+' %',paleo:u.paleoTier||0,ethology:u.ethology||0,museumIncome:u.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus*100:0,excavations:maxExcavations(),surveys:maxRelictSurveys()};
+ return {manual:pctBuff(manualSearchChance()),automatic:state.helpers?pctBuff(automaticSearchChance()):'Inactivo: sin naturalistas',helpers:state.helpers||0,interval:autoInterval(),knowledge:'×'+knowledgeBonus().toFixed(2),manualCensus:researchCensusCount('manual'),autoCensus:researchCensusCount('auto'),manualGroup:tier?`${pctBuff(RESEARCH_V315_BALANCE.manualDouble[tier])} de dos · ${pctBuff(RESEARCH_V315_BALANCE.manualTriple[tier])} de tres`:'Una especie',autoGroup:tier&&u.autoGroup?`${pctBuff(RESEARCH_V315_BALANCE.autoDouble)} de dos · ${pctBuff(tier===3?RESEARCH_V315_BALANCE.autoTriple:0)} de tres`:'Una especie',specialties,museum:'£'+animalRateB1().toFixed(2)+'/min · conservación '+Math.round(museumCurationBonus()*100)+' % · conjuntos fósiles '+(museumFossilSetBonus()*100).toFixed(1)+' % · conjuntos de relictos '+(museumRelictSetBonus()*100).toFixed(1)+' %',paleo:u.paleoTier||0,ethology:u.ethology||0,museumIncome:u.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus*100:0,excavations:maxExcavations(),surveys:maxRelictSurveys()};
 }
 function developmentDetail3280(key){if(key.startsWith('voyage-possibilities:'))return voyagePossibilities3280(key.split(':')[1]);if(key==='voyage-possibilities')return voyagePossibilities3280(developmentUI3280.route);if(key==='research-buffs')return researchBuffs3280();if(key.startsWith('receipt:')){const i=voyageHistory3280().findIndex((h,i)=>voyageReceipt3280(i).key===key);return i<0?null:voyageReceipt3280(i,true);}return null;}
 function developmentChange3280(key,value){
@@ -5784,7 +5891,7 @@ function handlePanelAction(e){
     if(act==='society-tab'){state.societyView=id; renderPanel(); persist();}
     if(act==='publication-tab'){state.publicationView=id; renderPanel(); persist();}
     if(act==='money-to-knowledge'){spendMoneyForKnowledge(Number(id)||1);}
-    if(act==='compile-atlas'){compileAtlas();}
+    if(act==='compile-atlas'){compileAtlas(id);}
     if(act==='grant'){ requestGrant(); }
     if(act==='exchange-notes'){ exchangeNotes(); }
     if(act==='craft-tome'){ craftTome(); }
@@ -5998,7 +6105,8 @@ function tick(){
    autoDiaryBuffer={searches:0,hits:0,knowledge:0};
    lastAutoDiaryFlush=now;
  }
- if(museumRate()>0){earnMoney(museumRate()*(elapsed/1000),'museo');}
+ const animalPerMinute=animalRateB1();
+ if(animalPerMinute>0)earnMoney(animalPerMinute*(elapsed/BAL02.animalMs),'museo');
  artifactIncomeMEC06(elapsed);
  globalThis.AtlasMEC08Actions?.tick?.();
  const returns=processVoyages(now);
@@ -9725,10 +9833,10 @@ if(globalThis.AtlasMuseumCuration3380){
     '<div class="mec02-row"><span>Capacidad por gabinete</span><strong>'+Object.values(m.cabinets).map(b=>esc5(b.name)+' '+b.used+'/'+b.capacity).join(' · ')+'</strong></div>'+
     (()=>{const art=inc.artifacts||0,comb=inc.combined??inc.total,h=inc.offlineHours,money=v=>'£'+Math.round(v).toLocaleString('es-ES');
      const demos=(inc.demos||[]);
-     return '<details><summary>Ingreso pasivo · £'+comb.toFixed(2)+'/s (zoológico y artefactos)</summary><ul class="small">'+
-     '<li><b>Zoológico</b>: base de las muestras £'+inc.base.toFixed(2)+'/s</li>'+inc.existing.map(p=>'<li>Bonificación histórica · '+esc5(p.label)+': +'+pct(p.value)+'</li>').join('')+
-     '<li>Ingreso zoológico: £'+inc.total.toFixed(2)+'/s</li><li><b>Artefactos exhibidos</b> (atractivo): £'+art.toFixed(2)+'/s</li>'+
-     '<li>Combinado: £'+comb.toFixed(2)+'/s · '+money(comb*3600)+'/h</li><li>Proyección offline (máx. '+h+' h): '+money(comb*h*3600)+' (zoológico '+money(inc.total*h*3600)+' · artefactos '+money(art*h*3600)+')</li>'+
+     return '<details><summary>Ingreso pasivo · £'+(comb*60).toFixed(2)+'/min (zoológico y artefactos)</summary><ul class="small">'+
+     '<li><b>Zoológico</b>: base de las muestras £'+(inc.base*60).toFixed(2)+'/min</li>'+inc.existing.map(p=>'<li>Bonificación histórica · '+esc5(p.label)+': +'+pct(p.value)+'</li>').join('')+
+     '<li>Ingreso zoológico: £'+(inc.total*60).toFixed(2)+'/min</li><li><b>Artefactos exhibidos</b> (atractivo): £'+art.toFixed(2)+'/s</li>'+
+     '<li>Combinado: £'+(comb*60).toFixed(2)+'/min · '+money(comb*3600)+'/h</li><li>Proyección offline (máx. '+h+' h): '+money(comb*h*3600)+' (zoológico '+money(inc.total*h*3600)+' · artefactos '+money(art*h*3600)+')</li>'+
      '<li class="small">Las demostraciones son ingresos activos y no se cuentan por segundo.</li></ul></details>'+
      (demos.length?'<details class="mec05-demos"><summary>Demostraciones científicas · '+demos.filter(d=>d.ok).length+' disponibles</summary>'+demos.map(d=>'<div class="mec02-row"><span>'+esc5(d.label)+(d.ok?'':' · <span class="small">'+esc5((d.reasons||[]).join(' · '))+'</span>')+'</span><button type="button" class="btn alt" data-action="mec06-demo" data-id="'+esc5(d.id)+'"'+(d.ok?'':' disabled')+'>Presentar</button></div>').join('')+'</details>':'');})()+
     '<details><summary>Bonificaciones activas · '+active.length+'</summary><ul class="small">'+(active.map(a=>'<li>'+esc5(a.label)+': +'+pct(a.total)+(a.capped?' (límite)':'')+'</li>').join('')||'<li>Expón piezas en los gabinetes para activarlas.</li>')+'</ul></details>'+
@@ -11166,6 +11274,8 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
 }
 
 
+bal02Ready=true;
+syncPrestigeB1();
 render();
 })();
 
