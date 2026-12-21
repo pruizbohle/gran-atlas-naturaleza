@@ -115,6 +115,11 @@
   "result": "OK"
  },
  {
+  "test": "Recarga CAND-E9-regular-29-180.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
   "test": "Recarga CAND-E9-regular-29-30.gz",
   "detail": "Saldos, inventario positivo y registro del Museo",
   "result": "OK"

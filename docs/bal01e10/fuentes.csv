@@ -2118,6 +2118,68 @@ CAND-E9,regular,29,14,money,salida,instalación,7500
 CAND-E9,regular,29,14,knowledge,salida,instalación,4500
 CAND-E9,regular,29,14,prestige,entrada,visit,2
 CAND-E9,regular,29,14,prestige,entrada,legendary,2
+CAND-E9,regular,29,180,knowledge,entrada,campo,44755
+CAND-E9,regular,29,180,money,entrada,descubrimientos,14820
+CAND-E9,regular,29,180,money,entrada,subvenciones,1144260.25
+CAND-E9,regular,29,180,money,salida,investigación,58200
+CAND-E9,regular,29,180,knowledge,salida,investigación,51390
+CAND-E9,regular,29,180,money,salida,ayudante,270
+CAND-E9,regular,29,180,knowledge,salida,ayudante,60
+CAND-E9,regular,29,180,knowledge,entrada,automático,6507504
+CAND-E9,regular,29,180,money,salida,viaje,2202759
+CAND-E9,regular,29,180,knowledge,salida,viaje,846375
+CAND-E9,regular,29,180,money,salida,cuaderno,388904
+CAND-E9,regular,29,180,knowledge,salida,cuaderno,5428300
+CAND-E9,regular,29,180,money,entrada,expediciones,2681910
+CAND-E9,regular,29,180,knowledge,entrada,expediciones,1163203
+CAND-E9,regular,29,180,knowledge,salida,canje,360
+CAND-E9,regular,29,180,money,entrada,canjeNotas,225
+CAND-E9,regular,29,180,prestige,entrada,publicación,327
+CAND-E9,regular,29,180,money,entrada,publicaciones,29430
+CAND-E9,regular,29,180,money,salida,comercio,22248
+CAND-E9,regular,29,180,knowledge,salida,comercio,4080
+CAND-E9,regular,29,180,money,entrada,comercio,36720
+CAND-E9,regular,29,180,money,salida,museo,135
+CAND-E9,regular,29,180,money,entrada,museo,130681.01289661405
+CAND-E9,regular,29,180,knowledge,entrada,registros,3010
+CAND-E9,regular,29,180,prestige,entrada,registros,41
+CAND-E9,regular,29,180,money,entrada,recompensas,30700
+CAND-E9,regular,29,180,knowledge,entrada,ascenso,12250
+CAND-E9,regular,29,180,prestige,entrada,map,12
+CAND-E9,regular,29,180,money,salida,instalación,177500
+CAND-E9,regular,29,180,knowledge,salida,instalación,87500
+CAND-E9,regular,29,180,prestige,entrada,visit,16
+CAND-E9,regular,29,180,prestige,entrada,legendary,5
+CAND-E9,regular,29,180,money,salida,programar,453720
+CAND-E9,regular,29,180,money,entrada,E6 mod_intermedia,1100.0000000000036
+CAND-E9,regular,29,180,knowledge,entrada,E6 mod_intermedia,165
+CAND-E9,regular,29,180,knowledge,salida,edición,50000
+CAND-E9,regular,29,180,prestige,entrada,atlas-1,2
+CAND-E9,regular,29,180,money,entrada,E6 mod_extendida,114800
+CAND-E9,regular,29,180,knowledge,entrada,E6 mod_extendida,8610
+CAND-E9,regular,29,180,money,salida,prospección,10500
+CAND-E9,regular,29,180,knowledge,salida,prospección,7000
+CAND-E9,regular,29,180,money,entrada,E6 mod_nocturna,59400
+CAND-E9,regular,29,180,knowledge,entrada,E6 mod_nocturna,5280
+CAND-E9,regular,29,180,prestige,entrada,atlas-2,3
+CAND-E9,regular,29,180,money,salida,excavación,319650
+CAND-E9,regular,29,180,knowledge,salida,excavación,95880
+CAND-E9,regular,29,180,prestige,entrada,muestra,7
+CAND-E9,regular,29,180,knowledge,salida,programar,9540
+CAND-E9,regular,29,180,money,entrada,E6 mod_largo,59400
+CAND-E9,regular,29,180,knowledge,entrada,E6 mod_largo,3960
+CAND-E9,regular,29,180,prestige,entrada,atlas-3,4
+CAND-E9,regular,29,180,knowledge,entrada,expediciones extra,59184
+CAND-E9,regular,29,180,prestige,entrada,collection,18
+CAND-E9,regular,29,180,knowledge,entrada,donar,133
+CAND-E9,regular,29,180,money,entrada,E6 mod_gran,89700
+CAND-E9,regular,29,180,knowledge,entrada,E6 mod_gran,8280
+CAND-E9,regular,29,180,prestige,entrada,atlas-4,5
+CAND-E9,regular,29,180,prestige,entrada,X5,4
+CAND-E9,regular,29,180,knowledge,entrada,X5,800
+CAND-E9,regular,29,180,money,entrada,X5,480
+CAND-E9,regular,29,180,prestige,entrada,atlas-5,6
+CAND-E9,regular,29,180,prestige,entrada,atlas-6,7
 CAND-E9,regular,29,30,knowledge,entrada,campo,8511
 CAND-E9,regular,29,30,money,entrada,descubrimientos,5430
 CAND-E9,regular,29,30,money,entrada,subvenciones,89433.25

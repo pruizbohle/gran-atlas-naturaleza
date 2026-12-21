@@ -63,7 +63,7 @@ for src in sorted(root.glob('*.json')):
   assert h+1e-4>=x['hours'].get(f,0),(src,f,h,x['hours'])
   if h>0:occupancy.append(dict(**b,instalacion=f,horas=h,uso=x['hours'].get(f,0),fraccion=x['hours'].get(f,0)/h,reservas=x['queued'].get(f,0)))
  gross=total('money','entrada');spent=total('money','salida');mus=L.get('money|entrada|museo',0)
- row=dict(**b,sesiones=x['session'],acciones=a['actions'],decisiones=a['decisions'],**{k:m.get(k) for k in ['book','rank','exit','Asia','África','Norteamérica','Sudamérica','Oceanía','dig','firstV','allV','gear','four']},
+ row=dict(**b,sesiones=x['session'],acciones=a['actions'],decisiones=a['decisions'],**{k:m.get(k) for k in ['book','rank','exit','Asia','África','Norteamérica','Sudamérica','Oceanía','Polos','dig','firstV','allV','gear','four']},
   diasPaleo=day-m['dig']+1 if 'dig' in m else None,
   libras=x['money'],entra=gross,gasta=spent,ratio=x['money']/spent if spent else None,K=x['knowledge'],entraK=total('knowledge','entrada'),gastaK=total('knowledge','salida'),P=x['prestige'],obras=x['books'],nodos=x['research'],disponibles=a['blocks'].get('disponible',0),faltanK=a['blocks'].get('K',0),viajes=x['voyages'],largas=sum(n for k,n in x['jobs'].items() if k.startswith('mod_')),cambios=a['gear'],piezas=x['pieces'],poseidas=x['owned'],expuestas=x['shown'],duplicados=x['duplicates'],sellos=x['seals'],I=x['I'],III=x['III'],V=x['V'],replicas=x['replicas'],librosPaleo=x['paleoBooks'],**{k:x['stock'].get('fossil_'+k,0) for k in ['fragment','tooth','skull','track','claw']},museo=mus,pesoMuseo=mus/gross if gross else None,pp=p.get('total'),historico=p.get('historical'),relictos=x['relics'],legendarios=x['legendary'],indicios=x['leads'],pendientes=x['pending'])
  phase,mins=calendar(seed,profile,day)

@@ -10,6 +10,7 @@ CAND-E9,casual,7,África,20,20,,,,,,,
 CAND-E9,casual,7,Norteamérica,20,20,,,,,,,
 CAND-E9,casual,7,Sudamérica,20,20,,,,,,,
 CAND-E9,casual,7,Oceanía,20,20,,,,,,,
+CAND-E9,casual,7,Polos,20,20,,,,,,,
 CAND-E9,casual,7,dig,20,20,,,,,,,
 CAND-E9,casual,7,firstV,20,20,,,,,,,
 CAND-E9,casual,7,allV,20,20,,,,,,,
@@ -69,6 +70,7 @@ CAND-E9,casual,14,África,3,3,,,,,,,
 CAND-E9,casual,14,Norteamérica,3,3,,,,,,,
 CAND-E9,casual,14,Sudamérica,3,3,,,,,,,
 CAND-E9,casual,14,Oceanía,3,3,,,,,,,
+CAND-E9,casual,14,Polos,3,3,,,,,,,
 CAND-E9,casual,14,dig,3,3,,,,,,,
 CAND-E9,casual,14,firstV,3,3,,,,,,,
 CAND-E9,casual,14,allV,3,3,,,,,,,
@@ -128,6 +130,7 @@ CAND-E9,casual,30,África,3,3,,,,,,,
 CAND-E9,casual,30,Norteamérica,3,3,,,,,,,
 CAND-E9,casual,30,Sudamérica,3,3,,,,,,,
 CAND-E9,casual,30,Oceanía,3,3,,,,,,,
+CAND-E9,casual,30,Polos,3,3,,,,,,,
 CAND-E9,casual,30,dig,3,3,,,,,,,
 CAND-E9,casual,30,firstV,3,3,,,,,,,
 CAND-E9,casual,30,allV,3,3,,,,,,,
@@ -187,6 +190,7 @@ CAND-E9,casual,45,África,1,1,,,,,,,
 CAND-E9,casual,45,Norteamérica,1,1,,,,,,,
 CAND-E9,casual,45,Sudamérica,1,1,,,,,,,
 CAND-E9,casual,45,Oceanía,1,1,,,,,,,
+CAND-E9,casual,45,Polos,1,1,,,,,,,
 CAND-E9,casual,45,dig,1,1,,,,,,,
 CAND-E9,casual,45,firstV,1,1,,,,,,,
 CAND-E9,casual,45,allV,1,1,,,,,,,
@@ -246,6 +250,7 @@ CAND-E9,casual,60,África,1,1,,,,,,,
 CAND-E9,casual,60,Norteamérica,1,1,,,,,,,
 CAND-E9,casual,60,Sudamérica,1,1,,,,,,,
 CAND-E9,casual,60,Oceanía,1,1,,,,,,,
+CAND-E9,casual,60,Polos,1,1,,,,,,,
 CAND-E9,casual,60,dig,1,1,,,,,,,
 CAND-E9,casual,60,firstV,1,1,,,,,,,
 CAND-E9,casual,60,allV,1,1,,,,,,,
@@ -305,6 +310,7 @@ CAND-E9,casual,90,África,1,1,,,,,,,
 CAND-E9,casual,90,Norteamérica,1,1,,,,,,,
 CAND-E9,casual,90,Sudamérica,1,1,,,,,,,
 CAND-E9,casual,90,Oceanía,1,1,,,,,,,
+CAND-E9,casual,90,Polos,1,1,,,,,,,
 CAND-E9,casual,90,dig,1,1,,,,,,,
 CAND-E9,casual,90,firstV,1,1,,,,,,,
 CAND-E9,casual,90,allV,1,1,,,,,,,
@@ -364,6 +370,7 @@ CAND-E9,intensivo,7,África,20,20,,,,,,,
 CAND-E9,intensivo,7,Norteamérica,20,20,,,,,,,
 CAND-E9,intensivo,7,Sudamérica,20,20,,,,,,,
 CAND-E9,intensivo,7,Oceanía,20,20,,,,,,,
+CAND-E9,intensivo,7,Polos,20,20,,,,,,,
 CAND-E9,intensivo,7,dig,20,20,,,,,,,
 CAND-E9,intensivo,7,firstV,20,20,,,,,,,
 CAND-E9,intensivo,7,allV,20,20,,,,,,,
@@ -423,6 +430,7 @@ CAND-E9,intensivo,14,África,3,3,,,,,,,
 CAND-E9,intensivo,14,Norteamérica,3,3,,,,,,,
 CAND-E9,intensivo,14,Sudamérica,3,3,,,,,,,
 CAND-E9,intensivo,14,Oceanía,3,3,,,,,,,
+CAND-E9,intensivo,14,Polos,3,3,,,,,,,
 CAND-E9,intensivo,14,dig,3,3,,,,,,,
 CAND-E9,intensivo,14,firstV,3,3,,,,,,,
 CAND-E9,intensivo,14,allV,3,3,,,,,,,
@@ -482,6 +490,7 @@ CAND-E9,intensivo,30,África,3,1,2,22,23.5,25,22,25,1.5
 CAND-E9,intensivo,30,Norteamérica,3,3,,,,,,,
 CAND-E9,intensivo,30,Sudamérica,3,3,,,,,,,
 CAND-E9,intensivo,30,Oceanía,3,3,,,,,,,
+CAND-E9,intensivo,30,Polos,3,3,,,,,,,
 CAND-E9,intensivo,30,dig,3,3,,,,,,,
 CAND-E9,intensivo,30,firstV,3,3,,,,,,,
 CAND-E9,intensivo,30,allV,3,3,,,,,,,
@@ -541,6 +550,7 @@ CAND-E9,intensivo,45,África,1,0,1,25,25,25,25,25,0.0
 CAND-E9,intensivo,45,Norteamérica,1,1,,,,,,,
 CAND-E9,intensivo,45,Sudamérica,1,1,,,,,,,
 CAND-E9,intensivo,45,Oceanía,1,1,,,,,,,
+CAND-E9,intensivo,45,Polos,1,1,,,,,,,
 CAND-E9,intensivo,45,dig,1,1,,,,,,,
 CAND-E9,intensivo,45,firstV,1,1,,,,,,,
 CAND-E9,intensivo,45,allV,1,1,,,,,,,
@@ -600,6 +610,7 @@ CAND-E9,intensivo,60,África,1,0,1,25,25,25,25,25,0.0
 CAND-E9,intensivo,60,Norteamérica,1,1,,,,,,,
 CAND-E9,intensivo,60,Sudamérica,1,1,,,,,,,
 CAND-E9,intensivo,60,Oceanía,1,1,,,,,,,
+CAND-E9,intensivo,60,Polos,1,1,,,,,,,
 CAND-E9,intensivo,60,dig,1,1,,,,,,,
 CAND-E9,intensivo,60,firstV,1,1,,,,,,,
 CAND-E9,intensivo,60,allV,1,1,,,,,,,
@@ -659,6 +670,7 @@ CAND-E9,regular,7,África,30,30,,,,,,,
 CAND-E9,regular,7,Norteamérica,30,30,,,,,,,
 CAND-E9,regular,7,Sudamérica,30,30,,,,,,,
 CAND-E9,regular,7,Oceanía,30,30,,,,,,,
+CAND-E9,regular,7,Polos,30,30,,,,,,,
 CAND-E9,regular,7,dig,30,30,,,,,,,
 CAND-E9,regular,7,firstV,30,30,,,,,,,
 CAND-E9,regular,7,allV,30,30,,,,,,,
@@ -718,6 +730,7 @@ CAND-E9,regular,14,África,3,3,,,,,,,
 CAND-E9,regular,14,Norteamérica,3,3,,,,,,,
 CAND-E9,regular,14,Sudamérica,3,3,,,,,,,
 CAND-E9,regular,14,Oceanía,3,3,,,,,,,
+CAND-E9,regular,14,Polos,3,3,,,,,,,
 CAND-E9,regular,14,dig,3,3,,,,,,,
 CAND-E9,regular,14,firstV,3,3,,,,,,,
 CAND-E9,regular,14,allV,3,3,,,,,,,
@@ -777,6 +790,7 @@ CAND-E9,regular,30,África,3,0,3,26,26,28,26,28,0.94281
 CAND-E9,regular,30,Norteamérica,3,3,,,,,,,
 CAND-E9,regular,30,Sudamérica,3,3,,,,,,,
 CAND-E9,regular,30,Oceanía,3,3,,,,,,,
+CAND-E9,regular,30,Polos,3,3,,,,,,,
 CAND-E9,regular,30,dig,3,3,,,,,,,
 CAND-E9,regular,30,firstV,3,3,,,,,,,
 CAND-E9,regular,30,allV,3,3,,,,,,,
@@ -836,6 +850,7 @@ CAND-E9,regular,45,África,2,0,2,26,27.0,28,26,28,1.0
 CAND-E9,regular,45,Norteamérica,2,2,,,,,,,
 CAND-E9,regular,45,Sudamérica,2,2,,,,,,,
 CAND-E9,regular,45,Oceanía,2,2,,,,,,,
+CAND-E9,regular,45,Polos,2,2,,,,,,,
 CAND-E9,regular,45,dig,2,2,,,,,,,
 CAND-E9,regular,45,firstV,2,2,,,,,,,
 CAND-E9,regular,45,allV,2,2,,,,,,,
@@ -895,6 +910,7 @@ CAND-E9,regular,60,África,2,0,2,26,27.0,28,26,28,1.0
 CAND-E9,regular,60,Norteamérica,2,0,2,55,55.5,56,55,56,0.5
 CAND-E9,regular,60,Sudamérica,2,2,,,,,,,
 CAND-E9,regular,60,Oceanía,2,2,,,,,,,
+CAND-E9,regular,60,Polos,2,2,,,,,,,
 CAND-E9,regular,60,dig,2,0,2,55,56.0,57,55,57,1.0
 CAND-E9,regular,60,firstV,2,2,,,,,,,
 CAND-E9,regular,60,allV,2,2,,,,,,,
@@ -954,6 +970,7 @@ CAND-E9,regular,90,África,1,0,1,28,28,28,28,28,0.0
 CAND-E9,regular,90,Norteamérica,1,0,1,56,56,56,56,56,0.0
 CAND-E9,regular,90,Sudamérica,1,0,1,78,78,78,78,78,0.0
 CAND-E9,regular,90,Oceanía,1,1,,,,,,,
+CAND-E9,regular,90,Polos,1,1,,,,,,,
 CAND-E9,regular,90,dig,1,0,1,57,57,57,57,57,0.0
 CAND-E9,regular,90,firstV,1,0,1,76,76,76,76,76,0.0
 CAND-E9,regular,90,allV,1,1,,,,,,,
@@ -1002,6 +1019,66 @@ CAND-E9,regular,90,minutosProgramados,1,0,1,3103,3103,3103,3103,3103,0.0
 CAND-E9,regular,90,decisionesPorSesion,1,0,1,3.599348534201954,3.599348534201954,3.599348534201954,3.599348534201954,3.599348534201954,0.0
 CAND-E9,regular,90,cambiosPorSesion,1,0,1,0.019543973941368076,0.019543973941368076,0.019543973941368076,0.019543973941368076,0.019543973941368076,0.0
 CAND-E9,regular,90,relictosExpuestos,1,0,1,0,0,0,0,0,0.0
+CAND-E9,regular,180,sesiones,1,0,1,619,619,619,619,619,0.0
+CAND-E9,regular,180,acciones,1,0,1,6855,6855,6855,6855,6855,0.0
+CAND-E9,regular,180,decisiones,1,0,1,2231,2231,2231,2231,2231,0.0
+CAND-E9,regular,180,book,1,0,1,3,3,3,3,3,0.0
+CAND-E9,regular,180,rank,1,0,1,4,4,4,4,4,0.0
+CAND-E9,regular,180,exit,1,0,1,3,3,3,3,3,0.0
+CAND-E9,regular,180,Asia,1,0,1,6,6,6,6,6,0.0
+CAND-E9,regular,180,África,1,0,1,28,28,28,28,28,0.0
+CAND-E9,regular,180,Norteamérica,1,0,1,56,56,56,56,56,0.0
+CAND-E9,regular,180,Sudamérica,1,0,1,78,78,78,78,78,0.0
+CAND-E9,regular,180,Oceanía,1,0,1,97,97,97,97,97,0.0
+CAND-E9,regular,180,Polos,1,0,1,111,111,111,111,111,0.0
+CAND-E9,regular,180,dig,1,0,1,57,57,57,57,57,0.0
+CAND-E9,regular,180,firstV,1,0,1,76,76,76,76,76,0.0
+CAND-E9,regular,180,allV,1,0,1,134,134,134,134,134,0.0
+CAND-E9,regular,180,gear,1,0,1,5,5,5,5,5,0.0
+CAND-E9,regular,180,four,1,0,1,17,17,17,17,17,0.0
+CAND-E9,regular,180,diasPaleo,1,0,1,124,124,124,124,124,0.0
+CAND-E9,regular,180,libras,1,0,1,760160.262896614,760160.262896614,760160.262896614,760160.262896614,760160.262896614,0.0
+CAND-E9,regular,180,entra,1,0,1,4393626.262896614,4393626.262896614,4393626.262896614,4393626.262896614,4393626.262896614,0.0
+CAND-E9,regular,180,gasta,1,0,1,3633886,3633886,3633886,3633886,3633886,0.0
+CAND-E9,regular,180,ratio,1,0,1,0.20918660158756056,0.20918660158756056,0.20918660158756056,0.20918660158756056,0.20918660158756056,0.0
+CAND-E9,regular,180,K,1,0,1,1236649,1236649,1236649,1236649,1236649,0.0
+CAND-E9,regular,180,entraK,1,0,1,7817134,7817134,7817134,7817134,7817134,0.0
+CAND-E9,regular,180,gastaK,1,0,1,6580485,6580485,6580485,6580485,6580485,0.0
+CAND-E9,regular,180,P,1,0,1,457,457,457,457,457,0.0
+CAND-E9,regular,180,obras,1,0,1,327,327,327,327,327,0.0
+CAND-E9,regular,180,nodos,1,0,1,63,63,63,63,63,0.0
+CAND-E9,regular,180,disponibles,1,0,1,19,19,19,19,19,0.0
+CAND-E9,regular,180,faltanK,1,0,1,0,0,0,0,0,0.0
+CAND-E9,regular,180,viajes,1,0,1,1757,1757,1757,1757,1757,0.0
+CAND-E9,regular,180,largas,1,0,1,565,565,565,565,565,0.0
+CAND-E9,regular,180,cambios,1,0,1,6,6,6,6,6,0.0
+CAND-E9,regular,180,piezas,1,0,1,263,263,263,263,263,0.0
+CAND-E9,regular,180,poseidas,1,0,1,263,263,263,263,263,0.0
+CAND-E9,regular,180,expuestas,1,0,1,20,20,20,20,20,0.0
+CAND-E9,regular,180,duplicados,1,0,1,82085,82085,82085,82085,82085,0.0
+CAND-E9,regular,180,sellos,1,0,1,9,9,9,9,9,0.0
+CAND-E9,regular,180,I,1,0,1,30,30,30,30,30,0.0
+CAND-E9,regular,180,III,1,0,1,30,30,30,30,30,0.0
+CAND-E9,regular,180,V,1,0,1,30,30,30,30,30,0.0
+CAND-E9,regular,180,replicas,1,0,1,0,0,0,0,0,0.0
+CAND-E9,regular,180,librosPaleo,1,0,1,4,4,4,4,4,0.0
+CAND-E9,regular,180,fragment,1,0,1,3666,3666,3666,3666,3666,0.0
+CAND-E9,regular,180,tooth,1,0,1,1542,1542,1542,1542,1542,0.0
+CAND-E9,regular,180,skull,1,0,1,130,130,130,130,130,0.0
+CAND-E9,regular,180,track,1,0,1,120,120,120,120,120,0.0
+CAND-E9,regular,180,claw,1,0,1,4,4,4,4,4,0.0
+CAND-E9,regular,180,museo,1,0,1,130681.01289661405,130681.01289661405,130681.01289661405,130681.01289661405,130681.01289661405,0.0
+CAND-E9,regular,180,pesoMuseo,1,0,1,0.02974331567529805,0.02974331567529805,0.02974331567529805,0.02974331567529805,0.02974331567529805,0.0
+CAND-E9,regular,180,pp,1,0,1,5.6,5.6,5.6,5.6,5.6,0.0
+CAND-E9,regular,180,historico,1,0,1,12.5,12.5,12.5,12.5,12.5,0.0
+CAND-E9,regular,180,relictos,1,0,1,0,0,0,0,0,0.0
+CAND-E9,regular,180,legendarios,1,0,1,5,5,5,5,5,0.0
+CAND-E9,regular,180,indicios,1,0,1,18,18,18,18,18,0.0
+CAND-E9,regular,180,pendientes,1,0,1,0,0,0,0,0,0.0
+CAND-E9,regular,180,minutosProgramados,1,0,1,6242,6242,6242,6242,6242,0.0
+CAND-E9,regular,180,decisionesPorSesion,1,0,1,3.604200323101777,3.604200323101777,3.604200323101777,3.604200323101777,3.604200323101777,0.0
+CAND-E9,regular,180,cambiosPorSesion,1,0,1,0.009693053311793215,0.009693053311793215,0.009693053311793215,0.009693053311793215,0.009693053311793215,0.0
+CAND-E9,regular,180,relictosExpuestos,1,0,1,0,0,0,0,0,0.0
 CAND-sin-paleo,regular,60,sesiones,2,0,2,205,209.0,213,205,213,4.0
 CAND-sin-paleo,regular,60,acciones,2,0,2,1985,2024.0,2063,1985,2063,39.0
 CAND-sin-paleo,regular,60,decisiones,2,0,2,739,750.5,762,739,762,11.5
@@ -1013,6 +1090,7 @@ CAND-sin-paleo,regular,60,África,2,0,2,26,27.0,28,26,28,1.0
 CAND-sin-paleo,regular,60,Norteamérica,2,0,2,55,55.5,56,55,56,0.5
 CAND-sin-paleo,regular,60,Sudamérica,2,2,,,,,,,
 CAND-sin-paleo,regular,60,Oceanía,2,2,,,,,,,
+CAND-sin-paleo,regular,60,Polos,2,2,,,,,,,
 CAND-sin-paleo,regular,60,dig,2,2,,,,,,,
 CAND-sin-paleo,regular,60,firstV,2,2,,,,,,,
 CAND-sin-paleo,regular,60,allV,2,2,,,,,,,
@@ -1072,6 +1150,7 @@ CAND-sin-paleo,regular,90,África,1,0,1,28,28,28,28,28,0.0
 CAND-sin-paleo,regular,90,Norteamérica,1,0,1,56,56,56,56,56,0.0
 CAND-sin-paleo,regular,90,Sudamérica,1,0,1,79,79,79,79,79,0.0
 CAND-sin-paleo,regular,90,Oceanía,1,1,,,,,,,
+CAND-sin-paleo,regular,90,Polos,1,1,,,,,,,
 CAND-sin-paleo,regular,90,dig,1,1,,,,,,,
 CAND-sin-paleo,regular,90,firstV,1,1,,,,,,,
 CAND-sin-paleo,regular,90,allV,1,1,,,,,,,
@@ -1131,6 +1210,7 @@ CTRL-V5.7.2,casual,7,África,1,1,,,,,,,
 CTRL-V5.7.2,casual,7,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,casual,7,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,casual,7,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,casual,7,Polos,1,1,,,,,,,
 CTRL-V5.7.2,casual,7,dig,1,1,,,,,,,
 CTRL-V5.7.2,casual,7,firstV,1,1,,,,,,,
 CTRL-V5.7.2,casual,7,allV,1,1,,,,,,,
@@ -1190,6 +1270,7 @@ CTRL-V5.7.2,casual,14,África,1,1,,,,,,,
 CTRL-V5.7.2,casual,14,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,casual,14,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,casual,14,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,casual,14,Polos,1,1,,,,,,,
 CTRL-V5.7.2,casual,14,dig,1,1,,,,,,,
 CTRL-V5.7.2,casual,14,firstV,1,1,,,,,,,
 CTRL-V5.7.2,casual,14,allV,1,1,,,,,,,
@@ -1249,6 +1330,7 @@ CTRL-V5.7.2,casual,30,África,1,1,,,,,,,
 CTRL-V5.7.2,casual,30,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,casual,30,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,casual,30,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,casual,30,Polos,1,1,,,,,,,
 CTRL-V5.7.2,casual,30,dig,1,1,,,,,,,
 CTRL-V5.7.2,casual,30,firstV,1,1,,,,,,,
 CTRL-V5.7.2,casual,30,allV,1,1,,,,,,,
@@ -1308,6 +1390,7 @@ CTRL-V5.7.2,intensivo,7,África,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,7,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,7,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,7,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,intensivo,7,Polos,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,7,dig,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,7,firstV,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,7,allV,1,1,,,,,,,
@@ -1367,6 +1450,7 @@ CTRL-V5.7.2,intensivo,14,África,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,14,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,14,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,14,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,intensivo,14,Polos,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,14,dig,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,14,firstV,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,14,allV,1,1,,,,,,,
@@ -1426,6 +1510,7 @@ CTRL-V5.7.2,intensivo,30,África,1,0,1,23,23,23,23,23,0.0
 CTRL-V5.7.2,intensivo,30,Norteamérica,1,0,1,26,26,26,26,26,0.0
 CTRL-V5.7.2,intensivo,30,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,30,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,intensivo,30,Polos,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,30,dig,1,0,1,26,26,26,26,26,0.0
 CTRL-V5.7.2,intensivo,30,firstV,1,1,,,,,,,
 CTRL-V5.7.2,intensivo,30,allV,1,1,,,,,,,
@@ -1485,6 +1570,7 @@ CTRL-V5.7.2,regular,7,África,1,1,,,,,,,
 CTRL-V5.7.2,regular,7,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,regular,7,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,regular,7,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,regular,7,Polos,1,1,,,,,,,
 CTRL-V5.7.2,regular,7,dig,1,1,,,,,,,
 CTRL-V5.7.2,regular,7,firstV,1,1,,,,,,,
 CTRL-V5.7.2,regular,7,allV,1,1,,,,,,,
@@ -1544,6 +1630,7 @@ CTRL-V5.7.2,regular,14,África,1,1,,,,,,,
 CTRL-V5.7.2,regular,14,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,regular,14,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,regular,14,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,regular,14,Polos,1,1,,,,,,,
 CTRL-V5.7.2,regular,14,dig,1,1,,,,,,,
 CTRL-V5.7.2,regular,14,firstV,1,1,,,,,,,
 CTRL-V5.7.2,regular,14,allV,1,1,,,,,,,
@@ -1603,6 +1690,7 @@ CTRL-V5.7.2,regular,30,África,1,1,,,,,,,
 CTRL-V5.7.2,regular,30,Norteamérica,1,1,,,,,,,
 CTRL-V5.7.2,regular,30,Sudamérica,1,1,,,,,,,
 CTRL-V5.7.2,regular,30,Oceanía,1,1,,,,,,,
+CTRL-V5.7.2,regular,30,Polos,1,1,,,,,,,
 CTRL-V5.7.2,regular,30,dig,1,1,,,,,,,
 CTRL-V5.7.2,regular,30,firstV,1,1,,,,,,,
 CTRL-V5.7.2,regular,30,allV,1,1,,,,,,,

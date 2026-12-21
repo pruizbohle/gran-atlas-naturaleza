@@ -29,6 +29,7 @@ for r in rows:
   late.append(dict(**a,instalación=f,liquidadas=len(js),informeDemorado60min=sum(y>60 for y in l),medianaMin=statistics.median(l) if l else None,esperas=sum(j['start']>j['at'] for j in js)))
  p9=m['e9'];p7=m['e7'];use=collections.Counter()
  for sample in p7['samples'].values():
+  assert [a['next'] for a in sample['payments']]==list(range(1,sample['level']+1)),name
   for payment in sample['payments']:use.update(payment.get('actual') or {})
  active=collections.Counter()
  for t in reps:
@@ -65,7 +66,7 @@ result(9,'Conocimiento',1,'Las dos regulares gastan 1,70–1,78 millones de K al
 result(10,'Bloqueos por K',1,'Sin rachas de más de siete días en regulares evaluadas. Clasificación presupuestaria, sin atribución causal exclusiva.')
 result(11,'Colas',3,'Bajo uso de ranuras con una salida larga por sesión. Ver ocupacion.csv e informes.csv. Sin mínimo exigible.')
 result(12,'Colecciones',1,'Un sello en la única regular al 90. La exposición comienza tarde por política.')
-result(13,'Desarrollo',1,'Primer V el día 76, 19 días desde la primera orden. Al último corte regular hay '+last['V']+' en V. AIS no cierra la meta de 30.')
+result(13,'Desarrollo',1,'Primer V el día 76, 19 días desde la primera orden. '+('30 V el día '+last['allV']+', antes de 300–540 en una regular. Repetir con dedicación variable.' if last['allV'] else 'Aún no se observaron 30 V en integral.'))
 result(14,'Excedentes',3,'Medición de usos en materiales.csv. La adopción de X1–X7 al final de campaña requiere más juego observado.')
 result(15,'Museo',0,'Máximo observado %.3f pp y %.2f %% del ingreso bruto para el Museo. El bloque nuevo tiene techo relativo de 9,09 %%.'%(max(float(x['pp']) for x in cand),100*max(float(x['pesoMuseo'] or 0) for x in cand)))
 pair90=sorted(pair(90),key=lambda x:x['variante'])

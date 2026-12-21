@@ -9935,6 +9935,144 @@ CAND-E9,regular,29,14,naturalist_vest,3,,,requisitos o saldo
 CAND-E9,regular,29,14,exploration_jacket,3,,,requisitos o saldo
 CAND-E9,regular,29,14,advanced_expedition_coat,3,,,requisitos o saldo
 CAND-E9,regular,29,14,waterproof_coat,3,,,requisitos o saldo
+CAND-E9,regular,29,180,metodo_1,1,1,1,adquirido
+CAND-E9,regular,29,180,capacitacion_1,1,1,1,adquirido
+CAND-E9,regular,29,180,novato,1,1,1,adquirido
+CAND-E9,regular,29,180,astillero,1,1,1,adquirido
+CAND-E9,regular,29,180,cuaderno_1,1,1,1,adquirido
+CAND-E9,regular,29,180,rutas_1,1,1,1,adquirido
+CAND-E9,regular,29,180,prismaticos_1,1,1,1,adquirido
+CAND-E9,regular,29,180,fondos_x1,1,1,,asequible sin prioridad
+CAND-E9,regular,29,180,metodo_2,3,3,4,adquirido
+CAND-E9,regular,29,180,n_auxiliar_0,4,4,10,adquirido
+CAND-E9,regular,29,180,asia_1,3,6,6,adquirido
+CAND-E9,regular,29,180,n_cart_as,3,3,,asequible sin prioridad
+CAND-E9,regular,29,180,censo_campo_1,3,3,13,adquirido
+CAND-E9,regular,29,180,n_equip_1,17,17,17,adquirido
+CAND-E9,regular,29,180,casco_1,3,3,5,adquirido
+CAND-E9,regular,29,180,n_taller_1,3,3,17,adquirido
+CAND-E9,regular,29,180,masto_1,3,3,,asequible sin prioridad
+CAND-E9,regular,29,180,gabinete_1,4,4,4,adquirido
+CAND-E9,regular,29,180,n_museo_1,4,4,18,adquirido
+CAND-E9,regular,29,180,n_metodo_1,3,3,18,adquirido
+CAND-E9,regular,29,180,rutas_2,3,3,3,adquirido
+CAND-E9,regular,29,180,prismaticos_2,3,3,12,adquirido
+CAND-E9,regular,29,180,ornito_1,3,3,,asequible sin prioridad
+CAND-E9,regular,29,180,paleontologia_1,3,3,16,adquirido
+CAND-E9,regular,29,180,grupos_1,3,3,14,adquirido
+CAND-E9,regular,29,180,sociedad_1,3,3,4,adquirido
+CAND-E9,regular,29,180,sociedad_2,4,4,,asequible sin prioridad
+CAND-E9,regular,29,180,metodo_3,6,6,9,adquirido
+CAND-E9,regular,29,180,capacitacion_2,6,6,8,adquirido
+CAND-E9,regular,29,180,n_auxiliar_1,10,10,10,adquirido
+CAND-E9,regular,29,180,africa_1,6,10,10,adquirido
+CAND-E9,regular,29,180,n_cart_af,18,18,,asequible sin prioridad
+CAND-E9,regular,29,180,n_caravana_1,6,6,18,adquirido
+CAND-E9,regular,29,180,n_equip_2,17,17,19,adquirido
+CAND-E9,regular,29,180,etologia_1,6,6,15,adquirido
+CAND-E9,regular,29,180,n_conducta_1,15,15,19,adquirido
+CAND-E9,regular,29,180,n_herbario_1,6,6,,asequible sin prioridad
+CAND-E9,regular,29,180,flota_1,6,6,6,adquirido
+CAND-E9,regular,29,180,n_logistica_1,16,16,20,adquirido
+CAND-E9,regular,29,180,economia_museo_1,6,6,7,adquirido
+CAND-E9,regular,29,180,n_paleo_cons,16,16,20,adquirido
+CAND-E9,regular,29,180,grupos_2,14,14,14,adquirido
+CAND-E9,regular,29,180,fondos_x10,,,,bloqueado
+CAND-E9,regular,29,180,metodo_4,28,28,,asequible sin prioridad
+CAND-E9,regular,29,180,n_auxiliar_2,28,28,30,adquirido
+CAND-E9,regular,29,180,norteamerica_1,28,43,43,adquirido
+CAND-E9,regular,29,180,censo_campo_2,28,28,,asequible sin prioridad
+CAND-E9,regular,29,180,n_equip_3,28,28,30,adquirido
+CAND-E9,regular,29,180,etologia_2,28,28,29,adquirido
+CAND-E9,regular,29,180,herpeto_1,28,28,,asequible sin prioridad
+CAND-E9,regular,29,180,masto_2,,,,bloqueado
+CAND-E9,regular,29,180,nuevo_mundo_1,28,28,28,adquirido
+CAND-E9,regular,29,180,n_turnos_1,28,28,30,adquirido
+CAND-E9,regular,29,180,grupos_3,28,28,30,adquirido
+CAND-E9,regular,29,180,n_prosp_1,28,28,31,adquirido
+CAND-E9,regular,29,180,n_prosp_2,31,31,,asequible sin prioridad
+CAND-E9,regular,29,180,relictos_1,28,28,,asequible sin prioridad
+CAND-E9,regular,29,180,relictos_2,,,,bloqueado
+CAND-E9,regular,29,180,fondos_x100,,,,bloqueado
+CAND-E9,regular,29,180,grupos_auto_1,57,57,60,adquirido
+CAND-E9,regular,29,180,metodo_5,,,,bloqueado
+CAND-E9,regular,29,180,n_auxiliar_3,57,57,60,adquirido
+CAND-E9,regular,29,180,n_cart_sa,57,57,58,adquirido
+CAND-E9,regular,29,180,sudamerica_1,57,59,59,adquirido
+CAND-E9,regular,29,180,n_equip_4,57,57,61,adquirido
+CAND-E9,regular,29,180,n_series_1,,,,bloqueado
+CAND-E9,regular,29,180,excavaciones_1,57,57,57,adquirido
+CAND-E9,regular,29,180,n_montaje_na,59,59,61,adquirido
+CAND-E9,regular,29,180,paleontologia_2,57,57,58,adquirido
+CAND-E9,regular,29,180,preparacion_fosiles_1,58,58,59,adquirido
+CAND-E9,regular,29,180,censo_auto_1,,,,bloqueado
+CAND-E9,regular,29,180,metodo_6,,,,bloqueado
+CAND-E9,regular,29,180,n_cart_oc,79,79,79,adquirido
+CAND-E9,regular,29,180,oceania_1,79,81,81,adquirido
+CAND-E9,regular,29,180,herpeto_2,,,,bloqueado
+CAND-E9,regular,29,180,ornito_2,,,,bloqueado
+CAND-E9,regular,29,180,paleontologia_3,79,79,80,adquirido
+CAND-E9,regular,29,180,n_prosp_3,,,,bloqueado
+CAND-E9,regular,29,180,n_cart_po,98,98,98,adquirido
+CAND-E9,regular,29,180,n_exp_oc,98,98,,asequible sin prioridad
+CAND-E9,regular,29,180,n_isla_1,98,98,,asequible sin prioridad
+CAND-E9,regular,29,180,polos_1,98,107,107,adquirido
+CAND-E9,regular,29,180,ictio_1,98,98,,asequible sin prioridad
+CAND-E9,regular,29,180,n_polo_equip,112,112,,asequible sin prioridad
+CAND-E9,regular,29,180,n_hielo_1,112,112,,asequible sin prioridad
+CAND-E9,regular,29,180,mares_superficiales_1,112,112,112,adquirido
+CAND-E9,regular,29,180,ictio_2,,,,bloqueado
+CAND-E9,regular,29,180,exploracion_profunda_1,131,131,131,adquirido
+CAND-E9,regular,29,180,n_ocean_1,131,131,,asequible sin prioridad
+CAND-E9,regular,29,180,fondos_x1000,,,,bloqueado
+CAND-E9,regular,29,180,exploracion_abisal_1,168,168,168,adquirido
+CAND-E9,regular,29,180,n_dragado_1,168,168,,asequible sin prioridad
+CAND-E9,regular,29,180,n_hadal_1,,,,bloqueado
+CAND-E9,regular,29,180,n_registro,,,,bloqueado
+CAND-E9,regular,29,180,d4_campanas,3,3,16,adquirido
+CAND-E9,regular,29,180,d4_largo,57,57,61,adquirido
+CAND-E9,regular,29,180,d4_gran,79,79,80,adquirido
+CAND-E9,regular,29,180,shipyard1,1,1,1,inicial
+CAND-E9,regular,29,180,shipyard2,3,4,6,adquirido
+CAND-E9,regular,29,180,shipyard3,6,6,11,adquirido
+CAND-E9,regular,29,180,shipyard4,28,28,29,adquirido
+CAND-E9,regular,29,180,shipyard5,57,76,76,adquirido
+CAND-E9,regular,29,180,caravan1,3,3,3,inicial
+CAND-E9,regular,29,180,caravan2,6,6,9,adquirido
+CAND-E9,regular,29,180,caravan3,9,9,11,adquirido
+CAND-E9,regular,29,180,caravan4,28,33,33,adquirido
+CAND-E9,regular,29,180,caravan5,98,98,99,adquirido
+CAND-E9,regular,29,180,workshop1,3,3,3,inicial
+CAND-E9,regular,29,180,workshop2,3,4,9,adquirido
+CAND-E9,regular,29,180,workshop3,9,9,11,adquirido
+CAND-E9,regular,29,180,workshop4,57,57,57,adquirido
+CAND-E9,regular,29,180,workshop5,79,79,79,adquirido
+CAND-E9,regular,29,180,surveys1,28,28,28,inicial
+CAND-E9,regular,29,180,surveys2,28,28,28,adquirido
+CAND-E9,regular,29,180,surveys3,57,57,57,adquirido
+CAND-E9,regular,29,180,surveys4,79,79,79,adquirido
+CAND-E9,regular,29,180,surveys5,98,98,99,adquirido
+CAND-E9,regular,29,180,excavations1,57,57,57,inicial
+CAND-E9,regular,29,180,excavations2,57,57,57,adquirido
+CAND-E9,regular,29,180,excavations3,79,79,79,adquirido
+CAND-E9,regular,29,180,excavations4,98,98,98,adquirido
+CAND-E9,regular,29,180,excavations5,112,112,112,adquirido
+CAND-E9,regular,29,180,binoculars,3,6,6,adquirido
+CAND-E9,regular,29,180,brass_compass,3,7,7,adquirido
+CAND-E9,regular,29,180,sturdy_pack,3,6,7,adquirido
+CAND-E9,regular,29,180,field_hat,3,3,5,adquirido
+CAND-E9,regular,29,180,feather_cap,3,6,7,adquirido
+CAND-E9,regular,29,180,rain_hood,3,5,9,adquirido
+CAND-E9,regular,29,180,amulet,3,7,8,adquirido
+CAND-E9,regular,29,180,amber_charm,3,5,,asequible sin prioridad
+CAND-E9,regular,29,180,shell_necklace,3,7,,asequible sin prioridad
+CAND-E9,regular,29,180,field_telescope,3,14,14,adquirido
+CAND-E9,regular,29,180,scholar_hat,3,7,8,adquirido
+CAND-E9,regular,29,180,museum_medallion,3,31,,asequible sin prioridad
+CAND-E9,regular,29,180,naturalist_vest,3,17,17,adquirido
+CAND-E9,regular,29,180,exploration_jacket,3,,,requisitos o saldo
+CAND-E9,regular,29,180,advanced_expedition_coat,3,,,requisitos o saldo
+CAND-E9,regular,29,180,waterproof_coat,3,,,requisitos o saldo
 CAND-E9,regular,29,30,metodo_1,1,1,1,adquirido
 CAND-E9,regular,29,30,capacitacion_1,1,1,1,adquirido
 CAND-E9,regular,29,30,novato,1,1,1,adquirido

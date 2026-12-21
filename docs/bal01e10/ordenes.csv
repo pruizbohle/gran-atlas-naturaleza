@@ -177,6 +177,15 @@ CAND-E9,regular,167,7,breve,53,10380,4820
 CAND-E9,regular,167,7,comercio,5,900,0
 CAND-E9,regular,29,14,breve,116,35870,16931
 CAND-E9,regular,29,14,comercio,13,2340,0
+CAND-E9,regular,29,180,breve,1757,2681910,1222387
+CAND-E9,regular,29,180,comercio,204,36720,0
+CAND-E9,regular,29,180,mod_intermedia,11,1100,165
+CAND-E9,regular,29,180,mod_extendida,287,114800,8610
+CAND-E9,regular,29,180,prospección,175,0,5484
+CAND-E9,regular,29,180,mod_nocturna,132,59400,5280
+CAND-E9,regular,29,180,excavación,426,0,0
+CAND-E9,regular,29,180,mod_largo,66,59400,3960
+CAND-E9,regular,29,180,mod_gran,69,89700,8280
 CAND-E9,regular,29,30,breve,279,90910,43992
 CAND-E9,regular,29,30,comercio,31,5580,0
 CAND-E9,regular,29,30,mod_intermedia,11,1100,165
