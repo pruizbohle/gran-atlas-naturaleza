@@ -34,6 +34,8 @@ CAND-E9,intensivo,107,7,8,0,0,0,0
 CAND-E9,intensivo,109,7,16,0,0,0,0
 CAND-E9,intensivo,29,14,25,0,0,0,0
 CAND-E9,intensivo,29,30,41,0,0,0,0
+CAND-E9,intensivo,29,45,58,0,0,0,0
+CAND-E9,intensivo,29,60,75,0,0,0,0
 CAND-E9,intensivo,29,7,18,0,0,0,0
 CAND-E9,intensivo,31,14,28,0,0,0,0
 CAND-E9,intensivo,31,30,46,0,0,0,0
@@ -96,3 +98,5 @@ CAND-E9,regular,83,7,7,0,0,0,0
 CAND-E9,regular,89,7,6,0,0,0,0
 CAND-E9,regular,97,7,6,0,0,0,0
 CAND-sin-paleo,regular,29,60,94,0,0,0,0
+CAND-sin-paleo,regular,29,90,150,0,0,0,0
+CAND-sin-paleo,regular,31,60,98,0,0,0,0

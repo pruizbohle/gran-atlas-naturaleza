@@ -854,6 +854,94 @@ CAND-E9,intensivo,29,30,money,salida,prospección,840
 CAND-E9,intensivo,29,30,knowledge,salida,prospección,560
 CAND-E9,intensivo,29,30,money,entrada,E6 mod_nocturna,4500
 CAND-E9,intensivo,29,30,knowledge,entrada,E6 mod_nocturna,400
+CAND-E9,intensivo,29,45,knowledge,entrada,campo,35826
+CAND-E9,intensivo,29,45,money,entrada,descubrimientos,6600
+CAND-E9,intensivo,29,45,money,entrada,subvenciones,413738.5
+CAND-E9,intensivo,29,45,money,salida,investigación,19815
+CAND-E9,intensivo,29,45,knowledge,salida,investigación,18825
+CAND-E9,intensivo,29,45,money,salida,ayudante,270
+CAND-E9,intensivo,29,45,knowledge,salida,ayudante,60
+CAND-E9,intensivo,29,45,knowledge,entrada,automático,1840157
+CAND-E9,intensivo,29,45,money,salida,cuaderno,142143
+CAND-E9,intensivo,29,45,knowledge,salida,cuaderno,1886400
+CAND-E9,intensivo,29,45,money,salida,viaje,127874
+CAND-E9,intensivo,29,45,knowledge,salida,viaje,57385
+CAND-E9,intensivo,29,45,money,entrada,expediciones,211090
+CAND-E9,intensivo,29,45,knowledge,entrada,expediciones,99450
+CAND-E9,intensivo,29,45,knowledge,salida,canje,1480
+CAND-E9,intensivo,29,45,money,entrada,canjeNotas,925
+CAND-E9,intensivo,29,45,prestige,entrada,publicación,58
+CAND-E9,intensivo,29,45,money,entrada,publicaciones,5220
+CAND-E9,intensivo,29,45,money,salida,comercio,12264
+CAND-E9,intensivo,29,45,knowledge,salida,comercio,2240
+CAND-E9,intensivo,29,45,money,salida,museo,135
+CAND-E9,intensivo,29,45,money,entrada,museo,32118.65111998625
+CAND-E9,intensivo,29,45,money,entrada,comercio,20160
+CAND-E9,intensivo,29,45,knowledge,entrada,registros,940
+CAND-E9,intensivo,29,45,prestige,entrada,registros,14
+CAND-E9,intensivo,29,45,money,entrada,recompensas,2300
+CAND-E9,intensivo,29,45,knowledge,entrada,ascenso,900
+CAND-E9,intensivo,29,45,money,salida,instalación,24000
+CAND-E9,intensivo,29,45,knowledge,salida,instalación,12800
+CAND-E9,intensivo,29,45,prestige,entrada,map,6
+CAND-E9,intensivo,29,45,prestige,entrada,visit,4
+CAND-E9,intensivo,29,45,money,salida,programar,145460
+CAND-E9,intensivo,29,45,money,entrada,E6 mod_intermedia,1300
+CAND-E9,intensivo,29,45,knowledge,entrada,E6 mod_intermedia,195
+CAND-E9,intensivo,29,45,money,entrada,E6 mod_extendida,96400
+CAND-E9,intensivo,29,45,knowledge,entrada,E6 mod_extendida,7230
+CAND-E9,intensivo,29,45,knowledge,salida,edición,2000
+CAND-E9,intensivo,29,45,prestige,entrada,atlas-1,2
+CAND-E9,intensivo,29,45,prestige,entrada,legendary,2
+CAND-E9,intensivo,29,45,money,salida,prospección,3180
+CAND-E9,intensivo,29,45,knowledge,salida,prospección,2120
+CAND-E9,intensivo,29,45,money,entrada,E6 mod_nocturna,22050
+CAND-E9,intensivo,29,45,knowledge,entrada,E6 mod_nocturna,1960
+CAND-E9,intensivo,29,45,prestige,entrada,atlas-2,3
+CAND-E9,intensivo,29,60,knowledge,entrada,campo,46828
+CAND-E9,intensivo,29,60,money,entrada,descubrimientos,6870
+CAND-E9,intensivo,29,60,money,entrada,subvenciones,596761.5
+CAND-E9,intensivo,29,60,money,salida,investigación,19815
+CAND-E9,intensivo,29,60,knowledge,salida,investigación,18825
+CAND-E9,intensivo,29,60,money,salida,ayudante,270
+CAND-E9,intensivo,29,60,knowledge,salida,ayudante,60
+CAND-E9,intensivo,29,60,knowledge,entrada,automático,2387946
+CAND-E9,intensivo,29,60,money,salida,cuaderno,182801
+CAND-E9,intensivo,29,60,knowledge,salida,cuaderno,2458700
+CAND-E9,intensivo,29,60,money,salida,viaje,150878
+CAND-E9,intensivo,29,60,knowledge,salida,viaje,67325
+CAND-E9,intensivo,29,60,money,entrada,expediciones,253690
+CAND-E9,intensivo,29,60,knowledge,entrada,expediciones,119330
+CAND-E9,intensivo,29,60,knowledge,salida,canje,1480
+CAND-E9,intensivo,29,60,money,entrada,canjeNotas,925
+CAND-E9,intensivo,29,60,prestige,entrada,publicación,75
+CAND-E9,intensivo,29,60,money,entrada,publicaciones,6750
+CAND-E9,intensivo,29,60,money,salida,comercio,16476
+CAND-E9,intensivo,29,60,knowledge,salida,comercio,3020
+CAND-E9,intensivo,29,60,money,salida,museo,135
+CAND-E9,intensivo,29,60,money,entrada,museo,43434.63095993356
+CAND-E9,intensivo,29,60,money,entrada,comercio,27180
+CAND-E9,intensivo,29,60,knowledge,entrada,registros,940
+CAND-E9,intensivo,29,60,prestige,entrada,registros,14
+CAND-E9,intensivo,29,60,money,entrada,recompensas,3300
+CAND-E9,intensivo,29,60,knowledge,entrada,ascenso,1300
+CAND-E9,intensivo,29,60,money,salida,instalación,24000
+CAND-E9,intensivo,29,60,knowledge,salida,instalación,12800
+CAND-E9,intensivo,29,60,prestige,entrada,map,6
+CAND-E9,intensivo,29,60,prestige,entrada,visit,4
+CAND-E9,intensivo,29,60,money,salida,programar,207860
+CAND-E9,intensivo,29,60,money,entrada,E6 mod_intermedia,1300
+CAND-E9,intensivo,29,60,knowledge,entrada,E6 mod_intermedia,195
+CAND-E9,intensivo,29,60,money,entrada,E6 mod_extendida,127200
+CAND-E9,intensivo,29,60,knowledge,entrada,E6 mod_extendida,9540
+CAND-E9,intensivo,29,60,knowledge,salida,edición,2000
+CAND-E9,intensivo,29,60,prestige,entrada,atlas-1,2
+CAND-E9,intensivo,29,60,prestige,entrada,legendary,3
+CAND-E9,intensivo,29,60,money,salida,prospección,5520
+CAND-E9,intensivo,29,60,knowledge,salida,prospección,3680
+CAND-E9,intensivo,29,60,money,entrada,E6 mod_nocturna,39600
+CAND-E9,intensivo,29,60,knowledge,entrada,E6 mod_nocturna,3520
+CAND-E9,intensivo,29,60,prestige,entrada,atlas-2,3
 CAND-E9,intensivo,29,7,knowledge,entrada,campo,7696
 CAND-E9,intensivo,29,7,money,entrada,descubrimientos,2640
 CAND-E9,intensivo,29,7,money,entrada,subvenciones,35811.5
@@ -2998,6 +3086,103 @@ CAND-sin-paleo,regular,29,60,knowledge,salida,prospección,1520
 CAND-sin-paleo,regular,29,60,money,entrada,E6 mod_nocturna,15750
 CAND-sin-paleo,regular,29,60,knowledge,entrada,E6 mod_nocturna,1400
 CAND-sin-paleo,regular,29,60,prestige,entrada,atlas-2,3
+CAND-sin-paleo,regular,29,90,knowledge,entrada,campo,23760
+CAND-sin-paleo,regular,29,90,money,entrada,descubrimientos,10980
+CAND-sin-paleo,regular,29,90,money,entrada,subvenciones,434466.25
+CAND-sin-paleo,regular,29,90,money,salida,investigación,35470
+CAND-sin-paleo,regular,29,90,knowledge,salida,investigación,31620
+CAND-sin-paleo,regular,29,90,money,salida,ayudante,270
+CAND-sin-paleo,regular,29,90,knowledge,salida,ayudante,60
+CAND-sin-paleo,regular,29,90,knowledge,entrada,automático,3381415
+CAND-sin-paleo,regular,29,90,money,salida,viaje,723759
+CAND-sin-paleo,regular,29,90,knowledge,salida,viaje,280875
+CAND-sin-paleo,regular,29,90,money,salida,cuaderno,179106
+CAND-sin-paleo,regular,29,90,knowledge,salida,cuaderno,2496600
+CAND-sin-paleo,regular,29,90,money,entrada,expediciones,900460
+CAND-sin-paleo,regular,29,90,knowledge,entrada,expediciones,395007
+CAND-sin-paleo,regular,29,90,knowledge,salida,canje,360
+CAND-sin-paleo,regular,29,90,money,entrada,canjeNotas,225
+CAND-sin-paleo,regular,29,90,prestige,entrada,publicación,150
+CAND-sin-paleo,regular,29,90,money,entrada,publicaciones,13500
+CAND-sin-paleo,regular,29,90,money,salida,comercio,11016
+CAND-sin-paleo,regular,29,90,knowledge,salida,comercio,2000
+CAND-sin-paleo,regular,29,90,money,entrada,comercio,18000
+CAND-sin-paleo,regular,29,90,money,salida,museo,135
+CAND-sin-paleo,regular,29,90,money,entrada,museo,59266.29160002562
+CAND-sin-paleo,regular,29,90,knowledge,entrada,registros,1950
+CAND-sin-paleo,regular,29,90,prestige,entrada,registros,26
+CAND-sin-paleo,regular,29,90,money,entrada,recompensas,8200
+CAND-sin-paleo,regular,29,90,knowledge,entrada,ascenso,3250
+CAND-sin-paleo,regular,29,90,prestige,entrada,map,10
+CAND-sin-paleo,regular,29,90,money,salida,instalación,92000
+CAND-sin-paleo,regular,29,90,knowledge,salida,instalación,46000
+CAND-sin-paleo,regular,29,90,prestige,entrada,visit,8
+CAND-sin-paleo,regular,29,90,prestige,entrada,legendary,3
+CAND-sin-paleo,regular,29,90,money,salida,programar,138270
+CAND-sin-paleo,regular,29,90,money,entrada,E6 mod_intermedia,1100.0000000000036
+CAND-sin-paleo,regular,29,90,knowledge,entrada,E6 mod_intermedia,165
+CAND-sin-paleo,regular,29,90,knowledge,salida,edición,14000
+CAND-sin-paleo,regular,29,90,prestige,entrada,atlas-1,2
+CAND-sin-paleo,regular,29,90,money,entrada,E6 mod_extendida,67200
+CAND-sin-paleo,regular,29,90,knowledge,entrada,E6 mod_extendida,5040
+CAND-sin-paleo,regular,29,90,money,salida,prospección,4320
+CAND-sin-paleo,regular,29,90,knowledge,salida,prospección,2880
+CAND-sin-paleo,regular,29,90,money,entrada,E6 mod_nocturna,29700
+CAND-sin-paleo,regular,29,90,knowledge,entrada,E6 mod_nocturna,2640
+CAND-sin-paleo,regular,29,90,prestige,entrada,atlas-2,3
+CAND-sin-paleo,regular,29,90,prestige,entrada,atlas-3,4
+CAND-sin-paleo,regular,29,90,prestige,entrada,relict,1
+CAND-sin-paleo,regular,29,90,prestige,entrada,collection,4
+CAND-sin-paleo,regular,29,90,knowledge,entrada,expediciones extra,7044
+CAND-sin-paleo,regular,29,90,knowledge,salida,programar,700
+CAND-sin-paleo,regular,29,90,knowledge,entrada,donar,8
+CAND-sin-paleo,regular,29,90,money,entrada,E6 mod_gran,7800
+CAND-sin-paleo,regular,29,90,knowledge,entrada,E6 mod_gran,720
+CAND-sin-paleo,regular,29,90,prestige,entrada,atlas-4,5
+CAND-sin-paleo,regular,31,60,knowledge,entrada,campo,15484
+CAND-sin-paleo,regular,31,60,money,entrada,descubrimientos,7665
+CAND-sin-paleo,regular,31,60,money,entrada,subvenciones,259651.25
+CAND-sin-paleo,regular,31,60,money,salida,investigación,28990
+CAND-sin-paleo,regular,31,60,knowledge,salida,investigación,26205
+CAND-sin-paleo,regular,31,60,money,salida,ayudante,270
+CAND-sin-paleo,regular,31,60,knowledge,salida,ayudante,60
+CAND-sin-paleo,regular,31,60,knowledge,entrada,automático,2251756
+CAND-sin-paleo,regular,31,60,money,salida,viaje,245730
+CAND-sin-paleo,regular,31,60,knowledge,salida,viaje,97950
+CAND-sin-paleo,regular,31,60,money,entrada,expediciones,321670
+CAND-sin-paleo,regular,31,60,knowledge,entrada,expediciones,139990
+CAND-sin-paleo,regular,31,60,money,salida,cuaderno,117264
+CAND-sin-paleo,regular,31,60,knowledge,salida,cuaderno,1633400
+CAND-sin-paleo,regular,31,60,knowledge,salida,canje,280
+CAND-sin-paleo,regular,31,60,money,entrada,canjeNotas,175
+CAND-sin-paleo,regular,31,60,prestige,entrada,publicación,98
+CAND-sin-paleo,regular,31,60,money,entrada,publicaciones,8820
+CAND-sin-paleo,regular,31,60,money,salida,museo,135
+CAND-sin-paleo,regular,31,60,money,entrada,museo,39184.15645334116
+CAND-sin-paleo,regular,31,60,money,salida,comercio,7524
+CAND-sin-paleo,regular,31,60,knowledge,salida,comercio,1360
+CAND-sin-paleo,regular,31,60,knowledge,entrada,registros,1210
+CAND-sin-paleo,regular,31,60,money,entrada,comercio,12060
+CAND-sin-paleo,regular,31,60,money,entrada,recompensas,4600
+CAND-sin-paleo,regular,31,60,knowledge,entrada,ascenso,1800
+CAND-sin-paleo,regular,31,60,prestige,entrada,map,8
+CAND-sin-paleo,regular,31,60,money,salida,instalación,34000
+CAND-sin-paleo,regular,31,60,knowledge,salida,instalación,18000
+CAND-sin-paleo,regular,31,60,prestige,entrada,registros,18
+CAND-sin-paleo,regular,31,60,prestige,entrada,visit,6
+CAND-sin-paleo,regular,31,60,prestige,entrada,legendary,4
+CAND-sin-paleo,regular,31,60,money,salida,programar,79420
+CAND-sin-paleo,regular,31,60,money,entrada,E6 mod_intermedia,1100
+CAND-sin-paleo,regular,31,60,knowledge,entrada,E6 mod_intermedia,165
+CAND-sin-paleo,regular,31,60,money,entrada,E6 mod_extendida,46399.999999999985
+CAND-sin-paleo,regular,31,60,knowledge,entrada,E6 mod_extendida,3480
+CAND-sin-paleo,regular,31,60,knowledge,salida,edición,2000
+CAND-sin-paleo,regular,31,60,prestige,entrada,atlas-1,2
+CAND-sin-paleo,regular,31,60,money,salida,prospección,2400
+CAND-sin-paleo,regular,31,60,knowledge,salida,prospección,1600
+CAND-sin-paleo,regular,31,60,money,entrada,E6 mod_nocturna,16200
+CAND-sin-paleo,regular,31,60,knowledge,entrada,E6 mod_nocturna,1440
+CAND-sin-paleo,regular,31,60,prestige,entrada,atlas-2,3
 CTRL-V5.7.2,casual,29,14,knowledge,entrada,campo,1015
 CTRL-V5.7.2,casual,29,14,money,salida,ayudante,45
 CTRL-V5.7.2,casual,29,14,knowledge,salida,ayudante,10

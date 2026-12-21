@@ -1,5 +1,7 @@
 ﻿referencia,perfil,seed,día,libras,K,P,obras,nodos,museo,Asia,África,Norteamérica,Sudamérica
 CAND-sin-paleo,regular,29,60,-7339.91573,10465,1,0,-1,0.33427,0,0,0,
+CAND-sin-paleo,regular,29,90,-95529.5642,-394,-4,-1,0,340.4358,0,0,0,-1
+CAND-sin-paleo,regular,31,60,-15541.90647,3209,2,0,-1,0.84353,0,0,0,
 CTRL-V5.7.2,casual,29,30,-350903.78644,-2131164,6,1,-6,-351346.78644,,,,
 CTRL-V5.7.2,intensivo,29,30,-1266816.5372,-2604724,-101,-102,9,-1242003.5372,-3,2,,
 CTRL-V5.7.2,regular,29,30,-1058928.2576,-3385943,12,-5,13,-1067288.5076,-12,,,

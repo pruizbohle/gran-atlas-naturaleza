@@ -1,0 +1,108 @@
+[
+ {
+  "seed": 29,
+  "day": 60,
+  "prepare": false,
+  "missing": {
+   "engranaje": 1
+  },
+  "after": {
+   "engranaje": 1
+  },
+  "coat": false,
+  "site": "canadian_rocks",
+  "invest": 1040,
+  "cost": 750,
+  "rng": 623691421,
+  "seconds": 660
+ },
+ {
+  "seed": 29,
+  "day": 60,
+  "prepare": true,
+  "missing": {
+   "engranaje": 1
+  },
+  "after": {},
+  "coat": true,
+  "site": "canadian_rocks",
+  "invest": 1040,
+  "cost": 713,
+  "rng": 623691421,
+  "seconds": 660
+ },
+ {
+  "seed": 31,
+  "day": 60,
+  "prepare": false,
+  "missing": {
+   "fossil_fragment": 6,
+   "engranaje": 1
+  },
+  "after": {
+   "fossil_fragment": 6,
+   "engranaje": 1
+  },
+  "coat": false,
+  "site": "canadian_rocks",
+  "invest": 0,
+  "cost": 750,
+  "rng": 3005996574,
+  "seconds": 660
+ },
+ {
+  "seed": 31,
+  "day": 60,
+  "prepare": true,
+  "missing": {
+   "fossil_fragment": 6,
+   "engranaje": 1
+  },
+  "after": {
+   "fossil_fragment": 6
+  },
+  "coat": false,
+  "site": "canadian_rocks",
+  "invest": 0,
+  "cost": 750,
+  "rng": 3005996574,
+  "seconds": 660
+ },
+ {
+  "seed": 29,
+  "day": 90,
+  "prepare": false,
+  "missing": {
+   "fossil_fragment": 3,
+   "engranaje": 1
+  },
+  "after": {
+   "fossil_fragment": 3,
+   "engranaje": 1
+  },
+  "coat": false,
+  "site": "canadian_rocks",
+  "invest": 0,
+  "cost": 750,
+  "rng": 1098636158,
+  "seconds": 660
+ },
+ {
+  "seed": 29,
+  "day": 90,
+  "prepare": true,
+  "missing": {
+   "fossil_fragment": 3,
+   "engranaje": 1
+  },
+  "after": {
+   "fossil_fragment": 3
+  },
+  "coat": false,
+  "site": "canadian_rocks",
+  "invest": 0,
+  "cost": 750,
+  "rng": 1098636158,
+  "seconds": 660
+ }
+]

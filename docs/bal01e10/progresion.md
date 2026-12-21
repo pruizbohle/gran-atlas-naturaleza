@@ -13,3 +13,9 @@ Los detalles por semilla se actualizan en cortes.csv. En distribucion.csv los pe
 Las 70 combinaciones de perfil y semilla completaron siete días. Las 30 regulares publicaron en los tres primeros días, 17 de las 20 casuales en la primera semana y las 20 intensivas en los tres primeros días. Se conservaron las siete semillas de continuidad por perfil. Las 49 observaciones restantes corresponden a números nuevos dentro de cada perfil. Los mismos números entre perfiles no constituyen semillas independientes adicionales.
 
 La muestra a 30 días se limita al piloto. Dos regulares alcanzaron el día 60 con Norteamérica en 55 y 56. La 29 llegó a Sudamérica el día 78. Su primer V fue el día 76, 19 días después de empezar a excavar, y terminó el día 90 con 23 montajes, 21 en III o más y 12 en V. La casual 29 seguía en Asia al día 90 con 35 P y más de 1,6 millones de K. Es una demora observable, no una prueba de bloqueo permanente.
+
+## Comparación con y sin desarrollo paleontológico
+
+Al día 60, los pares 29 y 31 coinciden en la fecha de Norteamérica, con un coste neto adicional de £7.339,92 y £15.541,91 y una diferencia de +1 y +2 P respectivamente. La primera divergencia posible llega después de visitar ese continente. La fecha idéntica hasta allí también sirve para verificar el prefijo compartido.
+
+Al día 90, la regular 29 con desarrollo visitó Sudamérica el 78 y sin él el 79. Con desarrollo terminó con £95.529,56 menos, 394 K menos y 4 P menos. Se observaron 149 y 150 obras, tres y cuatro ediciones y 58 investigaciones en ambos casos. El prestigio adicional por hitos no se traduce necesariamente en más prestigio total. No hubo un retraso superior a dos días en este par. La muestra no acredita el mismo comportamiento en otras semillas.

@@ -21,6 +21,7 @@ for r in rows:
  for k,v in s['maxK'].items():blocks.append(dict(**a,nodo=k,días=v))
  if 'ledger' not in snap['save']:continue
  jobs=list(snap['save']['ledger']['records'].values())
+ assert not any(j.get('receipt') and j['end']>snap['save']['time'] for j in jobs)
  assert all(sum(y[0]=='liquidada' for y in j['transitions'])==int(bool(j.get('receipt'))) for j in jobs)
  for f in sorted(set(j['facility'] for j in jobs)):
   js=[j for j in jobs if j['facility']==f and j.get('receipt')]

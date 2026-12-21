@@ -59,6 +59,12 @@ CAND-E9,intensivo,29,14,Caravana,31,18,91.21666666666667,0
 CAND-E9,intensivo,29,30,Astillero,719,105,0.15,0
 CAND-E9,intensivo,29,30,Caravana,72,41,92.21666666666667,0
 CAND-E9,intensivo,29,30,Prospecciones,14,13,115.71666666666667,0
+CAND-E9,intensivo,29,45,Astillero,1129,169,0.16666666666666666,0
+CAND-E9,intensivo,29,45,Caravana,112,64,80.81666666666666,0
+CAND-E9,intensivo,29,45,Prospecciones,53,50,115.21666666666667,0
+CAND-E9,intensivo,29,60,Astillero,1529,243,0.16666666666666666,0
+CAND-E9,intensivo,29,60,Caravana,151,85,75.81666666666666,0
+CAND-E9,intensivo,29,60,Prospecciones,92,88,113.21666666666667,0
 CAND-E9,intensivo,29,7,Astillero,156,9,0.11666666666666667,0
 CAND-E9,intensivo,29,7,Caravana,15,5,46.21666666666667,0
 CAND-E9,intensivo,31,14,Astillero,316,28,0.11666666666666667,0
@@ -196,3 +202,9 @@ CAND-E9,regular,97,7,Caravana,5,3,79.21666666666667,0
 CAND-sin-paleo,regular,29,60,Astillero,736,174,0.18333333333333332,0
 CAND-sin-paleo,regular,29,60,Caravana,66,51,220.71666666666664,0
 CAND-sin-paleo,regular,29,60,Prospecciones,38,38,342.21666666666664,0
+CAND-sin-paleo,regular,29,90,Astillero,1139,452,0.7333333333333333,0
+CAND-sin-paleo,regular,29,90,Caravana,100,75,150.01666666666665,0
+CAND-sin-paleo,regular,29,90,Prospecciones,72,72,319.21666666666664,0
+CAND-sin-paleo,regular,31,60,Astillero,772,198,0.2,0
+CAND-sin-paleo,regular,31,60,Caravana,67,49,269.81666666666666,0
+CAND-sin-paleo,regular,31,60,Prospecciones,39,39,285.21666666666664,0
