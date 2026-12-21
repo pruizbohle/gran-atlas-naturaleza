@@ -16,7 +16,7 @@ const FAC=['shipyard','caravan','workshop','excavations','surveys'];
 
 // resume: {raw, log, at} continúa una ejecución anterior desde su estado guardado (mismas reglas; los
 // hitos y acciones se acumulan). No es una ayuda: el estado procede del propio controlador.
-function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches=12,stepMinutes=30,snapshots=null,onStep=null,resume=null}={}){
+function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches=12,stepMinutes=30,reservePublication=false,snapshots=null,onStep=null,resume=null}={}){
  const h=make({now:resume?resume.at:now,headless:true,full,rng:rngWith(seed+(resume?resume.log.final.step:0)),...(resume?{store:{gran_atlas_v05:resume.raw}}:{})});h.window.confirm=()=>true;
  const g=h.g,s=g.state,x=h.x,C=x.AtlasCampMEC02,S4=x.AtlasMEC04,K=x.AtlasMEC03Catalog;
  const count=o=>Object.keys(o||{}).filter(k=>o[k]).length;
@@ -65,8 +65,11 @@ function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches
    if(stage(id)>=5&&!s.published[id]){g.publishMonograph(id);if(s.published[id]){act('monografia');ms('primera-monografia');}}}
   // Canje de notas: el conocimiento sobrante (por encima de una reserva de 8.000) se convierte en dinero.
   // La reserva sube a 15.000 mientras quede algún nivel V del Campamento (cuesta 12.000 de conocimiento).
-  const reserve=FAC.some(k=>C.level(s,k)<5)&&S4&&S4.rank(s)>=9?15000:8000;
-  for(let i=0;i<400&&s.knowledge>reserve;i++){g.exchangeNotes();act('canje-notas');}
+  const legacyReserve=FAC.some(k=>C.level(s,k)<5)&&S4&&S4.rank(s)>=9?15000:8000;
+  // B1: el paso V cuesta 10.000 K. Canjear solo si hace falta liquidez
+  // y conservar el coste del paso completo después del último canje de 40 K.
+  const reserve=reservePublication?Math.max(legacyReserve,10039):legacyReserve;
+  for(let i=0;i<400&&s.knowledge>reserve&&(!reservePublication||s.money<1500);i++){g.exchangeNotes();act('canje-notas');}
   // Investigaciones: continentales primero cuando son comprables; luego las más baratas.
   const nodes=[...g.RESEARCH_NODES].sort((a,b)=>(g.CONTINENT_RESEARCH3300[b.id]?1:0)-(g.CONTINENT_RESEARCH3300[a.id]?1:0)||(a.money||0)-(b.money||0));
   for(const n of nodes)if(!s.purchases[n.id]&&g.canBuy(n)){g.buyNode(n.id);if(s.purchases[n.id]){act('investigacion');ms('primera-investigacion');if(g.CONTINENT_RESEARCH3300[n.id])ms('investigacion-'+g.CONTINENT_RESEARCH3300[n.id]);if((s.helpers||0)>0)ms('naturalista-contratado');}}

@@ -1,0 +1,569 @@
+[
+  {
+    "seed": 31,
+    "reservePublication": false,
+    "cortes": [
+      {
+        "paso": 10,
+        "librasRedondeadas": 445,
+        "K": 7073,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 20,
+        "librasRedondeadas": 30,
+        "K": 7091,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 30,
+        "librasRedondeadas": 135,
+        "K": 7791,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 40,
+        "librasRedondeadas": 373,
+        "K": 4838,
+        "P": 1,
+        "rango": 1,
+        "obras": 1
+      },
+      {
+        "paso": 50,
+        "librasRedondeadas": 3001,
+        "K": 524,
+        "P": 1,
+        "rango": 1,
+        "obras": 1
+      },
+      {
+        "paso": 60,
+        "librasRedondeadas": 2143,
+        "K": 5845,
+        "P": 2,
+        "rango": 1,
+        "obras": 1
+      },
+      {
+        "paso": 70,
+        "librasRedondeadas": 4390,
+        "K": 1882,
+        "P": 2,
+        "rango": 1,
+        "obras": 1
+      },
+      {
+        "paso": 80,
+        "librasRedondeadas": 1656,
+        "K": 9060,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 90,
+        "librasRedondeadas": 3382,
+        "K": 1740,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 100,
+        "librasRedondeadas": 9294,
+        "K": 1983,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 110,
+        "librasRedondeadas": 4955,
+        "K": 5969,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 120,
+        "librasRedondeadas": 10202,
+        "K": 5133,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 130,
+        "librasRedondeadas": 15709,
+        "K": 8426,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 140,
+        "librasRedondeadas": 21305,
+        "K": 3182,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 150,
+        "librasRedondeadas": 27207,
+        "K": 2029,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 160,
+        "librasRedondeadas": 33504,
+        "K": 6316,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 170,
+        "librasRedondeadas": 39450,
+        "K": 5470,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 180,
+        "librasRedondeadas": 45502,
+        "K": 4474,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 190,
+        "librasRedondeadas": 51799,
+        "K": 7260,
+        "P": 5,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 200,
+        "librasRedondeadas": 55305,
+        "K": 3467,
+        "P": 7,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 210,
+        "librasRedondeadas": 62637,
+        "K": 7453,
+        "P": 7,
+        "rango": 2,
+        "obras": 1
+      },
+      {
+        "paso": 220,
+        "librasRedondeadas": 71131,
+        "K": 4568,
+        "P": 8,
+        "rango": 2,
+        "obras": 2
+      },
+      {
+        "paso": 230,
+        "librasRedondeadas": 80042,
+        "K": 1758,
+        "P": 10,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 240,
+        "librasRedondeadas": 89857,
+        "K": 9470,
+        "P": 11,
+        "rango": 2,
+        "obras": 5
+      },
+      {
+        "paso": 250,
+        "librasRedondeadas": 100897,
+        "K": 5432,
+        "P": 13,
+        "rango": 3,
+        "obras": 7
+      },
+      {
+        "paso": 260,
+        "librasRedondeadas": 113408,
+        "K": 10177,
+        "P": 14,
+        "rango": 3,
+        "obras": 8
+      },
+      {
+        "paso": 270,
+        "librasRedondeadas": 122464,
+        "K": 7776,
+        "P": 16,
+        "rango": 3,
+        "obras": 10
+      },
+      {
+        "paso": 280,
+        "librasRedondeadas": 133292,
+        "K": 3866,
+        "P": 18,
+        "rango": 3,
+        "obras": 12
+      },
+      {
+        "paso": 290,
+        "librasRedondeadas": 145091,
+        "K": 9765,
+        "P": 19,
+        "rango": 3,
+        "obras": 13
+      },
+      {
+        "paso": 300,
+        "librasRedondeadas": 155734,
+        "K": 5433,
+        "P": 21,
+        "rango": 3,
+        "obras": 15
+      },
+      {
+        "paso": 310,
+        "librasRedondeadas": 166499,
+        "K": 1566,
+        "P": 23,
+        "rango": 3,
+        "obras": 17
+      },
+      {
+        "paso": 320,
+        "librasRedondeadas": 176587,
+        "K": 9580,
+        "P": 24,
+        "rango": 3,
+        "obras": 18
+      }
+    ],
+    "hitos": {
+      "primer-avistamiento": 1,
+      "primera-investigacion": 1,
+      "naturalista-contratado": 1,
+      "primer-coleccionable": 1,
+      "primera-subvencion": 2,
+      "primera-etapa": 2,
+      "primera-excavacion": 2,
+      "primer-encargo": 2,
+      "primera-expedicion": 25,
+      "expedicion-coast": 25,
+      "primera-expedicion-liquidada": 25,
+      "primera-receta": 30,
+      "primera-prospeccion": 35,
+      "preparacion-feather_cap": 39,
+      "primera-monografia": 40,
+      "preparacion-rain_hood": 40,
+      "region-Europa": 40,
+      "primera-exhibicion": 40,
+      "expedicion-north": 40,
+      "viaje-Europa": 41,
+      "preparacion-field_hat": 43,
+      "preparacion-oceanic_quadrant": 48,
+      "preparacion-binoculars": 50,
+      "preparacion-field_telescope": 54,
+      "museo-nivel-2": 54,
+      "campamento-shipyard-2": 54,
+      "campamento-caravan-2": 55,
+      "campamento-workshop-2": 55,
+      "campamento-excavations-2": 55,
+      "campamento-surveys-2": 55,
+      "mapa-asia_map": 79,
+      "rango-2": 79,
+      "expedicion-carpathians": 79,
+      "investigacion-Asia": 80,
+      "expedicion-alps": 80,
+      "museo-nivel-3": 81,
+      "preparacion-brass_compass": 82,
+      "preparacion-sturdy_pack": 86,
+      "preparacion-polar_coat": 86,
+      "preparacion-sounding_kit": 103,
+      "campamento-shipyard-3": 106,
+      "campamento-caravan-3": 106,
+      "preparacion-scholar_hat": 107,
+      "campamento-workshop-3": 107,
+      "campamento-excavations-3": 107,
+      "campamento-surveys-3": 107,
+      "mapa-africa_map": 193,
+      "expedicion-balkans": 193,
+      "investigacion-África": 194,
+      "region-Asia": 230,
+      "rango-3": 242,
+      "rango-4": 322
+    }
+  },
+  {
+    "seed": 31,
+    "reservePublication": true,
+    "cortes": [
+      {
+        "paso": 10,
+        "librasRedondeadas": 445,
+        "K": 7073,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 20,
+        "librasRedondeadas": 30,
+        "K": 7091,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 30,
+        "librasRedondeadas": 238,
+        "K": 13808,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 40,
+        "librasRedondeadas": 163,
+        "K": 8742,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 50,
+        "librasRedondeadas": 388,
+        "K": 8315,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 60,
+        "librasRedondeadas": 303,
+        "K": 11649,
+        "P": 0,
+        "rango": 1,
+        "obras": 0
+      },
+      {
+        "paso": 70,
+        "librasRedondeadas": 149,
+        "K": 9248,
+        "P": 2,
+        "rango": 1,
+        "obras": 1
+      },
+      {
+        "paso": 80,
+        "librasRedondeadas": 784,
+        "K": 7399,
+        "P": 5,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 90,
+        "librasRedondeadas": 2261,
+        "K": 4438,
+        "P": 6,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 100,
+        "librasRedondeadas": 2733,
+        "K": 2964,
+        "P": 6,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 110,
+        "librasRedondeadas": 5765,
+        "K": 5367,
+        "P": 6,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 120,
+        "librasRedondeadas": 6801,
+        "K": 4261,
+        "P": 6,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 130,
+        "librasRedondeadas": 13228,
+        "K": 5023,
+        "P": 6,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 140,
+        "librasRedondeadas": 19330,
+        "K": 4689,
+        "P": 6,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 150,
+        "librasRedondeadas": 25466,
+        "K": 3732,
+        "P": 8,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 160,
+        "librasRedondeadas": 32403,
+        "K": 4044,
+        "P": 8,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 170,
+        "librasRedondeadas": 36290,
+        "K": 5936,
+        "P": 10,
+        "rango": 2,
+        "obras": 4
+      },
+      {
+        "paso": 180,
+        "librasRedondeadas": 43644,
+        "K": 10493,
+        "P": 11,
+        "rango": 2,
+        "obras": 5
+      },
+      {
+        "paso": 190,
+        "librasRedondeadas": 50854,
+        "K": 4707,
+        "P": 14,
+        "rango": 3,
+        "obras": 8
+      },
+      {
+        "paso": 200,
+        "librasRedondeadas": 58489,
+        "K": 4556,
+        "P": 16,
+        "rango": 3,
+        "obras": 10
+      },
+      {
+        "paso": 210,
+        "librasRedondeadas": 65952,
+        "K": 3634,
+        "P": 18,
+        "rango": 3,
+        "obras": 12
+      },
+      {
+        "paso": 220,
+        "librasRedondeadas": 73929,
+        "K": 2465,
+        "P": 20,
+        "rango": 3,
+        "obras": 14
+      },
+      {
+        "paso": 230,
+        "librasRedondeadas": 82516,
+        "K": 11505,
+        "P": 21,
+        "rango": 3,
+        "obras": 15
+      },
+      {
+        "paso": 240,
+        "librasRedondeadas": 90492,
+        "K": 11041,
+        "P": 23,
+        "rango": 3,
+        "obras": 17
+      }
+    ],
+    "hitos": {
+      "primer-avistamiento": 1,
+      "primera-investigacion": 1,
+      "naturalista-contratado": 1,
+      "primer-coleccionable": 1,
+      "primera-subvencion": 2,
+      "primera-etapa": 2,
+      "primera-excavacion": 2,
+      "primer-encargo": 2,
+      "primera-expedicion": 28,
+      "expedicion-coast": 28,
+      "primera-expedicion-liquidada": 28,
+      "preparacion-field_hat": 32,
+      "primera-prospeccion": 42,
+      "preparacion-rain_hood": 47,
+      "preparacion-brass_compass": 62,
+      "region-Europa": 66,
+      "expedicion-north": 66,
+      "primera-monografia": 69,
+      "primera-exhibicion": 69,
+      "preparacion-feather_cap": 70,
+      "museo-nivel-2": 72,
+      "campamento-shipyard-2": 73,
+      "viaje-Europa": 76,
+      "campamento-caravan-2": 76,
+      "campamento-workshop-2": 76,
+      "campamento-excavations-2": 76,
+      "primera-receta": 77,
+      "campamento-surveys-2": 77,
+      "rango-2": 78,
+      "museo-nivel-3": 79,
+      "preparacion-scholar_hat": 82,
+      "preparacion-oceanic_quadrant": 87,
+      "preparacion-sturdy_pack": 90,
+      "preparacion-polar_coat": 90,
+      "expedicion-balkans": 91,
+      "campamento-shipyard-3": 94,
+      "campamento-caravan-3": 94,
+      "campamento-workshop-3": 97,
+      "preparacion-binoculars": 100,
+      "campamento-excavations-3": 101,
+      "campamento-surveys-3": 102,
+      "preparacion-field_telescope": 111,
+      "preparacion-sounding_kit": 113,
+      "mapa-asia_map": 148,
+      "investigacion-Asia": 149,
+      "mapa-africa_map": 162,
+      "region-Asia": 162,
+      "investigacion-África": 163,
+      "rango-3": 181,
+      "expedicion-alps": 185,
+      "rango-4": 246
+    }
+  }
+]

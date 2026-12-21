@@ -19,12 +19,12 @@ function craftable(c){const id=Object.keys(c.g.RECIPES).find(r=>{const rec=c.g.R
 // Operaciones históricas sencillas (F10 de MEC-09A: «sesión viva exportable», sin transacción).
 const simple={
  'publicación de monografía':c=>c.p.publishMonograph(c.id),
- 'subvención':c=>c.p.requestGrant(),
  'canje de notas':c=>c.p.exchangeNotes(),
  'compilación de tomo':c=>c.p.craftTome(),
 };
 // Operaciones transaccionales (tradeTransaction3300). prep() prepara los insumos antes de la instantánea.
 const atomic={
+ 'subvención':{prep:()=>null,run:c=>c.p.requestGrant()}, // BAL-02 · cobro y fecha en una transacción
  'investigación':{prep:c=>{const n=c.g.RESEARCH_NODES.find(n=>!c.s.purchases[n.id]&&c.g.canBuy(n));assert.ok(n,'nodo comprable');return n.id;},run:(c,id)=>c.p.buyNode(id)},
  'fabricación':{prep:c=>craftable(c),run:(c,id)=>c.p.craftItem(id)},
 };
@@ -68,8 +68,8 @@ test('MEC09D-T2 fallo de almacenamiento en operaciones sencillas (F10): estado c
   assert.ok(c.s.money>=0&&c.s.knowledge>=0,name+' sin negativos');
   // Una sola aplicación: comparar con una ejecución limpia.
   const clean=rich();op(clean);assert.deepEqual(afterFail,strip(clean.s),name+' aplicada una sola vez, sin estado parcial');
-  // Publicación y subvención no pueden repetirse; tomo y canje solo se repiten si el jugador vuelve a pedirlos.
-  if(name==='publicación de monografía'||name==='subvención'){op(c);assert.deepEqual(strip(c.s),afterFail,name+' no se duplica');}
+  // La publicación no puede repetirse; tomo y canje solo se repiten si el jugador vuelve a pedirlos.
+  if(name==='publicación de monografía'){op(c);assert.deepEqual(strip(c.s),afterFail,name+' no se duplica');}
   c.fail(false);c.g.persist();assert.deepEqual(c.durable(),strip(c.s),name+' se guarda al recuperarse el almacenamiento');
   void stored;
  }
