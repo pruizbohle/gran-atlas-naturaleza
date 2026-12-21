@@ -25,7 +25,7 @@ for(const cap of [8,10,12]){
  const end=core(h);h.e6.tick();assert(end===core(h));
  record('Ausencia '+cap+' h','24 h de reloj, '+cap+' h de Campo, 8 h de Museo, recarga tras 500 intentos y segundo tick sin duplicación');
 }
-for(const file of fs.readdirSync(dir+'runs').filter(k=>k.endsWith('-30.gz')&&k.startsWith('CAND-E9-'))){
+for(const file of fs.readdirSync(dir+'runs').filter(k=>/[0-9]+-(30|60|90|180|365|540)\.gz$/.test(k)&&k.startsWith('CAND-'))){
  const d=JSON.parse(z.gunzipSync(fs.readFileSync(dir+'runs/'+file))),h=game(d.seed,d.save),s=h.g.state;
  for(const k of ['money','knowledge','prestige'])assert.equal(s[k],d.save.game[k]);
  for(const [k,v] of Object.entries(d.save.game.inventory))if(v)assert.equal(s.inventory[k],v,k);

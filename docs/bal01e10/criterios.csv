@@ -1,0 +1,21 @@
+﻿id,dimensión,dictamen,evidencia
+K01,Primera monografía regular,Aprobado experimentalmente,30/30 hasta el día 3. Objetivo 90 %.
+K02,Primera monografía casual,Aprobado experimentalmente,17/20 hasta el día 7. Objetivo 80 %.
+K03,Asia regular,Aprobado con reservas,2/3 en 7–10 días al corte 30. La 29 llegó el día 6. Muestra insuficiente para confirmar 80 %.
+K04,África regular,Aprobado con reservas,"3/3 en 21–30. Días 26, 26 y 28."
+K05,Norteamérica regular,Aprobado con reservas,2/2 en 40–60. Días 55 y 56.
+K06,Asia casual,Aprobado experimentalmente,"3/3 hasta día 30. Solo diagnóstico, sin obligación."
+K07,Intensivo,Pendiente de validación jugable,0/3 con Norteamérica antes del 25. Ningún corte intensivo al 90.
+K08,Liquidez,Aprobado con reservas,"Saldo / gasto mediano de 0,369 al día 60 en dos regulares. Incluye todos los cargos."
+K09,Conocimiento,Aprobado con reservas,"Las dos regulares gastan 1,70–1,78 millones de K al 60. Contrastar exceso casual y falta intensiva."
+K10,Bloqueos por K,Aprobado con reservas,"Sin rachas de más de siete días en regulares evaluadas. Clasificación presupuestaria, sin atribución causal exclusiva."
+K11,Colas,Pendiente de validación jugable,Bajo uso de ranuras con una salida larga por sesión. Ver ocupacion.csv e informes.csv. Sin mínimo exigible.
+K12,Colecciones,Aprobado con reservas,Un sello en la única regular al 90. La exposición comienza tarde por política.
+K13,Desarrollo,Aprobado con reservas,"Primer V el día 76, 19 días desde la primera orden. Al último corte regular hay 12 en V. AIS no cierra la meta de 30."
+K14,Excedentes,Pendiente de validación jugable,Medición de usos en materiales.csv. La adopción de X1–X7 al final de campaña requiere más juego observado.
+K15,Museo,Aprobado experimentalmente,"Máximo observado 2.637 pp y 18.15 % del ingreso bruto para el Museo. El bloque nuevo tiene techo relativo de 9,09 %."
+K16,Prestigio y visitas,Aprobado con reservas,"Semilla 29 sin diferencia hasta Norteamérica, anterior al tratamiento. Par a Sudamérica censurado. Sin inferencia poblacional."
+K17,Tasas,Aprobado experimentalmente,"Motor y tablas E.5B, E.7, S5 sin cambios. Pruebas dirigidas de tasas y reconocimiento. No se infiere igualdad a partir de frecuencias raras."
+K18,Equipo,Aprobado con reservas,Primera prenda día 5 en las tres regulares de 30 días. Fabricación de componentes y utilidad tardía pendientes.
+K19,Offline,Aprobado con reservas,8/10/12 h de Campo y 8 h de Museo verificados con recarga en pruebas dirigidas. Falta dispositivo.
+K20,Integridad,Aprobado con reservas,Conciliación de saldos e inventario en 106 cortes. Sin recibos repetidos en registros E.6. Pendiente exportación e interrupción en móvil.

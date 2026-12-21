@@ -75,6 +75,16 @@
   "result": "OK"
  },
  {
+  "test": "Recarga CAND-E9-casual-29-60.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-casual-29-90.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
   "test": "Recarga CAND-E9-casual-31-30.gz",
   "detail": "Saldos, inventario positivo y registro del Museo",
   "result": "OK"
@@ -90,7 +100,27 @@
   "result": "OK"
  },
  {
+  "test": "Recarga CAND-E9-intensivo-31-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-intensivo-41-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
   "test": "Recarga CAND-E9-regular-29-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-regular-29-60.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-E9-regular-29-90.gz",
   "detail": "Saldos, inventario positivo y registro del Museo",
   "result": "OK"
  },
@@ -100,7 +130,17 @@
   "result": "OK"
  },
  {
+  "test": "Recarga CAND-E9-regular-31-60.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
   "test": "Recarga CAND-E9-regular-41-30.gz",
+  "detail": "Saldos, inventario positivo y registro del Museo",
+  "result": "OK"
+ },
+ {
+  "test": "Recarga CAND-sin-paleo-regular-29-60.gz",
   "detail": "Saldos, inventario positivo y registro del Museo",
   "result": "OK"
  }
