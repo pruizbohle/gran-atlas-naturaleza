@@ -178,6 +178,8 @@ test('research, voyages, documentary jobs and Field report distinct clues withou
   const card = () => game.museumRelict3270(target);
   assert.equal(card().details.length, 0);
   assert.equal(card().art, '');
+  // BAL-02 B2: el proyecto documental exige haber visitado Norteamérica.
+  game.state.regionsVisited[game.REGIONS.find(r => r.continent === 'Norteamérica').id] = true;
   game.buyNode('relictos_1');
   assert.equal(game.relictLeadCount(target.id), 1);
   assert.deepEqual(Array.from(card().details, row => row.label), ['Localización']);

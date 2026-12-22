@@ -175,7 +175,7 @@ function run(h,{maxSteps=80}={}){
  }
  const K=h.x.AtlasMEC03Catalog,final=caps(h,av),e=S.eligibility(s,final);
  return {steps,log,assumptions:ASSUMPTIONS,evidence,rank:S.rank(s),levels:{...s.camp.levels},regions:av.regions,visited:av.visited,totalRegions:g.REGIONS.length,
-  research:g.RESEARCH_NODES.filter(n=>s.purchases[n.id]>0).length,totalResearch:g.RESEARCH_NODES.length,
+  research:g.RESEARCH_NODES.filter(n=>s.purchases[n.id]>0).length,totalResearch:g.RESEARCH_NODES.filter(n=>!n.pending).length,
   monographs:final.monographs,totalSpecies:Object.keys(g.SPECIES).length,incomeSources:final.evidence.income,
   pieces:av.reach.size,missingPieces:Object.keys(K.pieces).filter(id=>!av.reach.has(id)),
   voyages:av.voyages,missingVoyages:g.VOYAGES.map(v=>v.id).filter(id=>!av.voyages.includes(id)),

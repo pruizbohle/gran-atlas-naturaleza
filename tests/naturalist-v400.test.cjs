@@ -103,6 +103,8 @@ test('the six historical save fixtures read and restore identically to the curre
         assert.equal(result.bal02.schema,1);
         assert.equal(result.bal02.applied.b0.at,Clock.now());
         assert.equal(result.bal02.prestigioPiso,result.prestige);
+        // BAL-02 B2: las únicas compras añadidas son las equivalencias declaradas, sin logros nuevos.
+        for(const id of result.bal02.equivalent)delete result.purchases[id];
         delete result.bal02;
         assert.deepEqual(Array.from(result.autoPending), []);
         assert.equal(result.autoRemainder, 0);

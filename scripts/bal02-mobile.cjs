@@ -40,6 +40,11 @@ async function check(){
    assert.match(await grant.innerText(),/£/);
    await grant.click();
    assert.ok(await grant.isDisabled());
+   // BAL-02 B2: el árbol de Investigación abre, cabe en pantalla y no falla.
+   await go('.mobile-dock [data-tab="research"]');
+   await p.locator('.er28-root').first().waitFor();
+   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   if(process.env.SHOT)await p.screenshot({path:process.env.SHOT+'-'+width+'.png'});
    await p.reload();
    const back=await read();
    assert.equal(back.bal02.paid['atlas-1'],2);

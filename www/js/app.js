@@ -2174,6 +2174,89 @@ const RESEARCH_V318_NODES=[
  {id:'relictos_2',name:'Rastreo de poblaciones singulares',desc:'Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible.',branch:'museologia',money:550,knowledge:420,req:'relictos_1',reqAll:['etologia_1'],once:true,effect(s){s.upgrades.relictFieldTier=1;}}
 ];
 RESEARCH_NODES.push(...RESEARCH_V318_NODES);
+// BAL-02 B2 BEGIN catalog · 97 investigaciones de BAL-01E.10.
+// Etapa territorial mínima por id (0 = Islas Británicas … 10 = Fosas abisales). Solo limita compras nuevas.
+const BAL02_STAGES=Object.freeze(['Islas Británicas','Europa','Asia','África','Norteamérica','Sudamérica','Oceanía','Polos','Océanos','Océanos profundos','Fosas abisales']);
+const RESEARCH_STAGE_B2=Object.freeze({"metodo_1":0,"capacitacion_1":0,"novato":0,"astillero":0,"cuaderno_1":0,"rutas_1":0,"prismaticos_1":0,"fondos_x1":0,"metodo_2":1,"n_auxiliar_0":1,"asia_1":1,"n_cart_as":1,"censo_campo_1":1,"n_equip_1":1,"casco_1":1,"n_taller_1":1,"masto_1":1,"gabinete_1":1,"n_museo_1":1,"n_metodo_1":1,"rutas_2":1,"prismaticos_2":1,"ornito_1":1,"paleontologia_1":1,"grupos_1":1,"sociedad_1":1,"sociedad_2":1,"metodo_3":2,"capacitacion_2":2,"n_auxiliar_1":2,"africa_1":2,"n_cart_af":2,"n_caravana_1":2,"n_equip_2":2,"etologia_1":2,"n_conducta_1":2,"n_herbario_1":2,"flota_1":2,"n_logistica_1":2,"economia_museo_1":2,"n_paleo_cons":2,"grupos_2":2,"fondos_x10":2,"metodo_4":3,"n_auxiliar_2":3,"norteamerica_1":3,"censo_campo_2":3,"n_equip_3":3,"etologia_2":3,"herpeto_1":3,"masto_2":3,"nuevo_mundo_1":3,"n_turnos_1":3,"grupos_3":3,"n_prosp_1":3,"n_prosp_2":3,"relictos_1":3,"relictos_2":3,"fondos_x100":3,"grupos_auto_1":4,"metodo_5":4,"n_auxiliar_3":4,"n_cart_sa":4,"sudamerica_1":4,"n_equip_4":4,"n_series_1":4,"excavaciones_1":4,"n_montaje_na":4,"paleontologia_2":4,"preparacion_fosiles_1":4,"censo_auto_1":5,"metodo_6":5,"n_cart_oc":5,"oceania_1":5,"herpeto_2":5,"ornito_2":5,"paleontologia_3":5,"n_prosp_3":5,"n_cart_po":6,"n_exp_oc":6,"n_isla_1":6,"polos_1":6,"ictio_1":6,"n_polo_equip":7,"n_hielo_1":7,"mares_superficiales_1":7,"ictio_2":8,"exploracion_profunda_1":8,"n_ocean_1":8,"fondos_x1000":8,"exploracion_abisal_1":9,"n_dragado_1":9,"n_hadal_1":10,"n_registro":10,"d4_campanas":1,"d4_largo":4,"d4_gran":5});
+// Precios que E.10 cambia en nodos existentes. Las compras anteriores no se cobran ni reembolsan.
+const RESEARCH_PRICES_B2=Object.freeze({metodo_3:[650,2400],flota_1:[500,900],economia_museo_1:[420,1200]});
+// [id, nombre, descripción, rama, libras, conocimiento, dependencias, bloque pendiente]
+const RESEARCH_NEW_B2=[["n_auxiliar_0","Ayudantes de la Sociedad","Permite contratar hasta 4 ayudantes (antes 2).","exploracion",300,230,["novato","sociedad_1"],null],
+ ["n_auxiliar_1","Auxiliares regionales","Permite contratar hasta 6 ayudantes.","exploracion",520,380,["capacitacion_2","n_auxiliar_0"],null],
+ ["n_auxiliar_2","Ayudantes de campo africanos","Permite contratar hasta 8 ayudantes.","exploracion",540,405,["n_auxiliar_1"],null],
+ ["n_auxiliar_3","Naturalistas de la frontera","Permite contratar hasta 10 ayudantes.","exploracion",945,720,["n_auxiliar_2"],null],
+ ["metodo_5","Método de rastreo 5","Búsqueda automática cada 0,75 s.","exploracion",480,360,["metodo_4"],null],
+ ["metodo_6","Método de rastreo 6","Búsqueda automática cada 0,5 s.","exploracion",850,640,["metodo_5"],null],
+ ["n_turnos_1","Guardias nocturnas","+15 % relativo a la probabilidad de encuentro en búsquedas manuales nocturnas.","exploracion",940,705,["prismaticos_2"],null],
+ ["n_series_1","Series de observación","Series de observación tras publicar.","exploracion",1040,780,["censo_campo_2"],"B8"],
+ ["n_metodo_1","Estudio comparado de campo","−15 % del coste en libras de las etapas II y III del Cuaderno.","naturalismo",745,560,["cuaderno_1"],null],
+ ["n_conducta_1","Registro de conducta","+25 % relativo a la probabilidad de observar alimentación en encuentros manuales.","naturalismo",845,635,["etologia_1"],null],
+ ["d4_campanas","Campañas regionales","Modalidad Estudio local en el Astillero.","expediciones",345,260,["astillero"],"B4"],
+ ["d4_largo","Travesías de largo recorrido","Modalidad Travesía de largo recorrido en el Astillero.","expediciones",1040,780,["n_logistica_1"],"B4"],
+ ["d4_gran","Grandes expediciones científicas","Modalidad Gran expedición científica en el Astillero.","expediciones",2100,1575,["d4_largo"],"B4"],
+ ["n_logistica_1","Aprovisionamiento por mayor","Aprovisionamiento por mayor y campaña extendida.","expediciones",845,635,["astillero","d4_campanas"],"B4"],
+ ["n_cart_as","Informes de viajeros del Oriente","Ruta cartográfica dirigida hacia Asia.","expediciones",140,105,["rutas_1"],"B4"],
+ ["n_cart_af","Informes de las rutas caravaneras","Ruta cartográfica dirigida hacia África.","expediciones",155,115,["n_caravana_1","asia_1"],"B4"],
+ ["n_cart_sa","Cartas del istmo","Ruta cartográfica dirigida hacia Sudamérica.","expediciones",190,140,["norteamerica_1"],"B4"],
+ ["n_cart_oc","Cartas del Pacífico","Ruta cartográfica dirigida hacia Oceanía.","expediciones",210,160,["sudamerica_1"],"B4"],
+ ["n_cart_po","Cartas polares","Ruta cartográfica dirigida hacia las regiones polares.","expediciones",230,170,["oceania_1"],"B4"],
+ ["n_caravana_1","Caravana regional","−10 % del coste en libras de las rutas comerciales de 4 h y 8 h.","expediciones",390,290,[],null],
+ ["n_herbario_1","Herbario de campo","Una flor prensada adicional al completar la Misión a los Alpes.","expediciones",390,290,["astillero"],null],
+ ["n_exp_oc","Provisiones de largo recorrido","−20 % del coste en libras de la expedición a Nueva Zelanda.","expediciones",1235,925,["oceania_1"],null],
+ ["n_isla_1","Estudio de islas","Un fragmento de pergamino adicional en la ruta del Pacífico.","expediciones",1235,925,["oceania_1"],null],
+ ["n_ocean_1","Muestreo de superficie","Una unidad de latón adicional en la ruta del Índico.","expediciones",1430,1070,["mares_superficiales_1"],null],
+ ["n_polo_equip","Campamento polar","−15 % de duración en las expediciones polares y antárticas.","expediciones",1330,1000,["polos_1"],null],
+ ["n_hielo_1","Provisiones polares","−15 % del coste en libras de las expediciones polares y antárticas.","expediciones",1330,1000,["polos_1"],null],
+ ["n_dragado_1","Draga de muestreo","−20 % de duración en los sondeos de océanos profundos (no en fosas).","expediciones",1525,1145,["exploracion_profunda_1"],null],
+ ["n_hadal_1","Cámara de presión","Un pergamino adicional por cada sondeo abisal liquidado.","expediciones",1625,1220,["exploracion_abisal_1"],null],
+ ["n_museo_1","Catalogación de vitrinas","+10 % sobre el ingreso base de las vitrinas de especies de una región publicada por completo.","museologia",345,260,["gabinete_1"],null],
+ ["n_paleo_cons","Conservación de campo","Preparar un hueso largo requiere un fragmento fósil menos.","museologia",390,290,["paleontologia_1"],null],
+ ["n_montaje_na","Piezas compartidas","Las preparaciones de cinco o más fragmentos fósiles requieren uno menos.","museologia",1040,780,["preparacion_fosiles_1"],null],
+ ["n_prosp_1","Muestreo sistemático","+1 tirada de material en prospecciones regionales y geológicas.","museologia",435,325,[],null],
+ ["n_prosp_2","Perfilado geológico","−15 % de duración en prospecciones geológicas y especializadas.","museologia",940,705,["n_prosp_1"],null],
+ ["n_prosp_3","Prospección dirigida","+1 tirada de material en prospecciones especializadas.","museologia",1140,855,["n_prosp_2"],null],
+ ["n_taller_1","Aprovechamiento de recortes","Ahorra una unidad del material más abundante en recetas que combinan tres materiales de oficio (hoy, el Equipo de sondeo).","sociedad",345,260,["cuaderno_1"],null],
+ ["n_registro","Registro científico final","Concede 2 puntos de prestigio, una sola vez.","sociedad",1625,1220,["exploracion_abisal_1"],null],
+ ["n_equip_1","Sastrería · Chaleco de campo","Sastrería: Chaleco de campo.","sociedad",345,260,["n_taller_1"],"B7"],
+ ["n_equip_2","Sastrería · Chaqueta de expedición","Sastrería: Chaqueta de expedición.","sociedad",390,290,["n_equip_1"],"B7"],
+ ["n_equip_3","Sastrería · Casaca de investigador","Sastrería: Casaca de investigador.","sociedad",435,325,["n_equip_2"],"B7"],
+ ["n_equip_4","Sastrería · Abrigo de explorador","Sastrería: Abrigo de explorador.","sociedad",1040,780,["n_equip_3"],"B7"]];
+const VOYAGE_BONUS_B2=Object.freeze({alps:['n_herbario_1','pressed_flower'],pacific_survey:['n_isla_1','parchment_scrap'],indian_ocean_survey:['n_ocean_1','brass_shard']});
+function voyageBonusB2(type){
+ const bonus=VOYAGE_BONUS_B2[type];
+ return bonus&&state.purchases[bonus[0]]?{b2:bonus[1]}:{};
+}
+// Tiradas y duración de una prospección nueva; el trabajo guarda ambos valores al salir.
+function prospectionB2(type,t){
+ const has=id=>!!state.purchases[id];
+ return {seconds:type!=='regional'&&has('n_prosp_2')?Math.round(t.seconds*.85):t.seconds,
+  rolls:t.rolls+(has(type==='especializada'?'n_prosp_3':'n_prosp_1')?1:0)};
+}
+function installResearchB2(){
+ const nodes=new Map(RESEARCH_NODES.map(n=>[n.id,n]));
+ for(const [id,[money,knowledge]] of Object.entries(RESEARCH_PRICES_B2))Object.assign(nodes.get(id),{money,knowledge});
+ for(const [id,name,desc,branch,money,knowledge,deps,pending] of RESEARCH_NEW_B2){
+  if(nodes.has(id))throw Error('Investigación duplicada: '+id);
+  const node={id,name,desc,branch,money,knowledge,once:true,effect(){}};
+  if(deps.length){node.req=deps[0];if(deps.length>1)node.reqAll=deps.slice(1);}
+  if(pending)node.pending=pending;
+  RESEARCH_NODES.push(node);nodes.set(id,node);
+ }
+ const own=(id,desc)=>{nodes.get(id).desc=desc;};
+ own('metodo_2','Búsqueda automática cada 2,5 s');
+ own('metodo_3','Búsqueda automática cada 1,5 s');
+ own('metodo_4','Búsqueda automática cada 1 s');
+ own('novato','Añade 1 naturalista: +3 % relativo a encuentros automáticos por ayudante (tope según las investigaciones de ayudantes; bonificación combinada con capacitación limitada a +45 %)');
+ nodes.get('metodo_5').effect=s=>{s.upgrades.autoTier=Math.max(5,s.upgrades.autoTier||0);};
+ nodes.get('metodo_6').effect=s=>{s.upgrades.autoTier=6;};
+ nodes.get('n_registro').effect=s=>{
+  const key='research:n_registro';
+  if(!Object.hasOwn(s.bal02.paid,key)){s.bal02.paid[key]=2;s.prestige+=2;}
+ };
+}
+installResearchB2();
+// BAL-02 B2 END catalog
+
 const RESEARCH_BRANCHES=[
 {id:'exploracion',name:'Exploración',icon:'🔭',description:'Búsquedas, censos y equipos de campo.'},
 {id:'naturalismo',name:'Naturalismo',icon:'🦉',description:'Disciplinas zoológicas y etología.'},
@@ -2255,7 +2338,7 @@ function publishedMonographA04(id){
 // BAL-02. Configuration belongs to the build. Imported games cannot enable features.
 const BAL02=Object.freeze({
  schema:1,
- flags:Object.freeze({economy:true,science:true,prestige:true,research:false,camp:false,
+ flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:false,
   expeditions:false,trade:false,paleo:false,gear:false,museum:false}),
  grantMs:900000,
  animalMs:60000,
@@ -2352,6 +2435,52 @@ function atlasEditionPanel(){
   '<button class="btn gold" data-action="compile-atlas" data-id="'+ed.id+'" '+(ed.ready?'':'disabled')+'>Publicar por '+fmt(ed.cost)+' K · +'+ed.points+' prestigio</button></div>';
 }
 
+// Visita efectiva: la etapa sale de las regiones visitadas, nunca del calendario ni del prestigio.
+function visitStageB2(game=state){
+ const seen=game?.regionsVisited||{};
+ let level=0;
+ for(const r of REGIONS)if(r.id!==REGIONS[0].id&&(seen[r.id]||game.currentRegion===r.id)){
+  level=Math.max(level,BAL02_STAGES.indexOf(cartographicContinent3400(r)));
+ }
+ return level;
+}
+globalThis.AtlasBAL02Gates=Object.freeze({visitStage:visitStageB2,stageName:n=>BAL02_STAGES[n]});
+// Equivalencias: quien ya tenía la función no vuelve a pagarla ni pierde el acceso.
+function normalizeResearchB2(game){
+ const b=game.bal02;
+ if(!b.applied.b2){
+  const owned=game.purchases||{},given=[];
+  const give=id=>{if(!owned[id]){owned[id]=1;given.push(id);}};
+  const tier=Number(game.upgrades?.autoTier)||0;
+  b.interval=tier>0?[5,3,2,1,.5][Math.min(4,tier)]:null;
+  if(Object.keys(game.discovered||{}).length)give('fondos_x1');
+  if(tier===3)give('metodo_4');
+  if(tier>=4){give('metodo_5');give('metodo_6');}
+  for(let i=0;i<4;i++)if((game.helpers||0)>=4+2*i)give('n_auxiliar_'+i);
+  game.purchases=owned;
+  b.equivalent=given;
+  b.applied.b2={at:Date.now(),desde:b.schema};
+  b.log.push('b2');
+ }
+ if(!Array.isArray(b.equivalent))throw Error('Registro de equivalencias incompatible.');
+}
+function helperCapB2(){return Math.min(10,2+2*[0,1,2,3].filter(i=>state.purchases['n_auxiliar_'+i]).length);}
+function researchStageB2(node){return RESEARCH_STAGE_B2[node.id]||0;}
+// Motivo que impide ofrecer una compra, aparte de recursos y proyectos previos.
+function researchBlockB2(node){
+ if(!BAL02.flags.research)return '';
+ if(node.pending)return 'En preparación: su función aún no está disponible';
+ const need=researchStageB2(node);
+ if(visitStageB2()<need)return 'Requiere visitar '+BAL02_STAGES[need];
+ if(node.id==='novato'&&state.helpers>=helperCapB2()&&helperCapB2()<10)return 'Tope de '+helperCapB2()+' ayudantes: investiga una ampliación';
+ return '';
+}
+// Se muestran las etapas alcanzadas y la siguiente; las posteriores solo como pista.
+function researchVisibleB2(node){return !BAL02.flags.research||!!state.purchases[node.id]||researchStageB2(node)<=visitStageB2()+1;}
+function researchHintB2(){
+ const n=visitStageB2()+2;
+ return BAL02.flags.research&&n<BAL02_STAGES.length?'La Sociedad espera noticias: visitar '+BAL02_STAGES[n-1]+' abrirá nuevas líneas de estudio.':'';
+}
 function normalizeBal02(game){
  const b=game.bal02??={};
  const record=v=>v&&typeof v==='object'&&!Array.isArray(v);
@@ -2369,6 +2498,7 @@ function normalizeBal02(game){
  b.schema=BAL02.schema;
  b.prestigioPiso=Math.max(Number(b.prestigioPiso)||0,game.prestige||0);
  normalizeScienceB1(game);
+ normalizeResearchB2(game);
  b.log=b.log.slice(-50);
  return game;
 }
@@ -2568,7 +2698,7 @@ function load(){
     const saved=JSON.parse(raw);
     if(!saved||typeof saved!=='object'||Array.isArray(saved))throw new Error('Formato de partida ilegible');
     if(!acceptsSaveChannel(saved))throw new Error('La partida pertenece a otro canal.');
-    bal02Pending=!saved.bal02?.applied?.b1;
+    bal02Pending=!saved.bal02?.applied?.b2;
     if(bal02Pending)backupBal02(raw);
     const merged={...base,...saved,cartography3400:saved.cartography3400};
     merged.equipment={...base.equipment,...(saved.equipment||{})};
@@ -2761,14 +2891,18 @@ function fmt(n){return atlasNumberFormat.format(Math.floor(n))}
 function currentRegion(){return REGIONS.find(r=>r.id===state.currentRegion)||REGIONS[0]}
 function totalSightings(){return Object.values(state.sightings).reduce((a,b)=>a+b,0)}
 function monographCount(){return Object.values(state.published).filter(Boolean).length}
-function autoInterval(){return [5,3,2,1,0.5][state.upgrades.autoTier]}
+function autoInterval(){
+ if(!BAL02.flags.research)return [5,3,2,1,0.5][state.upgrades.autoTier];
+ return Math.min([5,3,2.5,1.5,1,.75,.5][state.upgrades.autoTier],state.bal02.interval??Infinity);
+}
 function manualEncounterBonus(){return 1 + state.upgrades.prism*0.12+(state.equipment.instrument==='field_telescope'?0.24:state.equipment.instrument==='binoculars'?0.12:0)}
 function knowledgeBonus(){return 1 + state.upgrades.journal*0.25+(state.equipment.hat==='scholar_hat'?0.20:state.equipment.hat==='field_hat'?0.10:0)+relictResearchBonus()+relictAchievementBonus()}
 function helperBonus(){return 1 + Math.min(0.45,state.helpers*0.03+state.upgrades.training*0.08)+(state.equipment.necklace==='amulet'?0.08:0)+(state.equipment.hat==='rain_hood'?0.05:0)}
 
 // Indicadores efectivos, calculados directamente de las mismas funciones que resuelven cada búsqueda.
 function pctBuff(value){return (value*100).toFixed(1).replace('.',',')+' %';}
-function manualSearchChance(){return Math.min(0.96,0.50*manualEncounterBonus());}
+function nightBonusB2(){return state.time==='noche'&&state.purchases.n_turnos_1?1.15:1;}
+function manualSearchChance(){return Math.min(0.96,0.50*manualEncounterBonus()*nightBonusB2());}
 function automaticSearchChance(){return state.helpers>0?Math.min(0.96,0.38*helperBonus()):0;}
 function automaticCensusRate(){return state.upgrades.autoCensus?2:1;}
 function manualCensusRate(){return state.upgrades.censusTier>=2?3:state.upgrades.censusTier?2:1;}
@@ -2969,6 +3103,7 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
  const manual=source==='manual';
  let chanceBase=manual?0.50:0.38;
  chanceBase*=manual?manualEncounterBonus():helperBonus();
+ if(manual)chanceBase*=nightBonusB2();
  chanceBase=Math.min(0.96,chanceBase);
  if(!choices.length&&!manual){
   const reason=baseChoices.length?'Cupo horario de observación automática agotado para las especies disponibles.':'No hay fauna compatible con esta estación en la región.';
@@ -3021,7 +3156,7 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
   regionalRecordMEC06(relicConditions.currentRegion??state.currentRegion,chosen,at);
   if(first){earnMoney(15,'descubrimientos');pushLog(`Descubrimiento de ${visibleName(chosen)}: la Sociedad entrega £15.`);}
   const note=[];
-  if(Math.random()<0.12){state.feedObs[chosen]=feed(chosen)+1;note.push('comiendo');}
+  if(Math.random()<(source==='manual'&&state.purchases.n_conducta_1?0.15:0.12)){state.feedObs[chosen]=feed(chosen)+1;note.push('comiendo');}
   // MEC-07: récords naturales y conductas (una evaluación por hito elegible y especie observada).
   note.push(...naturalRecordsMEC07(chosen,{source,at,manual,automatic,relic:relicConditions}));
   const sexObservation=recordSexObservation(chosen,manual);
@@ -3090,7 +3225,8 @@ function stageRequirements(id, nextIndex){
   const needSight=THRESHOLDS[nextIndex];
   const money=BAL02.flags.economy?SPECIES_MONEY_COSTS[nextIndex]:[10,50,100,500,1000][nextIndex];
   const knowledge=SPECIES_KNOWLEDGE_COSTS[nextIndex];
-  const req={needSight,money,knowledge,label:STAGE_LABELS[nextIndex], extra:'Ninguno'};
+  const price=(nextIndex===1||nextIndex===2)&&state?.purchases?.n_metodo_1?Math.ceil(money*.85):money;
+  const req={needSight,money:price,knowledge,label:STAGE_LABELS[nextIndex], extra:'Ninguno'};
   if(nextIndex===3){ // stage 4 / index 3
     req.extra = sp.dimorphism ? `Requiere 10 observaciones comiendo o registrar macho y hembra.` : `Requiere 10 observaciones comiendo.`;
     req.extraOk = feed(id)>=10 || (sp.dimorphism && hasDimorphism(id));
@@ -3186,6 +3322,7 @@ function setRegion(id){
 }
 
 function canBuy(node){
+  if(researchBlockB2(node)) return false;
   if(node.once && state.purchases[node.id]) return false;
   if(node.max && (state.purchases[node.id]||0)>=node.max) return false;
   if(node.req && !state.purchases[node.req]) return false;
@@ -3414,6 +3551,7 @@ function unlockRegion(id){
 function travelToRegion(id){ setRegion(id); tab='field'; renderPanel(); persist(); }
 function spendMoneyForKnowledge(multiplier=1){
   if(![1,10,100,1000].includes(multiplier)) return;
+  if(multiplier===1&&BAL02.flags.research&&!state.purchases.fondos_x1&&!(state.upgrades.fundingTier>1)) return;
   const max=state.purchases.fondos_x1000?1000:state.purchases.fondos_x100?100:state.purchases.fondos_x10?10:1;
   if(multiplier>max) return;
   const cost=100*multiplier, gain=70*multiplier;
@@ -3810,9 +3948,9 @@ function renderSociety(){
     <div class="choice-row">
       <button class="btn gold" data-action="grant" ${Date.now()-state.lastGrant<BAL02.grantMs || !identified?'disabled':''}>Solicitar subvención · £${grantQuote()}</button>
       <button class="btn alt" data-action="exchange-notes" ${state.knowledge<40?'disabled':''}>Notas → Libras</button>
-      ${[1,10,100,1000].map(mult=>'<button class="btn '+(mult===1?'gold':'alt')+'" data-action="money-to-knowledge" data-id="'+mult+'" '+(state.money<100*mult || (mult>1&&!state.purchases['fondos_x'+mult])?'disabled':'')+'>×'+mult+' · £'+fmt(100*mult)+' → '+fmt(70*mult)+' conoc.</button>').join('')}
+      ${[1,10,100,1000].map(mult=>'<button class="btn '+(mult===1?'gold':'alt')+'" data-action="money-to-knowledge" data-id="'+mult+'" '+(state.money<100*mult || (!state.purchases['fondos_x'+mult]&&(mult>1||!(state.upgrades.fundingTier>1)))?'disabled':'')+'>×'+mult+' · £'+fmt(100*mult)+' → '+fmt(70*mult)+' conoc.</button>').join('')}
     </div>
-    <div class="small">Subvención disponible cada 15 min · Intercambio de libras por conocimiento para financiar estudios.</div>
+    <div class="small">Subvención disponible cada 15 min · Intercambio de libras por conocimiento para financiar estudios.${state.purchases.fondos_x1||state.upgrades.fundingTier>1?'':' El aporte ×1 se habilita con «Fondos científicos I», sin coste, en Investigación → Sociedad.'}</div>
     <div class="req"><strong>Fondos disponibles</strong><div class="small">£${fmt(state.money)} · ${fmt(state.knowledge)} conocimiento</div></div>
     <div class="req"><strong>Bonos de la Sociedad</strong><div class="small">Subvenciones +${Math.round((state.upgrades.grantBonus||0)*100)}% · canje +${Math.round((state.upgrades.noteBonus||0)*100)}%</div></div>`;
   let pubContent='';
@@ -4608,7 +4746,12 @@ function exhibitPrice(id){return ({'Común':45,'Poco común':70,'Raro':105,'Muy 
 function exhibitIncome(id){return animalPriceB1(id)*1000/BAL02.animalMs;}
 function animalPriceB1(id){return ({'Común':0.16,'Poco común':0.24,'Raro':0.34,'Muy rara':0.5}[SPECIES[id].rare]||0.2);}
 function museumRate(){return animalRateB1()*1000/BAL02.animalMs;}
-function animalRateB1(){const base=Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+animalPriceB1(id),0);return base*(1+(state.upgrades.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus:0)+(state.equipment.necklace==='museum_medallion'?0.10:0)+museumFossilSetBonus()+museumCurationBonus()+museumRelictSetBonus());}
+function regionBonusB2(){
+ if(!state.purchases.n_museo_1)return 0;
+ return Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+
+  (REGIONS.some(r=>r.species.includes(id)&&r.species.every(k=>state.published[k]))?animalPriceB1(id)*.1:0),0);
+}
+function animalRateB1(){const base=Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+animalPriceB1(id),0);return base*(1+(state.upgrades.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus:0)+(state.equipment.necklace==='museum_medallion'?0.10:0)+museumFossilSetBonus()+museumCurationBonus()+museumRelictSetBonus())+regionBonusB2();}
 // Orden de mayor precio de muestra a menor, sin cambiar la economía.
 function museumValueSort(a,b){return exhibitPrice(b)-exhibitPrice(a)||exhibitIncome(b)-exhibitIncome(a)||SPECIES[a].name.localeCompare(SPECIES[b].name,'es');}
 function museumCapacity(){return MUSEUM_LEVELS.find(l=>l.level===state.museum.wing)?.animalSlots || 12;}
@@ -5266,7 +5409,7 @@ function sail(voyageId){
  if(v.routeReq && (state.upgrades.routeTier||0)<v.routeReq) return;
   if(v.reqResearch && !state.purchases[v.reqResearch])return;
  state.money-=v.cost;state.knowledge-=v.knowledge;
- state.voyageSeq++;state.voyages.push({id:state.voyageSeq,type:v.id,endAt:Date.now()+voyageDuration(v.seconds)*1000});
+ state.voyageSeq++;state.voyages.push({id:state.voyageSeq,type:v.id,endAt:Date.now()+voyageDuration(v.seconds)*1000,...voyageBonusB2(v.id)});
  // E-3280 BEGIN departure
  const newJob=state.voyages[state.voyages.length-1];
  newJob.startedAt=newJob.endAt-voyageDuration(v.seconds)*1000;
@@ -5318,6 +5461,7 @@ if(Math.random()<amberChance){addInventory('fossil_amber',1);pushLog('Hallazgo r
   if(job.cartography?.version===1)for(const [id,n]of Object.entries(job.cartography.parts||{})){
    if(n===1&&CARTOGRAPHY3400.some(d=>d.sourceResearch&&d.piece===id&&d.routes.includes(job.type))){addInventory(id,1);pushLog('Documento cartográfico: '+ITEMS[id].name+'.');}
   }
+  if(job.b2&&ITEMS[job.b2]){addInventory(job.b2,1);pushLog('Hallazgo de estudio: '+ITEMS[job.b2].name+'.');}
   state.museum.voyagesCompleted=(state.museum.voyagesCompleted||0)+1;
   achievementRecord3360('voyage',{type:v.id});
   pushLog('Regresó '+v.name+': +£'+prize+' y +'+notes+' conocimiento.');
@@ -5451,11 +5595,11 @@ function researchComplete3280(node){return node.once?!!state.purchases[node.id]:
 function researchNode3280(node,illustrated=true){
  const count=state.purchases[node.id]||0,complete=researchComplete3280(node),reqs=[...new Set([...(node.req?[node.req]:[]),...(node.reqAll||[])])].map(id=>({id,name:researchIndex3280.get(id)?.name||'Proyecto previo',met:!!state.purchases[id]}));
  const material=node.reqItem?{...developmentItem3280(node.reqItem,node.reqItemQty||1,illustrated),have:state.inventory[node.reqItem]||0,met:(state.inventory[node.reqItem]||0)>=(node.reqItemQty||1),consumed:node.reqItemConsume!==false}:null;
- const blocked=reqs.some(r=>!r.met)||!!(material&&!material.met),ready=canBuy(node);
- return {id:node.id,name:node.name,description:node.desc,branch:researchBranchOf(node),count,max:node.max||(node.once?1:null),repeat:!!node.repeat,complete,ready,status:complete?(node.repeat?'Nivel máximo':'Investigada'):blocked?'Bloqueada':!ready?'Recursos insuficientes':node.repeat?'Repetible':'Disponible',money:node.money,knowledge:node.knowledge,moneyMet:state.money>=node.money,knowledgeMet:state.knowledge>=node.knowledge,requirements:reqs,material};
+ const block=complete?'':researchBlockB2(node),blocked=!!block||reqs.some(r=>!r.met)||!!(material&&!material.met),ready=canBuy(node);
+ return {id:node.id,name:node.name,description:node.desc,branch:researchBranchOf(node),count,max:node.max||(node.once?1:null),repeat:!!node.repeat,complete,ready,notice:block,pending:!!node.pending,status:complete?(node.repeat?'Nivel máximo':'Investigada'):node.pending?'En preparación':blocked?'Bloqueada':!ready?'Recursos insuficientes':node.repeat?'Repetible':'Disponible',money:node.money,knowledge:node.knowledge,moneyMet:state.money>=node.money,knowledgeMet:state.knowledge>=node.knowledge,requirements:reqs,material};
 }
 function researchQuery3280(){
- const branch=RESEARCH_BRANCHES.find(b=>b.id===state.researchBranch)||RESEARCH_BRANCHES[0],all=RESEARCH_NODES.filter(n=>researchBranchOf(n)===branch.id),filter=developmentUI3280.filter;
+ const branch=RESEARCH_BRANCHES.find(b=>b.id===state.researchBranch)||RESEARCH_BRANCHES[0],all=RESEARCH_NODES.filter(n=>researchBranchOf(n)===branch.id&&researchVisibleB2(n)),filter=developmentUI3280.filter;
  const nodes=all.filter(n=>filter==='available'?canBuy(n):filter==='pending'?!researchComplete3280(n):filter==='completed'?researchComplete3280(n):true);
  let selected=nodes.find(n=>n.id===developmentUI3280.projects[branch.id])||nodes[0]||null;
  if(selected)developmentUI3280.projects[branch.id]=selected.id;
@@ -5468,7 +5612,7 @@ function researchTreeNode02(node){
  return {...model,branch};
 }
 function researchView3280(){
- const q=researchQuery3280();return {branch:q.branch,tree:q.all.map(researchTreeNode02),readyCount:RESEARCH_NODES.filter(canBuy).length,filter:q.filter,total:q.all.length,done:q.all.filter(researchComplete3280).length,branches:RESEARCH_BRANCHES.map(b=>{const nodes=RESEARCH_NODES.filter(n=>researchBranchOf(n)===b.id);return {id:b.id,name:b.name,total:nodes.length,done:nodes.filter(researchComplete3280).length};}),projects:q.nodes.map(n=>({id:n.id,name:n.name,complete:researchComplete3280(n),status:researchComplete3280(n)?'Investigada':canBuy(n)?n.repeat?'Repetible':'Disponible':'Pendiente'})),selected:q.selected?researchNode3280(q.selected):null,folds:developmentUI3280.folds,buffs:developmentUI3280.folds['research-buffs']?researchBuffs3280():null};
+ const q=researchQuery3280();return {hint:researchHintB2(),branch:q.branch,tree:q.all.map(researchTreeNode02),readyCount:RESEARCH_NODES.filter(canBuy).length,filter:q.filter,total:q.all.length,done:q.all.filter(researchComplete3280).length,branches:RESEARCH_BRANCHES.map(b=>{const nodes=RESEARCH_NODES.filter(n=>researchBranchOf(n)===b.id&&researchVisibleB2(n));return {id:b.id,name:b.name,total:nodes.length,done:nodes.filter(researchComplete3280).length};}),projects:q.nodes.map(n=>({id:n.id,name:n.name,complete:researchComplete3280(n),status:researchComplete3280(n)?'Investigada':canBuy(n)?n.repeat?'Repetible':'Disponible':'Pendiente'})),selected:q.selected?researchNode3280(q.selected):null,folds:developmentUI3280.folds,buffs:developmentUI3280.folds['research-buffs']?researchBuffs3280():null};
 }
 function researchBuffs3280(){
  const u=state.upgrades,tier=Math.min(3,Math.max(0,u.groupTier||0));
@@ -5534,7 +5678,7 @@ function syncDevelopment3280(now=Date.now()){
  if(tab==='research'){
   const branch=(RESEARCH_BRANCHES.find(b=>b.id===state.researchBranch)||RESEARCH_BRANCHES[0]).id;
   if(panel.querySelector('.ux02-research-tree')){
-   const models=RESEARCH_NODES.filter(node=>researchBranchOf(node)===branch).map(researchTreeNode02);
+   const models=RESEARCH_NODES.filter(node=>researchBranchOf(node)===branch&&researchVisibleB2(node)).map(researchTreeNode02);
    globalThis.AtlasDevelopmentUI.syncTree(panel,models,developmentUI3280.filter,RESEARCH_NODES.filter(canBuy).length);
   }
   const node=researchIndex3280.get(developmentUI3280.projects[branch]);
@@ -6140,6 +6284,32 @@ function tick(){
  if(returns&&tab==='expeditions'&&!campBridgeMEC02?.overview())renderPanel();
  if(persist({skipUnchanged:true}))automaticProgressUnwritten=false;
  scheduleAutomaticFrame();
+}
+// BAL-02 B2 · descuentos y ahorros. El valor base queda en el dato; la investigación se aplica al leerlo.
+function discountB2(target,key,apply){
+ const base=target[key];
+ Object.defineProperty(target,key,{configurable:true,enumerable:true,get:()=>apply(base,id=>!!(BAL02.flags.research&&state?.purchases?.[id]))});
+}
+function installDiscountsB2(){
+ const less=(id,rate)=>(base,has)=>has(id)?Math.ceil(base*(1-rate)-1e-9):base;
+ for(const v of VOYAGES){
+  if(['north','alps','coast','carpathians','balkans'].includes(v.id))discountB2(v,'cost',less('n_logistica_1',.1));
+  if(v.id==='nz_survey')discountB2(v,'cost',less('n_exp_oc',.2));
+  if(v.id==='polar_survey'||v.id==='antarctic_survey'){
+   discountB2(v,'seconds',less('n_polo_equip',.15));discountB2(v,'cost',less('n_hielo_1',.15));
+  }
+ }
+ for(const r of TRADE_ROUTES)if(r.hours<=8)discountB2(r,'cost',less('n_caravana_1',.1));
+ const save=(recipe,key,id)=>discountB2(recipe,key,(base,has)=>has(id)?base-1:base);
+ for(const r of MUSEUM_FOSSIL_RECIPES){
+  if(r.id==='bone_long')save(r.requires,'fossil_fragment','n_paleo_cons');
+  else if(r.requires.fossil_fragment>=5)save(r.requires,'fossil_fragment','n_montaje_na');
+ }
+ for(const r of Object.values(RECIPES)){
+  const craft=['parchment_scrap','brass_shard','old_ink','carved_wood','river_pebble'].filter(k=>r.requires[k]);
+  craft.sort((a,b)=>r.requires[b]-r.requires[a]);
+  if(craft.length>=3&&r.requires[craft[0]]>1)save(r.requires,craft[0],'n_taller_1');
+ }
 }
 setInterval(tick,1000);
 document.addEventListener('visibilitychange',scheduleAutomaticFrame);
@@ -7612,7 +7782,7 @@ function normalizeDeep3330(s){
  const d=s.deepSurvey&&typeof s.deepSurvey==='object'&&!Array.isArray(s.deepSurvey)?s.deepSurvey:{};
  d.method=Object.hasOwn(DEEP_METHODS3330,d.method)?d.method:'sondeo';
  if(d.method==='extraordinario'&&!abyssalRegionIndex3340.has(s.currentRegion))d.method='muestreo';
- d.jobs=Array.isArray(d.jobs)?d.jobs.filter(j=>j&&Number.isSafeInteger(j.id)&&j.id>0&&Object.hasOwn(DEEP_METHODS3330,j.method)&&deepRegionIndex3330.has(j.region)&&deepRegionIndex3330.get(j.region).habitats.includes(j.habitat)&&['amanecer','dia','atardecer','noche'].includes(j.time)&&['primavera','verano','otono','invierno'].includes(j.season)&&Number.isFinite(j.startedAt)&&Number.isFinite(j.endAt)&&j.endAt-j.startedAt===DEEP_METHODS3330[j.method].seconds*1000&&Number.isInteger(j.seed)&&j.seed>=0&&j.seed<=4294967295):[];
+ d.jobs=Array.isArray(d.jobs)?d.jobs.filter(j=>j&&Number.isSafeInteger(j.id)&&j.id>0&&Object.hasOwn(DEEP_METHODS3330,j.method)&&deepRegionIndex3330.has(j.region)&&deepRegionIndex3330.get(j.region).habitats.includes(j.habitat)&&['amanecer','dia','atardecer','noche'].includes(j.time)&&['primavera','verano','otono','invierno'].includes(j.season)&&Number.isFinite(j.startedAt)&&Number.isFinite(j.endAt)&&deepDurationsB2(j.method,j.region).includes((j.endAt-j.startedAt)/1000)&&Number.isInteger(j.seed)&&j.seed>=0&&j.seed<=4294967295):[];
  d.jobs=d.jobs.filter((j,i,a)=>a.findIndex(x=>x.id===j.id)===i);
  d.history=Array.isArray(d.history)?d.history.filter(h=>h&&Number.isSafeInteger(h.id)&&deepRegionIndex3330.has(h.region)&&Object.hasOwn(DEEP_METHODS3330,h.method)&&Number.isFinite(h.at)).slice(-12).map(h=>({id:h.id,region:h.region,method:h.method,at:h.at,records:Object.fromEntries(Object.entries(h.records||{}).filter(([id,n])=>SPECIES[id]&&Number.isSafeInteger(n)&&n>0)),...(abyssalRegionIndex3340.get(h.region)?.habitats.includes(h.stratum)?{stratum:h.stratum}: {})})):[];
  const lastId=normalizeSettledJobs(d,'settled',d.history,row=>row.id);
@@ -7651,13 +7821,16 @@ encounter=function(source='manual',at=Date.now(),guaranteed=false,automatic=null
 };
 function deepTransaction3330(change){const before=JSON.parse(JSON.stringify(state));try{if(!change())return false;if(!persist()){state=before;achievementNotices3360=[];commissionNotices3370=[];achievementMark3360(...Object.keys(globalThis.AtlasAchievements3360?.categories||{}));return false;}return true;}catch(error){state=before;achievementNotices3360=[];commissionNotices3370=[];throw error;}}
 function canStartDeep3330(method=state.deepSurvey.method){const m=Object.hasOwn(DEEP_METHODS3330,method)?DEEP_METHODS3330[method]:null;return !!m&&deepReady3330()&&state.deepSurvey.jobs.length<1&&state.deepSurvey.seq<Number.MAX_SAFE_INTEGER&&state.money>=m.money&&state.knowledge>=m.knowledge&&deepPresenceIndex3330.get(state.currentRegion).some(p=>p.methods.includes(method)&&p.habitats.includes(state.habitat)&&p.times.includes(state.time)&&p.seasons.includes(state.season));}
-function startDeep3330(method=state.deepSurvey.method){if(!canStartDeep3330(method))return false;const m=DEEP_METHODS3330[method],at=Date.now();if(!Number.isFinite(at))return false;return deepTransaction3330(()=>{state.money-=m.money;state.knowledge-=m.knowledge;state.deepSurvey.method=method;state.deepSurvey.jobs.push({id:++state.deepSurvey.seq,method,region:state.currentRegion,habitat:state.habitat,time:state.time,season:state.season,startedAt:at,endAt:at+m.seconds*1000,seed:Math.floor(Math.random()*4294967296)});return true;});}
+// Un sondeo conserva la duración con la que salió: la base o la reducida por la draga.
+function deepDurationsB2(method,region){const base=DEEP_METHODS3330[method].seconds;return abyssalRegionIndex3340.has(region)?[base]:[base,Math.round(base*.8)];}
+function deepSecondsB2(method,region){return !abyssalRegionIndex3340.has(region)&&state.purchases.n_dragado_1?Math.round(method.seconds*.8):method.seconds;}
+function startDeep3330(method=state.deepSurvey.method){if(!canStartDeep3330(method))return false;const m=DEEP_METHODS3330[method],at=Date.now();if(!Number.isFinite(at))return false;return deepTransaction3330(()=>{state.money-=m.money;state.knowledge-=m.knowledge;state.deepSurvey.method=method;state.deepSurvey.jobs.push({id:++state.deepSurvey.seq,method,region:state.currentRegion,habitat:state.habitat,time:state.time,season:state.season,startedAt:at,endAt:at+deepSecondsB2(m,state.currentRegion)*1000,...(abyssalRegionIndex3340.has(state.currentRegion)&&state.purchases.n_hadal_1?{b2:'parchment_scrap'}:{}),seed:Math.floor(Math.random()*4294967296)});return true;});}
 function processDeep3330(now=Date.now()){
  if(!Number.isFinite(now))return false;now=Math.min(now,Date.now());const due=state.deepSurvey.jobs.filter(j=>j.endAt<=now);if(!due.length)return false;
  return deepTransaction3330(()=>{for(const j of due){if(state.deepSurvey.settled?.[j.id])continue;const context={currentRegion:state.currentRegion,habitat:state.habitat,time:state.time,season:state.season},method=state.deepSurvey.method,last=state.lastEncounter,before={...state.sightings},random=Math.random,batch=batchingOffline;let seed=j.seed;
   try{Object.assign(state,{currentRegion:j.region,habitat:j.habitat,time:j.time,season:j.season});state.deepSurvey.method=j.method;deepResolving3330=true;batchingOffline=true;Math.random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};encounter('manual',j.endAt,false);}
   finally{Math.random=random;deepResolving3330=false;batchingOffline=batch;Object.assign(state,context);state.deepSurvey.method=method;if(context.currentRegion!==j.region)state.lastEncounter=last;}
-  const records=Object.fromEntries(deepRegionIndex3330.get(j.region).species.map(id=>[id,(state.sightings[id]||0)-(before[id]||0)]).filter(([,n])=>n>0));achievementRecord3360('deep',{method:j.method,records,abyss:abyssalRegionIndex3340.has(j.region)});(state.deepSurvey.settled??={})[j.id]=true;state.deepSurvey.history.push({id:j.id,method:j.method,region:j.region,at:now,records,...(abyssalRegionIndex3340.has(j.region)?{stratum:j.habitat}: {})});
+  const records=Object.fromEntries(deepRegionIndex3330.get(j.region).species.map(id=>[id,(state.sightings[id]||0)-(before[id]||0)]).filter(([,n])=>n>0));achievementRecord3360('deep',{method:j.method,records,abyss:abyssalRegionIndex3340.has(j.region)});if(j.b2&&ITEMS[j.b2])addInventory(j.b2,1);(state.deepSurvey.settled??={})[j.id]=true;state.deepSurvey.history.push({id:j.id,method:j.method,region:j.region,at:now,records,...(abyssalRegionIndex3340.has(j.region)?{stratum:j.habitat}: {})});
  }const ids=new Set(due.map(j=>j.id));state.deepSurvey.jobs=state.deepSurvey.jobs.filter(j=>!ids.has(j.id));state.deepSurvey.history=state.deepSurvey.history.slice(-12);return true;});
 }
 function deepAction3330(action,id){if(action==='deep-method'&&Object.hasOwn(DEEP_METHODS3330,id)){state.deepSurvey.method=id;renderPanel();persist();return;}if(action==='deep-start'){if(startDeep3330()){renderCounters();renderPanel();}return;}if(action==='deep-craft'){craftItem('sounding_kit');return;}}
@@ -9321,9 +9494,9 @@ if(globalThis.AtlasMuseumCuration3380){
    return !!t&&!!r&&!!state.regionUnlocked?.[r.id]&&lvl('surveys')>=t.minLevel&&surveysUsed()<maxRelictSurveys()&&state.money>=t.money&&state.knowledge>=t.knowledge&&prospectionPool(type,r).length>0;};
   const startProspection=(type,regionId,now=Date.now())=>{
    if(!canProspect(type,regionId))return false;const t=X.PROSPECTIONS[type];
-   if(!window.confirm(t.label+' · '+regionById(regionId).name+'\nCosto: £'+t.money+' y '+t.knowledge+' conocimiento · '+Math.round(t.seconds/60)+' min (provisional).\nHallazgos posibles: '+t.finds+'. ¿Confirmar?'))return false;
+   if(!window.confirm(t.label+' · '+regionById(regionId).name+'\nCosto: £'+t.money+' y '+t.knowledge+' conocimiento · '+Math.round(prospectionB2(type,t).seconds/60)+' min (provisional).\nHallazgos posibles: '+t.finds+'. ¿Confirmar?'))return false;
    return tradeTransaction3300(()=>{const p=pros();state.money-=t.money;state.knowledge-=t.knowledge;
-    p.jobs.push({id:++p.seq,type,region:regionId,startedAt:now,endAt:now+t.seconds*1000,mec:{surveysLevel:lvl('surveys'),rolls:t.rolls,chance:t.chance,knowledgeReward:t.knowledgeReward,recordedAt:now,museum:museumMEC05?museumMEC05.snapshot(now):null}});
+    const s2=prospectionB2(type,t);p.jobs.push({id:++p.seq,type,region:regionId,startedAt:now,endAt:now+s2.seconds*1000,mec:{surveysLevel:lvl('surveys'),rolls:s2.rolls,chance:t.chance,knowledgeReward:t.knowledgeReward,recordedAt:now,museum:museumMEC05?museumMEC05.snapshot(now):null}});
     pushLog(t.label+' iniciada: '+regionById(regionId).name+'.');return true;});
   };
   const collectProspection=(jobId,now=Date.now(),random=Math.random)=>{
@@ -9494,7 +9667,7 @@ if(globalThis.AtlasMuseumCuration3380){
      return '<article class="m27-job'+(ready?' ready':'')+'" data-prospect-end="'+j.endAt+'"><div><h4>'+U.esc(X.PROSPECTIONS[j.type].label)+'</h4><small>'+U.esc(regionById(j.region).name)+'</small></div><strong class="m27-time">'+(ready?'Terminada · disponible para recoger':tradeCountdown3300(j.endAt,now))+'</strong>'+b('mec03-prospect-collect',String(j.id),'Recoger',ready)+'</article>';
     }).join('')+'</div>');
     out.push('<section class="mec02-controls ux01b-prospect-start"><h3>Prospecciones geológicas y regionales</h3><label class="mec01-field">Región<select data-mec03-region>'+regionOptions()+'</select></label>'+
-     Object.entries(X.PROSPECTIONS).map(([k,t])=>'<div class="mec02-row"><div><strong>'+U.esc(t.label)+'</strong><p class="small">£'+t.money+' y '+t.knowledge+' C · '+Math.round(t.seconds/60)+' min · nivel '+C.ROMAN[t.minLevel]+'</p></div>'+b('mec03-prospect',k,'Iniciar',canProspect(k,state.mec03Region))+
+     Object.entries(X.PROSPECTIONS).map(([k,t])=>'<div class="mec02-row"><div><strong>'+U.esc(t.label)+'</strong><p class="small">£'+t.money+' y '+t.knowledge+' C · '+Math.round(prospectionB2(k,t).seconds/60)+' min · nivel '+C.ROMAN[t.minLevel]+'</p></div>'+b('mec03-prospect',k,'Iniciar',canProspect(k,state.mec03Region))+
       '<details class="ux01b-detail" data-ux-detail="prospect-'+k+'"><summary>Hallazgos posibles</summary><p class="small">'+U.esc(t.finds)+'</p></details></div>').join('')+'</section>');
 
     out.push(findsHtml('minerales, gemas, metales, meteoritos, rocas, ámbar, fósiles menores y muestras botánicas y ambientales de la región',['prospecciones']));
@@ -11274,6 +11447,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
 }
 
 
+installDiscountsB2();
 bal02Ready=true;
 syncPrestigeB1();
 render();
