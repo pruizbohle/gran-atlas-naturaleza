@@ -5244,7 +5244,7 @@ const V316_ORIGINS={
  africa_map_piece:'Expediciones (especialmente rutas balcánicas y africanas)',
  north_america_map_piece:'Reconocimiento del Atlántico',
  asia_map:'Fabricar con 10 partes de mapa de Asia',africa_map:'Fabricar con 10 partes de mapa de África',
- north_america_map:'Fabricar con 8 partes de mapa norteamericano',
+ north_america_map:'Fabricar con 10 partes de mapa norteamericano',
  oceanic_quadrant:'Fabricar con metal y materiales cartográficos',
  polished_lens:'Expedición; material óptico',brass_shard:'Expediciones y materiales históricos',
  old_ink:'Expediciones y materiales históricos',carved_wood:'Expediciones y materiales históricos',
@@ -5401,7 +5401,7 @@ function renderObjects(){
    '<div class="inventory-items">'+projects+'</div></section>';
  }else{
    const asia=state.inventory.asia_map_piece||0,africa=state.inventory.africa_map_piece||0,namerica=state.inventory.north_america_map_piece||0;
-   content=`<section class="inventory-block"><h4>Coleccionables y cartografía</h4><div class="small">Mapas fabricados, fósiles y piezas singulares. No ocupan slots de equipo.</div><div class="inventory-items">${all.filter(([id])=>collectIds.has(id)).map(([id,i])=>card(id,i)).join('')}</div><div class="divider"></div><h4>Fabricación de mapas</h4><div class="inventory-items">${['asia_map','africa_map','oceanic_quadrant','north_america_map'].map(id=>recipeCard(id,RECIPES[id])).join('')}</div><div class="small">Mapa de Asia: ${Math.min(10,asia)}/10 fragmentos disponibles · Mapa de África: ${Math.min(10,africa)}/10. El mapa africano permite investigar África. Ruta al Nuevo Mundo: cuadrante transatlántico → navegación atlántica → mapa de Norteamérica ${Math.min(8,namerica)}/8 piezas → investigación de Norteamérica.</div></section>`;
+   content=`<section class="inventory-block"><h4>Coleccionables y cartografía</h4><div class="small">Mapas fabricados, fósiles y piezas singulares. No ocupan slots de equipo.</div><div class="inventory-items">${all.filter(([id])=>collectIds.has(id)).map(([id,i])=>card(id,i)).join('')}</div><div class="divider"></div><h4>Fabricación de mapas</h4><div class="inventory-items">${['asia_map','africa_map','oceanic_quadrant','north_america_map'].map(id=>recipeCard(id,RECIPES[id])).join('')}</div><div class="small">Mapa de Asia: ${Math.min(10,asia)}/10 fragmentos disponibles · Mapa de África: ${Math.min(10,africa)}/10. El mapa africano permite investigar África. Ruta al Nuevo Mundo: cuadrante transatlántico → navegación atlántica → mapa de Norteamérica ${Math.min(10,namerica)}/10 piezas → investigación de Norteamérica.</div></section>`;
  }
  const ownedEntries=Object.entries(state.inventory).filter(([,qty])=>Number(qty)>0);
  const equipped=Object.values(state.equipment).filter(Boolean).length;
@@ -5481,9 +5481,9 @@ function resolveVoyageReward(job/* E-3280 BEGIN receipt-time */,resolvedAt=Date.
   const prize=voyageMoneyReward(v);
   earnMoney(prize,'expediciones');state.knowledge+=notes;
   // Hallazgo seguro solo en reconocimientos dirigidos; las misiones antiguas no cambian.
-  if(v.sample && ITEMS[v.sample]){addInventory(v.sample,1);pushLog('Muestra recogida: '+ITEMS[v.sample].name+'.');}
+  if(v.sample && ITEMS[v.sample]&&allowedLootB4(job,v.sample)){addInventory(v.sample,1);pushLog('Muestra recogida: '+ITEMS[v.sample].name+'.');}
   const loot=rollLoot(v);
-  if(loot){addInventory(loot,1); pushLog('Hallazgo: '+ITEMS[loot].name);}
+  if(loot&&allowedLootB4(job,loot)){addInventory(loot,1); pushLog('Hallazgo: '+ITEMS[loot].name);}
   // Prospección opcional, adicional al botín original. No altera premios de rutas.
   const paleontology=Math.random();
   if(paleontology<0.025){addInventory('fossil_skull',1);pushLog('Hallazgo raro: cráneo fósil.');}
@@ -5508,6 +5508,7 @@ const amberChance=(v.id==='coast'||v.id==='namib_survey')?0.035:0.014;
 if(Math.random()<amberChance){addInventory('fossil_amber',1);pushLog('Hallazgo raro: ámbar fósil.');}
 
   // Extra cartography is fixed at departure; old voyages receive no retroactive draw.
+  if(job.cartography?.version===2)creditChartB4(job.cartography.parts);
   if(job.cartography?.version===1)for(const [id,n]of Object.entries(job.cartography.parts||{})){
    if(n===1&&CARTOGRAPHY3400.some(d=>d.sourceResearch&&d.piece===id&&d.routes.includes(job.type))){addInventory(id,1);pushLog('Documento cartográfico: '+ITEMS[id].name+'.');}
   }
@@ -7951,11 +7952,13 @@ V316_ORIGINS.world_map='Taller: reunir físicamente los seis mapas completos. En
 // Asia used to consume its physical map on research. All six documents now remain in the archive.
 RESEARCH_NODES.find(n=>n.id==='asia_1').reqItemConsume=false;
 function cartographyRoll3400(text){let value=2166136261;for(let i=0;i<text.length;i++){value^=text.charCodeAt(i);value=Math.imul(value,16777619);}value^=value>>>16;value=Math.imul(value,0x7feb352d);value^=value>>>15;value=Math.imul(value,0x846ca68b);return ((value^(value>>>16))>>>0)/4294967296;}
-function cartographicSources3400(route,s=state){return CARTOGRAPHY3400.filter(d=>d.sourceResearch&&s.purchases[d.sourceResearch]&&d.routes.includes(route));}
-function prepareCartography3400(job,s=state){
- const parts={};
- for(const d of cartographicSources3400(job.type,s))if(cartographyRoll3400([s.collectionId||'expedition',job.id,job.startedAt,job.type,d.piece].join('|'))<0.5)parts[d.piece]=1;
- return {version:1,parts};
+function cartographicSources3400(route){
+ const d=CARTOGRAPHY3400[nextB4()];
+ return d&&visitStageB2()>=1&&TABLE_B4[d.map].rutas.includes(route)?[d]:[];
+}
+function prepareCartography3400(job){
+ let n=0;
+ return {version:2,parts:chartB4(job.type,1,()=>cartographyRoll3400([state.collectionId,job.id,job.startedAt,job.type,n++].join('|')))};
 }
 const canCraftBefore3400=canCraft;
 canCraft=function(id){
@@ -9042,7 +9045,7 @@ if(globalThis.AtlasMuseumCuration3380){
    const rolls=!ok?0:Number.isFinite(job?.mec?.extraLootRolls)?job.mec.extraLootRolls:(C.VOYAGE_MODALITIES[job?.modality]?.extraLootRolls||0);
    if(rolls){
     const v=VOYAGES.find(x=>x.id===job.type),got={};
-    for(let i=0;i<rolls;i++){const loot=rollLoot(v);if(loot){addInventory(loot,1);got[loot]=(got[loot]||0)+1;pushLog('Expedición ampliada · hallazgo adicional: '+ITEMS[loot].name+'.');}}
+    for(let i=0;i<rolls;i++){const loot=rollLoot(v);if(loot&&allowedLootB4(job,loot)){addInventory(loot,1);got[loot]=(got[loot]||0)+1;pushLog('Expedición ampliada · hallazgo adicional: '+ITEMS[loot].name+'.');}}
     receiptAdd602('voyageHistory',job,{extra:got});
    }
    return ok;
@@ -11929,6 +11932,16 @@ const TABLE_B4={
  }
 };
 const collectionsB4={flora:/Herbario|Hojas|Maderas|Pteridomanía/,fauna:/Huevos|Arquitecturas/,levantamiento:/Cartografía/,regional:/Cartografía/,abastecimiento:/Instrumentos/,geologica:/Minerales|Piedras|Rocas|Metales/,censo:/Huevos|Arquitecturas/,conducta:/Arquitecturas|Imágenes/,oceano:/Conchas|Corales|Algas/,paleo:/Fósiles menores/,cartografico:/Cartografía/,cientifico:/Imágenes|Instrumentos|Herbario/,historico:/Numismática|Objetos de civilizaciones|Máscaras/};
+function allowedLootB4(job,id){return job.cartography?.version!==2||!CARTOGRAPHY3400.some(d=>d.piece===id);}
+const oldCategoryB4=inventoryCategory3400;
+inventoryCategory3400=id=>CARTOGRAPHY3400.some(d=>d.piece===id)?'key':oldCategoryB4(id);
+for(const d of CARTOGRAPHY3400){
+ const t=TABLE_B4[d.map];
+ d.quantity=RECIPES[d.map].requires[d.piece]=t.cantidad;
+ ITEMS[d.piece].kind=t.tipo;
+ V316_ORIGINS[d.piece]=t.rutas.map((id,i)=>VOYAGES.find(v=>v.id===id).name+' '+(i?t.secundaria*100:t.principal*100)+' %').join(' / ')+' cuando es el próximo continente. Anticipado 0,2 % desde la etapa anterior.';
+ V316_ORIGINS[d.map]='Taller · 10 partes de '+d.continent;
+}
 function bookB4(){return state.bal02.orders;}
 function nextB4(){
  return CARTOGRAPHY3400.findIndex(d=>!REGIONS.some(r=>r.continent===d.continent&&state.regionsVisited[r.id]));
@@ -11936,7 +11949,7 @@ function nextB4(){
 function eligibleB4(d){
  return d&&!state.inventory[d.map]&&!state.craftedItems[d.map]&&!state.purchases[d.research]&&(state.inventory[d.piece]||0)<10;
 }
-function chartB4(route,attempts=1){
+function chartB4(route,attempts=1,roll=Math.random){
  const i=nextB4(),d=CARTOGRAPHY3400[i],ahead=CARTOGRAPHY3400[i+1],parts={};
  if(!d||visitStageB2()<1)return parts;
  const t=TABLE_B4[d.map],index=t.rutas.indexOf(route);
@@ -11945,8 +11958,8 @@ function chartB4(route,attempts=1){
  const rate=(index>0?t.secundaria:t.principal)+(bonus&&state.purchases['n_cart_'+bonus]?t.investigacion:0);
  const give=m=>{if(eligibleB4(m))parts[m.piece]=(parts[m.piece]||0)+1;};
  for(let n=0;n<attempts;n++){
-  if(Math.random()<rate)give(d);
-  if(Math.random()<t.extra)give(ahead);
+  if(roll()<rate)give(d);
+  if(roll()<t.extra)give(ahead);
  }
  return parts;
 }
