@@ -78,9 +78,9 @@ test('MEC-03 · 4. cada fuente implementada entrega coleccionables reales',()=>{
  // Excavación especial y prospecciones.
  assert.equal(a2.dig('british_cliffs','especial'),true);
  assert.equal(a.startProspection('geologica','HX-01-09'),true);assert.equal(a.startProspection('regional','HX-01-09'),true);
+ for(const j of [...s.voyages,...s.museum.excavations,...a.prospections().jobs])j.b4.seed=0;
  h.now+=48*H;h.rng.queue.push(...Array(200).fill(0.01));h.tick();
- assert.equal(g.collectExcavation(s.museum.excavations[0].id),true);
- for(const j of [...a.prospections().jobs])assert.equal(a.collectProspection(j.id),true);
+ assert.equal(s.museum.excavations.length,0);assert.equal(a.prospections().jobs.length,0);assert.equal(s.bal02.orders.history.length,4);
  // Taller, comercio, encargo y evento.
  Object.assign(s.inventory,{pressed_flower:10,parchment_scrap:10,map_fragment:5});
  assert.ok(a.prepare('herbario'));
@@ -226,14 +226,15 @@ test('MEC-03 · 13 y 14. historial completo y sin liquidaciones duplicadas',()=>
  const h=game(),g=h.g,s=rich(h),a=A3(h),a2=A2(h);
  assert.equal(a2.sail('coast','oceanografica'),true);assert.equal(a2.sail('alps','ampliada'),true);
  assert.equal(a2.dig('british_cliffs','profunda'),true);assert.equal(a.startProspection('geologica','HX-01-09'),true);
+ for(const j of s.voyages)j.b4.seed=18/4294967296;
  h.now+=72*H;h.rng.queue.push(...Array(300).fill(0.02));
  h.tick();const once=J(s);h.tick();h.tick();deq(s.inventory,once.inventory);deq(s.voyageHistory,once.voyageHistory);
  const vh=s.voyageHistory.slice(-2);
  assert.ok(vh.every(v=>v.modality));assert.ok(vh.some(v=>v.collectibles&&Object.keys(v.collectibles).length));
  assert.ok(vh.find(v=>v.modality==='ampliada').extra,'el hallazgo adicional de la ampliada consta en el recibo');
- assert.equal(a2.collectAll('excavations'),1);assert.equal(a2.collectAll('excavations'),0);
+ assert.equal(s.museum.excavations.length,0);assert.equal(a2.collectAll('excavations'),0);
  const eh=s.museum.excavationHistory.at(-1);assert.equal(eh.mode,'profunda');assert.ok(eh.extra.fossil_fragment===2);
- assert.equal(a2.collectAll('surveys'),1);assert.equal(a2.collectAll('surveys'),0);
+ assert.equal(a.prospections().history.length,1);assert.equal(a2.collectAll('surveys'),0);
  // Cada hallazgo de coleccionable figura en el registro general con su actividad.
  const finds=s.collectibleFinds;assert.ok(finds.length);assert.ok(finds.every(f=>f.source&&f.activity&&f.item));
  const r=reopen(h);r.tick();deq(r.g.state.inventory,s.inventory);assert.equal(A2(r).collectAll('excavations'),0);
@@ -309,10 +310,10 @@ test('MEC-03 · 18 y 19. offline, exportación e importación',()=>{
  assert.equal(a.startProspection('regional','HX-01-09'),true);assert.equal(A2(h).sail('alps','botanica'),true);
  const o=a.market().offers.find(x=>x.kind==='compra');assert.equal(a.executeOffer(o.id),true);a.setProtection(false);
  const raw=saved(h);
- // Cerrado 10 horas: la expedición se liquida al volver; la prospección espera a recogerse.
+ // Cerrado 10 horas: ambas actividades se abonan automáticamente.
  const r=game({store:{[KEY]:raw},now:T0+10*H});r.tick();
- assert.equal(r.g.state.voyages.length,0);assert.equal(A3(r).prospections().jobs.length,1);
- const job=A3(r).prospections().jobs[0];assert.equal(A3(r).collectProspection(job.id),true);
+ assert.equal(r.g.state.voyages.length,0);assert.equal(A3(r).prospections().jobs.length,0);
+ const job=a.prospections().jobs[0];assert.ok(A3(r).prospections().settled[job.id]);assert.equal(A3(r).collectProspection(job.id),false);
  const r2=reopen(r);assert.equal(A3(r2).collectProspection(job.id),false);
  // Exportar e importar conserva ofertas, prospecciones, preferencias, recibos y hallazgos.
  const data=J(r.window.AtlasSaveBridge.getSaveData());

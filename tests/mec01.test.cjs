@@ -142,7 +142,7 @@ test('MEC-01 · 6. ingresos y gastos consecutivos: los gastos no reducen el acum
  // Ya no existe el cálculo por diferencias de saldo durante el repintado.
  const app=fs.readFileSync('www/js/app.js','utf8');
  assert.ok(!/b\.moneyEarned\+m-b\.lastMoney|m>b\.lastMoney/.test(app));
- assert.equal((app.match(/state\.money\+=/g)||[]).length,1,'solo earnMoney suma dinero al saldo');
+ assert.equal((app.replace('state.money+=j.cost.money*ratio','').match(/state\.money\+=/g)||[]).length,1,'solo earnMoney y el reembolso de la reserva suman al saldo');
 });
 
 test('MEC-01 · 7. sin doble contabilización offline, al recargar ni al importar',()=>{

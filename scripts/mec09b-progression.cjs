@@ -16,7 +16,7 @@ const FAC=['shipyard','caravan','workshop','excavations','surveys'];
 
 // resume: {raw, log, at} continúa una ejecución anterior desde su estado guardado (mismas reglas; los
 // hitos y acciones se acumulan). No es una ayuda: el estado procede del propio controlador.
-function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches=12,stepMinutes=30,reservePublication=false,snapshots=null,onStep=null,resume=null}={}){
+function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches=12,stepMinutes=30,reservePublication=false,m3=false,snapshots=null,onStep=null,resume=null}={}){
  const h=make({now:resume?resume.at:now,headless:true,full,rng:rngWith(seed+(resume?resume.log.final.step:0)),...(resume?{store:{gran_atlas_v05:resume.raw}}:{})});h.window.confirm=()=>true;
  const g=h.g,s=g.state,x=h.x,C=x.AtlasCampMEC02,S4=x.AtlasMEC04,K=x.AtlasMEC03Catalog;
  const count=o=>Object.keys(o||{}).filter(k=>o[k]).length;
@@ -43,8 +43,16 @@ function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches
  // Piezas de mapa que hacen falta ahora (según la próxima investigación continental sin comprar).
  const neededPieces=()=>{const out=new Set();for(const [rid] of Object.entries(g.CONTINENT_RESEARCH3300)){if(s.purchases[rid])continue;const n=g.RESEARCH_NODES.find(n=>n.id===rid);const m=n?.reqItem;if(m&&!(s.inventory[m]>0)&&g.RECIPES[m])for(const p of Object.keys(g.RECIPES[m].requires))if(/_map_piece$/.test(p))out.add(p);}
   for(const m of Object.values(g.CARTOGRAPHIC_GATES3400))if(!s.craftedItems?.[m]&&g.RECIPES[m])for(const p of Object.keys(g.RECIPES[m].requires))if(/_map_piece$/.test(p))out.add(p);return out;};
- const voyageScore=v=>{const need=neededPieces(),loot=g.V316_LOOT_BY_ROUTE[v.id]||[];let sc=v.cost/1000;for(const [it,w] of loot)if(need.has(it))sc+=w*10;const layer=(x.AtlasItemSources?[]:[]);return sc+(layer.length);};
- const canSail=v=>{try{return g.voyageConditions3280(v).every(c=>c.met)&&s.voyages.length<2+(s.upgrades.fleet||0)&&s.money>=v.cost&&s.knowledge>=(v.knowledge||0)&&s.prestige>=(v.required||0);}catch(_){return false;}};
+ const voyageScore=v=>{
+  if(m3){
+   const d=g.CARTOGRAPHY3400.find(d=>!g.REGIONS.some(r=>r.continent===d.continent&&s.regionsVisited[r.id]));
+   if(d&&!s.inventory[d.map]&&(s.inventory[d.piece]||0)<10){
+    const t=x.TABLE_B4[d.map],i=t.rutas.indexOf(v.id);
+    if(i>=0)return (i?t.secundaria:t.principal)*1000;
+   }
+  }
+  const need=neededPieces(),loot=g.V316_LOOT_BY_ROUTE[v.id]||[];let sc=v.cost/1000;for(const [it,w] of loot)if(need.has(it))sc+=w*10;const layer=(x.AtlasItemSources?[]:[]);return sc+(layer.length);};
+ const canSail=v=>{try{return g.voyageConditions3280(v).every(c=>c.met)&&(m3?x.spaceB4('shipyard'):s.voyages.length<2+(s.upgrades.fleet||0))&&s.money>=v.cost&&s.knowledge>=(v.knowledge||0)&&s.prestige>=(v.required||0);}catch(_){return false;}};
  let stall=0,lastScore=-1;
  const score=()=>count(s.discovered)*3+count(s.published)*5+count(s.purchases)*7+count(s.regionUnlocked)*11+count(s.craftedItems)*13+FAC.reduce((t,k)=>t+C.level(s,k),0)*5+(S4?S4.rank(s)*17:0)+Object.keys(s.collectionRegistry?.pieces||{}).length+(s.museum.wing||1)*9+Object.keys(s.inventory||{}).filter(k=>/_map_piece$/.test(k)).reduce((t,k)=>t+s.inventory[k],0);
  while(step<maxSteps){
@@ -84,7 +92,7 @@ function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches
   // Expediciones: llenar la flota con la ruta que más aporta a las piezas necesarias.
   for(let i=0;i<4;i++){const v=[...g.VOYAGES].filter(canSail).sort((a,b)=>voyageScore(b)-voyageScore(a))[0];if(!v||!g.sail(v.id))break;act('expedicion');ms('primera-expedicion');ms('expedicion-'+v.id);}
   // Comercio, excavaciones, prospecciones de relictos y prospecciones MEC-04, sondeos.
-  for(const r of g.TRADE_ROUTES||[])if(g.tradeCanStart3300?.(r.id)){if(g.startTrade3300(r.id)){act('comercio');ms('primera-ruta-comercial');}break;}
+  for(const r of g.TRADE_ROUTES||[])if(g.tradeCanStart3300?.(m3?r:r.id)){if(g.startTrade3300(r.id)){act('comercio');ms('primera-ruta-comercial');}break;}
   if((s.museum.excavations||[]).length<(g.maxExcavations?.()||1)){const site=g.MUSEUM_DIG_SITES.find(d=>g.canStartExcavation(d.id));if(site&&g.startExcavation(site.id)){act('excavacion');ms('primera-excavacion');}}
   for(const j of [...(s.museum.excavations||[])])if(j.endAt<=h.now&&g.collectExcavation(j.id,h.now))act('excavacion-recogida');
   for(const r of g.MUSEUM_RELICTS)if(g.canStartRelictSurvey?.(r.id)){if(g.startRelictSurvey(r.id)){act('prospeccion-relicto');ms('primera-prospeccion-relicto');}break;}

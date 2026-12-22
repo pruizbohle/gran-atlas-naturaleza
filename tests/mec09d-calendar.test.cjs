@@ -45,11 +45,11 @@ test('MEC09D-K20e ausencia de 72 h: expediciones, excavaciones y comercio se liq
  const T=Date.UTC(2027,2,1,12),run=hours=>{const {h,g,s}=game(T,()=>0.99);let dig;Object.assign(s,{money:1e7,knowledge:1e7,prestige:100,helpers:1});s.upgrades.shipyard=1;visitAll(h); // BAL-02 B3: etapas visitadas.
   g.sail('coast');g.startExcavation('british_cliffs',T);dig=json(s.museum.excavations.at(-1));g.startTrade3300('coastal_trade');
   h.now=T+hours*HOUR;h.tick();for(let i=0;i<200&&s.autoPending?.length;i++)h.tick();
-  // La excavación termina en ausencia y espera su recogida manual, que se hace una sola vez.
-  const ready=s.museum.excavations.length===1&&dig.endAt<=h.now,c1=g.collectExcavation(dig.id,h.now,()=>0.5),c2=g.collectExcavation(dig.id,h.now+1,()=>0.5);
+  // La excavación ya está abonada al regresar. Ningún intento manual vuelve a pagar.
+  const ready=s.museum.excavations.length===0&&s.museum.excavationSettled[dig.id]&&dig.endAt<=h.now,c1=g.collectExcavation(dig.id,h.now,()=>0.5),c2=g.collectExcavation(dig.id,h.now+1,()=>0.5);
   return {s:json(s),k:s.knowledge,sight:Object.values(s.sightings).reduce((a,b)=>a+b,0),ready,c1,c2};};
  const r8=run(8),r72=run(72);
- for(const r of [r8,r72]){assert.equal(r.s.voyages.length,0,'expedición liquidada');assert.ok(r.ready&&r.c1&&!r.c2,'excavación terminada y recogida una sola vez');assert.equal(r.s.commerce.jobs.length,0,'ruta liquidada');assert.equal(r.s.commerce.history.length,1);}
+ for(const r of [r8,r72]){assert.equal(r.s.voyages.length,0,'expedición liquidada');assert.ok(r.ready&&!r.c1&&!r.c2,'excavación terminada y recogida una sola vez');assert.equal(r.s.commerce.jobs.length,0,'ruta liquidada');assert.equal(r.s.commerce.history.length,1);}
  assert.equal(r72.sight,r8.sight,'72 h procesan las mismas búsquedas automáticas que 8 h (tope histórico)');
 });
 

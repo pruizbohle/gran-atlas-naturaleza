@@ -2549,6 +2549,21 @@ function normalizeBal02(game){
  }
  const q=b.orders;
  if(!q||!Number.isSafeInteger(q.seq)||!Array.isArray(q.waiting)||!Array.isArray(q.active)||!Array.isArray(q.history)||!record(q.evidence))throw Error('Reservas B4 inválidas');
+ // La referencia a un mismo pedido nunca puede representar dos pagos.
+ const seen=new Set(q.history.map(j=>j.uid));
+ for(const [kind,list] of Object.entries(listsB4(game))){
+  if(!Array.isArray(list))continue;
+  for(const job of list){
+   const j=kind==='campaign'?job:job?.b4;
+   if(!j)continue;
+   if(seen.has(j.uid)||!Number.isSafeInteger(j.uid)||j.uid>q.seq||j.status!=='running'||j.settled||j.kind!==kind||!Number.isFinite(job.endAt))throw Error('Actividad B4 inválida');
+   seen.add(j.uid);
+  }
+ }
+ for(const j of q.waiting){
+  if(!j||seen.has(j.uid)||!Number.isSafeInteger(j.uid)||j.uid>q.seq||j.status!=='waiting'||j.settled||!(j.duration>0)||!Number.isFinite(j.reservedAt)||!record(j.cost)||!record(j.cost.items)||!['shipyard','excavations','caravan','surveys'].includes(j.facility))throw Error('Reserva B4 inválida');
+  seen.add(j.uid);
+ }
  b.log=b.log.slice(-50);
  return game;
 }
@@ -5510,7 +5525,7 @@ if(random()<amberChance){addInventory('fossil_amber',1);pushLog('Hallazgo raro: 
   // Extra cartography is fixed at departure; old voyages receive no retroactive draw.
   if(job.cartography?.version===2)creditChartB4(job.cartography.parts);
   if(job.cartography?.version===1)for(const [id,n]of Object.entries(job.cartography.parts||{})){
-   if(n===1&&CARTOGRAPHY3400.some(d=>d.sourceResearch&&d.piece===id&&d.routes.includes(job.type))){addInventory(id,1);pushLog('Documento cartográfico: '+ITEMS[id].name+'.');}
+   if(n===1&&CARTOGRAPHY3400.some(d=>d.sourceResearch&&d.piece===id&&d.legacyRoutes.includes(job.type))){addInventory(id,1);pushLog('Documento cartográfico: '+ITEMS[id].name+'.');}
   }
   if(job.b2&&ITEMS[job.b2]){addInventory(job.b2,1);pushLog('Hallazgo de estudio: '+ITEMS[job.b2].name+'.');}
   state.museum.voyagesCompleted=(state.museum.voyagesCompleted||0)+1;
@@ -8085,7 +8100,7 @@ function inventorySources3400(id){
  if(RECIPES[id])sources.push('Taller: '+Object.entries(RECIPES[id].requires).map(([k,n])=>ITEMS[k].name+' ×'+n).join(' · '));
  if(V316_ORIGINS[id])sources.push(V316_ORIGINS[id]);
  if(V316_LOOT_BASE.some(([i])=>i===id))sources.push('Botín común de las ocho expediciones (probabilidad variable)');
- for(const v of VOYAGES)if(v.sample===id||V316_LOOT_BY_ROUTE[v.id]?.some(([i])=>i===id))sources.push(v.name+(v.sample===id?' · muestra garantizada':' · botín posible'));
+ for(const v of VOYAGES)if(!id.endsWith('_map_piece')&&(v.sample===id||V316_LOOT_BY_ROUTE[v.id]?.some(([i])=>i===id)))sources.push(v.name+(v.sample===id?' · muestra garantizada':' · botín posible'));
  for(const r of TRADE_ROUTES)if(r.rewards[id])sources.push('Comercio: '+r.name+' · '+r.rewards[id]+' unidades por viaje');
  if(TRADE_MARKET[id])sources.push('Mercado: £'+TRADE_MARKET[id]+' por unidad');
  for(const b of TRADE_BARTERS)if(b.rewards[id])sources.push('Conversión de suministros: '+tradeMaterials3300(b.requires));
@@ -8253,8 +8268,8 @@ var uxRuntime3410={revision:0,lastCompass:null,lastStamp:null,sourceState:null};
 function uxSources3410(id){
  const out=[],market=TRADE_MARKET[id],shipyard=!!state.upgrades.shipyard;
  const routeSource=(v,label,extraResearch=null)=>{const prerequisite=extraResearch&&!state.purchases[extraResearch]?extraResearch:v.reqResearch&&!state.purchases[v.reqResearch]?v.reqResearch:(v.routeReq&&(state.upgrades.routeTier||0)<v.routeReq?'rutas_'+v.routeReq:null);const reachable=shipyard&&!prerequisite&&(!v.mapItem||state.inventory[v.mapItem]>0);out.push({type:'voyage',id:v.id,label,available:reachable&&state.prestige>=v.required,reachable,prestige:v.required,research:!shipyard?'astillero':prerequisite});};
- for(const v of VOYAGES)if(v.sample===id||V316_LOOT_BASE.some(([i])=>i===id)||V316_LOOT_BY_ROUTE[v.id]?.some(([i])=>i===id))routeSource(v,v.name+(v.sample===id?' · muestra garantizada':' · hallazgo posible'));
- const chart=CARTOGRAPHY3400.find(d=>d.piece===id&&d.sourceResearch);if(chart)for(const route of chart.routes)routeSource(VOYAGES.find(v=>v.id===route),'Prospección cartográfica · '+VOYAGES.find(v=>v.id===route).name,chart.sourceResearch);
+ for(const v of VOYAGES)if(!id.endsWith('_map_piece')&&(v.sample===id||V316_LOOT_BASE.some(([i])=>i===id)||V316_LOOT_BY_ROUTE[v.id]?.some(([i])=>i===id)))routeSource(v,v.name+(v.sample===id?' · muestra garantizada':' · hallazgo posible'));
+ const chart=CARTOGRAPHY3400.find(d=>d.piece===id);if(chart)for(const route of chart.routes)routeSource(VOYAGES.find(v=>v.id===route),'Prospección cartográfica · '+VOYAGES.find(v=>v.id===route).name,chart.sourceResearch);
  if(id==='fossil_amber'||['fossil_tooth','fossil_skull','brass_shard','old_ink','carved_wood'].includes(id))for(const v of VOYAGES)if(!out.some(q=>q.type==='voyage'&&q.id===v.id))routeSource(v,v.name+' · hallazgo adicional posible');
  const animals=Object.entries(SPECIES_DROPS).filter(([,item])=>item===id).map(([species])=>species);
  for(const r of REGIONS)if(regionAccessible(r)&&r.species.some(sp=>animals.includes(sp)))out.push({type:r.id===state.currentRegion?'field':'atlas',id:r.id,label:'Campo: '+r.name+' · Gabinete de especímenes',available:!!state.upgrades.specimenDrops,reachable:true,research:state.upgrades.specimenDrops?null:'gabinete_1'});
@@ -11157,6 +11172,14 @@ if(globalThis.AtlasMuseumCuration3380){
    const l=virgin(p)[0];const origin=l?l.origin:UNKNOWN;if(l){l.qty-=1;}p.lots=p.lots.filter(x=>x.qty>0);
    p.lots.push({id:newId(p),kind:'expuesta',qty:1,origin,from:l?.id||null,at:Number.isFinite(b)?b:Date.now(),activity:'expedición fotográfica',region:null,continents:[...(globalThis.AtlasMEC03Catalog?.voyageDestinations?.[job.type]?.continents||[])],voyage:job.type,jobId:job.id});
    reconcile(state);return true;}
+  if(event==='cancel'){
+   const lot=p.lots.find(l=>l.kind==='expuesta'&&l.jobId===a.id&&!Number.isFinite(l.settledAt));
+   if(lot){
+    if(b)Object.assign(lot,{kind:'virgen',jobId:null,activity:'reserva cancelada'});
+    else p.lots.splice(p.lots.indexOf(lot),1);
+   }
+   return true;
+  }
   if(event==='settle'){const job=a,res=b,l=p.lots.find(x=>x.kind==='expuesta'&&x.jobId===job.id);if(!l)return null;
    // Con imagen: la placa se reveló en el Campamento al volver. Sin imagen: queda expuesta (evidencia pendiente)
    // para el revelado del Taller, que usará la evidencia de ese mismo destino. Nunca dos imágenes por placa.
@@ -11939,7 +11962,7 @@ const oldCategoryB4=inventoryCategory3400;
 inventoryCategory3400=id=>CARTOGRAPHY3400.some(d=>d.piece===id)?'key':oldCategoryB4(id);
 for(const d of CARTOGRAPHY3400){
  const t=TABLE_B4[d.map];
- d.quantity=RECIPES[d.map].requires[d.piece]=t.cantidad;
+ d.legacyRoutes=d.routes;d.routes=t.rutas;d.quantity=RECIPES[d.map].requires[d.piece]=t.cantidad;
  ITEMS[d.piece].kind=t.tipo;
  V316_ORIGINS[d.piece]=t.rutas.map((id,i)=>VOYAGES.find(v=>v.id===id).name+' '+(i?t.secundaria*100:t.principal*100)+' %').join(' / ')+' cuando es el próximo continente. Anticipado 0,2 % desde la etapa anterior.';
  V316_ORIGINS[d.map]='Taller · 10 partes de '+d.continent;
@@ -11960,8 +11983,15 @@ function chartB4(route,attempts=1,roll=Math.random){
  const rate=(index>0?t.secundaria:t.principal)+(bonus&&state.purchases['n_cart_'+bonus]?t.investigacion:0);
  const give=m=>{if(eligibleB4(m))parts[m.piece]=(parts[m.piece]||0)+1;};
  for(let n=0;n<attempts;n++){
-  if(roll()<rate)give(d);
-  if(roll()<t.extra)give(ahead);
+  const draw=roll();
+  if(route){
+   if(draw<rate)give(d);
+   if(roll()<t.extra)give(ahead);
+  }else{
+   if(!eligibleB4(d)||(state.inventory[d.piece]||0)+(parts[d.piece]||0)>=t.max)break;
+   if(draw<rate)give(d);
+   else if(draw<rate+t.extra)give(ahead);
+  }
  }
  return parts;
 }
@@ -11979,9 +12009,10 @@ function campaignB4(mode,target,region=state.currentRegion){
  if(!state.upgrades.shipyard)missing.push('Astillero básico');
  if(!state.purchases[m.inv])missing.push(RESEARCH_NODES.find(n=>n.id===m.inv).name);
  if(visitStageB2()<BAL02_STAGES.indexOf(m.etapa))missing.push('Visitar '+m.etapa);
+ if(target==='cartografico'&&!eligibleB4(CARTOGRAPHY3400[nextB4()]))missing.push('Mapa pendiente');
  if(!state.regionsVisited[region])missing.push('Visitar '+r.name);
  if(target==='oceano'&&!r.habitats.some(x=>/costa|marin|oceano|arrecife|archipielago/.test(x)))missing.push('Región litoral');
- if(mode==='mod_gran'&&map&&[...bookB4().active,...bookB4().waiting].some(j=>j.mode===mode&&j.map===map))missing.push('Proyecto en curso');
+ if(target==='cartografico'&&[...bookB4().active,...bookB4().waiting].some(j=>j.target===target&&j.map===map))missing.push('Proyecto en curso');
  if(state.money<cost.money)missing.push('Libras');
  if(state.knowledge<cost.knowledge)missing.push('Conocimiento');
  for(const [id,n] of Object.entries(cost.items))if(!(state.inventory[id]>=n))missing.push(ITEMS[id].name);
@@ -12004,7 +12035,7 @@ function planB4(q){
   const item=pool[Math.floor(Math.random()*pool.length)];
   if(Math.random()<t.rareza[item.rarity])q.collectible=item.id;
  }
- const species=r.species.find(k=>state.published[k]&&!state.bStudies?.[k])||r.species.find(k=>state.discovered[k]);
+ const species=r.species.find(k=>state.published[k]&&(bookB4().evidence[k]||0)<t.tope)||r.species.find(k=>state.discovered[k]);
  if(species&&Math.random()<t.evidencia)q.evidence={species,n:Math.min(10,m.rolls)};
  if(Math.random()<(q.target==='paleo'?.12:m.extra_fosil||0))add('fossil_tooth');
  q.items=items;q.parts=chartB4(null,o.cart||0);
@@ -12026,7 +12057,8 @@ function payCampaignB4(j){
  if(j.collectible&&!globalThis.AtlasMEC03Actions.grant(j.collectible,1,'expediciones','expedicion',j.uid))return false;
  if(j.evidence){
   const {species,n}=j.evidence,b=bookB4().evidence;
-  b[species]=Math.min(TABLE_B4['Recompensas L3'].tope,(b[species]||0)+n);
+  const old=b[species]||0;
+  b[species]=Math.min(TABLE_B4['Recompensas L3'].tope,old+n);j.evidence.n=b[species]-old;
  }
  creditChartB4(j.parts);
  state.museum.voyagesCompleted=(state.museum.voyagesCompleted||0)+1;
@@ -12058,6 +12090,8 @@ function startB4(j,at){
 }
 function enqueueB4(j,now){
  const q=bookB4(),c=campCapacityB3(j.facility);
+ if(!Number.isFinite(now)||!Number.isFinite(j.duration)||j.duration<=0)throw Error('Fecha inválida');
+ now=Math.max(now,state.lastTick||0,...q.waiting.map(x=>x.reservedAt));
  Object.assign(j,{uid:++q.seq,reservedAt:now,settled:false,status:'waiting'});
  if(runningB4(j.facility).length<c.simultaneous)startB4(j,now);
  else{
@@ -12091,14 +12125,17 @@ function fillB4(f,at){
  }
 }
 function cancelB4(uid,confirmed=false){
+ drainB4();
  const q=bookB4(),wait=q.waiting.find(j=>j.uid===uid),row=runningB4().find(x=>x.meta?.uid===uid);
  const j=wait||row?.meta,now=Math.max(Date.now(),state.lastTick||0);
- if(!j||!wait&&(!confirmed||row.job.endAt<=now))return false;
+ if(now>Date.now()||!j||!wait&&(!confirmed||row.job.endAt<=now))return false;
  return tradeTransaction3300(()=>{
   const ratio=wait?1:Math.min(1,(row.job.endAt-now)/j.duration);
   const list=wait?q.waiting:listsB4()[j.kind];
   list.splice(list.indexOf(wait||row.job),1);
-  state.money+=Math.floor(j.cost.money*ratio);state.knowledge+=Math.floor(j.cost.knowledge*ratio);
+  // Devolver el saldo reservado no es un ingreso MEC-01.
+  state.money+=j.cost.money*ratio;state.knowledge+=j.cost.knowledge*ratio;
+  if(j.kind==='voyage'&&j.cost.items.placa_daguerrotipo)platesMEC09B('cancel',j.payload||row.job,ratio===1);
   for(const [id,n] of Object.entries(j.cost.items))state.inventory[id]=(state.inventory[id]||0)+Math.floor(n*ratio);
   fillB4(j.facility,now);
   return true;
@@ -12135,7 +12172,7 @@ function settleB4({kind,job,meta},now){
  if(meta){
   const items=Object.fromEntries(Object.entries(state.inventory).flatMap(([id,n])=>n>(inv[id]||0)?[[id,n-(inv[id]||0)]]:[]));
   book.history.push({uid:meta.uid,kind,mode:meta.mode,label:meta.label,facility:meta.facility,cost:meta.cost,
-   startedAt:job.startedAt,endAt:at,paidAt:now,status:'complete',settled:true,money:state.money-money,knowledge:state.knowledge-k,items});
+   startedAt:job.startedAt,endAt:at,paidAt:now,status:'complete',settled:true,evidence:meta.evidence,money:state.money-money,knowledge:state.knowledge-k,items});
   book.history=book.history.slice(-40);
  }
  fillB4(facilitiesB4[kind],at);
@@ -12190,7 +12227,7 @@ function rosterB4(f){
   }
   html+='</details>';
  }
- if(history.length)html+='<details><summary>Informes · recompensas abonadas</summary>'+history.map(j=>line(j,developmentDate3280(j.endAt)+' · £'+fmt(j.money)+' · '+fmt(j.knowledge)+' K<br>'+materials(j.items))).join('')+'</details>';
+ if(history.length)html+='<details><summary>Informes · recompensas abonadas</summary>'+history.map(j=>line(j,developmentDate3280(j.endAt)+' · £'+fmt(j.money)+' · '+fmt(j.knowledge)+' K<br>'+materials(j.items)+(j.evidence?.n?' · Evidencia de '+esc(SPECIES[j.evidence.species].name)+' ×'+j.evidence.n:''))).join('')+'</details>';
  return html+'</section>';
 }
 document.addEventListener('click',e=>{
@@ -12199,7 +12236,7 @@ document.addEventListener('click',e=>{
  const id=Number(el.dataset.b4Cancel);
  if(el.dataset.b4Start)reserveCampaignB4(...el.dataset.b4Start.split(' '));
  else if(bookB4().waiting.some(j=>j.uid===id))cancelB4(id);
- else if(window.confirm('¿Abandonar? Se devuelve la parte del coste correspondiente al tiempo pendiente, redondeada hacia abajo.'))cancelB4(id,true);
+ else if(window.confirm('¿Abandonar? Se devuelve la parte del coste correspondiente al tiempo pendiente, con materiales redondeados hacia abajo.'))cancelB4(id,true);
  render();
 });
 

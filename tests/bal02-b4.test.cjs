@@ -71,3 +71,48 @@ for(const hours of [.25,8,12,24,120])test('Ausencia '+hours+' h · campañas y C
  const again=H.play({...h.store},H.T+hours*hour);again.g.tick();
  assert.equal(again.g.state.bal02.orders.history.length,[8,11,12,24].filter(n=>n<=hours).length);
 });
+test('P4-1 y P4-4 · la ruta Norte conserva una carta antigua de Oceanía y no recibe M3 retroactiva',()=>{
+ const h=H.play(),s=h.g.state;
+ s.voyages=[{type:'north',id:8,startedAt:H.T-100,endAt:H.T+100,cartography:{version:1,parts:{oceania_map_piece:1}}}];
+ h.g.persist();const raw=JSON.parse(h.store.gran_atlas_v05);
+ delete raw.bal02.applied.b4;delete raw.bal02.orders;
+ const r=H.play({gran_atlas_v05:JSON.stringify(raw)},H.T+hour);
+ assert.equal(r.g.state.money,s.money);
+ r.g.tick();r.g.tick();
+ assert.equal(r.g.state.inventory.oceania_map_piece,1);
+ assert.equal(r.g.state.voyageHistory.length,1);
+ assert.equal(r.g.state.voyageHistory[0].money,150);
+});
+test('M3 · campañas con bandas disjuntas y máximo de una pieza por tirada',()=>{
+ const h=H.play();H.visit(h,1);
+ assert.equal(h.x.chartB4(null,3,()=>0).asia_map_piece,3);
+ assert.equal(h.x.chartB4(null,3,()=>.351).africa_map_piece,3);
+ assert.equal(Object.keys(h.x.chartB4(null,3,()=>.353)).length,0);
+});
+test('Q0 · rollback de reserva, pago reproducible y cancelación sin inflar el libro',()=>{
+ const h=rich(),b=h.x.AtlasB4,s=h.g.state,write=h.localStorage.setItem;
+ const total=s.moneyLedger.total;
+ h.localStorage.setItem=()=>{throw Error('QuotaExceededError')};
+ assert.equal(b.reserve('mod_intermedia','flora'),false);
+ assert.equal(s.inventory.parchment_scrap,100);assert.equal(s.bal02.orders.active.length,0);
+ h.localStorage.setItem=write;
+ assert.ok(b.reserve('mod_intermedia','flora'));assert.ok(b.cancel(1,true));
+ assert.equal(s.moneyLedger.total,total);
+ assert.ok(h.g.sail('coast'));assert.ok(b.reserve('mod_nocturna','conducta'));
+ const replay=dice=>{const r=H.play({...h.store},H.T+24*hour);r.dice.v=dice;r.g.tick();return JSON.stringify(r.g.state.bal02.orders.history);};
+ assert.equal(replay(.01),replay(.99));
+});
+test('Q0 · tiempos reales de Campo 8/10/12 h y pasos de 750/1500/2500 ms al recargar',()=>{
+ for(const [tier,hours] of [[0,8],[1,10],[3,12]]){
+  const h=H.play(),s=h.g.state;
+  if(tier)s.purchases['n_auxiliar_'+tier]=1;
+  s.helpers=1;s.upgrades.autoTier=4;
+  h.now+=48*hour;h.g.tick();
+  assert.ok(s.autoPending.length);
+  const segment=s.autoPending[0];
+  assert.equal(segment.end,h.now);
+  assert.ok(segment.at>=h.now-hours*hour&&segment.at<h.now-(hours-1)*hour);
+  s.autoPending=[750,1500,2500].map((interval,i)=>({...segment,interval,at:H.T+i*13*hour,end:H.T+(i*13+12)*hour}));
+  h.g.persist();const r=H.play({...h.store},h.now);assert.equal(r.g.state.autoPending.length,3);
+ }
+});

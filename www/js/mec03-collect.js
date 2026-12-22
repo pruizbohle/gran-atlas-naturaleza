@@ -70,7 +70,22 @@ function create(catalog,options={}){
  }
  const has=(list,x)=>Array.isArray(list)&&list.includes(x);
  // MEC-04: habitats acota el bioma de la búsqueda (manual: el seleccionado; automática: todos los de la región).
- const ambient=(region,habitats)=>!region?[]:ids.filter(id=>{const s=P[id].sources.campo,hs=(habitats||region.habitats).filter(h=>has(region.habitats,h));return s&&has(s.continents,region.continent)&&s.biomes.some(b=>hs.includes(b));});
+ // Una ausencia puede repetir miles de veces la misma selección. El catálogo
+ // es constante durante esta instancia. Las tiradas siguen siendo independientes.
+ let lastKey,lastPool;
+ const ambient=(region,habitats)=>{
+  if(!region)return [];
+  const hs=(habitats||region.habitats).filter(h=>has(region.habitats,h));
+  const key=JSON.stringify([region.continent,hs]);
+  if(key!==lastKey){
+   lastPool=ids.filter(id=>{
+    const s=P[id].sources.campo;
+    return s&&has(s.continents,region.continent)&&s.biomes.some(b=>hs.includes(b));
+   });
+   lastKey=key;
+  }
+  return lastPool.slice();
+ };
  const regional=region=>!region?[]:ids.filter(id=>{const p=P[id],s=p.sources.prospecciones,c=p.sources.campo;
   return (s&&s.types.includes('regional')&&has(s.continents,region.continent)&&(s.biomes||[]).some(b=>has(region.habitats,b)))||(c&&has(c.continents,region.continent)&&c.biomes.some(b=>has(region.habitats,b)));});
  const geological=(region,type)=>!region?[]:ids.filter(id=>{const s=P[id].sources.prospecciones;

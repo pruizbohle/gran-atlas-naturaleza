@@ -165,7 +165,8 @@ for (const hours of [8, 72]) {
   assert.equal(recovered.s.commerce.jobs.length, 0);
   assert.equal(recovered.s.museum.voyagesCompleted, 1);
   assert.equal(recovered.s.commerce.history.filter(row => row.id === trade.id).length, 1);
-  assert.ok(recovered.g.collectExcavation(excavation.id, now, () => 0));
+  assert.equal(recovered.s.museum.excavationHistory.filter(row => row.jobId === excavation.id).length, 1);
+  assert.equal(recovered.g.collectExcavation(excavation.id, now, () => 0), false);
   const paid = copy(recovered.s.inventory);
   const restart = game({now, store: {...recovered.h.store}});
   restart.h.now = START - HOUR;

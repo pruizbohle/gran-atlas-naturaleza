@@ -54,7 +54,17 @@ test('MEC09D-C1 normalizeMEC01 es idempotente y su cadena completa (MEC-01…MEC
   const strip=s=>{const d=json(s);delete d.log;delete d.lastTick;delete d.lastSave;delete d.savedAt;return d;};
   const a=strip(now.g.state),b=strip(before.g.state);
   b.equipment={torso:null,...b.equipment}; // UX-01F añade la ranura vacía al esquema anterior.
-  assert.deepEqual(a,b,f);
+  // El motor de referencia no conoce las equivalencias B2 ni el registro aditivo.
+  // Se predicen desde la partida antigua, sin tomar compras de la salida del motor.
+  const grants=[],give=id=>{if(!b.purchases[id]){b.purchases[id]=1;grants.push(id);}};
+  if(Object.keys(b.discovered).length)give('fondos_x1');
+  if(b.upgrades.autoTier===3)give('metodo_4');
+  if(b.upgrades.autoTier>=4){give('metodo_5');give('metodo_6');}
+  for(let i=0;i<4;i++)if(b.helpers>=4+2*i)give('n_auxiliar_'+i);
+  assert.deepEqual(a.bal02.equivalent,grants,f);
+  assert.equal(a.bal02.schema,1);
+  assert.deepEqual(a.bal02.orders,{seq:0,active:[],waiting:[],history:[],evidence:{}});
+  assert.deepEqual(a,{...b,bal02:a.bal02},f);
   // Idempotencia: normalizar de nuevo no cambia nada.
   now.t.normalizeMEC01(now.g.state);const again=strip(now.g.state);assert.deepEqual(again,a,f+' idempotencia');
  }

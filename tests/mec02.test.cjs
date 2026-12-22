@@ -85,7 +85,7 @@ test('MEC-02 · capacidades: expediciones, rutas, excavaciones y prospecciones',
  assert.equal(g.maxVoyages(),2);s.upgrades.fleet=1;assert.equal(g.maxVoyages(),3);
  up(h,'shipyard',2);assert.equal(g.maxVoyages(),4);up(h,'shipyard',4);assert.equal(g.maxVoyages(),5);
  for(let i=0;i<5;i++)assert.equal(g.sail('coast'),true,'zarpa '+(i+1));
- assert.equal(g.sail('coast'),false,'la sexta no cabe');assert.equal(s.voyages.length,5);
+ assert.ok(g.sail('coast'));assert.ok(g.sail('coast'));assert.equal(g.sail('coast'),false,'no hay más espera');assert.equal(s.bal02.orders.waiting.length,2);assert.equal(s.voyages.length,5);
  // Caravana: 1 ruta en nivel I; 2 en II; se comprueba con salidas reales.
  assert.equal(g.startTrade3300('coastal_trade'),true);assert.equal(g.startTrade3300('coastal_trade'),false);
  up(h,'caravan',2);assert.equal(g.startTrade3300('coastal_trade'),true);assert.equal(s.commerce.jobs.length,2);
@@ -206,7 +206,7 @@ test('MEC-02 · partidas antiguas: nivel I con derechos adquiridos y trabajos in
  const over=JSON.parse(JSON.stringify(old));over.upgrades.fleet=0;over.upgrades.excavationTier=0;
  const o=game({store:{[KEY]:JSON.stringify(over)}});assert.equal(o.g.maxVoyages(),2);assert.equal(o.g.state.voyages.length,3);
  o.now=T0+200e3;o.tick();assert.equal(o.g.state.voyages.length,0,'las tres expediciones se liquidan');
- assert.equal(o.g.collectExcavation(1),true);
+ assert.ok(o.g.state.museum.excavationSettled[1]);assert.equal(o.g.collectExcavation(1),false);
  // La partida de MEC-01 (5.6.1) mantiene libro y registro.
  assert.ok(s.moneyLedger&&s.collectionRegistry);
 });

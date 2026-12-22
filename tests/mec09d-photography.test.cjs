@@ -82,6 +82,9 @@ for (const [roll, destination] of [[0.99, 'taller'], [0, 'campamento']]) {
   assert.equal(plates.exposed(), 0);
   assert.equal(workshop.studyCheck(STUDY).ok, false);
 
+  // B4 conserva el sorteo al reservar. Semillas de prueba para ambos resultados.
+  job.b4.seed=(destination==='taller'?8:7)/4294967296;
+  assert.ok(g.persist());
   const returned = open({now: job.endAt + 12 * 3600e3, store: {...h.store}, roll});
   returned.h.tick();
   assert.equal(returned.s.voyages.length, 0);
