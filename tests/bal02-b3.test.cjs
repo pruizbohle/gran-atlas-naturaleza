@@ -85,13 +85,13 @@ test('BAL-02 B3: capacidades simultáneas y configuración Q0 por nivel',()=>{
  for(const [id,row] of Object.entries(expected))row.forEach((n,i)=>{
   s.camp.levels[id]=i+1;const c=b.campCapacityB3(id);
   assert.equal(c.simultaneous,n,id+(i+1));assert.equal(c.queue.total,[0,0,1,2,3][i]);
-  assert.deepEqual(json(c.queue),{base:0,progression:[0,0,1,2,3][i],entitlement:0,total:[0,0,1,2,3][i],max:5,operative:false});
+  assert.deepEqual(json(c.queue),{base:0,progression:[0,0,1,2,3][i],entitlement:0,total:[0,0,1,2,3][i],max:4,operative:false});
   if(id!=='caravan')assert.equal(c.simultaneous,({shipyard:b.maxVoyages,excavations:b.maxExcavations,surveys:b.maxRelictSurveys})[id](),id);
  });
  s.upgrades.fleet=1;s.upgrades.excavationTier=1;s.upgrades.relictSurveyTier=1;
  for(const id of ['shipyard','excavations','surveys'])assert.equal(b.campCapacityB3(id).research,1,id);
  assert.equal(C.queueCapacity(s,'workshop'),null);assert.equal(b.campCapacityB3('workshop').simultaneous,null);
- // Una plaza de espera prevista no permite una actividad más.
+ // Una plaza pendiente admite una reserva sin ampliar el número en marcha.
  s.camp.levels.caravan=3;s.commerce.jobs=[{id:1},{id:2}];rich(h);visit(h,6);
- assert.equal(b.tradeCanStart3300(b.TRADE_ROUTES[0]),false);
+ assert.equal(b.tradeCanStart3300(b.TRADE_ROUTES[0]),true);
 });

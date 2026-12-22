@@ -129,6 +129,8 @@ for(let i=1;i<=3;i++)P['grupos_'+i]=['Especies por búsqueda manual',h=>rolls(h,
 for(let i=1;i<=2;i++)P['censo_campo_'+i]=['Censo manual',h=>h.b.researchCensusCount('manual')];
 for(const [key,classes] of [['masto',['Mammalia']],['ornito',['Aves']],['herpeto',['Reptilia','Amphibia']],['ictio',['Actinopterygii','Chondrichthyes']]])
  for(let i=1;i<=2;i++)P[key+'_'+i]=['Peso de especie rara',h=>+h.b.researchRarityWeight(classSample(h.b,classes)).toFixed(4)];
+for(const [id,mode] of Object.entries({d4_campanas:'mod_intermedia',d4_largo:'mod_largo',d4_gran:'mod_gran',n_logistica_1:'mod_extendida'}))P[id]=['Habilita campaña',h=>!h.x.AtlasB4.quote(mode,Object.keys(h.x.TABLE_B4[mode].obj)[0]).missing.includes(h.b.RESEARCH_NODES.find(n=>n.id===id).name)];
+for(const [i,key] of ['as','af',null,'sa','oc','po'].entries())if(key)P['n_cart_'+key]=['Tirada dirigida',h=>Object.keys(h.x.chartB4(null,1,()=>.36)).length];
 function run(id){
  const h=play(),b=h.b,s=b.state,node=b.RESEARCH_NODES.find(n=>n.id===id);
  const result={id,name:node.name,branch:node.branch,stage:b.researchStageB2(node),money:node.money,knowledge:node.knowledge,
