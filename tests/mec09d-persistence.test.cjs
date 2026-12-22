@@ -3,13 +3,14 @@
 // Informe: docs/mec09d/auditoria-guardado-transacciones.md
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {make}=require('./helpers/mec01-game.cjs'),{harness}=require('./helpers/live-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs'); // BAL-02 B3: etapas visitadas.
 const KEY='gran_atlas_v05';
 const FN='publishMonograph,requestGrant,exchangeNotes,craftTome,buyNode,craftItem,startTrade3300,settleTrade3300,claimScientificMission'.split(',');
 const APP=fs.readFileSync('www/js/app.js','utf8').replace(/\n\}\)\(\);\s*$/,'\nwindow.__p={'+FN.map(n=>n+':(...a)=>typeof '+n+'==="function"?'+n+'(...a):undefined').join(',')+'};\n})();');
 // Se excluyen el registro de texto, la marca del ciclo y el identificador aleatorio de cada partida.
 const strip=x=>{const d=typeof x==='string'?JSON.parse(x):JSON.parse(JSON.stringify(x));delete d.log;delete d.lastTick;const walk=o=>{if(o&&typeof o==='object')for(const k of Object.keys(o)){if(k==='collectionId')delete o[k];else walk(o[k]);}};walk(d);return d;};
 function rich(){
- const h=make({full:true,headless:true,app:APP}),g=h.g,s=g.state,id=Object.keys(g.SPECIES)[0];
+ const h=make({full:true,headless:true,app:APP}),g=h.g,s=g.state,id=Object.keys(g.SPECIES)[0];visitAll(h);
  Object.assign(s,{money:1e6,knowledge:1e6,prestige:50,lastGrant:0});s.discovered[id]=true;s.sightings[id]=500;s.stages[id]=5;
  const real=h.localStorage.setItem;let writes=0,failing=false;
  h.localStorage.setItem=function(k,v){if(failing)throw new Error('QuotaExceededError');if(k===KEY)writes++;return real.call(this,k,v);};

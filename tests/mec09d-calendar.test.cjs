@@ -3,6 +3,7 @@
 // Informe: docs/mec09d/encargos-calendario.md.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),cp=require('node:child_process'),vm=require('node:vm');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs');
 const HOUR=3600e3,DAY=24*HOUR,json=x=>JSON.parse(JSON.stringify(x));
 const mod=(f,n)=>{const c={};c.globalThis=c;vm.runInNewContext(fs.readFileSync(f,'utf8'),c);return c[n];};
 const X8=mod('www/js/mec08-recognition.js','AtlasMEC08'),X3=mod('www/js/mec03-collect.js','AtlasMEC03');
@@ -41,7 +42,7 @@ test('MEC09D-K20d encargo de evento: se acepta dentro de su edición, caduca al 
 });
 
 test('MEC09D-K20e ausencia de 72 h: expediciones, excavaciones y comercio se liquidan una vez y sin tope; las búsquedas automáticas sí tienen el tope histórico de 8 h',()=>{
- const T=Date.UTC(2027,2,1,12),run=hours=>{const {h,g,s}=game(T,()=>0.99);let dig;Object.assign(s,{money:1e7,knowledge:1e7,prestige:100,helpers:1});s.upgrades.shipyard=1;
+ const T=Date.UTC(2027,2,1,12),run=hours=>{const {h,g,s}=game(T,()=>0.99);let dig;Object.assign(s,{money:1e7,knowledge:1e7,prestige:100,helpers:1});s.upgrades.shipyard=1;visitAll(h); // BAL-02 B3: etapas visitadas.
   g.sail('coast');g.startExcavation('british_cliffs',T);dig=json(s.museum.excavations.at(-1));g.startTrade3300('coastal_trade');
   h.now=T+hours*HOUR;h.tick();for(let i=0;i<200&&s.autoPending?.length;i++)h.tick();
   // La excavación termina en ausencia y espera su recogida manual, que se hace una sola vez.

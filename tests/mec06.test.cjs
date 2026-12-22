@@ -3,6 +3,7 @@
 // y correcciones de MEC-05. Pruebas funcionales sobre los motores reales (sección 22 del encargo).
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs');
 const audit=require('./helpers/mec04-audit.cjs');
 const KEY='gran_atlas_v05',T0=1790000000000,H=3600e3;
 const J=x=>x===undefined?x:JSON.parse(JSON.stringify(x)),deq=(a,b,m)=>assert.deepEqual(J(a),J(b),m);
@@ -14,7 +15,7 @@ const X6=h=>h.x.AtlasMEC06,A6=h=>h.x.AtlasMEC06Actions,A5=h=>h.x.AtlasMEC05Actio
 const failWrites=h=>{const ls=h.localStorage,set=ls.setItem;ls.setItem=()=>{throw new Error('QuotaExceededError');};return ()=>{ls.setItem=set;};};
 const RAW=['brass_shard','polished_lens','carved_wood','map_fragment','parchment_scrap','old_ink','river_pebble','ancient_coin'];
 function rich(h,workshop=5){const s=h.g.state;Object.assign(s,{money:1e8,knowledge:1e8,prestige:600});s.upgrades.shipyard=1;s.purchases.astillero=1;s.society.rank=20;
- for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
+ for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;visitAll(h);while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
 const build=(h,...ids)=>{for(const id of ids)assert.ok(A6(h).buildArtifact(id),'fabrica '+id);};
 const ledger=(s,k)=>s.moneyLedger.bySource[k]||0;
 const BETA=['microscopio_compuesto','telescopio_astronomico','globo_celeste','esfera_armilar','planetario_orrery','automata_ave','automata_escribiente','estereoscopio_espejos','camara_daguerrotipos','linterna_magica','camara_oscura','maquina_electrostatica','pila_volta','galvanometro','induccion_farad'];
@@ -166,7 +167,7 @@ test('MEC-06 · 9, 10, 11 y 12. niveles del Taller, recetas históricas, lotes y
  for(const [id,r] of Object.entries(plain.g.RECIPES)){if(X.COMPONENTS[id])continue;deq(g.RECIPES[id].requires,r.requires,id);assert.equal(Number(g.RECIPES[id].minWorkshop||1),Number(r.minWorkshop||1),id);}
  for(const c of new Set(Object.values(g.CONTINENT_RESEARCH3300)))for(const it of g.craftedRequirements3300(c)||[])assert.ok(!(g.RECIPES[it]?.minWorkshop>1),it+' sin nivel nuevo');
  // Lotes: ×5 en el Taller III.
- while(Cm(h).level(s,'workshop')<3)Cm(h).upgrade(s,'workshop');const b0=s.inventory.brass_shard;
+ visitAll(h);while(Cm(h).level(s,'workshop')<3)Cm(h).upgrade(s,'workshop');const b0=s.inventory.brass_shard;
  assert.equal(h.x.AtlasCampMEC02Actions.craft('engranaje',5),5);assert.equal(s.inventory.engranaje,5);assert.equal(s.inventory.brass_shard,b0-10);
  s.inventory.brass_shard=3;assert.equal(h.x.AtlasCampMEC02Actions.craft('engranaje',5),0);assert.equal(s.inventory.engranaje,5,'nada parcial');s.inventory.brass_shard=200;s.inventory.engranaje=0;
  // Subcomponentes: en el III no, en el IV sí (cadena completa en una transacción).

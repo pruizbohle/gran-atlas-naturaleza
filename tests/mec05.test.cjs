@@ -4,6 +4,7 @@
 // sobre los motores, no solo sobre textos o propiedades.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs');
 const audit=require('./helpers/mec04-audit.cjs');
 const KEY='gran_atlas_v05',T0=1790000000000,H=3600e3;
 const J=x=>x===undefined?x:JSON.parse(JSON.stringify(x)),deq=(a,b,m)=>assert.deepEqual(J(a),J(b),m);
@@ -175,9 +176,9 @@ test('MEC-05 · 11. los beneficios actúan en sus motores',()=>{
  assert.equal(got.length,1);assert.equal(P[got[0]].cabinet,'Botánica');
  a.rng.queue.push(base/2,0.5);assert.equal(a.g.mec03AmbientFinds({manual:true,regionId:'HX-01-09',habitats:['bosque']}).length,1,'la tasa base no cambia');
  // b) Prospección geológica: más probabilidad por tirada y conocimiento extra (Historia natural).
- const b=game(),bs=rich(b);wing(b,3);bs.society.rank=20;while(Cm(b).level(bs,'surveys')<3)Cm(b).upgrade(bs,'surveys');
+ const b=game(),bs=rich(b);wing(b,3);bs.society.rank=20;visitAll(b);while(Cm(b).level(bs,'surveys')<3)Cm(b).upgrade(bs,'surveys');
  const region=b.g.REGIONS.find(r=>A3(b).canProspect('geologica',r.id));
- const run=(museum)=>{const h=game(),s=rich(h);wing(h,3);s.society.rank=20;while(Cm(h).level(s,'surveys')<3)Cm(h).upgrade(s,'surveys');
+ const run=(museum)=>{const h=game(),s=rich(h);wing(h,3);s.society.rank=20;visitAll(h);while(Cm(h).level(s,'surveys')<3)Cm(h).upgrade(s,'surveys');
   if(museum){expose(h,piecesOf(h,'Geología',4));expose(h,piecesOf(h,'Historia natural y exploración',4));}
   assert.ok(A3(h).startProspection('geologica',region.id,h.now));const job=A3(h).prospections().jobs.at(-1);
   const t=h.x.AtlasMEC03.PROSPECTIONS.geologica,k0=s.knowledge;
@@ -188,7 +189,7 @@ test('MEC-05 · 11. los beneficios actúan en sus motores',()=>{
  assert.ok(r1.k>r0.k,'conocimiento extra por Historia natural y exploración');
  assert.ok(r1.job.mec.museum.values['prospeccion:geologica']>0);
  // c) Comercio: descuento real en compras de piezas de Historia.
- const c=game(),cs=rich(c);wing(c,3);cs.society.rank=20;while(Cm(c).level(cs,'caravan')<5)Cm(c).upgrade(cs,'caravan');
+ const c=game(),cs=rich(c);wing(c,3);cs.society.rank=20;visitAll(c);while(Cm(c).level(cs,'caravan')<5)Cm(c).upgrade(cs,'caravan');
  let offer=null;for(let d=0;d<200&&!offer;d++){c.now=T0+d*24*H;offer=A3(c).market(c.now).offers.find(o=>o.kind==='compra'&&!o.done&&K(c).pieces[o.piece].cabinet==='Historia'&&o.tier!=='extra');}
  assert.ok(offer);const full=A3(c).offerPlan(offer).money;assert.equal(full,offer.price);
  expose(c,piecesOf(c,'Historia',8,p=>p.id!==offer.piece));
@@ -309,7 +310,7 @@ test('MEC-05 · 18. ingresos offline equivalentes y sin pagos repetidos',()=>{
 });
 
 test('MEC-05 · 19. las actividades temporizadas fijan las bonificaciones al iniciar',()=>{
- const h=game(),s=rich(h);wing(h,3);s.society.rank=20;while(Cm(h).level(s,'surveys')<3)Cm(h).upgrade(s,'surveys');
+ const h=game(),s=rich(h);wing(h,3);s.society.rank=20;visitAll(h);while(Cm(h).level(s,'surveys')<3)Cm(h).upgrade(s,'surveys');
  const geo=piecesOf(h,'Geología',4);expose(h,geo);
  const region=h.g.REGIONS.find(r=>A3(h).canProspect('geologica',r.id));
  assert.ok(A3(h).startProspection('geologica',region.id,h.now));const job=A3(h).prospections().jobs.at(-1);
@@ -339,7 +340,7 @@ test('MEC-05 · 20. fallos de guardado al ampliar el Museo',()=>{
 });
 
 test('MEC-05 · 21. exportación e importación reconstruyen las bonificaciones',()=>{
- const h=game(),s=rich(h);wing(h,4);s.society.rank=12;while(Cm(h).level(s,'surveys')<3)Cm(h).upgrade(s,'surveys');
+ const h=game(),s=rich(h);wing(h,4);s.society.rank=12;visitAll(h);while(Cm(h).level(s,'surveys')<3)Cm(h).upgrade(s,'surveys');
  expose(h,piecesOf(h,'Botánica',6));expose(h,piecesOf(h,'Geología',5));
  const region=h.g.REGIONS.find(r=>A3(h).canProspect('geologica',r.id));A3(h).startProspection('geologica',region.id,h.now);
  const model=J(A5(h).model().activities),data=J(h.window.AtlasSaveBridge.getSaveData());

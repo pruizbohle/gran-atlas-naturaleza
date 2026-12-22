@@ -3,6 +3,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const {make} = require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs'); // BAL-02 B3: etapas visitadas.
 
 const PLATE = 'placa_daguerrotipo';
 const CAMERA = 'camara_daguerrotipos';
@@ -23,6 +24,7 @@ function ready() {
  Object.assign(s, {money: 1e7, knowledge: 1e7, prestige: 600});
  s.upgrades.shipyard = 1;
  s.society.rank = 20;
+ visitAll(h, ['Asia']); // Asia sigue sin visitar: la usa la prueba de placas.
  const camp = h.x.AtlasCampMEC02;
  while (camp.level(s, 'workshop') < 4) assert.ok(camp.upgrade(s, 'workshop').ok);
  for (const item of ['polished_lens', 'carved_wood', 'brass_shard', 'parchment_scrap', 'old_ink']) s.inventory[item] = 20;

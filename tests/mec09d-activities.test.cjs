@@ -5,9 +5,10 @@
 // mapa, coleccionables) y persistencia con el trabajo a medias. Informe: docs/mec09d/actividades.md.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs'); // BAL-02 B3: etapas visitadas.
 const MAPS=['africa_map','asia_map','north_america_map','south_america_map','oceania_map','polar_map','world_map'];
 const T0=Date.UTC(2027,2,1,12);
-function game(store){const h=make({full:true,headless:true,now:T0,...(store?{store}:{})});h.window.confirm=()=>true;return {h,g:h.g,s:h.g.state};}
+function game(store){const h=make({full:true,headless:true,now:T0,...(store?{store}:{})});h.window.confirm=()=>true;if(!store)visitAll(h);return {h,g:h.g,s:h.g.state};}
 const json=x=>JSON.parse(JSON.stringify(x));
 const base=game(),VOY=json(base.g.VOYAGES),ROUTES=json(base.g.TRADE_ROUTES),SITES=json(base.g.MUSEUM_DIG_SITES);
 

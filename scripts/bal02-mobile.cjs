@@ -45,6 +45,11 @@ async function check(){
    await p.locator('.er28-root').first().waitFor();
    assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    if(process.env.SHOT)await p.screenshot({path:process.env.SHOT+'-'+width+'.png'});
+   // BAL-02 B3: el Campamento abre y la infraestructura (capacidades) cabe en pantalla.
+   await go('[data-action="mec02-infra-tab"]');
+   await p.locator('.mec02-infrastructure').first().waitFor();
+   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   if(process.env.SHOT){await p.locator('.mec02-infrastructure .infra-benefit').first().scrollIntoViewIfNeeded();await p.screenshot({path:process.env.SHOT+'-camp-'+width+'.png'});}
    await p.reload();
    const back=await read();
    assert.equal(back.bal02.paid['atlas-1'],2);

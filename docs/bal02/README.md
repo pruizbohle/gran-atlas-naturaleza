@@ -1,4 +1,6 @@
-# BAL-02 · Integración hasta B1
+# BAL-02 · Integración hasta B3
+
+Informes posteriores a B1: [B2 · Investigaciones](B2.md), [matriz de las 97](B2-matriz.md) y [B3 · Instalaciones y capacidades](B3.md). Lo que sigue describe B0 y B1.
 
 El propietario aceptó el cierre de BAL-01 con las reservas de [E.10](https://github.com/pruizbohle/gran-atlas-naturaleza/tree/bb658853/docs/bal01e10). Se ejecutaron los dos primeros bloques del [plan de Claudio](https://github.com/pruizbohle/gran-atlas-naturaleza/blob/0345b1c1/docs/bal02-pre/07-orden-implementacion-checkpoints.md). Se partió directamente de UX-02 6af842b49f48068e3062a571d40c354d87a2e24f. Las ramas de diseño y experimentación se consultaron como referencias. La aplicación sigue siendo la beta 5.7.0 y el cambio de caché identifica el contenido de cada bloque.
 

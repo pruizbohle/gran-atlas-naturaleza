@@ -6,10 +6,11 @@
 // Complementa relictos-v50 (umbrales de producción, trabajo sin conexión, migraciones).
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs'); // BAL-02 B3: etapas visitadas.
 const FN='addRelictLead,relictLeadCount,searchRelictInField,museumRelictOwned,museumRelict3270,startRelictSurvey,collectRelictSurvey,canStartRelictSurvey,persist'.split(',');
 const APP=fs.readFileSync('www/js/app.js','utf8').replace(/\n\}\)\(\);\s*$/,'\nwindow.__r={'+FN.map(n=>n+':(...a)=>'+n+'(...a)').join(',')+',RATES:RELICT_DISCOVERY_RATES};\n})();');
 const KEY='gran_atlas_v05';
-const game=(store)=>{const h=make({full:true,headless:true,app:APP,...(store?{store}:{})});return {h,g:h.g,s:h.g.state,r:h.window.__r};};
+const game=(store)=>{const h=make({full:true,headless:true,app:APP,...(store?{store}:{})});if(!store)visitAll(h);return {h,g:h.g,s:h.g.state,r:h.window.__r};};
 const base=game(),RELICTS=base.g.MUSEUM_RELICTS;
 
 test('MEC09D-R0 hay 20 relictos con identificadores únicos, región existente y hábitat y turno posibles en ella',()=>{

@@ -1,4 +1,5 @@
 'use strict';
+const visitAll=require('./helpers/bal02-visit.cjs');
 // MEC-07 · V5.6.7 Beta · Récords naturales, conductas extraordinarias y correcciones de MEC-06.
 // Pruebas funcionales con el motor real (sección 24 del encargo), varias con el catálogo completo.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
@@ -14,7 +15,7 @@ const X7=h=>h.x.AtlasMEC07,A7=h=>h.x.AtlasMEC07Actions,A6=h=>h.x.AtlasMEC06Actio
 const failWrites=h=>{const ls=h.localStorage,set=ls.setItem;ls.setItem=()=>{throw new Error('QuotaExceededError');};return ()=>{ls.setItem=set;};};
 const RAW=['brass_shard','polished_lens','carved_wood','map_fragment','parchment_scrap','old_ink','river_pebble','ancient_coin'];
 function rich(h,workshop=5){const s=h.g.state;Object.assign(s,{money:1e8,knowledge:1e8,prestige:600});s.upgrades.shipyard=1;s.purchases.astillero=1;s.society.rank=20;
- for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
+ for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;visitAll(h);while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
 const recs=h=>h.g.state.naturalRecords.records,behs=h=>h.g.state.naturalRecords.behaviors;
 // Búsquedas manuales reales en una región, con hábitat, hora y estación fijados.
 function search(h,{region,habitat,time,season},n,step=61e3){const s=h.g.state;s.currentRegion=region;s.habitat=habitat;s.time=time;s.season=season;for(let i=0;i<n;i++){h.now+=step;h.g.encounter('manual',h.now,true);}}
@@ -78,7 +79,7 @@ test('MEC-07 · 3. placas: uso voluntario y solo con imágenes compatibles con e
  if(empty){const vv=g.VOYAGES.find(x=>x.id===empty);if(vv&&g.voyageConditions3280(vv).every(c=>c.met)){s.voyages=[];g.sail(vv.id);assert.equal(s.inventory.placa_daguerrotipo,1);assert.match(s.voyages.at(-1).mec06.camera.reason,/sin imágenes compatibles/);}}
  deq(A.cameraPlan('__inexistente__'),{used:false,reason:'sin imágenes compatibles con el destino'});
  // Misma regla en modalidades (Astillero III): la especializada también pasa por la decisión.
- while(Cm(h).level(s,'shipyard')<3)Cm(h).upgrade(s,'shipyard');
+ visitAll(h);while(Cm(h).level(s,'shipyard')<3)Cm(h).upgrade(s,'shipyard');
  const mod=open.find(x=>h.x.AtlasCampMEC02Hooks.modalityAllowed(x,'oceanografica')&&A.destinationPool(x.id).length)||open.find(x=>h.x.AtlasCampMEC02Hooks.modalityAllowed(x,'botanica')&&A.destinationPool(x.id).length);
  if(mod){s.voyages=[];const m=h.x.AtlasCampMEC02Hooks.modalityAllowed(mod,'oceanografica')?'oceanografica':'botanica';assert.ok(h.x.AtlasCampMEC02Actions.sail(mod.id,m));
   const jj=s.voyages.at(-1);assert.equal(jj.mec.modality,m);deq(jj.mec06.camera,{used:true});assert.equal(s.inventory.placa_daguerrotipo,0);}

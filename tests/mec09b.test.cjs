@@ -1,4 +1,5 @@
 'use strict';
+const visitAll=require('./helpers/bal02-visit.cjs');
 // MEC-09B · Auditoría funcional, accesibilidad y progresión integral.
 // Pruebas del motor real con el catálogo completo (125 regiones, 1.000 especies). Correcciones de la
 // sección 4 (puntos 1-3 de la sección 33), placas con procedencia (26), encargos por perfil (27),
@@ -18,7 +19,7 @@ const A8=h=>h.x.AtlasMEC08Actions,X8=h=>h.x.AtlasMEC08,Cm=h=>h.x.AtlasCampMEC02,
 const RAW=['brass_shard','polished_lens','carved_wood','map_fragment','parchment_scrap','old_ink','river_pebble','ancient_coin'];
 // Estado preparado (SINTÉTICO): solo para pruebas unitarias de reglas, nunca como evidencia de accesibilidad.
 function rich(h,workshop=5){const s=h.g.state;Object.assign(s,{money:1e8,knowledge:1e8,prestige:600});s.upgrades.shipyard=1;s.purchases.astillero=1;s.society.rank=20;
- for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
+ for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;visitAll(h);while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
 const contract=(h,id)=>h.g.state.mec08.contracts.find(c=>c.id===id);
 // Pone en el tablero del periodo una oferta real de la plantilla indicada (instanciada por el motor).
 function offer(h,template,at=h.now){const A=A8(h),t=X8(h).TEMPLATES.find(x=>x.id===template),b=A.board(at),o=A.instantiate(t,'co-t-'+template,at);b.offers.push(o);return o;}
@@ -103,7 +104,9 @@ test('MEC-09B · 3b. AVAIL no usa Infinity como única evidencia',()=>{
  for(const [k,f] of Object.entries(A.AVAIL)){const a=f();assert.ok(Number.isFinite(a.n),k+' finito');assert.equal(typeof a.why,'string',k);assert.equal(typeof a.repeatable,'boolean',k);}
  // Partida nueva: sin Taller II ni instrumentos no hay estudios posibles, sin Caravana II no hay piezas comerciables.
  assert.equal(A.AVAIL.studies().n,0);assert.equal(A.AVAIL['pieces:comercio']().n,0);assert.equal(A.AVAIL.demos().n,0);
- assert.ok(A.AVAIL.sightingsTotal().n>0);assert.ok(A.AVAIL['counter:crafted']().n>0);
+ assert.ok(A.AVAIL.sightingsTotal().n>0);
+ // BAL-02 B3: el Taller se abre al visitar Europa (E.10); antes no hay recetas que encargar.
+ assert.equal(A.AVAIL['counter:crafted']().n,0);visitAll(h);assert.ok(A.AVAIL['counter:crafted']().n>0);
 });
 
 // ── 33.4 Progresión inicial sin ayudas (controlador desde partida nueva) ───────────────────────

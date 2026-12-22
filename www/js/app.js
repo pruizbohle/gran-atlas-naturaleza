@@ -2338,7 +2338,7 @@ function publishedMonographA04(id){
 // BAL-02. Configuration belongs to the build. Imported games cannot enable features.
 const BAL02=Object.freeze({
  schema:1,
- flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:false,
+ flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:true,
   expeditions:false,trade:false,paleo:false,gear:false,museum:false}),
  grantMs:900000,
  animalMs:60000,
@@ -2444,7 +2444,51 @@ function visitStageB2(game=state){
  }
  return level;
 }
-globalThis.AtlasBAL02Gates=Object.freeze({visitStage:visitStageB2,stageName:n=>BAL02_STAGES[n]});
+globalThis.AtlasBAL02Gates=Object.freeze({visitStage:visitStageB2,stageName:n=>BAL02_STAGES[n],get camp(){return BAL02.flags.camp;}});
+// BAL-02 B3: quien ya usó o amplió una instalación conserva su acceso aunque no haya visitado su etapa.
+function normalizeCampB3(game){
+ const b=game.bal02;
+ if(!b.applied.b3){
+  const owned=game.purchases||{},level=id=>Number(game.camp?.levels?.[id])>1,some=x=>Array.isArray(x)&&x.length>0;
+  // Solo datos del guardado: RECIPES aún no existe cuando load() migra la partida.
+  const equipped=Object.values(game.equipment||{}).filter(Boolean);
+  const used={
+   workshop:level('workshop')||Object.values(game.craftedItems||{}).some(Boolean)||equipped.length>0||Object.values(game.inventory||{}).some(n=>Number(n)>0),
+   caravan:level('caravan')||some(game.commerce?.jobs)||some(game.commerce?.history)||Number(game.commerce?.seq)>0,
+   surveys:level('surveys')||!!owned.relictos_1||some(game.prospections?.jobs)||Number(game.prospections?.seq)>0||some(game.museum?.relictSurveys)||Number(game.museum?.relictSurveySeq)>0,
+   excavations:level('excavations')||!!owned.excavaciones_1||some(game.museum?.excavations)||Number(game.museum?.excavationSeq)>0
+  };
+  b.campLegacy=Object.fromEntries(Object.entries(used).filter(([,v])=>v));
+  b.applied.b3={at:Date.now()};
+ }
+ if(!plainObjectB3(b.campLegacy))b.campLegacy={};
+}
+function plainObjectB3(x){return !!x&&typeof x==='object'&&!Array.isArray(x);}
+function campBlockB3(id){return BAL02.flags.camp?globalThis.AtlasCampMEC02?.access(state,id)||'':'';}
+// Actividades simultáneas (base, nivel e investigación) separadas de las plazas de espera.
+function campCapacityB3(id){
+ const C=globalThis.AtlasCampMEC02;if(!C||!C.facility(id))return null;
+ const fx=C.effects(state,id),queue=C.queueCapacity(state,id);
+ const parts={shipyard:[2,fx.capacityBonus||0,state.upgrades.fleet||0],caravan:[fx.routeCapacity||1,0,0],
+  excavations:[1,fx.capacityBonus||0,state.upgrades.excavationTier?1:0],surveys:[1,fx.capacityBonus||0,state.upgrades.relictSurveyTier?1:0]}[id];
+ if(!parts)return {base:null,level:0,research:0,simultaneous:null,queue,blocked:campBlockB3(id)};
+ const [base,level,research]=parts;
+ return {base,level,research,simultaneous:base+level+research,queue,blocked:campBlockB3(id)};
+}
+function installCampGatesB3(){
+ const craft=canCraft,trade=tradeCanStart3300,dig=canStartExcavation,survey=canStartRelictSurvey;
+ canCraft=function(id){return !campBlockB3('workshop')&&craft(id);};
+ tradeCanStart3300=function(route){return !campBlockB3('caravan')&&trade(route);};
+ canStartExcavation=function(id){return !campBlockB3('excavations')&&dig(id);};
+ canStartRelictSurvey=function(id){return !campBlockB3('surveys')&&survey(id);};
+ // Los paneles de cada actividad explican el requisito que falta.
+ const notice=id=>{const why=campBlockB3(id);return why?'<p class="req small camp-visit">'+globalThis.AtlasCampMEC02.facility(id).name+': '+why+'.</p>':'';};
+ const digs=renderExcavations,routes=renderTrade3300,relicts=renderMuseumRelicts,objects=renderObjects;
+ renderExcavations=function(){return notice('excavations')+digs.apply(this,arguments);};
+ renderTrade3300=function(){return notice('caravan')+routes.apply(this,arguments);};
+ renderMuseumRelicts=function(){return notice('surveys')+relicts.apply(this,arguments);};
+ renderObjects=function(){return notice('workshop')+objects.apply(this,arguments);};
+}
 // Equivalencias: quien ya tenía la función no vuelve a pagarla ni pierde el acceso.
 function normalizeResearchB2(game){
  const b=game.bal02;
@@ -2498,7 +2542,7 @@ function normalizeBal02(game){
  b.schema=BAL02.schema;
  b.prestigioPiso=Math.max(Number(b.prestigioPiso)||0,game.prestige||0);
  normalizeScienceB1(game);
- normalizeResearchB2(game);
+ normalizeResearchB2(game);normalizeCampB3(game);
  b.log=b.log.slice(-50);
  return game;
 }
@@ -2698,7 +2742,7 @@ function load(){
     const saved=JSON.parse(raw);
     if(!saved||typeof saved!=='object'||Array.isArray(saved))throw new Error('Formato de partida ilegible');
     if(!acceptsSaveChannel(saved))throw new Error('La partida pertenece a otro canal.');
-    bal02Pending=!saved.bal02?.applied?.b2;
+    bal02Pending=!saved.bal02?.applied?.b3;
     if(bal02Pending)backupBal02(raw);
     const merged={...base,...saved,cartography3400:saved.cartography3400};
     merged.equipment={...base.equipment,...(saved.equipment||{})};
@@ -9178,7 +9222,7 @@ if(globalThis.AtlasMuseumCuration3380){
    id==='caravan'?{used:state.commerce?.jobs?.length||0,total:fx('caravan').routeCapacity||1,unit:'rutas'}:
    id==='excavations'?{used:state.museum.excavations.length,total:maxExcavations(),unit:'excavaciones'}:
    id==='surveys'?{used:state.museum.relictSurveys.length+(state.prospections?.jobs?.length||0),total:maxRelictSurveys(),unit:'prospecciones (documentales, geológicas y regionales)'}:null;
-  const operational602=id=>{const f=C.facility(id);if(f.unlock&&!state.upgrades[f.unlock.flag])return 'Sin habilitar: '+f.unlock.label;const c=capacity602(id);return c&&c.used>=c.total?'Operativa · capacidad completa':'Operativa';};
+  const operational602=id=>{const f=C.facility(id);if(f.unlock&&!state.upgrades[f.unlock.flag])return 'Sin habilitar: '+f.unlock.label;if(campBlockB3(id))return 'Sin habilitar: '+campBlockB3(id);const c=capacity602(id);return c&&c.used>=c.total?'Operativa · capacidad completa':'Operativa';};
 
   const upgrade602=(id,expectedLevel)=>{
    const r=C.check(state,id);if(!r.ok||(expectedLevel!==undefined&&r.next.level!==expectedLevel))return false;
@@ -9202,13 +9246,15 @@ if(globalThis.AtlasMuseumCuration3380){
      add('money','£'+CUI.fmt(next.cost.money),'£');
      add('knowledge',CUI.fmt(next.cost.knowledge)+' conocimiento',String(next.cost.knowledge)+' de conocimiento');
      add('prestige','Prestigio '+next.requires.prestige,'Prestigio ');
-     if(facility.unlock)add('research',facility.unlock.label,'Requiere ',['research',facility.unlock.research]);
+     if(facility.unlock)add('research',facility.unlock.label,'Requiere '+facility.unlock.label,['research',facility.unlock.research]);
+     const visit=C.visitBlock(state,current.id,next.level);
+     if(visit)add('visit',visit.replace('Requiere v','V'),visit);
      if(next.requires.societyRankActive){
       const rank=globalThis.AtlasMEC04.RANKS[next.requires.societyRank-1];
       add('rank','Rango '+next.requires.societyRank+' · '+rank.name,'Rango de Sociedad ',['society','rank']);
      }
     }
-    return {facilities,current,stage,next,requirements,roman:C.ROMAN};
+    return {facilities,current,stage,next,requirements,roman:C.ROMAN,capacity:campCapacityB3(current.id)};
    };
    infrastructureMEC02={
     view:()=>{const model=infrastructureModel();return {active:!!model,html:model?CUI.infrastructure(model):''};},
@@ -9490,7 +9536,7 @@ if(globalThis.AtlasMuseumCuration3380){
   const canStartSurveyBefore603=canStartRelictSurvey;
   canStartRelictSurvey=function(id){return surveysUsed()<maxRelictSurveys()&&canStartSurveyBefore603(id);};
   const prospectionPool=(type,region)=>type==='regional'?E.regional(region):E.geological(region,type);
-  const canProspect=(type,regionId)=>{const t=X.PROSPECTIONS[type],r=regionById(regionId);
+  const canProspect=(type,regionId)=>{if(campBlockB3('surveys'))return false;const t=X.PROSPECTIONS[type],r=regionById(regionId);
    return !!t&&!!r&&!!state.regionUnlocked?.[r.id]&&lvl('surveys')>=t.minLevel&&surveysUsed()<maxRelictSurveys()&&state.money>=t.money&&state.knowledge>=t.knowledge&&prospectionPool(type,r).length>0;};
   const startProspection=(type,regionId,now=Date.now())=>{
    if(!canProspect(type,regionId))return false;const t=X.PROSPECTIONS[type];
@@ -10808,11 +10854,12 @@ if(globalThis.AtlasMuseumCuration3380){
   const accessibleUnvisited=()=>REGIONS.filter(r=>regionAccessible(r)&&!state.regionsVisited?.[r.id]).length;
   const undiscoveredAccessible=()=>new Set(REGIONS.filter(r=>regionAccessible(r)).flatMap(r=>r.species)).size-REGIONS.filter(r=>regionAccessible(r)).flatMap(r=>r.species).filter((id,i,l)=>l.indexOf(id)===i&&state.discovered?.[id]).length;
   const publishable=()=>Object.keys(SPECIES).filter(id=>(state.stages?.[id]||0)>=4&&!state.published?.[id]).length;
-  const digSite=()=>MUSEUM_DIG_SITES.some(x=>state.regionUnlocked?.[x.region]&&(!x.reqResearch||state.purchases?.[x.reqResearch]));
+  // BAL-02 B3: no se ofrecen encargos de una actividad cuya etapa de acceso aún no se ha visitado.
+  const digSite=()=>!campBlockB3('excavations')&&MUSEUM_DIG_SITES.some(x=>state.regionUnlocked?.[x.region]&&(!x.reqResearch||state.purchases?.[x.reqResearch]));
   const demoReady=()=>Object.values(globalThis.AtlasMEC06?.DEMOS||{}).some(d=>state.museum?.collections?.[d.artifact]);
   const feasible=req=>{const r=req||{},why=[];
    if(r.rank&&rankNow()<r.rank)why.push('rango '+r.rank);
-   for(const k of ['workshop','surveys','caravan','excavations'])if(r[k]&&lv(k)<r[k])why.push(k+' '+r[k]);
+   for(const k of ['workshop','surveys','caravan','excavations'])if(r[k]&&(lv(k)<r[k]||campBlockB3(k)))why.push(k+' '+r[k]);
    if(r.shipyard===true&&!state.upgrades.shipyard)why.push('Astillero');if(typeof r.shipyard==='number'&&(!state.upgrades.shipyard||lv('shipyard')<r.shipyard))why.push('Astillero '+r.shipyard);
    if(r.unvisited&&accessibleUnvisited()<r.unvisited)why.push('regiones por visitar');
    if(r.undiscovered&&undiscoveredAccessible()<r.undiscovered)why.push('especies por descubrir');
@@ -10850,7 +10897,7 @@ if(globalThis.AtlasMuseumCuration3380){
    naturalObservations:()=>{const X7=globalThis.AtlasMEC07,acc=accessible();return rep9([...(X7?.RECORDS||[]),...(X7?.BEHAVIORS||[])].filter(e=>acc.some(r=>(r.species||[]).includes(e.species)&&(!e.regions||e.regions.includes?.(r.id)!==false))).length,'récords y conductas con especie en regiones accesibles');},
    demos:()=>rep9(Object.values(X6a()?.DEMOS||{}).filter(d=>state.museum?.collections?.[d.artifact]).length,'demostraciones con su artefacto catalogado'),
    studies:()=>rep9(Object.values(X6a()?.STUDIES||{}).filter(st=>lv('workshop')>=(st.minWorkshop||1)&&Object.keys(st.instruments||{}).every(id=>state.museum?.collections?.[id])&&(!st.group||(X6a().ANIMAL_GROUPS?.[st.group.id]?.ids||[]).some(m=>(state.inventory?.[m]||0)>0||srcOf(m).length))).length,'estudios con instrumentos catalogados, Taller suficiente y materiales con fuente'),
-   'counter:crafted':()=>rep9(Object.keys(RECIPES).filter(id=>lv('workshop')>=(RECIPES[id].minWorkshop||1)&&Object.keys(RECIPES[id].requires||{}).every(m=>(state.inventory?.[m]||0)>0||srcOf(m).length)).length,'recetas del nivel de Taller con ingredientes obtenibles'),
+   'counter:crafted':()=>rep9(campBlockB3('workshop')?0:Object.keys(RECIPES).filter(id=>lv('workshop')>=(RECIPES[id].minWorkshop||1)&&Object.keys(RECIPES[id].requires||{}).every(m=>(state.inventory?.[m]||0)>0||srcOf(m).length)).length,'recetas del nivel de Taller con ingredientes obtenibles'),
    'pieces:campo':()=>{const c=continentsAcc();return rep9(Object.values(P3()).filter(p=>p.sources?.campo&&(p.sources.campo.continents||[]).some(x=>c.has(x)||x==='Mundial')).length,'piezas de campo en continentes accesibles');},
    'pieces:comercio':()=>rep9(lv('caravan')>=2?Object.values(P3()).filter(p=>p.sources?.comercio).length:0,'piezas comerciables con Caravana II'),
    animalStock:()=>rep9(Object.values(X6a()?.ANIMAL_GROUPS||{}).flatMap(g=>g.ids).filter(m=>srcOf(m).length).length,'materiales animales con fuente activa'),
@@ -11448,6 +11495,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
 
 
 installDiscountsB2();
+installCampGatesB3();
 bal02Ready=true;
 syncPrestigeB1();
 render();

@@ -4,6 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const {make} = require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs'); // BAL-02 B3: etapas visitadas.
 
 const KEY = 'gran_atlas_v05';
 const START = Date.UTC(2027, 11, 31, 23, 59);
@@ -13,6 +14,7 @@ const copy = value => JSON.parse(JSON.stringify(value));
 function game({now = START, store, rng = () => 0} = {}) {
  const h = make({full: true, headless: true, now, store, rng});
  h.window.confirm = () => true;
+ if (!store) visitAll(h);
  return {h, g: h.g, s: h.g.state};
 }
 
@@ -204,7 +206,7 @@ test('MEC-09D §33 F · la edición civil distingue visita completada, abandono 
   const rules = h.x.AtlasMEC08Actions;
   const edition = calendar.occurrence(calendar.EVENTS_BY_ID['ano-nuevo'], 2028);
   const contract = 'ev-' + edition.id;
-  const region = g.REGIONS.find(r => r.continent === 'Europa' && r.id !== s.currentRegion);
+  const region = g.REGIONS.find(r => r.continent === 'Europa' && r.id !== s.currentRegion && !s.regionsVisited[r.id]);
   s.regionUnlocked[region.id] = true;
   assert.ok(!s.regionsVisited[region.id]);
   h.now = edition.start - 1;
@@ -236,6 +238,8 @@ test('MEC-09D §33 F · la edición civil distingue visita completada, abandono 
 
 test('MEC-09D §33 H · investigación, mapa fabricado y acceso a Asia por las compuertas vigentes', () => {
  const {h, g, s} = game();
+ // BAL-02 B3: aún sin Asia entre las etapas visitadas.
+ s.regionsVisited = {}; visitAll(h, ['Asia', 'África', 'Norteamérica', 'Sudamérica', 'Oceanía', 'Polos', 'Océanos', 'Océanos profundos', 'Fosas abisales']);
  Object.assign(s, {money: 1e6, knowledge: 1e6, prestige: 1000});
  const target = g.REGIONS.find(region => region.continent === 'Asia');
  const research = g.RESEARCH_NODES.find(node => node.id === 'asia_1');

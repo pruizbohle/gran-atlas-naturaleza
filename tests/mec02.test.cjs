@@ -12,7 +12,8 @@ const reopen=(h,options={})=>game({store:{[KEY]:saved(h)},now:h.now,...options})
 // Partida con recursos para comprar mejoras y con el astillero habilitado.
 // MEC-04: los niveles IV y V exigen rango de Sociedad; estas pruebas de MEC-02 parten del rango máximo
 // (la exigencia de rango se prueba en tests/mec04.test.cjs).
-function rich(h){const s=h.g.state;Object.assign(s,{money:5e6,knowledge:5e6,prestige:200});if(s.society)s.society.rank=20;s.upgrades.shipyard=1;s.purchases.astillero=1;for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;return s;}
+function rich(h){const s=h.g.state;Object.assign(s,{money:5e6,knowledge:5e6,prestige:200});if(s.society)s.society.rank=20;s.upgrades.shipyard=1;s.purchases.astillero=1;for(const r of h.g.REGIONS.slice(1))s.regionsVisited[r.id]=true; // BAL-02 B3: etapas visitadas.
+ for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;return s;}
 const up=(h,id,to)=>{const C=h.x.AtlasCampMEC02;if(h.g.state.society)h.g.state.society.rank=20;while(C.level(h.g.state,id)<to)assert.equal(C.upgrade(h.g.state,id,h.now).ok,true,id+' → '+to);};
 const A=h=>h.x.AtlasCampMEC02Actions,C=h=>h.x.AtlasCampMEC02;
 
@@ -69,6 +70,7 @@ test('MEC-02 · las mejoras se rechazan sin requisitos y no alteran la partida',
  const before=J(s);assert.equal(c.upgrade(s,'excavations').ok,false);deq(s,before);
  // Astillero y Caravana necesitan la investigación «Astillero básico».
  Object.assign(s,{money:1e6,knowledge:1e6,prestige:100});
+ for(const g of h.g.REGIONS.slice(1))s.regionsVisited[g.id]=true; // BAL-02 B3: etapas visitadas (rechazos por visita en bal02-b3).
  assert.ok(c.check(s,'shipyard').reasons[0].includes('Astillero básico'));assert.equal(c.upgrade(s,'caravan').ok,false);
  s.upgrades.shipyard=1;assert.equal(c.upgrade(s,'caravan').ok,true);
  // Nivel máximo.

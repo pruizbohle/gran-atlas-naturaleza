@@ -5,6 +5,7 @@
 // entre módulos (sección 22). Todo con el motor real; nada de esto es una simulación de accesibilidad.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs');
 const KEY='gran_atlas_v05',T0=1790000000000,H=3600e3,D=24*H;
 const J=x=>x===undefined?x:JSON.parse(JSON.stringify(x)),deq=(a,b,m)=>assert.deepEqual(J(a),J(b),m);
 function rngWith(seed=13){let x=seed>>>0;return ()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296;};}
@@ -17,7 +18,7 @@ const MAPS=['africa_map','asia_map','north_america_map','south_america_map','oce
 function prepared(h){const g=h.g,s=g.state;Object.assign(s,{money:1e9,knowledge:1e9,prestige:5000});s.upgrades.shipyard=1;s.purchases.astillero=1;
  for(const n of g.RESEARCH_NODES){s.purchases[n.id]=1;if(n.once&&n.effect)n.effect(s);}
  for(const id of [...MAPS,'sounding_kit'])s.craftedItems[id]=true;for(const r of Object.values(g.CONTINENT_RULES3300||{}))for(const id of r.items||[])s.craftedItems[id]=true;
- for(const r of g.REGIONS)s.regionUnlocked[r.id]=true;return s;}
+ for(const r of g.REGIONS)s.regionUnlocked[r.id]=true;visitAll(h);return s;}
 const RAW=['brass_shard','polished_lens','carved_wood','map_fragment','parchment_scrap','old_ink','river_pebble','ancient_coin'];
 
 // ── §5 Comportamiento vigente equivalente a las pruebas históricas obsoletas ──────────────

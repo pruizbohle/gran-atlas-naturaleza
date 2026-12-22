@@ -103,6 +103,28 @@ const ART=Object.freeze(Object.fromEntries(FACILITIES.flatMap(f=>f.levels.map(l=
  key:f.id+'-'+l.level,facility:f.id,level:l.level,title:f.name+' · '+l.name,file:null,
  placeholder:{shipyard:'expediciones',caravan:'comercio',workshop:'taller',excavations:'excavacion',surveys:'indicios'}[f.id],status:'pendiente'})]))));
 
+/* BAL-02 B3 · Visita mínima (etapa) por instalación y nivel, E.10. El índice 0 es el acceso a la
+ * actividad; los demás, a la mejora. Lo ya adquirido o usado se conserva. */
+const VISIT_FLOORS=Object.freeze({shipyard:Object.freeze([0,1,2,3,4]),caravan:Object.freeze([1,2,2,3,6]),workshop:Object.freeze([1,1,2,4,5]),
+ excavations:Object.freeze([4,4,5,6,7]),surveys:Object.freeze([3,3,4,5,6])});
+/* Plazas de espera Q0 (E.6/E.10), distintas de las actividades simultáneas. B3 solo deja la
+ * configuración: la reserva y liquidación llegan en B4. `entitlement` queda reservado para
+ * ampliaciones futuras (0–2); no existe compra, precio ni desbloqueo pagado. */
+const QUEUE=Object.freeze({base:0,byLevel:Object.freeze([0,0,1,2,3]),entitlementMax:2,max:5,
+ facilities:Object.freeze(['shipyard','caravan','excavations','surveys']),operative:false});
+function queueCapacity(state,id){
+ if(!QUEUE.facilities.includes(id))return null;
+ const progression=QUEUE.byLevel[level(state,id)-1],entitlement=0;
+ return {base:QUEUE.base,progression,entitlement,total:Math.min(QUEUE.max,QUEUE.base+progression+entitlement),max:QUEUE.max,operative:QUEUE.operative};
+}
+function visitBlock(state,id,lv=1){
+ const gates=root.AtlasBAL02Gates,need=VISIT_FLOORS[id]?.[lv-1]||0;
+ if(!gates?.camp||gates.visitStage(state)>=need)return '';
+ return 'Requiere visitar '+gates.stageName(need);
+}
+// Acceso a la actividad de la instalación (nivel I), con derechos adquiridos.
+function access(state,id){return state?.bal02?.campLegacy?.[id]?'':visitBlock(state,id,1);}
+
 /* Estado: state.camp = {schema, levels:{id:n}, history:[{facility,level,at,cost}], migratedAt} */
 function normalize(state,now=Date.now()){
  const c=plain(state.camp)?state.camp:{};
@@ -129,6 +151,7 @@ function check(state,id){
  if(lv>=MAX_LEVEL)return {ok:false,max:true,reasons:['Nivel máximo alcanzado'],next:null};
  const next=f.levels[lv],reasons=[];
  if(f.unlock&&!state.upgrades?.[f.unlock.flag])reasons.push('Requiere '+f.unlock.label);
+ const visit=visitBlock(state,id,next.level);if(visit)reasons.push(visit);
  if((Number(state.prestige)||0)<next.requires.prestige)reasons.push('Prestigio '+next.requires.prestige);
  if((Number(state.money)||0)<next.cost.money)reasons.push('£'+next.cost.money);
  if((Number(state.knowledge)||0)<next.cost.knowledge)reasons.push(next.cost.knowledge+' de conocimiento');
@@ -157,5 +180,6 @@ function activityState(job,now,{manualCollect=false,settled=false}={}){
 
 root.AtlasCampMEC02=Object.freeze({version:'5.6.2-beta',build:'MEC-02',schema:SCHEMA,MAX_LEVEL,ROMAN,
  FACILITIES,PERSONAL_AREA,SURVEY_TYPES,DIG_MODES,VOYAGE_MODALITIES,PREPARED_SOURCES,ART,ACTIVITY_STATES,
+ VISIT_FLOORS,QUEUE,queueCapacity,visitBlock,access,
  normalize,level,facility,stageOf,effects,check,upgrade,activityState});
 })(typeof globalThis!=='undefined'?globalThis:window);

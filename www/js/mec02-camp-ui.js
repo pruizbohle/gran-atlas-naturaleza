@@ -18,6 +18,13 @@ function building(id,level){
  const illustration=root.AtlasCampProfile3430?.illustration(entry);
  return illustration?'<span class="infra-art" aria-hidden="true">'+illustration+'</span>':'';
 }
+// Actividades simultáneas y plazas de espera son cosas distintas; la espera aún no opera.
+function capacityNote(c){
+ if(!c)return '';
+ const slots=c.simultaneous===null?'Fabricación inmediata, sin plazas.':'Actividades simultáneas: <b>'+c.simultaneous+'</b> (base '+c.base+', nivel +'+c.level+', investigación +'+c.research+').';
+ const queue=c.queue?' Plazas de espera previstas en este nivel: '+c.queue.total+(c.queue.operative?'.':' · aún no disponibles.'):'';
+ return (c.blocked?'<p class="req small camp-visit">'+esc(c.blocked)+' para usar esta instalación.</p>':'')+'<p class="small infra-capacity">'+slots+queue+'</p>';
+}
 function badge(f){
  return f.check.max?'Máximo':f.check.ok?'Mejora disponible':'';
 }
@@ -38,6 +45,7 @@ function infrastructure(m){
  <header><div><h2 data-infra-heading tabindex="-1">${esc(current.name)} ${current.roman}${preview?' → '+roman[stage.level]:''}</h2><p>${esc(stage.name)}${!next?' · Nivel máximo':''}</p></div>${building(current.id,stage.level)}</header>
  ${preview?`<ul class="infra-requirements" aria-label="Coste y requisitos">${requirements}</ul>
  <button type="button" class="btn gold infra-upgrade" data-action="mec02-infra-upgrade" data-id="${current.id}|${stage.level}" ${current.check.ok?'':'disabled'}>Mejorar a nivel ${roman[stage.level]}</button>`:''}
+ ${capacityNote(m.capacity)}
  <p class="infra-benefit">${esc(stage.functions[0]||'')}</p>
  ${stage.functions.length>1?`<details><summary>Beneficios de esta etapa</summary>${list(stage.functions)}</details>`:''}
  </article>

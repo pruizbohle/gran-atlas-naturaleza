@@ -1,4 +1,5 @@
 'use strict';
+const visitAll=require('./helpers/bal02-visit.cjs');
 // MEC-08 · V5.6.8 Beta · Encargos, logros, reconocimientos y eventos especiales, y correcciones de MEC-07.
 // Pruebas funcionales con el motor real (sección 24 del encargo), varias con el catálogo completo.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
@@ -96,7 +97,7 @@ test('MEC-08 · 9. encargos permanentes: 12 nuevos, líneas históricas intactas
  for(const line of ['collections','workshop','records','camp'])assert.ok(C.categories[line],line);
  const row=id=>C.evaluate(s,g.commissionContext3370()).find(x=>x.definition.id===id);
  assert.equal(row('enc_workshop_1').available,false,'Taller I: componente no disponible');
- while(Cm(h).level(s,'workshop')<2){Object.assign(s,{money:1e8,knowledge:1e8,prestige:600});s.society.rank=20;for(const m of ['brass_shard','polished_lens','carved_wood','map_fragment','parchment_scrap','old_ink','river_pebble','ancient_coin'])s.inventory[m]=200;Cm(h).upgrade(s,'workshop');}
+ visitAll(h);while(Cm(h).level(s,'workshop')<2){Object.assign(s,{money:1e8,knowledge:1e8,prestige:600});s.society.rank=20;for(const m of ['brass_shard','polished_lens','carved_wood','map_fragment','parchment_scrap','old_ink','river_pebble','ancient_coin'])s.inventory[m]=200;Cm(h).upgrade(s,'workshop');}
  assert.equal(row('enc_workshop_1').available,true);assert.equal(row('enc_camp_2').available,false,'sin Astillero III');
 });
 

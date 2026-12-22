@@ -3,6 +3,7 @@
 // Una prueba por punto de la sección 18 del encargo, con efectos reales sobre el motor.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs');
 const KEY='gran_atlas_v05',T0=1790000000000,H=3600e3;
 const J=x=>x===undefined?x:JSON.parse(JSON.stringify(x)),deq=(a,b,m)=>assert.deepEqual(J(a),J(b),m);
 function rngWith(seed=7){const queue=[];let x=seed>>>0;const f=()=>{if(queue.length)return queue.shift();x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296;};f.queue=queue;return f;}
@@ -12,7 +13,7 @@ const reopen=(h,o={})=>game({store:{[KEY]:saved(h)},now:h.now,...o});
 const Cm=h=>h.x.AtlasCampMEC02,A2=h=>h.x.AtlasCampMEC02Actions,A3=h=>h.x.AtlasMEC03Actions,K=h=>h.x.AtlasMEC03Catalog,X=h=>h.x.AtlasMEC03;
 // MEC-04: rango máximo para poder llegar a los niveles IV–V (la exigencia de rango se prueba en MEC-04).
 function rich(h,{levels=5,regions=true}={}){const s=h.g.state;Object.assign(s,{money:1e7,knowledge:1e7,prestige:500});if(s.society)s.society.rank=20;s.upgrades.shipyard=1;s.purchases.astillero=1;
- if(regions)for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;if(Cm(h))for(const f of Cm(h).FACILITIES)while(Cm(h).level(s,f.id)<levels)Cm(h).upgrade(s,f.id,h.now);return s;}
+ if(regions)for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;if(Cm(h))visitAll(h);if(Cm(h))for(const f of Cm(h).FACILITIES)while(Cm(h).level(s,f.id)<levels)Cm(h).upgrade(s,f.id,h.now);return s;}
 const reg=(h,id)=>h.g.state.collectionRegistry.pieces[id];
 const failWrites=h=>{const ls=h.localStorage,set=ls.setItem;ls.setItem=()=>{throw new Error('QuotaExceededError');};return ()=>{ls.setItem=set;};};
 
@@ -122,7 +123,7 @@ test('MEC-03 · 6. coherencia geográfica y temática; anacronismos documentados
  for(const m of ['normal','botanica','arqueologica'])assert.ok(E.expedition('alps',m).every(id=>!marine.has(P[id].collection)));
  assert.ok(E.expedition('atlantic_survey','oceanografica').every(id=>marine.has(P[id].collection)));
  // El comercio solo ofrece piezas de continentes ya accesibles (aquí, solo Europa) o «Mundial».
- Object.assign(s,{money:1e7,knowledge:1e7,prestige:500});s.upgrades.shipyard=1;s.society.rank=20;while(Cm(h).level(s,'caravan')<5)Cm(h).upgrade(s,'caravan');
+ Object.assign(s,{money:1e7,knowledge:1e7,prestige:500});s.upgrades.shipyard=1;s.society.rank=20;visitAll(h);while(Cm(h).level(s,'caravan')<5)Cm(h).upgrade(s,'caravan');
  const conts=a.unlockedContinents();deq([...conts],['Europa']);
  // MEC-04: se distingue origen, lugar de hallazgo y lugar de compra; se comprueba el lugar de compra.
  for(const o of a.market().offers)assert.ok(P[o.piece].sources.comercio.continents.includes('Europa'),o.piece+' '+P[o.piece].origin);
@@ -189,7 +190,7 @@ test('MEC-03 · 11. renovación controlada y persistente de las ofertas',()=>{
  // Recargar, cambiar de pestaña o volver a consultar no cambia las ofertas.
  const r=reopen(h);deq(A3(r).market().offers,first);r.g.open('objects');r.g.open('expeditions');deq(A3(r).market().offers,first);
  // Subir la Caravana añade los comerciantes de su nivel sin rehacer los anteriores.
- while(Cm(r).level(r.g.state,'caravan')<3)Cm(r).upgrade(r.g.state,'caravan');
+ visitAll(r);while(Cm(r).level(r.g.state,'caravan')<3)Cm(r).upgrade(r.g.state,'caravan');
  const more=A3(r).market().offers;deq(more.slice(0,first.length),first);assert.ok(more.some(o=>o.level===3));
  // Una oferta completada sigue completada al reabrir.
  const o=more.find(x=>x.kind==='compra');assert.equal(A3(r).executeOffer(o.id),true);
@@ -207,7 +208,7 @@ test('MEC-03 · 12. prospecciones geológicas y regionales completas',()=>{
  assert.equal(s.money,m0-X3.PROSPECTIONS.regional.money);assert.equal(s.knowledge,k0-X3.PROSPECTIONS.regional.knowledge);
  // Capacidad compartida con las prospecciones documentales de relictos (1 en nivel I).
  assert.equal(g.canStartRelictSurvey(g.MUSEUM_RELICTS[0].id),false);assert.equal(a.startProspection('regional','HX-01-09'),false);
- while(Cm(h).level(s,'surveys')<2)Cm(h).upgrade(s,'surveys');
+ visitAll(h);while(Cm(h).level(s,'surveys')<2)Cm(h).upgrade(s,'surveys');
  assert.equal(a.startProspection('geologica','HX-01-09'),true);
  const [j1,j2]=a.prospections().jobs;assert.equal(j1.endAt-j1.startedAt,X3.PROSPECTIONS.regional.seconds*1000);
  assert.equal(a.collectProspection(j1.id),false,'no termina antes de tiempo');
@@ -299,7 +300,7 @@ test('MEC-03 · 17. compatibilidad con partidas anteriores (MEC-02 y beta)',()=>
  assert.equal(s.collectionPrefs.protectLast,true);assert.equal(s.inventory['BOT-01'],2);
  assert.ok(h.M.discovered(s,'RAR-01'),'las piezas obtenidas en la beta se conservan');
  // Mejorar después no cambia las condiciones ya registradas (punto 8 de la sección 4).
- Object.assign(s,{money:1e7,knowledge:1e7,prestige:500});s.society.rank=20;while(Cm(h).level(s,'surveys')<5)Cm(h).upgrade(s,'surveys');
+ Object.assign(s,{money:1e7,knowledge:1e7,prestige:500});s.society.rank=20;visitAll(h);while(Cm(h).level(s,'surveys')<5)Cm(h).upgrade(s,'surveys');
  assert.equal(s.museum.relictSurveys[0].mec.extraLead,1);
 });
 

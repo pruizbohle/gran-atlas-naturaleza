@@ -1,4 +1,5 @@
 'use strict';
+const visitAll=require('./helpers/bal02-visit.cjs');
 // MEC-09A · Auditoría técnica: hallazgos de la auditoría externa de MEC-08 (anexo) y pruebas integrales.
 // Motor real con el catálogo completo salvo que se indique lo contrario.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
@@ -14,7 +15,7 @@ const A8=h=>h.x.AtlasMEC08Actions,X8=h=>h.x.AtlasMEC08,Cm=h=>h.x.AtlasCampMEC02,
 const failWrites=h=>{const ls=h.localStorage,set=ls.setItem;ls.setItem=()=>{throw new Error('QuotaExceededError');};return ()=>{ls.setItem=set;};};
 const RAW=['brass_shard','polished_lens','carved_wood','map_fragment','parchment_scrap','old_ink','river_pebble','ancient_coin'];
 function rich(h,workshop=5){const s=h.g.state;Object.assign(s,{money:1e8,knowledge:1e8,prestige:600});s.upgrades.shipyard=1;s.purchases.astillero=1;s.society.rank=20;
- for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
+ for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;visitAll(h);while(Cm(h).level(s,'workshop')<workshop)Cm(h).upgrade(s,'workshop');for(const m of RAW)s.inventory[m]=200;return s;}
 const contract=(h,id)=>h.g.state.mec08.contracts.find(c=>c.id===id);
 const nightSearches=(h,n,from)=>{const s=h.g.state;s.time='noche';for(let i=0;i<n;i++){h.now=from+i*61e3;h.g.encounter('manual',h.now,true);}};
 

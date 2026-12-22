@@ -3,6 +3,7 @@
 // Una prueba por punto de la sección 17 del encargo, con efectos reales sobre el motor.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {make}=require('./helpers/mec01-game.cjs');
+const visitAll=require('./helpers/bal02-visit.cjs');
 const audit=require('./helpers/mec04-audit.cjs');
 const KEY='gran_atlas_v05',T0=1790000000000,H=3600e3;
 const J=x=>x===undefined?x:JSON.parse(JSON.stringify(x)),deq=(a,b,m)=>assert.deepEqual(J(a),J(b),m);
@@ -79,7 +80,7 @@ test('MEC-04 · 3. el procesamiento offline usa la región histórica del tramo'
 
 test('MEC-04 · 4. cada pieza comercializable aparece en ofertas reales y estas persisten',()=>{
  const h=game(),s=rich(h),a=A3(h),P=K(h).pieces;s.society.rank=20;
- while(Cm(h).level(s,'caravan')<5)Cm(h).upgrade(s,'caravan');
+ visitAll(h);while(Cm(h).level(s,'caravan')<5)Cm(h).upgrade(s,'caravan');
  const sellable=Object.keys(P).filter(id=>P[id].sources.comercio),seen=new Set();
  for(let p=0;p<500&&seen.size<sellable.length;p++){h.now=T0+p*24*H;for(const o of a.market().offers)seen.add(o.piece);}
  deq(sellable.filter(id=>!seen.has(id)),[],'piezas que nunca aparecen en una oferta');
@@ -150,7 +151,7 @@ test('MEC-04 · 10. el rango no baja por gastar, intercambiar o retirar exposici
 
 test('MEC-04 · 11 y 16. desbloqueos aplicados: instalaciones, comercio, encargos y financiación',()=>{
  const h=game(),s=rich(h),C=Cm(h),a3=A3(h),a4=A4(h);
- for(const id of ['shipyard','workshop','caravan','excavations','surveys'])while(C.level(s,id)<3)assert.ok(C.upgrade(s,id).ok,id+' I–III sin rango');
+ visitAll(h);for(const id of ['shipyard','workshop','caravan','excavations','surveys'])while(C.level(s,id)<3)assert.ok(C.upgrade(s,id).ok,id+' I–III sin rango');
  assert.equal(C.upgrade(s,'shipyard').ok,false);assert.match(C.check(s,'shipyard').reasons.join(),/Rango de Sociedad «Observador»/);
  climb(h,5);assert.ok(C.upgrade(s,'shipyard').ok,'Astillero IV con rango 5');assert.equal(C.upgrade(s,'caravan').ok,false,'Caravana IV exige rango 6');
  // Financiación: campo con rango 3, expediciones con rango 6.

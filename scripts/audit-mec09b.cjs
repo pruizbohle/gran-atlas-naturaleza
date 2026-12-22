@@ -16,7 +16,9 @@ const game=(o={})=>{const h=make({now:Date.UTC(2027,2,1,12),headless:true,full:t
 function prepared(h){const g=h.g,s=g.state;Object.assign(s,{money:1e9,knowledge:1e9,prestige:5000});s.upgrades.shipyard=1;s.purchases.astillero=1;
  for(const n of g.RESEARCH_NODES){s.purchases[n.id]=1;if(n.once&&n.effect)n.effect(s);}
  for(const id of [...MAPS,'sounding_kit'])s.craftedItems[id]=true;for(const r of Object.values(g.CONTINENT_RULES3300||{}))for(const id of r.items||[])s.craftedItems[id]=true;
- for(const r of g.REGIONS)s.regionUnlocked[r.id]=true;return s;}
+ for(const r of g.REGIONS)s.regionUnlocked[r.id]=true;
+ require('../tests/helpers/bal02-visit.cjs')(h); // BAL-02 B3: partida avanzada, con todas las etapas visitadas.
+ return s;}
 // Resultado del controlador (evidencia D): lo alcanzado desde partida nueva con el motor real.
 // Estados del controlador: fixture versionada (tests/fixtures/mec09b-controller) o la salida temporal de una ejecución.
 const SNAP=process.env.MEC09B_SNAPSHOTS||(fs.existsSync(path.join(__dirname,'..','tests','fixtures','mec09b-controller'))?path.join(__dirname,'..','tests','fixtures','mec09b-controller'):'/tmp/mec09b-snapshots');
