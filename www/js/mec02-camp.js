@@ -109,8 +109,8 @@ const VISIT_FLOORS=Object.freeze({shipyard:Object.freeze([0,1,2,3,4]),caravan:Ob
  excavations:Object.freeze([4,4,5,6,7]),surveys:Object.freeze([3,3,4,5,6])});
 /* Plazas de espera Q0 (E.6/E.10), distintas de las actividades simultáneas. B3 solo deja la
  * configuración: la reserva y liquidación llegan en B4. `entitlement` queda reservado para
- * ampliaciones futuras (0–2); no existe compra, precio ni desbloqueo pagado. */
-const QUEUE=Object.freeze({base:0,byLevel:Object.freeze([0,0,1,2,3]),entitlementMax:2,max:5,
+ * ampliaciones futuras (0–1); no existe compra, precio ni desbloqueo pagado. */
+const QUEUE=Object.freeze({base:0,byLevel:Object.freeze([0,0,1,2,3]),entitlementMax:1,max:4,
  facilities:Object.freeze(['shipyard','caravan','excavations','surveys']),operative:false});
 function queueCapacity(state,id){
  if(!QUEUE.facilities.includes(id))return null;

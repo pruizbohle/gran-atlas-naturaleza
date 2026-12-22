@@ -4236,7 +4236,7 @@ function canStartExcavation(id){
  const site=MUSEUM_DIG_SITES.find(x=>x.id===id);
  return !!(site&&state.regionUnlocked?.[site.region]
   &&(!site.reqResearch||state.purchases?.[site.reqResearch])
-  &&(state.museum?.excavations?.length||0)<maxExcavations()
+  &&spaceB4('excavations')
   &&state.money>=site.money&&state.knowledge>=site.knowledge);
 }
 function startExcavation(id,now=Date.now()){
@@ -5454,7 +5454,7 @@ function normalizeScientificVoyages(snapshot){
 
 function sail(voyageId){
  const v=VOYAGES.find(x=>x.id===voyageId);
- if(!v||!state.upgrades.shipyard||state.voyages.length>=maxVoyages()||state.prestige<v.required||state.money<v.cost||state.knowledge<v.knowledge)return;
+ if(!v||!state.upgrades.shipyard||!spaceB4('shipyard')||state.prestige<v.required||state.money<v.cost||state.knowledge<v.knowledge)return;
   if(v.mapItem && !(state.inventory?.[v.mapItem]>0))return;
  if(v.routeReq && (state.upgrades.routeTier||0)<v.routeReq) return;
   if(v.reqResearch && !state.purchases[v.reqResearch])return;
@@ -5602,7 +5602,7 @@ const voyageSettings02=Object.freeze({
  antarctic_survey:['Costas antárticas','polar'],indian_ocean_survey:['Océano Índico','oceano']
 });
 function voyageRoute3280(v){
- const conditions=voyageConditions3280(v),missing=conditions.find(r=>!r.met),full=state.voyages.length>=maxVoyages(),money=state.money>=v.cost,knowledge=state.knowledge>=v.knowledge;
+ const conditions=voyageConditions3280(v),missing=conditions.find(r=>!r.met),full=!spaceB4('shipyard'),money=state.money>=v.cost,knowledge=state.knowledge>=v.knowledge;
  const [destination,biome]=voyageSettings02[v.id]||[v.name,'oceano'];
  const voyageOptions=[
   ...Object.entries(globalThis.AtlasCampMEC02?.VOYAGE_MODALITIES||{}).filter(([id])=>id!=='normal'),
@@ -5613,7 +5613,7 @@ function voyageRoute3280(v){
   return {id,label:mode.label,cost,knowledge:notes,seconds:Math.round(voyageDuration(v.seconds)*mode.durationFactor),
    ready:!missing&&!full&&state.money>=cost&&state.knowledge>=notes};
  });
- return {id:v.id,name:v.name,destination,biome,capacity:maxVoyages()-state.voyages.length,voyageOptions,seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
+ return {id:v.id,name:v.name,destination,biome,capacity:Math.max(0,maxVoyages()-runningB4('shipyard').length),voyageOptions,seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
 }
 function voyageJob3280(job,now=Date.now()){
  const v=VOYAGES.find(v=>v.id===job?.type),valid=Number.isFinite(job?.endAt),start=job?.startedAt,hasStart=valid&&Number.isFinite(start)&&start>0&&start<job.endAt;
@@ -5640,7 +5640,7 @@ function expeditionsView3280(){
  const active=(state.voyages||[]).map(j=>voyageJob3280(j)).sort((a,b)=>(a.valid?a.endAt:Infinity)-(b.valid?b.endAt:Infinity));
  const route=voyageRoute3280(selected),history=voyageHistory3280();
  const liveReceipts=new Set(history.map((h,i)=>voyageReceipt3280(i).key));for(const key of Object.keys(developmentUI3280.folds))if(key.startsWith('receipt:')&&!liveReceipts.has(key))delete developmentUI3280.folds[key];
- return {route,routes:VOYAGES.map(v=>({id:v.id,name:v.name})),library:VOYAGES.map(voyageRoute3280),shipyard:!!state.upgrades.shipyard,used:state.voyages.length,capacity:maxVoyages(),available:VOYAGES.filter(v=>voyageConditions3280(v).every(r=>r.met)).length,next:active.find(j=>j.valid)?.remaining||'Sin viajes',active,history:history.map((h,i)=>{const r=voyageReceipt3280(i);return developmentUI3280.folds[r.key]?voyageReceipt3280(i,true):r;}).reverse(),folds:developmentUI3280.folds,possibilities:developmentUI3280.folds['voyage-possibilities']?voyagePossibilities3280(selected.id):null};
+ return {route,routes:VOYAGES.map(v=>({id:v.id,name:v.name})),library:VOYAGES.map(voyageRoute3280),shipyard:!!state.upgrades.shipyard,used:runningB4('shipyard').length,capacity:maxVoyages(),available:VOYAGES.filter(v=>voyageConditions3280(v).every(r=>r.met)).length,next:active.find(j=>j.valid)?.remaining||'Sin viajes',active,history:history.map((h,i)=>{const r=voyageReceipt3280(i);return developmentUI3280.folds[r.key]?voyageReceipt3280(i,true):r;}).reverse(),folds:developmentUI3280.folds,possibilities:developmentUI3280.folds['voyage-possibilities']?voyagePossibilities3280(selected.id):null};
 }
 function researchComplete3280(node){return node.once?!!state.purchases[node.id]:node.max?(state.purchases[node.id]||0)>=node.max:!!state.purchases[node.id];}
 function researchNode3280(node,illustrated=true){
@@ -7618,7 +7618,7 @@ function tradeTransaction3300(change){
  const before=JSON.parse(JSON.stringify(state)),runtime={ach:[...achievementNotices3360],enc:[...commissionNotices3370],dirty:[...achievementDirty3360],commission:commissionDirty3370,curation:curationDirty3380};
  let changed=false;
  txDepth3300++;
- try{changed=!!change();}catch(error){changed=false;if(txDepth3300===1)showStorageFault('No se pudo completar la operación comercial. Se conservaron los recursos; puedes reintentar.');}
+ try{changed=!!change();if(changed&&txDepth3300===1&&bal02Ready)captureB4(before);}catch(error){changed=false;if(txDepth3300===1)showStorageFault('No se pudo completar la operación comercial. Se conservaron los recursos; puedes reintentar.');}
  finally{txDepth3300--;}
  if(changed&&txDepth3300>0)return true;
  try{if(changed&&persist())return true;}catch(error){showStorageFault('No se pudo completar la operación comercial. Se conservaron los recursos; puedes reintentar.');}
@@ -8219,7 +8219,7 @@ function inventoryAtomicAction3400(change){const show=render;let ok=false;render
 const sailBeforeInventory3400=sail;
 sail=function(id){
  const v=VOYAGES.find(v=>v.id===id);
- if(!v||!state.upgrades.shipyard||state.voyages.length>=maxVoyages()||state.prestige<v.required||state.money<v.cost||state.knowledge<v.knowledge||v.routeReq&&(state.upgrades.routeTier||0)<v.routeReq||v.mapItem&&!(state.inventory[v.mapItem]>0)||v.reqResearch&&!state.purchases[v.reqResearch])return false;
+ if(!v||!state.upgrades.shipyard||!spaceB4('shipyard')||state.prestige<v.required||state.money<v.cost||state.knowledge<v.knowledge||v.routeReq&&(state.upgrades.routeTier||0)<v.routeReq||v.mapItem&&!(state.inventory[v.mapItem]>0)||v.reqResearch&&!state.purchases[v.reqResearch])return false;
  return inventoryAtomicAction3400(()=>{const n=state.voyages.length;sailBeforeInventory3400(id);return state.voyages.length>n;});
 };
 const buyBeforeInventory3400=buyNode;
@@ -9055,7 +9055,7 @@ if(globalThis.AtlasMuseumCuration3380){
   const tradeCanBefore602=tradeCanStart3300;
   tradeCanStart3300=function(route){
    const jobs=state.commerce?.jobs;if(!Array.isArray(jobs))return tradeCanBefore602(route);
-   if(jobs.length>=(fx('caravan').routeCapacity||1))return false;
+   if(!spaceB4('caravan'))return false;
    // Se reutiliza la comprobación original (prestigio, astillero, dinero, conocimiento) sin su tope fijo de 1.
    state.commerce.jobs=[];try{return tradeCanBefore602(route);}finally{state.commerce.jobs=jobs;}
   };
@@ -9227,7 +9227,7 @@ if(globalThis.AtlasMuseumCuration3380){
    if(id==='surveys'){const a={...count(state.museum.relictSurveys,{manualCollect:true}),settled:Object.keys(state.museum.relictSurveySettled||{}).length};for(const hook of globalThis.AtlasCampMEC02Hooks.activities){const x=hook(id,count);if(x)for(const k of Object.keys(a))a[k]+=x[k]||0;}return a;}
    return null;
   };
-  const capacity602=id=>id==='shipyard'?{used:state.voyages.length,total:maxVoyages(),unit:'expediciones'}:
+  const capacity602=id=>id==='shipyard'?{used:runningB4('shipyard').length,total:maxVoyages(),unit:'expediciones'}:
    id==='caravan'?{used:state.commerce?.jobs?.length||0,total:fx('caravan').routeCapacity||1,unit:'rutas'}:
    id==='excavations'?{used:state.museum.excavations.length,total:maxExcavations(),unit:'excavaciones'}:
    id==='surveys'?{used:state.museum.relictSurveys.length+(state.prospections?.jobs?.length||0),total:maxRelictSurveys(),unit:'prospecciones (documentales, geológicas y regionales)'}:null;
@@ -9546,7 +9546,7 @@ if(globalThis.AtlasMuseumCuration3380){
   canStartRelictSurvey=function(id){return surveysUsed()<maxRelictSurveys()&&canStartSurveyBefore603(id);};
   const prospectionPool=(type,region)=>type==='regional'?E.regional(region):E.geological(region,type);
   const canProspect=(type,regionId)=>{if(campBlockB3('surveys'))return false;const t=X.PROSPECTIONS[type],r=regionById(regionId);
-   return !!t&&!!r&&!!state.regionUnlocked?.[r.id]&&lvl('surveys')>=t.minLevel&&surveysUsed()<maxRelictSurveys()&&state.money>=t.money&&state.knowledge>=t.knowledge&&prospectionPool(type,r).length>0;};
+   return !!t&&!!r&&!!state.regionUnlocked?.[r.id]&&lvl('surveys')>=t.minLevel&&spaceB4('surveys')&&state.money>=t.money&&state.knowledge>=t.knowledge&&prospectionPool(type,r).length>0;};
   const startProspection=(type,regionId,now=Date.now())=>{
    if(!canProspect(type,regionId))return false;const t=X.PROSPECTIONS[type];
    if(!window.confirm(t.label+' · '+regionById(regionId).name+'\nCosto: £'+t.money+' y '+t.knowledge+' conocimiento · '+Math.round(prospectionB2(type,t).seconds/60)+' min (provisional).\nHallazgos posibles: '+t.finds+'. ¿Confirmar?'))return false;
@@ -12030,6 +12030,85 @@ function payCampaignB4(j){
  state.museum.voyagesCompleted=(state.museum.voyagesCompleted||0)+1;
  achievementRecord3360('voyage',{type:j.mode});
  return true;
+}
+
+// Las listas nativas siguen siendo la única fuente de trabajos en marcha.
+const facilitiesB4={voyage:'shipyard',campaign:'shipyard',trade:'caravan',dig:'excavations',prospect:'surveys',survey:'surveys'};
+function listsB4(s=state){
+ return {voyage:s.voyages,campaign:s.bal02?.orders?.active,trade:s.commerce?.jobs,dig:s.museum?.excavations,prospect:s.prospections?.jobs,survey:s.museum?.relictSurveys};
+}
+function runningB4(f){
+ const rows=[];
+ for(const [kind,list] of Object.entries(listsB4()))if(!f||facilitiesB4[kind]===f)
+  for(const job of list||[])rows.push({kind,job,meta:kind==='campaign'?job:job.b4});
+ return rows;
+}
+function spaceB4(f){
+ if(!bal02Ready||!globalThis.AtlasCampMEC02)return true;
+ const c=campCapacityB3(f);
+ return runningB4(f).length<c.simultaneous||bookB4().waiting.filter(j=>j.facility===f).length<c.queue.total;
+}
+function startB4(j,at){
+ const job=j.payload||j;
+ j.status='running';job.startedAt=Math.max(at,j.reservedAt);job.endAt=job.startedAt+j.duration;
+ if(j.payload){delete j.payload;job.b4=j;}
+ listsB4()[j.kind].push(job);
+}
+function enqueueB4(j,now){
+ const q=bookB4(),c=campCapacityB3(j.facility);
+ Object.assign(j,{uid:++q.seq,reservedAt:now,settled:false,status:'waiting'});
+ if(runningB4(j.facility).length<c.simultaneous)startB4(j,now);
+ else{
+  if(j.kind==='survey'||!spaceB4(j.facility))throw Error('Sin plaza');
+  q.waiting.push(j);
+ }
+}
+// Se ejecuta una sola vez tras completar todas las capas de la operación.
+function captureB4(before){
+ const old=listsB4(before);
+ for(const [kind,list] of Object.entries(listsB4())){
+  if(kind==='campaign'||!list?.length)continue;
+  const job=list.at(-1);
+  if(job.b4||old[kind]?.some(x=>x.id===job.id))continue;
+  const now=job.startedAt??job.mec?.recordedAt??Date.now();
+  const items={};
+  for(const [id,n] of Object.entries(before.inventory))if(n>state.inventory[id])items[id]=n-state.inventory[id];
+  const label=VOYAGES.find(x=>x.id===job.type)?.name||TRADE_ROUTES.find(x=>x.id===job.route)?.name||
+   MUSEUM_DIG_SITES.find(x=>x.id===job.site)?.name||globalThis.AtlasMEC03?.PROSPECTIONS[job.type]?.label||job.relict;
+  list.pop();
+  enqueueB4({kind,facility:facilitiesB4[kind],label,mode:job.modality||job.mode||job.type||job.route||job.relict,
+   duration:job.endAt-now,cost:{money:before.money-state.money,knowledge:before.knowledge-state.knowledge,items},
+   payload:job,seed:cartographyRoll3400([state.collectionId,kind,job.id,now].join('|'))},now);
+ }
+}
+function fillB4(f,at){
+ const q=bookB4();
+ while(q.waiting.some(j=>j.facility===f)&&runningB4(f).length<campCapacityB3(f).simultaneous){
+  const i=q.waiting.findIndex(j=>j.facility===f);
+  startB4(q.waiting.splice(i,1)[0],at);
+ }
+}
+function cancelB4(uid,confirmed=false){
+ const q=bookB4(),wait=q.waiting.find(j=>j.uid===uid),row=runningB4().find(x=>x.meta?.uid===uid);
+ const j=wait||row?.meta,now=Math.max(Date.now(),state.lastTick||0);
+ if(!j||!wait&&(!confirmed||row.job.endAt<=now))return false;
+ return tradeTransaction3300(()=>{
+  const ratio=wait?1:Math.min(1,(row.job.endAt-now)/j.duration);
+  const list=wait?q.waiting:listsB4()[j.kind];
+  list.splice(list.indexOf(wait||row.job),1);
+  state.money+=Math.floor(j.cost.money*ratio);state.knowledge+=Math.floor(j.cost.knowledge*ratio);
+  for(const [id,n] of Object.entries(j.cost.items))state.inventory[id]=(state.inventory[id]||0)+Math.floor(n*ratio);
+  fillB4(j.facility,now);
+  return true;
+ });
+}
+function orderTimesB4(f){
+ const ends=runningB4(f).map(x=>x.job.endAt);
+ return bookB4().waiting.filter(j=>j.facility===f).map(j=>{
+  ends.sort((a,b)=>a-b);
+  const start=Math.max(j.reservedAt,ends.shift()||Date.now()),end=start+j.duration;
+  ends.push(end);return {j,start,end};
+ });
 }
 
 installDiscountsB2();
