@@ -2239,7 +2239,7 @@ function installResearchB2(){
   if(nodes.has(id))throw Error('Investigación duplicada: '+id);
   const node={id,name,desc,branch,money,knowledge,once:true,effect(){}};
   if(deps.length){node.req=deps[0];if(deps.length>1)node.reqAll=deps.slice(1);}
-  if(pending)node.pending=pending;
+  if(pending&&pending!=='B4')node.pending=pending;
   RESEARCH_NODES.push(node);nodes.set(id,node);
  }
  const own=(id,desc)=>{nodes.get(id).desc=desc;};
@@ -2339,7 +2339,7 @@ function publishedMonographA04(id){
 const BAL02=Object.freeze({
  schema:1,
  flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:true,
-  expeditions:false,trade:false,paleo:false,gear:false,museum:false}),
+  expeditions:true,trade:false,paleo:false,gear:false,museum:false}),
  grantMs:900000,
  animalMs:60000,
  points:Object.freeze({map:2,visit:2,collection:2,relict:1,legendary:1}),
@@ -2543,6 +2543,12 @@ function normalizeBal02(game){
  b.prestigioPiso=Math.max(Number(b.prestigioPiso)||0,game.prestige||0);
  normalizeScienceB1(game);
  normalizeResearchB2(game);normalizeCampB3(game);
+ if(!b.applied.b4){
+  b.orders={seq:0,waiting:[],active:[],history:[],evidence:{}};
+  b.applied.b4={at:Date.now()};
+ }
+ const q=b.orders;
+ if(!q||!Number.isSafeInteger(q.seq)||!Array.isArray(q.waiting)||!Array.isArray(q.active)||!Array.isArray(q.history)||!record(q.evidence))throw Error('Reservas B4 inválidas');
  b.log=b.log.slice(-50);
  return game;
 }
@@ -2742,7 +2748,7 @@ function load(){
     const saved=JSON.parse(raw);
     if(!saved||typeof saved!=='object'||Array.isArray(saved))throw new Error('Formato de partida ilegible');
     if(!acceptsSaveChannel(saved))throw new Error('La partida pertenece a otro canal.');
-    bal02Pending=!saved.bal02?.applied?.b3;
+    bal02Pending=!saved.bal02?.applied?.b4;
     if(bal02Pending)backupBal02(raw);
     const merged={...base,...saved,cartography3400:saved.cartography3400};
     merged.equipment={...base.equipment,...(saved.equipment||{})};
@@ -11493,6 +11499,525 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  },true);
 }
 
+
+// BAL-02 B4 · E.10 bb658853, bloque 3
+const TABLE_B4={
+ "mod_breve": {
+  "nombre": "Salida breve",
+  "orden": 1,
+  "inv": "(módulo base)",
+  "inv_nombre": "Sin investigación: disponible desde el inicio",
+  "etapa": "Islas Británicas",
+  "inst": "Astillero (expediciones), Excavaciones, Prospecciones documentales, Sondeo",
+  "dur": [
+   120,
+   900,
+   null
+  ],
+  "costeL": null,
+  "costeK": null,
+  "mats": {},
+  "ret": null,
+  "k": null,
+  "rolls": null,
+  "slots": 1,
+  "objetivos": [
+   "Modos vigentes (normal, botánica, reconocimiento, oceanográfica, arqueológica, extraordinaria)"
+  ],
+  "cart_tiradas": 1,
+  "cond": "Requisitos vigentes de cada ruta (prestigio, mapas, investigación)",
+  "espec": "Sin especialización añadida",
+  "desc": "Lo que ya existe: dentro de una sesión y útil toda la partida. No cambia ningún valor."
+ },
+ "mod_intermedia": {
+  "nombre": "Estudio local",
+  "orden": 2,
+  "inv": "d4_campanas",
+  "inv_nombre": "Campañas regionales",
+  "etapa": "Europa",
+  "inst": "Astillero",
+  "dur": [
+   1800,
+   3600,
+   2700
+  ],
+  "costeL": 120,
+  "costeK": 0,
+  "mats": {
+   "parchment_scrap": 2
+  },
+  "ret": 100,
+  "k": 15,
+  "rolls": 3,
+  "slots": 1,
+  "cart_tiradas": 0,
+  "cond": "Región del objetivo ya visitada; una por tipo de objetivo no es obligatoria",
+  "espec": "Botánica · Zoología · Cartografía",
+  "desc": "Estudio de una región ya conocida de 30–60 min: un hallazgo especializado, sin tiempo de espera en sesión.",
+  "obj": {
+   "flora": {
+    "nombre": "Flora local",
+    "esp": "Botánica",
+    "w": {
+     "pressed_flower": 0.5,
+     "parchment_scrap": 0.2,
+     "river_pebble": 0.15,
+     "carved_wood": 0.15
+    }
+   },
+   "fauna": {
+    "nombre": "Fauna local",
+    "esp": "Zoología",
+    "w": {
+     "animal_trace": 0.5,
+     "pressed_flower": 0.15,
+     "river_pebble": 0.15,
+     "parchment_scrap": 0.2
+    }
+   },
+   "levantamiento": {
+    "nombre": "Levantamiento topográfico",
+    "esp": "Cartografía",
+    "w": {
+     "parchment_scrap": 0.35,
+     "river_pebble": 0.3,
+     "polished_lens": 0.15,
+     "carved_wood": 0.2
+    },
+    "cart": 1
+   }
+  }
+ },
+ "mod_extendida": {
+  "nombre": "Campaña extendida",
+  "orden": 3,
+  "inv": "n_logistica_1",
+  "inv_nombre": "Aprovisionamiento por mayor (reutilizado como «Logística de campo»)",
+  "etapa": "Asia",
+  "inst": "Astillero",
+  "dur": [
+   7200,
+   14400,
+   10800
+  ],
+  "costeL": 500,
+  "costeK": 0,
+  "mats": {
+   "parchment_scrap": 3,
+   "river_pebble": 2
+  },
+  "ret": 400,
+  "k": 30,
+  "rolls": 6,
+  "slots": 1,
+  "cart_tiradas": 2,
+  "cond": "Continente del objetivo visitado; requiere Campañas regionales (cadena de dependencias)",
+  "espec": "Exploración regional · Comercio · Geología",
+  "desc": "Campaña regional de 2–4 h: dirige un objetivo (mapa, abastecimiento o geología) y deja un informe al volver.",
+  "obj": {
+   "regional": {
+    "nombre": "Exploración regional",
+    "esp": "Exploración regional",
+    "w": {
+     "parchment_scrap": 0.3,
+     "river_pebble": 0.25,
+     "polished_lens": 0.2,
+     "carved_wood": 0.15,
+     "old_ink": 0.1
+    },
+    "cart": 2
+   },
+   "abastecimiento": {
+    "nombre": "Abastecimiento comercial",
+    "esp": "Comercio",
+    "w": {
+     "brass_shard": 0.15,
+     "old_ink": 0.15,
+     "polished_lens": 0.1,
+     "carved_wood": 0.3,
+     "parchment_scrap": 0.2,
+     "river_pebble": 0.1
+    }
+   },
+   "geologica": {
+    "nombre": "Campaña geológica",
+    "esp": "Geología",
+    "w": {
+     "river_pebble": 0.45,
+     "polished_lens": 0.25,
+     "brass_shard": 0.2,
+     "carved_wood": 0.1
+    }
+   }
+  },
+  "extra_fosil": 0.005
+ },
+ "mod_nocturna": {
+  "nombre": "Expedición nocturna",
+  "orden": 4,
+  "inv": "n_turnos_1",
+  "inv_nombre": "Guardias nocturnas (reutilizado como «Métodos de observación nocturna»)",
+  "etapa": "África",
+  "inst": "Astillero",
+  "dur": [
+   28800,
+   28800,
+   28800
+  ],
+  "costeL": 700,
+  "costeK": 0,
+  "mats": {
+   "polished_lens": 1,
+   "parchment_scrap": 2
+  },
+  "ret": 450,
+  "k": 40,
+  "rolls": 8,
+  "slots": 1,
+  "cart_tiradas": 0,
+  "cond": "Continente del objetivo visitado; nunca entrega relictos ni indicios",
+  "espec": "Zoología nocturna · Estudios de conducta",
+  "desc": "Ocho horas de observación de hábitats y fauna nocturnos: pensada para dejarla de noche; no sustituye la búsqueda de relictos en Campo.",
+  "garantizado": {
+   "animal_trace": 2
+  },
+  "obj": {
+   "censo": {
+    "nombre": "Censo nocturno",
+    "esp": "Zoología",
+    "w": {
+     "animal_trace": 0.45,
+     "pressed_flower": 0.1,
+     "polished_lens": 0.15,
+     "old_ink": 0.1,
+     "river_pebble": 0.2
+    }
+   },
+   "conducta": {
+    "nombre": "Estudio de conducta",
+    "esp": "Estudios de conducta",
+    "w": {
+     "animal_trace": 0.35,
+     "old_ink": 0.25,
+     "parchment_scrap": 0.25,
+     "polished_lens": 0.15
+    }
+   }
+  },
+  "extra_fosil": 0.005
+ },
+ "mod_largo": {
+  "nombre": "Travesía de largo recorrido",
+  "orden": 5,
+  "inv": "d4_largo",
+  "inv_nombre": "Travesías de largo recorrido",
+  "etapa": "Norteamérica",
+  "inst": "Astillero",
+  "dur": [
+   43200,
+   43200,
+   43200
+  ],
+  "costeL": 1400,
+  "costeK": 40,
+  "mats": {
+   "brass_shard": 1,
+   "carved_wood": 2
+  },
+  "ret": 900,
+  "k": 60,
+  "rolls": 11,
+  "slots": 1,
+  "cart_tiradas": 0,
+  "cond": "Alta preparación: consume provisiones; requiere Norteamérica visitada",
+  "espec": "Oceanografía · Paleontología de superficie",
+  "desc": "Operación de 12 h con preparación alta (provisiones y libras). No es una expedición breve multiplicada: tiene tablas propias.",
+  "fosil_op": {
+   "fossil_tooth": 0.06,
+   "fossil_skull": 0.005,
+   "fossil_amber": 0.03
+  },
+  "obj": {
+   "oceano": {
+    "nombre": "Campaña oceanográfica",
+    "esp": "Oceanografía",
+    "w": {
+     "river_pebble": 0.2,
+     "polished_lens": 0.25,
+     "brass_shard": 0.2,
+     "old_ink": 0.2,
+     "carved_wood": 0.15
+    }
+   },
+   "paleo": {
+    "nombre": "Paleontología de superficie",
+    "esp": "Paleontología",
+    "w": {
+     "fossil_fragment": 0.5,
+     "river_pebble": 0.15,
+     "animal_trace": 0.15,
+     "brass_shard": 0.1,
+     "polished_lens": 0.1
+    },
+    "solo_fosil": true
+   }
+  }
+ },
+ "mod_gran": {
+  "nombre": "Gran expedición científica",
+  "orden": 6,
+  "inv": "d4_gran",
+  "inv_nombre": "Grandes expediciones científicas",
+  "etapa": "Sudamérica",
+  "inst": "Astillero",
+  "dur": [
+   86400,
+   86400,
+   86400
+  ],
+  "costeL": 2000,
+  "costeK": 100,
+  "mats": {
+   "polished_lens": 2,
+   "old_ink": 2,
+   "brass_shard": 1
+  },
+  "ret": 1300,
+  "k": 120,
+  "rolls": 14,
+  "slots": 1,
+  "cart_tiradas": 3,
+  "cond": "Proyecto: un único proyecto Gran por mapa pendiente; sin hallazgos extraordinarios garantizados",
+  "espec": "Cartografía · Proyecto científico",
+  "desc": "Proyecto de 24 h, cartográfico o científico. Aporta como máximo 3 de las 10 piezas de un mapa y evidencias para estudios especializados.",
+  "obj": {
+   "cartografico": {
+    "nombre": "Proyecto cartográfico",
+    "esp": "Cartografía",
+    "w": {
+     "parchment_scrap": 0.3,
+     "old_ink": 0.25,
+     "polished_lens": 0.25,
+     "river_pebble": 0.2
+    },
+    "cart": 3
+   },
+   "cientifico": {
+    "nombre": "Proyecto científico",
+    "esp": "Proyecto científico",
+    "w": {
+     "animal_trace": 0.25,
+     "pressed_flower": 0.2,
+     "polished_lens": 0.2,
+     "old_ink": 0.2,
+     "brass_shard": 0.15
+    },
+    "evid": 2
+   },
+   "historico": {
+    "nombre": "Archivo regional",
+    "esp": "Historia",
+    "w": {
+     "old_ink": 0.4,
+     "parchment_scrap": 0.35,
+     "brass_shard": 0.25
+    }
+   }
+  }
+ },
+ "Recompensas L3": {
+  "perfil": [
+   2,
+   0.65,
+   1
+  ],
+  "rareza": [
+   1,
+   0.55,
+   0.15
+  ],
+  "evidencia": 0.6,
+  "tope": 20
+ },
+ "Q0 pendientes por instalación": [
+  0,
+  0,
+  1,
+  2,
+  3
+ ],
+ "Campo offline h": [
+  8,
+  10,
+  12
+ ],
+ "asia_map": {
+  "cantidad": 10,
+  "max": 10,
+  "tipo": "key",
+  "rutas": [
+   "north",
+   "alps"
+  ],
+  "principal": 0.35,
+  "secundaria": 0.4025,
+  "extra": 0.002,
+  "investigacion": 0.02
+ },
+ "africa_map": {
+  "cantidad": 10,
+  "max": 10,
+  "tipo": "key",
+  "rutas": [
+   "carpathians",
+   "balkans"
+  ],
+  "principal": 0.35,
+  "secundaria": 0.4025,
+  "extra": 0.002,
+  "investigacion": 0.02
+ },
+ "north_america_map": {
+  "cantidad": 10,
+  "max": 10,
+  "tipo": "key",
+  "rutas": [
+   "atlantic_survey"
+  ],
+  "principal": 0.35,
+  "secundaria": 0.4025,
+  "extra": 0.002,
+  "investigacion": 0.02
+ },
+ "south_america_map": {
+  "cantidad": 10,
+  "max": 10,
+  "tipo": "key",
+  "rutas": [
+   "atlantic_survey"
+  ],
+  "principal": 0.35,
+  "secundaria": 0.4025,
+  "extra": 0.002,
+  "investigacion": 0.02
+ },
+ "oceania_map": {
+  "cantidad": 10,
+  "max": 10,
+  "tipo": "key",
+  "rutas": [
+   "atlantic_survey",
+   "alps"
+  ],
+  "principal": 0.35,
+  "secundaria": 0.4025,
+  "extra": 0.002,
+  "investigacion": 0.02
+ },
+ "polar_map": {
+  "cantidad": 10,
+  "max": 10,
+  "tipo": "key",
+  "rutas": [
+   "alps",
+   "north"
+  ],
+  "principal": 0.35,
+  "secundaria": 0.21,
+  "extra": 0.002,
+  "investigacion": 0.02
+ }
+};
+const collectionsB4={flora:/Herbario|Hojas|Maderas|Pteridomanía/,fauna:/Huevos|Arquitecturas/,levantamiento:/Cartografía/,regional:/Cartografía/,abastecimiento:/Instrumentos/,geologica:/Minerales|Piedras|Rocas|Metales/,censo:/Huevos|Arquitecturas/,conducta:/Arquitecturas|Imágenes/,oceano:/Conchas|Corales|Algas/,paleo:/Fósiles menores/,cartografico:/Cartografía/,cientifico:/Imágenes|Instrumentos|Herbario/,historico:/Numismática|Objetos de civilizaciones|Máscaras/};
+function bookB4(){return state.bal02.orders;}
+function nextB4(){
+ return CARTOGRAPHY3400.findIndex(d=>!REGIONS.some(r=>r.continent===d.continent&&state.regionsVisited[r.id]));
+}
+function eligibleB4(d){
+ return d&&!state.inventory[d.map]&&!state.craftedItems[d.map]&&!state.purchases[d.research]&&(state.inventory[d.piece]||0)<10;
+}
+function chartB4(route,attempts=1){
+ const i=nextB4(),d=CARTOGRAPHY3400[i],ahead=CARTOGRAPHY3400[i+1],parts={};
+ if(!d||visitStageB2()<1)return parts;
+ const t=TABLE_B4[d.map],index=t.rutas.indexOf(route);
+ if(route&&index<0)return parts;
+ const bonus=['as','af',null,'sa','oc','po'][i];
+ const rate=(index>0?t.secundaria:t.principal)+(bonus&&state.purchases['n_cart_'+bonus]?t.investigacion:0);
+ const give=m=>{if(eligibleB4(m))parts[m.piece]=(parts[m.piece]||0)+1;};
+ for(let n=0;n<attempts;n++){
+  if(Math.random()<rate)give(d);
+  if(Math.random()<t.extra)give(ahead);
+ }
+ return parts;
+}
+function creditChartB4(parts){
+ for(const d of CARTOGRAPHY3400)if(parts[d.piece]&&eligibleB4(d)){
+  addInventory(d.piece,Math.min(10-(state.inventory[d.piece]||0),parts[d.piece]));
+ }
+}
+function campaignB4(mode,target,region=state.currentRegion){
+ const m=TABLE_B4[mode],o=m?.obj?.[target],r=REGIONS.find(x=>x.id===region);
+ if(!o||!r)return null;
+ const price=m.orden<4?(state.purchases.n_logistica_1?.9:1):(state.purchases.n_exp_oc?.8:1);
+ const cost={money:Math.ceil(m.costeL*price),knowledge:m.costeK,items:{...m.mats}};
+ const missing=[],map=CARTOGRAPHY3400[nextB4()]?.piece;
+ if(!state.upgrades.shipyard)missing.push('Astillero básico');
+ if(!state.purchases[m.inv])missing.push(RESEARCH_NODES.find(n=>n.id===m.inv).name);
+ if(visitStageB2()<BAL02_STAGES.indexOf(m.etapa))missing.push('Visitar '+m.etapa);
+ if(!state.regionsVisited[region])missing.push('Visitar '+r.name);
+ if(target==='oceano'&&!r.habitats.some(x=>/costa|marin|oceano|arrecife|archipielago/.test(x)))missing.push('Región litoral');
+ if(mode==='mod_gran'&&map&&[...bookB4().active,...bookB4().waiting].some(j=>j.mode===mode&&j.map===map))missing.push('Proyecto en curso');
+ if(state.money<cost.money)missing.push('Libras');
+ if(state.knowledge<cost.knowledge)missing.push('Conocimiento');
+ for(const [id,n] of Object.entries(cost.items))if(!(state.inventory[id]>=n))missing.push(ITEMS[id].name);
+ if(!spaceB4('shipyard'))missing.push('Sin plazas');
+ return {mode,target,region,map,cost,missing,duration:m.dur[2]*1000,label:m.nombre+' · '+o.nombre+' · '+r.name,
+ money:Math.round(m.ret*(state.equipment.necklace==='shell_necklace'?1.05:1)),knowledge:m.k};
+}
+function planB4(q){
+ const m=TABLE_B4[q.mode],o=m.obj[q.target],r=REGIONS.find(x=>x.id===q.region);
+ const t=TABLE_B4['Recompensas L3'],weights=Object.entries(o.w),items={...m.garantizado};
+ const add=(id,n=1)=>items[id]=(items[id]||0)+n;
+ for(let i=0;i<m.rolls;i++){
+  let u=Math.random();
+  add(weights.find(([,w])=>(u-=w)<0)?.[0]||weights.at(-1)[0]);
+ }
+ add(weights[0][0],Math.round(t.perfil[0]*m.rolls));
+ const pool=[...globalThis.AtlasBeta560Actions.catalog.items.values()].filter(i=>i.collectible&&collectionsB4[q.target].test(i.collection)&&
+  [cartographicContinent3400(r),'Mundial'].includes(i.continent)&&(!i.origin||i.origin===r.id)&&i.rarity<3);
+ if(pool.length&&Math.random()<t.perfil[1]){
+  const item=pool[Math.floor(Math.random()*pool.length)];
+  if(Math.random()<t.rareza[item.rarity])q.collectible=item.id;
+ }
+ const species=r.species.find(k=>state.published[k]&&!state.bStudies?.[k])||r.species.find(k=>state.discovered[k]);
+ if(species&&Math.random()<t.evidencia)q.evidence={species,n:Math.min(10,m.rolls)};
+ if(Math.random()<(q.target==='paleo'?.12:m.extra_fosil||0))add('fossil_tooth');
+ q.items=items;q.parts=chartB4(null,o.cart||0);
+}
+function reserveCampaignB4(mode,target,region){
+ const q=campaignB4(mode,target,region);
+ if(!q||q.missing.length)return false;
+ return tradeTransaction3300(()=>{
+  planB4(q);
+  state.money-=q.cost.money;state.knowledge-=q.cost.knowledge;
+  for(const [id,n] of Object.entries(q.cost.items))state.inventory[id]-=n;
+  enqueueB4({...q,facility:'shipyard',kind:'campaign'},Date.now());
+  return true;
+ });
+}
+function payCampaignB4(j){
+ earnMoney(j.money,'expediciones');state.knowledge+=j.knowledge;
+ for(const [id,n] of Object.entries(j.items))addInventory(id,n);
+ if(j.collectible&&!globalThis.AtlasMEC03Actions.grant(j.collectible,1,'expediciones','expedicion',j.uid))return false;
+ if(j.evidence){
+  const {species,n}=j.evidence,b=bookB4().evidence;
+  b[species]=Math.min(TABLE_B4['Recompensas L3'].tope,(b[species]||0)+n);
+ }
+ creditChartB4(j.parts);
+ state.museum.voyagesCompleted=(state.museum.voyagesCompleted||0)+1;
+ achievementRecord3360('voyage',{type:j.mode});
+ return true;
+}
 
 installDiscountsB2();
 installCampGatesB3();
