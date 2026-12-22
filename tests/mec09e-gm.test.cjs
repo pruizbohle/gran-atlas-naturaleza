@@ -139,7 +139,11 @@ browserTest('MEC-09E GM · búsqueda real, cancelación, perfiles, reloj, cobro,
   await action('scenario');
   assert.equal((await diagnostics()).collections.pieces,430);
   await action('checkpoint');
-  // La partida de referencia incluye una excavación pendiente que se liquida con la vía real.
+  // La excavación de referencia ya venció. Esperar su abono e iniciar otra para probar GM-04.
+  await page.waitForFunction(()=>AtlasSaveBridge.getSaveData().museum.excavations.length===0);
+  await page.locator('#gm-unlock-kind').selectOption('dig');
+  await page.locator('#gm-unlock-id').selectOption('british_cliffs');
+  await action('unlock');
   const pending=await page.locator('#gm-job option[value^="dig|"]').first().getAttribute('value');
   const before=await read();
   assert.ok(pending);
@@ -254,20 +258,25 @@ browserTest('UX-01B · fabricación visible y prospecciones en curso y listas si
  await page.waitForFunction(()=>window.AtlasSaveBridge.getSaveData().gmTest.offset===3600000);
  await closeGM();
  const ready=jobs.filter({has:page.locator('[data-action=mec03-prospect-collect]:enabled')});
- assert.equal(await ready.count(),1);
- assert.ok(await jobs.first().locator('[data-action=mec03-prospect-collect]').isEnabled());
+ assert.equal(await ready.count(),0);
+ assert.equal(await jobs.count(),1);
+ const paid=(await read()).prospections.history.at(-1);
+ assert.equal(paid.type,'regional');
  await page.locator('[data-cp-back]').tap();
  const surveys=page.locator('.cp-e1-plan [data-cp-open=surveys]');
- assert.equal(await surveys.locator('.cp-e1-status').innerText(),'1 por recoger');
- assert.match(await surveys.getAttribute('aria-label'),/1 por recoger.*1 en curso/);
- assert.equal(await page.locator('.cp3430-summary').innerText(),'2 por recoger · 1 en curso');
+ assert.equal(await surveys.locator('.cp-e1-status').innerText(),'1 en curso');
+ assert.match(await surveys.getAttribute('aria-label'),/1 en curso/);
+ assert.equal(await page.locator('.cp3430-summary').innerText(),'1 en curso');
  assert.ok(await surveys.evaluate(el=>el===document.activeElement));
  await surveys.tap();
- assert.ok(await fits(ready.locator('[data-action=mec03-prospect-collect]')));
+ const receipt=page.locator('.b4-orders summary').filter({hasText:'Informes'});
+ await receipt.scrollIntoViewIfNeeded();
+ assert.ok(await fits(receipt));
+ await receipt.tap();
+ assert.equal((await read()).prospections.history.filter(j=>j.jobId===paid.jobId).length,1);
  const active=await jobs.last().boundingBox();
  const selection=await page.locator('[data-mec03-region]').boundingBox();
  assert.ok(active.y<selection.y);
- await ready.locator('[data-action=mec03-prospect-collect]').tap();
  assert.equal(await jobs.count(),1);
  await go('society');
  await page.locator('.society-tabs [data-id=achievements]').tap();

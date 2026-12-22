@@ -116,3 +116,55 @@ test('Q0 · tiempos reales de Campo 8/10/12 h y pasos de 750/1500/2500 ms al rec
   h.g.persist();const r=H.play({...h.store},h.now);assert.equal(r.g.state.autoPending.length,3);
  }
 });
+test('Caravana · manifiesto pagado, cancelación íntegra y posterior retorno',()=>{
+ const h=rich(),g=h.g,s=g.state;
+ assert.ok(g.startTrade3300('coastal_trade'));assert.ok(g.startTrade3300('coastal_trade'));
+ const money=s.money,k=s.knowledge;
+ assert.ok(g.startTrade3300('coastal_trade','documentation'));
+ const j=s.bal02.orders.waiting[0];
+ assert.equal(s.inventory.old_ink,99);assert.equal(s.inventory.parchment_scrap,96);
+ assert.ok(h.x.AtlasB4.cancel(j.uid));
+ assert.equal(s.money,money);assert.equal(s.knowledge,k);
+ assert.equal(s.inventory.old_ink,100);assert.equal(s.inventory.parchment_scrap,100);
+ assert.ok(g.startTrade3300('coastal_trade','documentation'));
+ h.now+=9*hour;g.tick();
+ assert.equal(s.inventory.old_ink,99);assert.equal(s.inventory.parchment_scrap,105);
+ assert.equal(s.commerce.history.at(-1).manifest.money,100);
+ assert.equal(s.bal02.orders.history.at(-1).knowledge,70);
+});
+test('Sondeo documental sin cola libera plaza compartida para prospección',()=>{
+ const h=rich(),g=h.g,s=g.state,A=h.x.AtlasMEC03Actions;
+ const candidates=g.MUSEUM_RELICTS.filter(r=>g.canStartRelictSurvey(r.id));
+ assert.ok(g.startRelictSurvey(candidates[0].id));assert.ok(A.startProspection('regional','HX-01-09'));
+ assert.ok(!g.startRelictSurvey(candidates[1].id));
+ assert.ok(A.startProspection('regional','HX-01-09'));
+ const at=s.museum.relictSurveys[0].endAt;
+ assert.equal(s.bal02.orders.waiting.length,1);h.now+=24*hour;g.tick();
+ const history=s.bal02.orders.history;
+ assert.equal(history.length,3);assert.equal(history.find(j=>j.uid===3).startedAt,at);
+});
+test('13 objetivos · requisitos, precios, probabilidades fijas y cobro exacto',()=>{
+ const h=rich(),g=h.g,s=g.state,b=h.x.AtlasB4;
+ for(const r of g.REGIONS)if(r.continent==='Polos')delete s.regionsVisited[r.id];
+ s.purchases.n_exp_oc=1;
+ let count=0;
+ for(const [mode,m] of Object.entries(h.x.TABLE_B4))if(m.obj)for(const [target,o] of Object.entries(m.obj)){
+  const r=target==='oceano'?g.REGIONS.find(r=>s.regionsVisited[r.id]&&r.habitats.some(x=>/costa|marin|oceano|arrecife|archipielago/.test(x))).id:s.currentRegion;
+  const money=s.money,k=s.knowledge,inv={...s.inventory};
+  delete s.purchases[m.inv];assert.equal(b.reserve(mode,target,r),false);s.purchases[m.inv]=1;
+  const q=b.quote(mode,target,r);
+  assert.deepEqual(Array.from(q.missing),[],target);
+  assert.equal(q.cost.money,Math.ceil(m.costeL*(m.orden<4?.9:.8)));
+  assert.ok(b.reserve(mode,target,r),target);
+  assert.equal(s.money,money-q.cost.money);assert.equal(s.knowledge,k-q.cost.knowledge);
+  for(const [id,n] of Object.entries(m.mats))assert.equal(inv[id]-s.inventory[id],n);
+  const job=s.bal02.orders.active[0];assert.equal(job.endAt-h.now,m.dur[2]*1000);
+  if(target==='cartografico')assert.equal(b.reserve(mode,target,r),false);
+  h.now=job.endAt;assert.equal(b.drain(),1);
+  const row=s.bal02.orders.history.at(-1);assert.equal(row.money,m.ret);assert.equal(row.knowledge,m.k);
+  assert.ok(Object.keys(o.w).some(id=>row.items[id]>0));
+  if(m.garantizado)for(const [id,n] of Object.entries(m.garantizado))assert.ok(row.items[id]>=n);
+  count++;
+ }
+ assert.equal(count,13);
+});

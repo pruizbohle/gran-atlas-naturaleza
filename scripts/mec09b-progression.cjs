@@ -16,7 +16,7 @@ const FAC=['shipyard','caravan','workshop','excavations','surveys'];
 
 // resume: {raw, log, at} continúa una ejecución anterior desde su estado guardado (mismas reglas; los
 // hitos y acciones se acumulan). No es una ayuda: el estado procede del propio controlador.
-function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches=12,stepMinutes=30,reservePublication=false,m3=false,snapshots=null,onStep=null,resume=null}={}){
+function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches=12,stepMinutes=30,reservePublication=false,m3=false,visitNew=false,snapshots=null,onStep=null,resume=null}={}){
  const h=make({now:resume?resume.at:now,headless:true,full,rng:rngWith(seed+(resume?resume.log.final.step:0)),...(resume?{store:{gran_atlas_v05:resume.raw}}:{})});h.window.confirm=()=>true;
  const g=h.g,s=g.state,x=h.x,C=x.AtlasCampMEC02,S4=x.AtlasMEC04,K=x.AtlasMEC03Catalog;
  const count=o=>Object.keys(o||{}).filter(k=>o[k]).length;
@@ -84,7 +84,14 @@ function run({seed=29,maxSteps=4000,full=true,now=Date.UTC(2027,2,1,12),searches
   // Fabricación: lo no fabricado aún (mapas, equipo, componentes, artefactos de exploración).
   for(const id of gateItems())if(g.canCraft(id)&&g.craftItem(id)){act('fabricacion-preparacion');ms('preparacion-'+id);}
   for(const id of Object.keys(g.RECIPES))if(!s.craftedItems?.[id]&&g.canCraft(id)){if(g.craftItem(id)){act('fabricacion');ms('primera-receta');if(/_map$/.test(id))ms('mapa-'+id);}}
-  for(const r of g.REGIONS)if(!s.regionUnlocked[r.id]&&g.regionRequirementsMet(r)){g.unlockRegion(r.id);if(s.regionUnlocked[r.id]){act('desbloqueo');ms('region-'+r.continent);}}
+  for(const r of g.REGIONS)if(!s.regionUnlocked[r.id]&&g.regionRequirementsMet(r)){g.unlockRegion(r.id);if(s.regionUnlocked[r.id]){act('desbloqueo');ms('region-'+r.continent);
+    // El recolector de materiales a veces elige siempre la misma región.
+    // Separar la política histórica de la variante que realiza la primera visita.
+    if(visitNew&&r.continent!=='Europa'&&!g.REGIONS.some(z=>z.continent===r.continent&&s.regionsVisited[z.id])){
+     g.setRegion(r.id);
+     if(s.currentRegion===r.id&&s.regionsVisited[r.id]){act('viaje');ms('visita-'+r.continent,r.id);}
+    }
+   }}
   if(g.expandMuseum()){act('museo-ampliacion');ms('museo-nivel-'+s.museum.wing);}
   for(const id of Object.keys(s.discovered)){if(Object.keys(s.museum.exhibits||{}).length>=g.museumCapacity())break;if(!s.museum.exhibits?.[id]&&g.exhibitAnimal(id)){act('exhibicion');ms('primera-exhibicion');}}
   for(const k of FAC){const l0=C.level(s,k);g.mec02Action('mec02-upgrade',k);if(C.level(s,k)>l0){act('campamento');ms('campamento-'+k+'-'+C.level(s,k));}}

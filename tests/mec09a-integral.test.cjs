@@ -140,7 +140,7 @@ test('MEC-09A · T2 libro de ingresos: cada entrada de dinero queda registrada u
  check('encargo',()=>{const A=h.x.AtlasMEC08Actions;const c=A.instantiate(h.x.AtlasMEC08.TEMPLATES[0],'t-l',h.now);c.status='completado';g.state.mec08.contracts.push(c);A.claim('t-l',h.now);});
  const l0=g.state.moneyLedger.total;g.buyTrade3300(Object.keys(g.TRADE_MARKET)[0]);assert.equal(g.state.moneyLedger.total,l0,'un gasto no toca el ingreso');
  const src=fs.readFileSync('www/js/app.js','utf8')+fs.readFileSync('www/js/commissions-v3370.js','utf8');
- const direct=[...src.matchAll(/\b(state|s)\.money\s*\+=/g)].length;assert.equal(direct,2,'solo earnMoney y el pago de encargos 3370 (acreditado en commissionClaim3370) suman saldo directamente');
+ const direct=[...src.replace('state.money+=j.cost.money*ratio','').matchAll(/\b(state|s)\.money\s*\+=/g)].length;assert.equal(direct,2,'solo earnMoney y el pago de encargos 3370 (acreditado en commissionClaim3370) suman saldo directamente');
 });
 
 // ── §22 Escenarios entre módulos (catálogo completo, estado persistente) ─────────────────

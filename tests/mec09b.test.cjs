@@ -115,9 +115,10 @@ test('MEC-09B · 4. progresión inicial real: de partida nueva a Asia sin ayudas
  // 130 pasos de UX-02 agotaba el presupuesto antes del rango III con SCI.
  // BAL-02 B2: las mejoras de ritmo exigen visitar Europa o Asia (E.10) y el acceso a Asia
  // conserva sus umbrales hasta B4: rango IV pasa del paso 322 al 640 (política que reserva K).
- const {run}=require('../scripts/mec09b-progression.cjs');const {log,h}=run({seed:31,maxSteps:700,reservePublication:true,m3:true});const s=h.g.state,ms=new Set(log.milestones.map(m=>m.id));
+ const {run}=require('../scripts/mec09b-progression.cjs');const {log,h}=run({seed:31,maxSteps:700,reservePublication:true,m3:true,visitNew:true});const s=h.g.state,ms=new Set(log.milestones.map(m=>m.id));
  assert.equal(log.initial.discovered,0);assert.equal(log.initial.purchases,0);assert.deepEqual(log.initial.unlocked.length,1);
- for(const id of ['primer-avistamiento','primera-investigacion','primera-monografia','primera-receta','primera-expedicion','primera-exhibicion','rango-3','mapa-asia_map','region-Asia'])assert.ok(ms.has(id),id);
+ for(const id of ['primer-avistamiento','primera-investigacion','primera-monografia','primera-receta','primera-expedicion','primera-exhibicion','rango-3','mapa-asia_map','region-Asia','visita-Asia'])assert.ok(ms.has(id),id);
+ console.log('B4-visita',JSON.stringify(log.milestones.filter(m=>['primera-monografia','primera-expedicion','mapa-asia_map','region-Asia','visita-Asia','rango-4'].includes(m.id))));
  assert.ok(!s.devMode&&!s.debug,'sin modo de desarrollo');assert.ok(h.x.AtlasMEC04.rank(s)>=4);
 });
 
