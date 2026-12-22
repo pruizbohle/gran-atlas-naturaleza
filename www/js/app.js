@@ -2182,9 +2182,9 @@ const RESEARCH_STAGE_B2=Object.freeze({"metodo_1":0,"capacitacion_1":0,"novato":
 const RESEARCH_PRICES_B2=Object.freeze({metodo_3:[650,2400],flota_1:[500,900],economia_museo_1:[420,1200]});
 // [id, nombre, descripción, rama, libras, conocimiento, dependencias, bloque pendiente]
 const RESEARCH_NEW_B2=[["n_auxiliar_0","Ayudantes de la Sociedad","Permite contratar hasta 4 ayudantes (antes 2).","exploracion",300,230,["novato","sociedad_1"],null],
- ["n_auxiliar_1","Auxiliares regionales","Permite contratar hasta 6 ayudantes.","exploracion",520,380,["capacitacion_2","n_auxiliar_0"],null],
+ ["n_auxiliar_1","Auxiliares regionales","Hasta 6 ayudantes y 10 h de Campo sin conexión.","exploracion",520,380,["capacitacion_2","n_auxiliar_0"],null],
  ["n_auxiliar_2","Ayudantes de campo africanos","Permite contratar hasta 8 ayudantes.","exploracion",540,405,["n_auxiliar_1"],null],
- ["n_auxiliar_3","Naturalistas de la frontera","Permite contratar hasta 10 ayudantes.","exploracion",945,720,["n_auxiliar_2"],null],
+ ["n_auxiliar_3","Naturalistas de la frontera","Hasta 10 ayudantes y 12 h de Campo sin conexión.","exploracion",945,720,["n_auxiliar_2"],null],
  ["metodo_5","Método de rastreo 5","Búsqueda automática cada 0,75 s.","exploracion",480,360,["metodo_4"],null],
  ["metodo_6","Método de rastreo 6","Búsqueda automática cada 0,5 s.","exploracion",850,640,["metodo_5"],null],
  ["n_turnos_1","Guardias nocturnas","+15 % relativo a la probabilidad de encuentro en búsquedas manuales nocturnas.","exploracion",940,705,["prismaticos_2"],null],
@@ -5613,7 +5613,7 @@ function voyageRoute3280(v){
   return {id,label:mode.label,cost,knowledge:notes,seconds:Math.round(voyageDuration(v.seconds)*mode.durationFactor),
    ready:!missing&&!full&&state.money>=cost&&state.knowledge>=notes};
  });
- return {id:v.id,name:v.name,destination,biome,capacity:Math.max(0,maxVoyages()-runningB4('shipyard').length),voyageOptions,seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
+ return {id:v.id,name:v.name,destination,biome,capacity:Math.max(0,maxVoyages()-runningB4('shipyard').length),voyageOptions,seconds:voyageDuration(v.seconds),cost:v.cost,knowledge:v.knowledge,moneyMet:money,knowledgeMet:knowledge,conditions,status:missing?'Ruta bloqueada':full?'Flota completa':!money||!knowledge?'Recursos insuficientes':'Ruta disponible',ready:!missing&&!full&&money&&knowledge,missing:missing?.label||'',research:missing?.research||null,item:missing?.item||null,reward:{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v),sample:v.sample&&!v.sample.endsWith("_map_piece")?developmentItem3280(v.sample,1,false):null},symbol:['coast','north','atlantic_survey'].includes(v.id)?'ship':'compass'};
 }
 function voyageJob3280(job,now=Date.now()){
  const v=VOYAGES.find(v=>v.id===job?.type),valid=Number.isFinite(job?.endAt),start=job?.startedAt,hasStart=valid&&Number.isFinite(start)&&start>0&&start<job.endAt;
@@ -5633,7 +5633,7 @@ function voyagePossibilities3280(id){
  const ids=[...new Set(V316_LOOT_BASE.concat(V316_LOOT_BY_ROUTE[v.id]||[]).map(([id])=>id).concat(['fossil_skull','fossil_tooth','brass_shard','old_ink','carved_wood','fossil_amber'],state.upgrades.paleoTier?['fossil_fragment']:[]))];
  const gear=['brass_compass','shell_necklace','sturdy_pack','feather_cap'].filter(id=>state.equipment[ITEMS[id].slot]===id).map(id=>({name:ITEMS[id].name,effect:ITEMS[id].bonus}));
  const paleo=researchIndex3280.get('paleontologia_'+Math.min(3,Math.max(0,state.upgrades.paleoTier||0)));
- return {items:ids.map(id=>developmentItem3280(id)),gear,paleo:paleo?.desc||'Sin prospección paleontológica adicional. Se conservan los hallazgos fósiles originales.',hull:state.upgrades.voyageTime===1?'Sin reducción de tiempo de casco.':'Duraciones calculadas con Casco aligerado: '+voyageDuration(v.seconds)+' s.'};
+ return {items:ids.filter(id=>!id.endsWith("_map_piece")).map(id=>developmentItem3280(id)),gear,paleo:paleo?.desc||'Sin prospección paleontológica adicional. Se conservan los hallazgos fósiles originales.',hull:state.upgrades.voyageTime===1?'Sin reducción de tiempo de casco.':'Duraciones calculadas con Casco aligerado: '+voyageDuration(v.seconds)+' s.'};
 }
 function expeditionsView3280(){
  const selected=VOYAGES.find(v=>v.id===developmentUI3280.route)||VOYAGES[0];developmentUI3280.route=selected.id;
@@ -6332,7 +6332,8 @@ function tick(){
  if(globalThis.AtlasDevelopmentUI)syncDevelopment3280(now);
  // E-3280 END tick-display
  updateFieldOutput();
- if(returns&&tab==='expeditions'&&!campBridgeMEC02?.overview())renderPanel();
+ panel.querySelectorAll('[data-b4-at]').forEach(el=>el.textContent=formatMuseumTimeRemaining(Number(el.dataset.b4At),now));
+ if(returns&&['museum','expeditions'].includes(tab)&&!campBridgeMEC02?.overview())renderPanel();
  if(persist({skipUnchanged:true}))automaticProgressUnwritten=false;
  scheduleAutomaticFrame();
 }
@@ -7618,7 +7619,7 @@ function tradeTransaction3300(change){
  const before=JSON.parse(JSON.stringify(state)),runtime={ach:[...achievementNotices3360],enc:[...commissionNotices3370],dirty:[...achievementDirty3360],commission:commissionDirty3370,curation:curationDirty3380};
  let changed=false;
  txDepth3300++;
- try{changed=!!change();if(changed&&txDepth3300===1&&bal02Ready)captureB4(before);}catch(error){changed=false;if(txDepth3300===1)showStorageFault('No se pudo completar la operación comercial. Se conservaron los recursos; puedes reintentar.');}
+ try{changed=!!change();if(changed&&txDepth3300===1&&bal02Ready&&globalThis.AtlasCampMEC02)captureB4(before);}catch(error){changed=false;if(txDepth3300===1)showStorageFault('No se pudo completar la operación comercial. Se conservaron los recursos; puedes reintentar.');}
  finally{txDepth3300--;}
  if(changed&&txDepth3300>0)return true;
  try{if(changed&&persist())return true;}catch(error){showStorageFault('No se pudo completar la operación comercial. Se conservaron los recursos; puedes reintentar.');}
@@ -8547,6 +8548,7 @@ renderPanel=function(){
  }
  cpOriginalRender3430();document.body.classList.toggle('cp3430-camp-open',cp3430.mode==='new'&&(cp3430.active||tab==='expeditions'));document.body.classList.toggle('cp3430-workshop',cp3430.mode==='new'&&cp3430.active&&cp3430.facility==='workshop');
  if(cp3430.mode==='new'&&cp3430.active){const camp=globalThis.AtlasCampMEC02,level=camp?.level(state,cp3430.facility);
+  if(level&&facilitiesB4&&camp.queueCapacity(state,cp3430.facility))panel.insertAdjacentHTML('afterbegin',rosterB4(cp3430.facility));
   panel.insertAdjacentHTML('afterbegin',cpUI3430.section(cp3430.facility,camp?.ROMAN[level],level,!!infrastructureMEC02));if(tab==='museum')cpMuseumPresentation3430();if(cp3430.facility==='workshop')panel.insertAdjacentHTML('beforeend','<button class="cp3430-inventory-link" type="button" data-cp-inventory>Consultar existencias y equipo en Inventario →</button>');document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='expeditions'));document.body.dataset.uxModule='expeditions';}
  cpPaintAvatar3430();
 };
@@ -12044,7 +12046,7 @@ function runningB4(f){
  return rows;
 }
 function spaceB4(f){
- if(!bal02Ready||!globalThis.AtlasCampMEC02)return true;
+ if(!bal02Ready||!globalThis.AtlasCampMEC02)return f==='shipyard'?state.voyages.length<maxVoyages():f==='excavations'?state.museum.excavations.length<maxExcavations():true;
  const c=campCapacityB3(f);
  return runningB4(f).length<c.simultaneous||bookB4().waiting.filter(j=>j.facility===f).length<c.queue.total;
 }
@@ -12163,6 +12165,43 @@ function drainB4(now=Date.now()){
  return ok?count:0;
 }
 globalThis.AtlasB4=Object.freeze({quote:campaignB4,reserve:reserveCampaignB4,cancel:cancelB4,times:orderTimesB4,drain:drainB4,fieldHours:fieldHoursB4});
+
+function rosterB4(f){
+ const c=campCapacityB3(f),rows=runningB4(f),queue=orderTimesB4(f);
+ const timer=at=>'<time data-b4-at="'+at+'">'+formatMuseumTimeRemaining(at)+'</time>';
+ const materials=items=>Object.entries(items).map(([k,n])=>n+' × '+esc(ITEMS[k]?.name||k)).join(', ');
+ const price=j=>'£'+j.cost.money+' · '+j.cost.knowledge+' K '+materials(j.cost.items);
+ const cancel=j=>'<button class="btn alt" data-b4-cancel="'+j.uid+'">'+(j.status==='waiting'?'Cancelar reserva':'Abandonar')+'</button>';
+ const history=bookB4().history.filter(j=>j.facility===f).reverse();
+ const line=(j,text)=>'<p class="small"><strong>'+esc(j.label)+'</strong><br>'+text+'</p>';
+ let html='<section class="card b4-orders" style="overflow-wrap:anywhere"><strong>En curso '+rows.length+'/'+c.simultaneous+' · En espera '+queue.length+'/'+c.queue.total+'</strong>';
+ for(const {job,meta} of rows)if(meta)html+=line(meta,'Termina en '+timer(job.endAt)+' '+cancel(meta));
+ for(const {j,start,end} of queue)html+=line(j,price(j)+'<br>Inicio en '+timer(start)+' · fin en '+timer(end)+' '+cancel(j));
+ if(f==='shipyard'){
+  html+='<details data-b4-campaigns><summary>Campañas científicas · '+esc(currentRegion().name)+'</summary>';
+  for(const [mode,m] of Object.entries(TABLE_B4))if(m.obj){
+   html+='<details><summary>'+m.nombre+' · '+m.dur[2]/60+' min</summary>';
+   for(const [target,o] of Object.entries(m.obj)){
+    const q=campaignB4(mode,target);
+    html+=line({label:o.nombre},price(q)+'<br>Retorno £'+q.money+' · '+q.knowledge+' K. Posibles materiales, piezas de colección y evidencia'+(o.cart?' · '+o.cart+' tiradas de mapa':'')+'.<br>'+Object.keys(o.w).map(k=>esc(ITEMS[k]?.name||k)).join(', ')+'<br>'+
+     (q.missing.length?'Falta '+q.missing.map(esc).join(' · '):'<button class="btn" data-b4-start="'+mode+' '+target+'">'+(rows.length>=c.simultaneous?'Reservar':'Iniciar')+'</button>'));
+   }
+   html+='</details>';
+  }
+  html+='</details>';
+ }
+ if(history.length)html+='<details><summary>Informes · recompensas abonadas</summary>'+history.map(j=>line(j,developmentDate3280(j.endAt)+' · £'+fmt(j.money)+' · '+fmt(j.knowledge)+' K<br>'+materials(j.items))).join('')+'</details>';
+ return html+'</section>';
+}
+document.addEventListener('click',e=>{
+ const el=e.target.closest?.('[data-b4-start],[data-b4-cancel]');
+ if(!el)return;
+ const id=Number(el.dataset.b4Cancel);
+ if(el.dataset.b4Start)reserveCampaignB4(...el.dataset.b4Start.split(' '));
+ else if(bookB4().waiting.some(j=>j.uid===id))cancelB4(id);
+ else if(window.confirm('¿Abandonar? Se devuelve la parte del coste correspondiente al tiempo pendiente, redondeada hacia abajo.'))cancelB4(id,true);
+ render();
+});
 
 installDiscountsB2();
 installCampGatesB3();

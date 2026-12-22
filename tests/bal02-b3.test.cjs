@@ -85,7 +85,7 @@ test('BAL-02 B3: capacidades simultáneas y configuración Q0 por nivel',()=>{
  for(const [id,row] of Object.entries(expected))row.forEach((n,i)=>{
   s.camp.levels[id]=i+1;const c=b.campCapacityB3(id);
   assert.equal(c.simultaneous,n,id+(i+1));assert.equal(c.queue.total,[0,0,1,2,3][i]);
-  assert.deepEqual(json(c.queue),{base:0,progression:[0,0,1,2,3][i],entitlement:0,total:[0,0,1,2,3][i],max:4,operative:false});
+  assert.deepEqual(json(c.queue),{base:0,progression:[0,0,1,2,3][i],entitlement:0,total:[0,0,1,2,3][i],max:4,operative:true});
   if(id!=='caravan')assert.equal(c.simultaneous,({shipyard:b.maxVoyages,excavations:b.maxExcavations,surveys:b.maxRelictSurveys})[id](),id);
  });
  s.upgrades.fleet=1;s.upgrades.excavationTier=1;s.upgrades.relictSurveyTier=1;

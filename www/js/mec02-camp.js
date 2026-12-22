@@ -107,11 +107,9 @@ const ART=Object.freeze(Object.fromEntries(FACILITIES.flatMap(f=>f.levels.map(l=
  * actividad; los demás, a la mejora. Lo ya adquirido o usado se conserva. */
 const VISIT_FLOORS=Object.freeze({shipyard:Object.freeze([0,1,2,3,4]),caravan:Object.freeze([1,2,2,3,6]),workshop:Object.freeze([1,1,2,4,5]),
  excavations:Object.freeze([4,4,5,6,7]),surveys:Object.freeze([3,3,4,5,6])});
-/* Plazas de espera Q0 (E.6/E.10), distintas de las actividades simultáneas. B3 solo deja la
- * configuración: la reserva y liquidación llegan en B4. `entitlement` queda reservado para
- * ampliaciones futuras (0–1); no existe compra, precio ni desbloqueo pagado. */
+/* Q0. Una única ampliación futura reservada y desactivada. */
 const QUEUE=Object.freeze({base:0,byLevel:Object.freeze([0,0,1,2,3]),entitlementMax:1,max:4,
- facilities:Object.freeze(['shipyard','caravan','excavations','surveys']),operative:false});
+ facilities:Object.freeze(['shipyard','caravan','excavations','surveys']),operative:true});
 function queueCapacity(state,id){
  if(!QUEUE.facilities.includes(id))return null;
  const progression=QUEUE.byLevel[level(state,id)-1],entitlement=0;

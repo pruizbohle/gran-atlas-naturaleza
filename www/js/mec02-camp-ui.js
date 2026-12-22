@@ -18,11 +18,11 @@ function building(id,level){
  const illustration=root.AtlasCampProfile3430?.illustration(entry);
  return illustration?'<span class="infra-art" aria-hidden="true">'+illustration+'</span>':'';
 }
-// Actividades simultáneas y plazas de espera son cosas distintas; la espera aún no opera.
+// Actividades simultáneas y plazas de espera son cosas distintas.
 function capacityNote(c){
  if(!c)return '';
  const slots=c.simultaneous===null?'Fabricación inmediata, sin plazas.':'Actividades simultáneas: <b>'+c.simultaneous+'</b> (base '+c.base+', nivel +'+c.level+', investigación +'+c.research+').';
- const queue=c.queue?' Plazas de espera previstas en este nivel: '+c.queue.total+(c.queue.operative?'.':' · aún no disponibles.'):'';
+ const queue=c.queue?' Plazas de espera: '+c.queue.total+(c.queue.operative?'.':' · aún no disponibles.'):'';
  return (c.blocked?'<p class="req small camp-visit">'+esc(c.blocked)+' para usar esta instalación.</p>':'')+'<p class="small infra-capacity">'+slots+queue+'</p>';
 }
 function badge(f){

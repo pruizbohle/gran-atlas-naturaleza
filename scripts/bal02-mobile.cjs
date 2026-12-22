@@ -50,6 +50,12 @@ async function check(){
    await p.locator('.mec02-infrastructure').first().waitFor();
    assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    if(process.env.SHOT){await p.locator('.mec02-infrastructure .infra-benefit').first().scrollIntoViewIfNeeded();await p.screenshot({path:process.env.SHOT+'-camp-'+width+'.png'});}
+   await go('.mobile-dock [data-tab="expeditions"]');
+   await go('[data-cp-open="shipyard"]');
+   await go("[data-b4-campaigns] summary");
+   await go("[data-b4-campaigns] details summary");
+   assert.match(await p.locator(".b4-orders").innerText(),/En espera/);
+   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    await p.reload();
    const back=await read();
    assert.equal(back.bal02.paid['atlas-1'],2);
