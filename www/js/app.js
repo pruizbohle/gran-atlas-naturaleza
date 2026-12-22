@@ -4208,7 +4208,7 @@ const MUSEUM_CURATORIAL_PROJECTS=[
 ];
 function museumJobTransaction(change){
  const committed=tradeTransaction3300(()=>{change();return true;});
- if(committed){renderCounters();renderPanel();}
+ if(committed){renderCounters();if(tab==='museum')renderPanel();}
  return committed;
 }
 function normalizeMuseumJobs(museum){
