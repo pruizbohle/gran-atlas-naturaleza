@@ -56,6 +56,15 @@ async function check(){
    await go("[data-b4-campaigns] details summary");
    assert.match(await p.locator(".b4-orders").innerText(),/En espera/);
    assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   await go('[data-cp-back]');
+   await go('[data-cp-open="caravan"]');
+   assert.match(await p.locator('.b4-orders').innerText(),/En curso.*En espera/);
+   for(const section of ['routes','market','contracts','barters','register']){
+    await go('[data-action="trade-section"][data-id="'+section+'"]');
+    await p.locator('.trade-root').first().waitFor();
+    if(section==='routes')assert.equal(await p.locator('.trade-route .trade-cost').count(),4);
+    assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,section);
+   }
    await p.reload();
    const back=await read();
    assert.equal(back.bal02.paid['atlas-1'],2);
