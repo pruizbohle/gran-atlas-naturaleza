@@ -1,0 +1,386 @@
+[
+ {
+  "id": "B5-regular-A",
+  "days": 60.13,
+  "sameAsB4": false,
+  "money": 295145,
+  "K": 10298,
+  "P": 33,
+  "changeFromB4": {
+   "money": 25396,
+   "K": 4834,
+   "P": -4
+  },
+  "monograph": 4.26,
+  "asiaMap": 11.53,
+  "asiaResearch": 11.78,
+  "unlock": {
+   "Asia": 22.3,
+   "África": null,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": null,
+   "África": null,
+   "Norteamérica": null
+  },
+  "gross": 559713.83,
+  "spent": 264989,
+  "net": 294724.83,
+  "netByActivity": {
+   "expediciones": 86100,
+   "comercio": 10020,
+   "museo": 114762.83
+  },
+  "queue": {
+   "otros": {
+    "waiting": 0,
+    "active": 4,
+    "caravan": 1,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 0,
+    "caravan": 0,
+    "queuedTrade": 0
+   }
+  }
+ },
+ {
+  "id": "B5-serie-B",
+  "days": 14.12,
+  "sameAsB4": true,
+  "money": 412473,
+  "K": 4524,
+  "P": 34,
+  "changeFromB4": {
+   "money": 0,
+   "K": 0,
+   "P": 0
+  },
+  "monograph": 5.01,
+  "asiaMap": 5.45,
+  "asiaResearch": 5.8,
+  "unlock": {
+   "Asia": 9.3,
+   "África": null,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": null,
+   "África": null,
+   "Norteamérica": null
+  },
+  "gross": 892057.78,
+  "spent": 480005,
+  "net": 412052.78,
+  "netByActivity": {
+   "expediciones": 202210,
+   "comercio": 2880,
+   "museo": 13624.78
+  },
+  "queue": {
+   "otros": {
+    "waiting": 0,
+    "active": 4,
+    "caravan": 1,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 1,
+    "caravan": 1,
+    "queuedTrade": 0
+   }
+  }
+ },
+ {
+  "id": "B5-casual-B",
+  "days": 60.03,
+  "sameAsB4": true,
+  "money": 15038,
+  "K": 6247,
+  "P": 4,
+  "changeFromB4": {
+   "money": 0,
+   "K": 0,
+   "P": 0
+  },
+  "monograph": 13.01,
+  "asiaMap": 38.02,
+  "asiaResearch": 39.02,
+  "unlock": {
+   "Asia": null,
+   "África": null,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": null,
+   "África": null,
+   "Norteamérica": null
+  },
+  "gross": 62076,
+  "spent": 47458,
+  "net": 14618,
+  "netByActivity": {
+   "expediciones": 9190,
+   "comercio": 1200,
+   "museo": 5370
+  },
+  "queue": {
+   "otros": {
+    "waiting": 0,
+    "active": 4,
+    "caravan": 1,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 0,
+    "caravan": 0,
+    "queuedTrade": 0
+   }
+  }
+ },
+ {
+  "id": "B5-regular-B",
+  "days": 60.13,
+  "sameAsB4": true,
+  "money": 269749,
+  "K": 5464,
+  "P": 37,
+  "changeFromB4": {
+   "money": 0,
+   "K": 0,
+   "P": 0
+  },
+  "monograph": 3.26,
+  "asiaMap": 10.52,
+  "asiaResearch": 10.77,
+  "unlock": {
+   "Asia": 22.8,
+   "África": null,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": null,
+   "África": null,
+   "Norteamérica": null
+  },
+  "gross": 547331.56,
+  "spent": 278003,
+  "net": 269328.56,
+  "netByActivity": {
+   "expediciones": 89590,
+   "comercio": 10860,
+   "museo": 118428.56
+  },
+  "queue": {
+   "otros": {
+    "waiting": 0,
+    "active": 4,
+    "caravan": 1,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 0,
+    "caravan": 0,
+    "queuedTrade": 0
+   }
+  }
+ },
+ {
+  "id": "B5-intensivo-B",
+  "days": 60.27,
+  "sameAsB4": true,
+  "money": 535872,
+  "K": 7478,
+  "P": 71,
+  "changeFromB4": {
+   "money": 0,
+   "K": 0,
+   "P": 0
+  },
+  "monograph": 2.13,
+  "asiaMap": 7.53,
+  "asiaResearch": 7.79,
+  "unlock": {
+   "Asia": 16.95,
+   "África": 39.17,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": 37.79,
+   "África": 40.68,
+   "Norteamérica": null
+  },
+  "gross": 1128701.09,
+  "spent": 593249,
+  "net": 535452.09,
+  "netByActivity": {
+   "expediciones": 224114,
+   "comercio": 15840,
+   "museo": 143616.59
+  },
+  "queue": {
+   "otros": {
+    "waiting": 0,
+    "active": 8,
+    "caravan": 2,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 1,
+    "caravan": 1,
+    "queuedTrade": 0
+   }
+  }
+ },
+ {
+  "id": "B5-casual-C",
+  "days": 60.03,
+  "sameAsB4": false,
+  "money": 745,
+  "K": 5766,
+  "P": 2,
+  "changeFromB4": {
+   "money": -14293,
+   "K": -481,
+   "P": -2
+  },
+  "monograph": null,
+  "asiaMap": null,
+  "asiaResearch": null,
+  "unlock": {
+   "Asia": null,
+   "África": null,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": null,
+   "África": null,
+   "Norteamérica": null
+  },
+  "gross": 28000,
+  "spent": 27675,
+  "net": 325,
+  "netByActivity": {
+   "expediciones": 1480,
+   "comercio": 180,
+   "museo": -300
+  },
+  "queue": {
+   "otros": {
+    "waiting": 0,
+    "active": 3,
+    "caravan": 1,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 0,
+    "caravan": 0,
+    "queuedTrade": 0
+   }
+  }
+ },
+ {
+  "id": "B5-regular-C",
+  "days": 60.13,
+  "sameAsB4": false,
+  "money": 298754,
+  "K": 5332,
+  "P": 31,
+  "changeFromB4": {
+   "money": 29005,
+   "K": -132,
+   "P": -6
+  },
+  "monograph": 4.26,
+  "asiaMap": 13.28,
+  "asiaResearch": 14.03,
+  "unlock": {
+   "Asia": 28.06,
+   "África": null,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": 28.06,
+   "África": null,
+   "Norteamérica": null
+  },
+  "gross": 644603.05,
+  "spent": 346269,
+  "net": 298334.05,
+  "netByActivity": {
+   "expediciones": 101830,
+   "comercio": 11208,
+   "museo": 114935.55
+  },
+  "queue": {
+   "otros": {
+    "waiting": 1,
+    "active": 5,
+    "caravan": 1,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 0,
+    "caravan": 0,
+    "queuedTrade": 0
+   }
+  }
+ },
+ {
+  "id": "B5-intensivo-C",
+  "days": 60.27,
+  "sameAsB4": false,
+  "money": 658167,
+  "K": 5914,
+  "P": 69,
+  "changeFromB4": {
+   "money": 122295,
+   "K": -1564,
+   "P": -2
+  },
+  "monograph": 2.26,
+  "asiaMap": 6.66,
+  "asiaResearch": 6.78,
+  "unlock": {
+   "Asia": 11.43,
+   "África": 49.85,
+   "Norteamérica": null
+  },
+  "visit": {
+   "Asia": 11.43,
+   "África": 49.85,
+   "Norteamérica": null
+  },
+  "gross": 1499787.78,
+  "spent": 842041,
+  "net": 657746.78,
+  "netByActivity": {
+   "expediciones": 276945,
+   "comercio": 25752,
+   "museo": 102886.28
+  },
+  "queue": {
+   "otros": {
+    "waiting": 1,
+    "active": 9,
+    "caravan": 2,
+    "queuedTrade": 0
+   },
+   "ausencia": {
+    "waiting": 0,
+    "active": 1,
+    "caravan": 1,
+    "queuedTrade": 0
+   }
+  }
+ }
+]
