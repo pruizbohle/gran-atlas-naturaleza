@@ -2339,7 +2339,7 @@ function publishedMonographA04(id){
 const BAL02=Object.freeze({
  schema:1,
  flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:true,
-  expeditions:true,trade:true,paleo:false,gear:false,museum:false}),
+  expeditions:true,trade:true,paleo:true,gear:false,museum:false}),
  grantMs:900000,
  animalMs:60000,
  points:Object.freeze({map:2,visit:2,collection:2,relict:1,legendary:1}),
@@ -2417,6 +2417,7 @@ function syncPrestigeB1(){
  if(catalog)for(const [id,c] of catalog){
   if(!Object.hasOwn(b.paid,'collection:'+id)&&c.ids.every(k=>globalThis.AtlasMEC01.discovered(state,k)))award('collection',id);
  }
+ settlePaleoB6();
  if(history)b.applied.hitos={at:Date.now(),desde:b.schema};
 }
 function nextAtlasB1(){
@@ -2479,7 +2480,7 @@ function installCampGatesB3(){
  const craft=canCraft,trade=tradeCanStart3300,dig=canStartExcavation,survey=canStartRelictSurvey;
  canCraft=function(id){return !campBlockB3('workshop')&&craft(id);};
  tradeCanStart3300=function(route){return !campBlockB3('caravan')&&trade(route);};
- canStartExcavation=function(id){return !campBlockB3('excavations')&&dig(id);};
+ canStartExcavation=function(...a){return !campBlockB3('excavations')&&dig(...a);};
  canStartRelictSurvey=function(id){return !campBlockB3('surveys')&&survey(id);};
  // Los paneles de cada actividad explican el requisito que falta.
  const notice=id=>{const why=campBlockB3(id);return why?'<p class="req small camp-visit">'+globalThis.AtlasCampMEC02.facility(id).name+': '+why+'.</p>':'';};
@@ -2525,6 +2526,17 @@ function researchHintB2(){
  const n=visitStageB2()+2;
  return BAL02.flags.research&&n<BAL02_STAGES.length?'La Sociedad espera noticias: visitar '+BAL02_STAGES[n-1]+' abrirá nuevas líneas de estudio.':'';
 }
+// MG-02/MG-03: aditivo. Las reconstrucciones existentes quedan en nivel I; no se cobra ni se retira nada.
+function normalizePaleoB6(game,b,record){
+ b.paleo??={schema:1,nivel:{},replicas:{}};
+ const p=b.paleo;
+ if(!record(p)||p.schema!==1)throw Error('Registro paleontológico BAL-02 incompatible.');
+ p.nivel??={};p.replicas??={};
+ if(!record(p.nivel)||!record(p.replicas))throw Error('Registro paleontológico BAL-02 inválido.');
+ for(const [id,have] of Object.entries(game.museum?.collections||{}))
+  if(have&&/_mount$/.test(id)&&!Object.hasOwn(p.nivel,id))p.nivel[id]=1;
+ if(!b.applied.b6){b.applied.b6={at:Date.now()};b.log.push('b6');}
+}
 function normalizeBal02(game){
  const b=game.bal02??={};
  const record=v=>v&&typeof v==='object'&&!Array.isArray(v);
@@ -2547,6 +2559,7 @@ function normalizeBal02(game){
   b.orders={seq:0,waiting:[],active:[],history:[],evidence:{}};
   b.applied.b4={at:Date.now()};
  }
+ normalizePaleoB6(game,b,record);
  const q=b.orders;
  if(!q||!Number.isSafeInteger(q.seq)||!Array.isArray(q.waiting)||!Array.isArray(q.active)||!Array.isArray(q.history)||!record(q.evidence))throw Error('Reservas B4 inválidas');
  // La referencia a un mismo pedido nunca puede representar dos pagos.
@@ -4186,6 +4199,61 @@ const MUSEUM_DIG_SITES=[
 for(const site of globalThis.AtlasMEC04Content?.digSites||[])if(!MUSEUM_DIG_SITES.some(x=>x.id===site.id))MUSEUM_DIG_SITES.push({...site,fragments:[...site.fragments]});
 // MEC-09B · Yacimientos de la ampliación geográfica funcional (www/js/mec09b-geography.js).
 for(const site of globalThis.AtlasMEC09BContent?.digSites||[])if(!MUSEUM_DIG_SITES.some(x=>x.id===site.id))MUSEUM_DIG_SITES.push({...site,fragments:[...site.fragments]});
+// BAL-02 B6 · Paleontología (BAL-01E.10, bloque 5). Perfiles P3 por yacimiento y seis orientaciones.
+// Los registros históricos de MUSEUM_DIG_SITES no se modifican: liquidan las excavaciones reservadas antes de B6.
+const PALEO_STAGE_B6=4; // visita a Norteamérica
+const PALEO_SITES_B6=Object.freeze(Object.fromEntries([
+ ['british_cliffs',.1277,.2128,.0346,.004,'fossil_bony_fin','Jurásico temprano · Cretácico temprano','Reptiles marinos y ornitópodos'],
+ ['alpine_basin',.1517,.4552,.0569,.009,'fossil_feather_impression','Jurásico tardío','Impresiones finas y huellas'],
+ ['namib_rocks',.3489,.3334,.1008,.025,'fossil_sail','Pérmico–Cretácico temprano','Dientes y espinas'],
+ ['canadian_rocks',.3175,.4134,.2117,.035,'fossil_horn','Cretácico tardío','Cuernos, garras y cráneos'],
+ ['anatolia_strata',.2755,.3756,.151,.028,'fossil_hollow_bone','Cretácico tardío','Huesos huecos'],
+ ['andes_strata',.3073,.444,.1858,.035,'fossil_horn','Cretácico','Grandes dinosaurios del sur'],
+ ['australia_strata',.3198,.5942,.181,.04,'fossil_bony_fin','Cretácico temprano','Reptiles marinos y huellas'],
+ ['siwalik_beds',.3756,.3756,.1963,.034,'fossil_claw','Mioceno–Plioceno','Dientes y garras'],
+ ['punta_alta',.3264,.4352,.1741,.032,'fossil_rib','Pleistoceno','Costillas de megafauna'],
+ ['moa_deposits',.2794,.4233,.254,.036,'fossil_hollow_bone','Cuaternario','Huesos huecos y garras de aves']
+].map(([id,tooth,track,claw,skull,item,period,speciality])=>[id,Object.freeze({tooth,track,claw,skull,item,part:.015,period,speciality})])));
+const PALEO_ORIENT_B6=Object.freeze(Object.fromEntries([
+ ['estandar','Estándar',[],1,1,1,1,1,1,1,1,'Perfil base del yacimiento.'],
+ ['denticion','Cata de dentición',['paleontologia_2'],1.3,1.3,.6,2,1,1,1,1,'Más dientes; 40 % menos fragmentos.'],
+ ['huellas','Levantamiento de huellas',['preparacion_fosiles_1'],1.3,1.3,.7,.8,1.8,1,1,1,'Más huellas; menos fragmentos y dientes.'],
+ ['garras','Extracción de garras',['paleontologia_3'],1.4,1.4,.6,.8,1,2,1,1,'Más garras; menos fragmentos y dientes.'],
+ ['craneal','Prospección craneal',['paleontologia_3','n_montaje_na'],1.6,1.6,.5,.5,.8,.8,2,1,'Doble probabilidad de cráneo (no lo garantiza); mitad de fragmentos y dientes.'],
+ ['componentes','Hallazgo preparado',['n_montaje_na'],1.3,1.3,.7,.9,.9,.9,1,3,'Triple probabilidad de la pieza suelta del sitio; menos fragmentos.']
+].map(([id,name,req,cost,dur,frag,tooth,track,claw,skull,part,note])=>[id,Object.freeze({id,name,req:Object.freeze(req),cost,dur,frag,tooth,track,claw,skull,part,note})])));
+function paleoPreNAB6(){return BAL02.flags.paleo&&visitStageB2()<PALEO_STAGE_B6;}
+// Gancho único de precio en libras o conocimiento de una excavación. B7 aplicará aquí su descuento (hoy 0 %).
+function excavationPriceB6(amount){return Math.round(amount);}
+function digModeB6(mode){return globalThis.AtlasCampMEC02?.DIG_MODES?.[mode]||(mode==='normal'?{label:'Normal',minLevel:1,costFactor:1,durationFactor:1}:null);}
+function orientationMissingB6(id){return (PALEO_ORIENT_B6[id]?.req||[]).filter(r=>!state.purchases?.[r]);}
+// Cálculo único: lo usan la ficha, la validación, el cobro y la liquidación (instantánea en la reserva).
+function excavationQuoteB6(siteId,orientation='estandar',mode='normal'){
+ const site=MUSEUM_DIG_SITES.find(x=>x.id===siteId),o=PALEO_ORIENT_B6[orientation],m=digModeB6(mode);
+ if(!site||!o||!m)return null;
+ const profile=BAL02.flags.paleo?PALEO_SITES_B6[siteId]:null,base=profile||site,prep=state.upgrades.specimenPrep;
+ return {site:siteId,orientation,mode,
+  money:excavationPriceB6(site.money*m.costFactor*o.cost),knowledge:excavationPriceB6(site.knowledge*m.costFactor*o.cost),
+  seconds:Math.round(site.seconds*m.durationFactor*o.dur),
+  odds:{fragments:[...site.fragments],plus:state.upgrades.excavationTier?1:0,frag:o.frag,
+   tooth:Math.min(1,base.tooth*o.tooth),track:Math.min(1,(base.track+(prep?.10:0))*o.track),
+   claw:Math.min(1,(base.claw+(prep?.05:0))*o.claw),skull:Math.min(1,base.skull*o.skull),
+   item:profile?.item||null,part:profile?Math.min(1,profile.part*o.part):0}};
+}
+function excavationMissingB6(siteId,orientation='estandar',mode='normal'){
+ const site=MUSEUM_DIG_SITES.find(x=>x.id===siteId),q=excavationQuoteB6(siteId,orientation,mode);
+ if(!q)return ['Opción desconocida'];
+ const missing=[];
+ if(BAL02.flags.paleo&&visitStageB2()<PALEO_STAGE_B6)missing.push('Visitar Norteamérica');
+ if(!state.regionUnlocked?.[site.region])missing.push('Desbloquear '+(REGIONS.find(r=>r.id===site.region)?.name||'la región'));
+ for(const id of [site.reqResearch,...orientationMissingB6(orientation)])if(id&&!state.purchases?.[id]&&!missing.includes(RESEARCH_NODES.find(n=>n.id===id)?.name))missing.push(RESEARCH_NODES.find(n=>n.id===id)?.name||id);
+ if(!spaceB4('excavations'))missing.push('Sin plazas libres');
+ if(state.money<q.money)missing.push('£'+Math.ceil(q.money-state.money)+' más');
+ if(state.knowledge<q.knowledge)missing.push(Math.ceil(q.knowledge-state.knowledge)+' de conocimiento más');
+ return missing;
+}
+function seededRollB6(seed){let x=seed*4294967296>>>0;return ()=>((x=(Math.imul(x,1664525)+1013904223)>>>0)/4294967296);}
+
 const MUSEUM_RELICT_SETS=[
  {id:'ancient_fishes',name:'Linajes acuáticos antiguos',icon:'🐟',requires:['coelacanth_indic','african_lungfish','white_sturgeon'],bonus:0.025},
  {id:'island_survivors',name:'Biodiversidad insular singular',icon:'🏝️',requires:['seychelles_sheathbat','angonoka'],bonus:0.02},
@@ -4247,21 +4315,20 @@ function museumFossilSetBonus(){
 }
 function museumCurationBonus(){return Math.min(20,Math.max(0,Number(state.museum?.curationPoints)||0))*0.01;}
 function maxExcavations(){return state.upgrades.excavationTier?2:1;}
-function canStartExcavation(id){
- const site=MUSEUM_DIG_SITES.find(x=>x.id===id);
- return !!(site&&state.regionUnlocked?.[site.region]
-  &&(!site.reqResearch||state.purchases?.[site.reqResearch])
-  &&spaceB4('excavations')
-  &&state.money>=site.money&&state.knowledge>=site.knowledge);
+function canStartExcavation(id,opts={}){
+ return !excavationMissingB6(id,opts.orientation,opts.mode).length;
 }
-function startExcavation(id,now=Date.now()){
- const site=MUSEUM_DIG_SITES.find(x=>x.id===id);
- if(!canStartExcavation(id)||!Number.isFinite(now))return false;
+function startExcavation(id,now=Date.now(),opts={}){
+ const site=MUSEUM_DIG_SITES.find(x=>x.id===id),q=excavationQuoteB6(id,opts.orientation,opts.mode);
+ if(!canStartExcavation(id,opts)||!Number.isFinite(now))return false;
  if(state.museum.excavationSeq>=Number.MAX_SAFE_INTEGER)return false;
  return museumJobTransaction(()=>{
-   state.money-=site.money;state.knowledge-=site.knowledge;
-   state.museum.excavations.push({id:++state.museum.excavationSeq,site:id,endAt:now+site.seconds*1000});
-   pushLog('Excavación iniciada: '+site.name+'.');
+   state.money-=q.money;state.knowledge-=q.knowledge;
+   const job={id:++state.museum.excavationSeq,site:id,endAt:now+q.seconds*1000};
+   if(q.mode!=='normal')job.mode=q.mode;
+   if(BAL02.flags.paleo)job.b6={orientation:q.orientation,odds:q.odds};
+   state.museum.excavations.push(job);
+   pushLog('Excavación iniciada: '+site.name+(q.orientation!=='estandar'?' · '+PALEO_ORIENT_B6[q.orientation].name:'')+'.');
  });
 }
 function formatMuseumTimeRemaining(endAt,now=Date.now()){
@@ -4279,20 +4346,23 @@ function collectExcavation(jobId,now=Date.now(),random=Math.random){
  return museumJobTransaction(()=>{
    jobs.splice(index,1);
    (state.museum.excavationSettled??={})[id]=true;
-   const [lo,hi]=site.fragments;
-   const amount=lo+Math.floor(random()*(hi-lo+1))+((job.b4?.research?.excavationTier??state.upgrades.excavationTier)?1:0);
+   const [lo,hi]=site.fragments,odds=job.b6?.odds;
+   const amount=odds?Math.round((odds.fragments[0]+Math.floor(random()*(odds.fragments[1]-odds.fragments[0]+1))+odds.plus)*odds.frag)
+    :lo+Math.floor(random()*(hi-lo+1))+((job.b4?.research?.excavationTier??state.upgrades.excavationTier)?1:0);
    addInventory('fossil_fragment',amount);
    const found=['fragmentos fósiles ×'+amount],rewards={fossil_fragment:amount};
+   const prep=job.b4?.research?.specimenPrep??state.upgrades.specimenPrep;
    for(const [id,p,label] of [
-    ['fossil_tooth',site.tooth,'diente fósil'],
-    ['fossil_track',Math.min(1,site.track+((job.b4?.research?.specimenPrep??state.upgrades.specimenPrep)?0.10:0)),'huella fosilizada'],
-    ['fossil_claw',Math.min(1,site.claw+((job.b4?.research?.specimenPrep??state.upgrades.specimenPrep)?0.05:0)),'garra fósil'],
-    ['fossil_skull',site.skull,'cráneo fósil']
+    ['fossil_tooth',odds?odds.tooth:site.tooth,'diente fósil'],
+    ['fossil_track',odds?odds.track:Math.min(1,site.track+(prep?0.10:0)),'huella fosilizada'],
+    ['fossil_claw',odds?odds.claw:Math.min(1,site.claw+(prep?0.05:0)),'garra fósil'],
+    ['fossil_skull',odds?odds.skull:site.skull,'cráneo fósil'],
+    ...(odds?.part?[[odds.item,odds.part,(ITEMS[odds.item]?.name||odds.item).toLowerCase()]]:[])
    ]){
-    if(random()<p){addInventory(id,1);rewards[id]=1;found.push(label);}
+    if(random()<p){addInventory(id,1);rewards[id]=(rewards[id]||0)+1;found.push(label);}
    }
    state.museum.excavationsCompleted=(Number(state.museum.excavationsCompleted)||0)+1;
-   state.museum.excavationHistory=(state.museum.excavationHistory||[]).concat([{jobId:id,site:job.site,at:now,rewards}]).slice(-12);
+   state.museum.excavationHistory=(state.museum.excavationHistory||[]).concat([{jobId:id,site:job.site,at:now,rewards,...(job.b6?{orientation:job.b6.orientation}:{})}]).slice(-12);
    pushLog('Excavación finalizada · '+site.name+': '+found.join(', ')+'.');
  });
 }
@@ -4383,13 +4453,91 @@ function craftMuseumFossil(id,qty=1){
  if(piece.unique){
   state.museum.collections=state.museum.collections||{};
   state.museum.collections[piece.id]=true;
+  if(BAL02.flags.paleo&&Object.hasOwn(PALEO_DEV_B6.levels,piece.id)&&state.bal02?.paleo)state.bal02.paleo.nivel[piece.id]=1;
   pushLog('Nueva muestra de Museo: '+piece.name+'.');
+  settlePaleoB6();
  }else{
   addInventory(piece.id,qty);
   pushLog('Fabricación: '+piece.name+' ×'+qty+'.');
  }
  render();
  return true;
+}
+
+// BAL-02 B6 · Desarrollo de muestras I–V y réplicas. Tablas acumulativas E.10 (ya incluyen AT26: no se vuelve
+// a aplicar) y 60 réplicas E.9. El nivel I es el montaje histórico (collections[id]).
+const PALEO_DEV_B6={"keys":["bone_long","bone_short","carnivore_skull","fossil_bony_fin","fossil_claw","fossil_cranial_crest","fossil_feather_impression","fossil_hollow_bone","fossil_horn","fossil_plate","fossil_rib","fossil_sail","fossil_tooth","fossil_vertebra","hard_bone","herbivore_skull"],"levels":{"trex_mount":[[10,25,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[14,35,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[21,51,1,0,0,0,0,0,0,0,0,0,0,6,0,0],[28,69,1,0,1,0,0,0,0,0,6,0,0,9,0,0],[36,89,1,0,2,0,0,0,0,0,9,0,0,12,0,0]],"triceratops_mount":[[8,18,0,0,0,0,0,0,3,0,0,0,0,0,0,1],[12,26,0,0,0,0,0,0,4,0,0,0,0,0,0,1],[17,37,0,0,0,0,0,0,5,0,3,0,0,2,0,1],[23,50,0,0,0,0,0,0,6,0,4,0,0,3,0,1],[29,65,0,0,0,0,0,0,7,0,5,0,0,4,0,1]],"stegosaurus_mount":[[12,20,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[18,29,0,0,0,0,0,0,0,8,0,0,0,0,0,0],[27,44,0,0,0,0,0,0,0,11,2,0,0,0,2,0],[36,60,0,0,0,0,0,0,0,15,3,0,0,0,4,0],[47,78,0,0,0,0,0,0,0,20,4,0,0,0,6,1]],"spinosaurus_mount":[[14,18,1,0,0,0,0,0,0,0,0,3,0,0,0,0],[20,26,1,0,0,0,0,0,0,0,0,4,0,0,0,0],[29,37,1,0,0,0,0,0,0,0,0,5,0,6,0,0],[39,50,1,0,1,0,0,0,0,0,6,6,0,9,0,0],[50,65,1,0,2,0,0,0,0,0,9,7,0,12,0,0]],"ankylosaurus_mount":[[9,15,0,0,0,0,0,0,0,4,4,0,0,0,4,0],[14,22,0,0,0,0,0,0,0,6,6,0,0,0,6,0],[20,33,0,0,0,0,0,0,0,9,9,0,0,0,9,0],[27,45,0,0,0,0,0,0,0,12,12,0,0,0,12,0],[35,59,0,0,0,0,0,0,0,16,16,0,0,0,16,1]],"iguanodon_mount":[[10,13,0,0,2,0,0,0,0,0,5,0,0,0,0,1],[14,19,0,0,3,0,0,0,0,0,7,0,0,0,0,1],[21,27,0,0,4,0,0,0,0,0,11,0,0,6,0,1],[28,36,0,0,4,0,0,0,0,0,14,0,0,9,0,1],[36,47,0,0,5,0,0,0,0,0,18,0,0,10,0,1]],"pachycephalosaurus_mount":[[7,13,0,0,0,0,0,0,0,0,3,0,0,0,6,1],[10,19,0,0,0,0,0,0,0,0,5,0,0,0,9,1],[15,27,0,0,0,0,0,0,0,0,7,0,0,4,13,1],[20,36,0,0,0,0,0,0,0,0,9,0,0,6,17,1],[25,47,0,0,0,0,0,0,0,0,11,0,0,7,22,1]],"carnotaurus_mount":[[9,15,1,0,3,0,0,0,2,0,0,0,0,0,0,0],[13,21,1,0,4,0,0,0,3,0,0,0,0,0,0,0],[19,31,1,0,5,0,0,0,4,0,0,0,0,4,0,0],[25,42,1,0,6,0,0,0,4,0,4,0,0,6,0,0],[33,54,1,0,7,0,0,0,5,0,6,0,0,8,0,0]],"velociraptor_mount":[[0,5,0,0,0,0,1,3,0,0,0,0,0,0,0,0],[0,8,0,0,0,0,2,5,0,0,0,0,0,0,0,0],[0,13,0,0,0,0,2,8,0,0,0,0,0,0,0,0],[0,19,0,0,1,0,3,11,0,0,0,0,0,0,0,0],[0,25,1,0,2,0,3,15,0,0,0,0,0,0,0,0]],"brachiosaurus_mount":[[12,0,0,0,0,0,0,0,0,0,3,0,0,6,0,0],[18,0,0,0,0,0,0,0,0,0,5,0,0,9,0,0],[28,0,0,0,0,0,0,0,0,0,7,0,0,14,0,0],[39,0,0,0,0,0,0,0,0,0,10,0,0,20,0,0],[51,0,0,0,0,0,0,0,0,0,13,0,0,26,0,1]],"diplodocus_mount":[[10,6,0,0,0,0,0,0,0,0,0,0,0,8,0,0],[15,9,0,0,0,0,0,0,0,0,0,0,0,12,0,0],[23,14,0,0,0,0,0,0,0,0,3,0,0,19,0,0],[32,20,0,0,0,0,0,0,0,0,5,0,0,26,0,0],[42,26,0,0,0,0,0,0,0,0,7,0,0,34,0,1]],"apatosaurus_mount":[[10,0,0,0,0,0,0,0,0,0,5,0,0,5,0,0],[15,0,0,0,0,0,0,0,0,0,8,0,0,8,0,0],[23,0,0,0,0,0,0,0,0,0,12,0,0,12,0,0],[32,0,0,0,0,0,0,0,0,0,16,0,0,16,0,0],[42,0,0,0,0,0,0,0,0,0,21,0,0,21,0,1]],"allosaurus_mount":[[8,0,0,0,0,0,0,0,0,0,0,0,4,3,0,0],[12,0,0,0,0,0,0,0,0,0,0,0,5,5,0,0],[18,0,0,0,0,0,0,0,0,0,0,0,7,7,0,0],[24,0,0,0,1,0,0,0,0,0,6,0,8,9,0,0],[32,0,1,0,2,0,0,0,0,0,9,0,10,12,0,0]],"parasaurolophus_mount":[[7,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0],[11,0,0,0,0,4,0,0,0,0,5,0,0,0,0,0],[17,0,0,0,0,5,0,0,0,0,7,0,0,6,0,0],[23,0,0,0,0,7,0,0,0,0,10,0,0,9,0,0],[30,0,0,0,0,8,0,0,0,0,13,0,0,10,0,1]],"gallimimus_mount":[[5,0,0,0,0,0,1,5,0,0,0,0,0,0,0,0],[8,0,0,0,0,0,2,8,0,0,0,0,0,0,0,0],[13,0,0,0,0,0,2,13,0,0,0,0,0,0,0,0],[19,0,0,0,1,0,3,19,0,0,0,0,0,0,0,0],[25,0,0,0,2,0,3,25,0,0,0,0,0,0,0,0]],"compsognathus_mount":[[0,6,0,0,0,0,0,2,0,0,0,0,1,0,0,0],[0,10,0,0,0,0,0,4,0,0,0,0,2,0,0,0],[0,16,0,0,0,0,0,6,0,0,0,0,2,2,0,0],[0,22,0,0,0,0,0,8,0,0,0,0,3,3,0,0],[0,30,0,0,0,0,0,10,0,0,0,0,3,4,0,0]],"archaeopteryx_mount":[[0,5,0,0,0,0,3,2,0,0,0,0,0,0,0,0],[0,8,0,0,0,0,4,3,0,0,0,0,0,0,0,0],[0,12,0,0,0,0,5,5,0,0,0,0,0,0,0,0],[0,16,0,0,1,0,7,7,0,0,0,0,0,0,0,0],[0,21,0,0,1,0,8,9,0,0,0,0,0,0,0,0]],"baryonyx_mount":[[7,0,0,0,1,0,0,0,0,0,0,0,0,3,0,0],[11,0,0,0,2,0,0,0,0,0,0,0,0,5,0,0],[17,0,0,0,2,0,0,0,0,0,0,0,0,7,0,0],[23,0,0,0,3,0,0,0,0,0,6,0,0,10,0,0],[30,0,1,0,3,0,0,0,0,0,9,0,0,13,0,0]],"utahraptor_mount":[[5,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0],[8,0,0,0,2,0,0,6,0,0,0,0,0,0,0,0],[12,0,0,0,2,0,1,10,0,0,0,0,0,0,0,0],[16,0,0,0,3,0,2,13,0,0,0,0,0,0,0,0],[21,0,1,0,3,0,3,17,0,0,0,0,0,0,0,0]],"deinonychus_mount":[[0,8,0,0,0,0,2,3,0,0,0,0,0,0,0,0],[0,13,0,0,0,0,3,5,0,0,0,0,0,0,0,0],[0,21,0,0,0,0,4,8,0,0,0,0,0,0,0,0],[0,30,0,0,1,0,5,11,0,0,0,0,0,0,0,0],[0,39,1,0,2,0,6,15,0,0,0,0,0,0,0,0]],"oviraptor_mount":[[0,6,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[0,10,0,0,0,1,3,3,0,0,0,0,0,0,0,0],[0,16,0,0,0,1,4,5,0,0,0,0,0,0,0,0],[0,22,0,0,1,1,5,9,0,0,0,0,0,0,0,0],[0,30,0,0,2,1,6,10,0,0,0,0,0,0,0,0]],"therizinosaurus_mount":[[7,0,0,0,2,0,0,4,0,0,0,0,0,0,0,0],[11,0,0,0,3,0,0,6,0,0,0,0,0,0,0,0],[16,0,0,0,4,0,1,9,0,0,0,0,0,0,0,0],[21,0,0,0,4,0,2,12,0,0,0,0,0,0,0,0],[28,0,0,0,5,0,3,16,0,0,0,0,0,0,0,0]],"styracosaurus_mount":[[7,0,0,0,0,0,0,0,3,0,4,0,0,0,0,0],[11,0,0,0,0,0,0,0,4,0,6,0,0,0,0,0],[16,0,0,0,0,0,0,0,5,0,9,0,0,2,0,0],[21,0,0,0,0,0,0,0,6,0,12,0,0,3,0,0],[28,0,0,0,0,0,0,0,8,0,16,0,0,4,0,1]],"pteranodon_mount":[[4,0,0,0,0,2,0,6,0,0,0,0,0,0,0,0],[6,0,0,0,0,2,0,12,0,0,0,0,0,0,0,0],[10,4,0,0,0,2,0,20,0,0,0,0,0,0,0,0],[13,6,0,0,0,2,0,29,0,0,0,0,0,0,0,0],[17,8,0,0,0,2,0,38,0,0,0,0,0,0,0,0]],"quetzalcoatlus_mount":[[8,0,0,0,0,1,0,8,0,0,0,0,0,0,0,0],[12,0,0,0,0,1,0,15,0,0,0,0,0,0,0,0],[19,0,0,0,0,1,0,22,0,0,0,0,0,3,0,0],[26,0,0,0,0,1,0,32,0,0,0,0,0,5,0,0],[34,0,0,0,0,1,0,40,0,0,0,0,0,7,0,0]],"pterodactylus_mount":[[0,5,0,0,0,0,0,4,0,0,0,0,1,0,0,0],[0,8,0,0,0,0,0,7,0,0,0,0,2,0,0,0],[2,13,0,0,0,0,0,11,0,0,0,0,2,0,0,0],[3,19,0,0,0,0,0,15,0,0,0,0,3,0,0,0],[4,25,0,0,0,0,0,20,0,0,0,0,3,0,0,0]],"mosasaurus_mount":[[0,0,0,4,0,0,0,0,0,0,0,0,4,8,0,0],[0,0,0,6,0,0,0,0,0,0,0,0,5,12,0,0],[0,0,0,9,0,0,0,0,0,0,6,0,7,18,0,0],[0,0,0,12,0,0,0,0,0,0,9,0,8,24,0,0],[0,0,1,16,0,0,0,0,0,0,12,0,10,32,0,0]],"plesiosaurus_mount":[[0,0,0,4,0,0,0,0,0,0,4,0,0,6,0,0],[0,0,0,6,0,0,0,0,0,0,6,0,0,9,0,0],[0,0,0,10,0,0,0,0,0,0,10,0,2,14,0,0],[0,0,0,13,0,0,0,0,0,0,13,0,3,20,0,0],[0,0,1,17,0,0,0,0,0,0,17,0,4,26,0,0]],"elasmosaurus_mount":[[0,0,0,4,0,0,0,0,0,0,3,0,0,10,0,0],[0,0,0,6,0,0,0,0,0,0,5,0,0,15,0,0],[0,0,0,10,0,0,0,0,0,0,7,0,2,23,0,0],[0,0,0,13,0,0,0,0,0,0,10,0,3,32,0,0],[0,0,1,17,0,0,0,0,0,0,13,0,4,42,0,0]],"ichthyosaurus_mount":[[0,0,0,5,0,0,0,0,0,0,0,0,2,4,0,0],[0,0,0,8,0,0,0,0,0,0,0,0,3,6,0,0],[0,0,0,12,0,0,0,0,0,0,2,0,4,10,0,0],[0,0,0,16,0,0,0,0,0,0,3,0,5,13,0,0],[0,0,1,21,0,0,0,0,0,0,4,0,6,17,0,0]]},"replicas":{"trex_mount":[[5,1,450],[8,2,660]],"triceratops_mount":[[5,1,450],[8,2,660]],"stegosaurus_mount":[[4,1,300],[6,2,440]],"spinosaurus_mount":[[5,1,450],[8,2,660]],"ankylosaurus_mount":[[4,1,300],[6,2,440]],"iguanodon_mount":[[5,1,450],[8,2,660]],"pachycephalosaurus_mount":[[4,1,300],[6,2,440]],"carnotaurus_mount":[[4,1,300],[6,2,440]],"velociraptor_mount":[[3,1,150],[5,1,220]],"brachiosaurus_mount":[[7,2,600],[9,2,880]],"diplodocus_mount":[[7,2,600],[9,2,880]],"apatosaurus_mount":[[7,2,600],[9,2,880]],"allosaurus_mount":[[5,1,450],[8,2,660]],"parasaurolophus_mount":[[5,1,450],[8,2,660]],"gallimimus_mount":[[4,1,300],[6,2,440]],"compsognathus_mount":[[3,1,150],[5,1,220]],"archaeopteryx_mount":[[3,1,150],[5,1,220]],"baryonyx_mount":[[5,1,450],[8,2,660]],"utahraptor_mount":[[4,1,300],[6,2,440]],"deinonychus_mount":[[4,1,300],[6,2,440]],"oviraptor_mount":[[3,1,150],[5,1,220]],"therizinosaurus_mount":[[5,1,450],[8,2,660]],"styracosaurus_mount":[[4,1,300],[6,2,440]],"pteranodon_mount":[[4,1,300],[6,2,440]],"quetzalcoatlus_mount":[[5,1,450],[8,2,660]],"pterodactylus_mount":[[3,1,150],[5,1,220]],"mosasaurus_mount":[[5,1,450],[8,2,660]],"plesiosaurus_mount":[[4,1,300],[6,2,440]],"elasmosaurus_mount":[[5,1,450],[8,2,660]],"ichthyosaurus_mount":[[3,1,150],[5,1,220]]}};
+const PALEO_LEVELS_B6=Object.freeze(['Reconstrucción inicial','Muestra ampliada','Reconstrucción detallada','Muestra de referencia','Ejemplar magistral']);
+const PALEO_MILESTONES_B6=Object.freeze([
+ ['G01','Primera reconstrucción',1,1,1],['G02','Diez reconstrucciones',1,10,1],['G03','Colección completa',1,30,1],
+ ['G04','Primer ejemplar de referencia',4,1,0],['G05','Primer ejemplar magistral',5,1,1],
+ ['G06','Diez muestras detalladas',3,10,1],['G07','Galería magistral',5,30,2]
+].map(([id,name,level,count,points])=>Object.freeze({id,name,level,count,points})));
+function sampleLevelB6(id){
+ if(!state.museum?.collections?.[id]||!Object.hasOwn(PALEO_DEV_B6.levels,id))return 0;
+ return Math.min(5,Math.max(1,Math.floor(Number(state.bal02?.paleo?.nivel?.[id])||1)));
+}
+function sampleTargetB6(id,level){
+ const row=PALEO_DEV_B6.levels[id]?.[level-1];
+ return row?Object.fromEntries(PALEO_DEV_B6.keys.map((k,i)=>[k,row[i]]).filter(([,n])=>n>0)):null;
+}
+// Componentes por instalar = objetivo acumulado del nivel siguiente − ya instalado (nunca negativo ni reembolsable).
+function sampleQuoteB6(id){
+ if(!Object.hasOwn(PALEO_DEV_B6.levels,id))return null;
+ const level=sampleLevelB6(id),next=level<5?level+1:null;
+ const installed=level?sampleTargetB6(id,level):{},target=next?sampleTargetB6(id,next):null,need={},missing={};
+ if(target)for(const [k,n] of Object.entries(target)){
+  const d=n-(installed[k]||0);
+  if(d>0){need[k]=d;const short=d-(state.inventory?.[k]||0);if(short>0)missing[k]=short;}
+ }
+ return {id,level,next,installed,target,need,missing,ready:!!(level&&next&&!Object.keys(missing).length)};
+}
+// Solo sube un nivel; el nivel esperado evita cobros repetidos por doble pulsación.
+function upgradeSampleB6(id,expected){
+ if(!BAL02.flags.paleo)return false;
+ const q=sampleQuoteB6(id);
+ if(!q?.ready||expected!==q.next)return false;
+ for(const [k,n] of Object.entries(q.need))state.inventory[k]-=n;
+ state.bal02.paleo.nivel[id]=q.next;
+ pushLog(MUSEUM_FOSSIL_RECIPES.find(r=>r.id===id).name+' · nivel '+q.next+' ('+PALEO_LEVELS_B6[q.next-1]+').');
+ settlePaleoB6();render();
+ return true;
+}
+function replicaCountB6(id){return Math.min(2,Math.max(0,Math.floor(Number(state.bal02?.paleo?.replicas?.[id])||0)));}
+function replicaQuoteB6(id){
+ const rows=PALEO_DEV_B6.replicas[id];
+ if(!rows)return null;
+ const count=replicaCountB6(id);
+ if(count>=2)return {id,count,n:null,missing:[],ready:false};
+ const [tracks,claws,money]=rows[count],level=count?5:3,stage=count?5:4,missing=[];
+ if(sampleLevelB6(id)<level)missing.push('Original en nivel '+['I','II','III','IV','V'][level-1]);
+ if(visitStageB2()<stage)missing.push('Visitar '+BAL02_STAGES[stage]);
+ const t=tracks-(state.inventory.fossil_track||0),c=claws-(state.inventory.fossil_claw||0);
+ if(t>0)missing.push(t+' huella(s) fosilizada(s) más');
+ if(c>0)missing.push(c+' garra(s) fósil(es) más');
+ if(state.money<money)missing.push('£'+Math.ceil(money-state.money)+' más');
+ return {id,count,n:count+1,level,stage,tracks,claws,money,missing,ready:!missing.length};
+}
+function makeReplicaB6(id,expected){
+ if(!BAL02.flags.paleo)return false;
+ const q=replicaQuoteB6(id);
+ if(!q?.ready||expected!==q.n)return false;
+ state.inventory.fossil_track-=q.tracks;state.inventory.fossil_claw-=q.claws;state.money-=q.money;
+ state.bal02.paleo.replicas[id]=q.n;
+ pushLog('Réplica '+q.n+' de '+MUSEUM_FOSSIL_RECIPES.find(r=>r.id===id).name+' preparada.');
+ render();
+ return true;
+}
+// G01–G07: una sola vez cada uno, registrados en state.bal02.paid. Réplicas y recargas no vuelven a pagar.
+function settlePaleoB6(){
+ if(!BAL02.flags.paleo||!BAL02.flags.prestige||!state.bal02?.paid||!state.bal02.paleo)return;
+ const levels=Object.keys(PALEO_DEV_B6.levels).map(sampleLevelB6);
+ for(const m of PALEO_MILESTONES_B6){
+  const key='paleo:'+m.id;
+  if(Object.hasOwn(state.bal02.paid,key)||levels.filter(l=>l>=m.level).length<m.count)continue;
+  state.bal02.paid[key]=m.points;state.prestige+=m.points;
+  pushLog('Hito paleontológico: '+m.name+(m.points?' · +'+m.points+' de prestigio':'')+'.');
+ }
 }
 
 // Relictos 5.0. Los indicios y el descubrimiento se guardan por separado.
@@ -4527,9 +4675,9 @@ function maybeMuseumFieldDiscovery(source,conditions=state){
  // Se ejecuta solo tras un avistamiento normal, sin modificar sus contadores.
  const manual=source==='manual';
  let found=[];
- if(Math.random()<(manual?0.008:0.0015)){addInventory('fossil_fragment',1);found.push('fragmento fósil');}
- if(Math.random()<(manual?0.0015:0.00035)){addInventory('fossil_tooth',1);found.push('diente fósil');}
- if(Math.random()<(manual?0.00008:0.000015)){addInventory('fossil_skull',1);found.push('cráneo fósil');}
+ if(Math.random()<(manual?0.008:0.0015)*(paleoPreNAB6()?.04:1)){addInventory('fossil_fragment',1);found.push('fragmento fósil');}
+ if(Math.random()<(manual?0.0015:0.00035)*(paleoPreNAB6()?.035:1)){addInventory('fossil_tooth',1);found.push('diente fósil');}
+ if(Math.random()<(manual?0.00008:0.000015)*(paleoPreNAB6()?.025:1)){addInventory('fossil_skull',1);found.push('cráneo fósil');}
   // Perlas: tirada independiente para ríos o costas; no aumenta avistamientos.
   if(['rio','costa'].includes(conditions.habitat)&&Math.random()<(manual?0.012:0.0015)){
    addInventory('river_pearl',1);found.push('perla fluvial');
@@ -5177,9 +5325,11 @@ function rollLoot(voyage=null,random=Math.random){
  const weighted=V316_LOOT_BASE.concat(V316_LOOT_BY_ROUTE[route]||[]);
  const total=weighted.reduce((sum,x)=>sum+x[1],0);
  let roll=random()*total;
- for(const [id,weight] of weighted){roll-=weight;if(roll<0)return id;}
- return weighted[weighted.length-1][0];
+ for(const [id,weight] of weighted){roll-=weight;if(roll<0)return preFossilB6(id,random);}
+ return preFossilB6(weighted[weighted.length-1][0],random);
 }
+// E.5B: antes de Norteamérica solo el 4 % de los fragmentos fósiles del botín de ruta se entrega.
+function preFossilB6(id,random){return id==='fossil_fragment'&&paleoPreNAB6()&&random()>=.04?null:id;}
 let mec01Source=null;
 function addInventory(id, qty=1){state.inventory[id]=(state.inventory[id]||0)+qty;}
 // MEC-01 · ganchos que instala el bloque final de app.js; sin datos beta no hacen nada.
@@ -5496,13 +5646,15 @@ function resolveVoyageReward(job/* E-3280 BEGIN receipt-time */,resolvedAt=Date.
   const prize=voyageMoneyReward(v);
   earnMoney(prize,'expediciones');state.knowledge+=notes;
   // Hallazgo seguro solo en reconocimientos dirigidos; las misiones antiguas no cambian.
-  if(v.sample && ITEMS[v.sample]&&allowedLootB4(job,v.sample)){addInventory(v.sample,1);pushLog('Muestra recogida: '+ITEMS[v.sample].name+'.');}
+  const preNA=paleoPreNAB6();
+  if(v.sample && ITEMS[v.sample]&&allowedLootB4(job,v.sample)&&(!preNA||v.sample!=='fossil_fragment'||random()<.04)){addInventory(v.sample,1);pushLog('Muestra recogida: '+ITEMS[v.sample].name+'.');}
   const loot=rollLoot(v,random);
   if(loot&&allowedLootB4(job,loot)){addInventory(loot,1); pushLog('Hallazgo: '+ITEMS[loot].name);}
   // Prospección opcional, adicional al botín original. No altera premios de rutas.
   const paleontology=random();
-  if(paleontology<0.025){addInventory('fossil_skull',1);pushLog('Hallazgo raro: cráneo fósil.');}
-  else if(paleontology<0.23){addInventory('fossil_tooth',1);pushLog('Hallazgo: diente fósil.');}
+  if(preNA&&paleontology>=.008&&paleontology<.011){const id=paleontology<.01?'fossil_track':'fossil_claw';addInventory(id,1);pushLog('Hallazgo: '+ITEMS[id].name+'.');}
+  else if(paleontology<(preNA?.00025:.025)){addInventory('fossil_skull',1);pushLog('Hallazgo raro: cráneo fósil.');}
+  else if(paleontology<(preNA?.007425:.23)){addInventory('fossil_tooth',1);pushLog('Hallazgo: diente fósil.');}
   // Beta 3.15: una prospección EXTRA por expedición según Paleontología.
   // Las probabilidades fósiles originales permanecen intactas; nunca se multiplican por censos.
   const tier=Math.min(3,Math.max(0,job.b4?.research?.paleoTier??state.upgrades.paleoTier??0));
@@ -5511,7 +5663,8 @@ function resolveVoyageReward(job/* E-3280 BEGIN receipt-time */,resolvedAt=Date.
    const skull=tier===3?0.025:tier===2?0.012:0;
    const tooth=tier===3?0.12:tier===2?0.08:0.025;
    const fragment=tier===3?0.52:tier===2?0.38:0.24;
-   const item=roll<skull?'fossil_skull':roll<skull+tooth?'fossil_tooth':roll<skull+tooth+fragment?'fossil_fragment':null;
+   const rs=preNA?(skull?.0001:0):skull,rt=preNA?tooth*.035:tooth,rf=preNA?fragment*.04:fragment;
+   const item=roll<rs?'fossil_skull':roll<rs+rt?'fossil_tooth':roll<rs+rt+rf?'fossil_fragment':null;
    if(item){addInventory(item,1);pushLog('Prospección científica: '+ITEMS[item].name+'.');}
   }
   // Hallazgos de artefactos sin disminuir el botín original.
@@ -5520,7 +5673,7 @@ function resolveVoyageReward(job/* E-3280 BEGIN receipt-time */,resolvedAt=Date.
   if(artifactItem){addInventory(artifactItem,1);pushLog('Material histórico: '+ITEMS[artifactItem].name+'.');}
 // Ámbar raro: expediciones de exploración, nunca como premio garantizado.
 const amberChance=(v.id==='coast'||v.id==='namib_survey')?0.035:0.014;
-if(random()<amberChance){addInventory('fossil_amber',1);pushLog('Hallazgo raro: ámbar fósil.');}
+if(random()<amberChance*(preNA?.1:1)){addInventory('fossil_amber',1);pushLog('Hallazgo raro: ámbar fósil.');}
 
   // Extra cartography is fixed at departure; old voyages receive no retroactive draw.
   if(job.cartography?.version===2)creditChartB4(job.cartography.parts);
@@ -9150,27 +9303,15 @@ if(globalThis.AtlasMuseumCuration3380){
   maxExcavations=function(){return maxExcavationsBefore602()+(fx('excavations').capacityBonus||0);};
   const digConditions602=mode=>({mode,excavationsLevel:C.level(state,'excavations'),extra:C.DIG_MODES[mode]?.extra||null});
   const startExcavationBefore602=startExcavation;
-  startExcavation=function(siteId,now=Date.now()){
+  startExcavation=function(siteId,now=Date.now(),opts={}){
    // Toda excavación registra al iniciarse su modalidad y condiciones (MEC-03).
-   return tradeTransaction3300(()=>{const n=state.museum.excavations.length;if(!startExcavationBefore602(siteId,now)||state.museum.excavations.length<=n)return false;const job=state.museum.excavations[state.museum.excavations.length-1];job.mec={...digConditions602(job.mode||'normal'),recordedAt:now};return true;});
+   return tradeTransaction3300(()=>{const n=state.museum.excavations.length;if(!startExcavationBefore602(siteId,now,opts)||state.museum.excavations.length<=n)return false;const job=state.museum.excavations[state.museum.excavations.length-1];job.mec={...digConditions602(job.mode||'normal'),recordedAt:now};return true;});
   };
-  const digMode602=(siteId,mode)=>{
-   const site=MUSEUM_DIG_SITES.find(x=>x.id===siteId),m=C.DIG_MODES[mode];
-   if(!site||!m||!(fx('excavations').modes||[]).includes(mode))return false;
-   if(mode==='normal')return startExcavation(siteId);
-   const extraMoney=Math.round(site.money*(m.costFactor-1)),extraKnowledge=Math.round(site.knowledge*(m.costFactor-1));
-   if(!canStartExcavation(siteId)||state.money<site.money+extraMoney||state.knowledge<site.knowledge+extraKnowledge)return false;
-   if(!window.confirm('Excavación '+m.label.toLowerCase()+' · '+site.name+'\nCosto: £'+(site.money+extraMoney)+' y '+(site.knowledge+extraKnowledge)+' conocimiento · duración ×'+m.durationFactor+' (provisional).\n¿Confirmar?'))return false;
-   const now=Date.now();
-   return tradeTransaction3300(()=>{
-    const n=state.museum.excavations.length;
-    if(!startExcavationBefore602(siteId,now)||state.museum.excavations.length<=n)return false;
-    if(state.money<extraMoney||state.knowledge<extraKnowledge)return false;
-    const job=state.museum.excavations[state.museum.excavations.length-1];
-    state.money-=extraMoney;state.knowledge-=extraKnowledge;job.mode=mode;job.endAt=now+Math.round(site.seconds*m.durationFactor*1000);
-    job.mec={...digConditions602(mode),recordedAt:now};
-    return true;
-   });
+  const digMode602=(siteId,mode,orientation='estandar')=>{
+   const m=C.DIG_MODES[mode],q=excavationQuoteB6(siteId,orientation,mode),opts={mode,orientation};
+   if(!q||!(fx('excavations').modes||[]).includes(mode)&&mode!=='normal'||!canStartExcavation(siteId,opts))return false;
+   if(mode!=='normal'&&!window.confirm('Excavación '+m.label.toLowerCase()+' · '+MUSEUM_DIG_SITES.find(x=>x.id===siteId).name+'\nCosto: £'+q.money+' y '+q.knowledge+' conocimiento · duración ×'+m.durationFactor+' (provisional).\n¿Confirmar?'))return false;
+   return startExcavation(siteId,Date.now(),opts);
   };
   const collectExcavationBefore602=collectExcavation;
   // MEC-03: recompensa original + adicional de la modalidad + hallazgos se liquidan en UNA
@@ -9180,6 +9321,8 @@ if(globalThis.AtlasMuseumCuration3380){
   collectExcavation=function(jobId,now=Date.now(),random=Math.random){
    const job=(state.museum?.excavations||[]).find(j=>String(j.id)===String(jobId));
    if(!job)return collectExcavationBefore602(jobId,now,random);
+   // Una reserva liquidada a mano usa la misma semilla persistida que la liquidación automática.
+   if(job.b4?.seed!==undefined&&random===Math.random)random=seededRollB6(job.b4.seed);
    let ok=false;
    const committed=tradeTransaction3300(()=>{
     ok=collectExcavationBefore602(jobId,now,random);if(!ok)return false;
@@ -9189,7 +9332,7 @@ if(globalThis.AtlasMuseumCuration3380){
      (state.museum.excavationModeSettled??={})[sid]=true;
      const got={};
      if(extra.fragments){addInventory('fossil_fragment',extra.fragments);got.fossil_fragment=extra.fragments;}
-     for(let i=0;i<(extra.toothRolls||0);i++)if(random()<site.tooth){addInventory('fossil_tooth',1);got.fossil_tooth=(got.fossil_tooth||0)+1;}
+     for(let i=0;i<(extra.toothRolls||0);i++)if(random()<(job.b6?.odds.tooth??site.tooth)){addInventory('fossil_tooth',1);got.fossil_tooth=(got.fossil_tooth||0)+1;}
      for(const [item,q] of Object.entries(extra.guaranteed||{})){addInventory(item,q);got[item]=(got[item]||0)+q;}
      receiptAdd602('excavationHistory',job,{extra:got,fields:{mode}});
      pushLog('Excavación '+C.DIG_MODES[mode].label.toLowerCase()+' · adicional: '+(Object.entries(got).map(([i,n])=>ITEMS[i].name.toLowerCase()+' ×'+n).join(', ')||'sin hallazgos extra')+'.');
@@ -9335,7 +9478,7 @@ if(globalThis.AtlasMuseumCuration3380){
    }
    if(id==='excavations'){
     const modes=(fx(id).modes||[]).filter(m=>m!=='normal');
-    if(modes.length)out.push('<details class="mec02-controls"><summary>Modalidades de excavación</summary>'+MUSEUM_DIG_SITES.filter(s=>state.regionUnlocked?.[s.region]&&(!s.reqResearch||state.purchases?.[s.reqResearch])).map(s=>'<div class="mec02-row"><span>'+CUI.esc(s.name)+'</span>'+modes.map(m=>{const d=C.DIG_MODES[m];return b('mec02-dig',s.id+'|'+m,d.label+' · £'+Math.round(s.money*d.costFactor),canStartExcavation(s.id)&&state.money>=Math.round(s.money*d.costFactor)&&state.knowledge>=Math.round(s.knowledge*d.costFactor));}).join(' ')+'</div>').join('')+'</details>');
+    if(modes.length)out.push('<details class="mec02-controls"><summary>Modalidades de excavación</summary>'+MUSEUM_DIG_SITES.filter(s=>state.regionUnlocked?.[s.region]&&(!s.reqResearch||state.purchases?.[s.reqResearch])).map(s=>'<div class="mec02-row"><span>'+CUI.esc(s.name)+'</span>'+modes.map(m=>{const d=C.DIG_MODES[m];const q=excavationQuoteB6(s.id,'estandar',m);return b('mec02-dig',s.id+'|'+m,d.label+' · £'+q.money,canStartExcavation(s.id,{mode:m}));}).join(' ')+'</div>').join('')+'</details>');
    }
    if((id==='excavations'||id==='surveys')&&fx(id).collectAll){const a=activities602(id);out.push('<div class="mec02-row">'+b('mec02-collect-all',id,'Recoger todas las terminadas ('+a.pending+')',a.pending>0)+'</div>');}
    if(id==='surveys'){const prepared=Object.values(C.SURVEY_TYPES).filter(t=>!t.active&&t.minLevel<=lvl);if(prepared.length)out.push('<p class="small">Tipos de prospección preparados (inactivos hasta '+prepared[0].future+'): '+prepared.map(t=>CUI.esc(t.label)).join(' · ')+'.</p>');}
@@ -10205,6 +10348,7 @@ if(globalThis.AtlasMuseumCuration3380){
    return catalogued;
   });
   craftMuseumFossil=atomic(craftMuseumFossil);
+  upgradeSampleB6=atomic(upgradeSampleB6);makeReplicaB6=atomic(makeReplicaB6);
   // Componentes: nivel de Taller por complejidad (las recetas no cambian).
   for(const [id,c] of Object.entries(X6.COMPONENTS))if(RECIPES[id])RECIPES[id].minWorkshop=c.minWorkshop;
   // 5. Fabricar un artefacto con sus subcomponentes: plan completo y una sola transacción.
