@@ -2339,7 +2339,7 @@ function publishedMonographA04(id){
 const BAL02=Object.freeze({
  schema:1,
  flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:true,
-  expeditions:true,trade:false,paleo:false,gear:false,museum:false}),
+  expeditions:true,trade:true,paleo:false,gear:false,museum:false}),
  grantMs:900000,
  animalMs:60000,
  points:Object.freeze({map:2,visit:2,collection:2,relict:1,legendary:1}),
@@ -7687,13 +7687,18 @@ let tradeSection3390='routes',contractGroup3390='all',contractFilter3390='all',c
 const SUPPLY_STATUS3390={locked:'No disponible · requisitos pendientes',short:'Sin recursos suficientes',ready:'Listo para entregar',completed:'Completado'};
 function tradeButton3390(action,id,label,enabled=true,attrs=''){return `<button class="btn" data-action="trade-${action}" data-id="${esc(id)}" ${enabled?'':'disabled'} ${attrs}>${label}</button>`;}
 function supplyMaterials3390(items){const reserve=supplyReserve3390();return `<ul class="supply-materials">${Object.entries(items).map(([id,n])=>`<li><span>${esc(ITEMS[id].name)} ×${n}</span><small>Tienes <span data-trade-stock="${id}">${state.inventory[id]||0}</span>${reserve[id]?` · reserva ${reserve[id]}`:''}</small></li>`).join('')}</ul>`;}
-function routeStatus3390(r){return state.commerce.jobs.some(j=>j.route===r.id)?'En curso':tradeCanStart3300(r)?'Disponible':!state.upgrades.shipyard||state.prestige<r.prestige?'No disponible · requisitos pendientes':state.commerce.jobs.length?'Plaza ocupada':'Sin recursos suficientes';}
+function routeStatus3390(r){
+ if(!r)return 'Ruta desconocida';
+ if(tradeCanStart3300(r))return state.commerce.jobs.length>=(campCapacityB3('caravan')?.simultaneous||1)?'Disponible en espera':'Disponible';
+ return campBlockB3('caravan')||(!state.upgrades.shipyard?'Requiere Astillero básico':state.prestige<r.prestige?'Prestigio requerido · '+r.prestige:
+  !spaceB4('caravan')?'Sin plazas libres':state.money<r.cost?'Faltan libras':'Falta conocimiento');
+}
 function renderTrade3300(){
  const c=state.commerce,ship=!!state.upgrades.shipyard,b=tradeButton3390;
  const sections={routes:'Rutas',contracts:'Contratos',market:'Mercado',barters:'Trueques',register:'Registro'};
  let body='';
  const activeRoutes=tradeSection3390==='routes'?c.jobs.map(j=>`<article class="req supply-active"><strong>En curso · ${TRADE_ROUTES.find(r=>r.id===j.route).name}</strong><p class="small" data-trade-countdown="${j.endAt}">${tradeCountdown3300(j.endAt)}</p><p class="small">${j.manifest?`Manifiesto: ${CARGO_MANIFESTS3390.find(m=>m.id===j.manifest.id)?.name||'Carga registrada'} · adicional £${j.manifest.money} y ${j.manifest.knowledge} conocimiento`:'Sin manifiesto · retorno original'}. Abono automático al regresar.</p></article>`).join(''):'';
- if(tradeSection3390==='routes')body=`<div class="trade-grid">${[...TRADE_ROUTES].sort((a,b)=>Number(tradeCanStart3300(b))-Number(tradeCanStart3300(a))).map(r=>{const m=CARGO_MANIFESTS3390.find(m=>m.route===r.id);return `<article class="req trade-route"><strong>${r.name}</strong><span class="supply-status" data-route-status="${r.id}">${routeStatus3390(r)}</span><p class="small trade-cost">£${r.cost} + ${r.knowledge} conocimiento</p>${b('start',r.id+'|'+c.seq,'Enviar sin manifiesto · '+r.hours+' h',tradeCanStart3300(r),`data-trade-route="${r.id}"`)}<details class="ux01b-detail" data-ux-detail="trade-rewards-${r.id}"><summary>Requisitos y retorno</summary><p class="small">Astillero y ${r.prestige} prestigio. Retorno original: £${r.money} · ${tradeMaterials3300(r.rewards)}</p></details><details class="supply-cargo" data-ux-detail="trade-cargo-${r.id}"><summary>Manifiesto opcional · ${m.name}</summary>${supplyMaterials3390(m.requires)}<p class="small">Retorno adicional exacto: <strong>£${m.money} y ${m.knowledge} conocimiento</strong>. Mismo plazo de ${r.hours} h. Consume solo excedentes sobre la reserva.</p>${b('cargo',r.id+'|'+c.seq+'|'+m.id,'Preparar y confirmar carga',tradeCanStart3300(r)&&supplyStock3390(m.requires),`data-trade-route="${r.id}" data-trade-manifest="${m.id}"`)}</details></article>`;}).join('')}</div><details class="ux01b-detail" data-ux-detail="caravan-routes"><summary>Cómo funcionan las rutas</summary><p class="small">Una plaza independiente. El regreso original se conserva al enviar sin manifiesto. Los plazos siguen transcurriendo con el juego cerrado.</p></details>`;
+ if(tradeSection3390==='routes')body=`<div class="trade-grid">${[...TRADE_ROUTES].sort((a,b)=>Number(tradeCanStart3300(b))-Number(tradeCanStart3300(a))).map(r=>{const m=CARGO_MANIFESTS3390.find(m=>m.route===r.id);return `<article class="req trade-route"><strong>${r.name}</strong><span class="supply-status" data-route-status="${r.id}">${esc(routeStatus3390(r))}</span><p class="small trade-cost">£${r.cost} + ${r.knowledge} conocimiento${r.hours<=8&&state.purchases.n_caravana_1?" · −10 % en libras incluido":""}</p>${b('start',r.id+'|'+c.seq,'Enviar sin manifiesto · '+r.hours+' h',tradeCanStart3300(r),`data-trade-route="${r.id}"`)}<details class="ux01b-detail" data-ux-detail="trade-rewards-${r.id}"><summary>Requisitos y retorno</summary><p class="small">Astillero y ${r.prestige} prestigio. Retorno original: £${r.money} · ${tradeMaterials3300(r.rewards)}</p></details><details class="supply-cargo" data-ux-detail="trade-cargo-${r.id}"><summary>Manifiesto opcional · ${m.name}</summary>${supplyMaterials3390(m.requires)}<p class="small">Retorno adicional exacto: <strong>£${m.money} y ${m.knowledge} conocimiento</strong>. Mismo plazo de ${r.hours} h. Consume solo excedentes sobre la reserva.</p>${b('cargo',r.id+'|'+c.seq+'|'+m.id,'Preparar y confirmar carga',tradeCanStart3300(r)&&supplyStock3390(m.requires),`data-trade-route="${r.id}" data-trade-manifest="${m.id}"`)}</details></article>`;}).join('')}</div><details class="ux01b-detail" data-ux-detail="caravan-routes"><summary>Cómo funcionan las rutas</summary><p class="small">Cada ruta ocupa una plaza de Caravana. Si están ocupadas, la reserva se cobra al entrar en espera. El regreso original se conserva al enviar sin manifiesto. Los plazos siguen transcurriendo con el juego cerrado.</p></details>`;
  if(tradeSection3390==='contracts'){
   const all=SUPPLY_CONTRACTS3390.filter(d=>(contractGroup3390==='all'||d.group===contractGroup3390)&&(contractFilter3390==='all'||contractStatus3390(d)===contractFilter3390));
   const pages=Math.max(1,Math.ceil(all.length/4)),page=Math.min(contractPage3390,pages-1);
@@ -9754,7 +9759,7 @@ if(globalThis.AtlasMuseumCuration3380){
      return '<div class="mec02-row"><span><b>'+U.esc(o.merchant)+'</b> · '+U.esc(what)+' · '+U.esc(name)+' ('+U.esc(RAR[p.rarity])+', '+U.esc(p.collection)+')'+(o.kind==='solicitud'?' · tienes '+st.tradable+' para intercambio':'')+(blocked?' · <b>'+U.esc(blocked)+'</b>':'')+'</span>'+b('mec03-offer',o.id,o.done?'Completada':'Ver y confirmar',!o.done&&!blocked&&!!plan&&(plan.money<=0||state.money>=plan.money))+'</div>';}).join('');
     out.push('<section class="mec02-controls mec03-collectors"><h4>Comerciantes y coleccionistas <span class="mec01-beta">BETA</span></h4>'+(lvl('caravan')<2?'<p class="small">Se abre con la Caravana equipada (II): coleccionables comunes. III: comerciantes regionales y piezas poco comunes · IV: piezas raras y solicitudes · V: coleccionistas especializados y piezas muy raras.</p>':offers||'<p class="small">No hay ofertas en este periodo.</p>')+
      '<p class="small">Las ofertas se renuevan cada 24 horas de juego (provisional) y se guardan en la partida. Solo aparecen piezas de continentes ya accesibles.</p>'+
-     '<label class="mec01-field"><span><input type="checkbox" data-mec03-protect'+(prefs.protectLast?' checked':'')+'> Proteger la última unidad de cada pieza</span></label><p class="small">Las piezas expuestas en el Museo nunca se venden ni se intercambian sin retirarlas antes.</p>'+
+     '<label class="mec01-field"><span><input type="checkbox" data-mec03-protect'+(prefs.protectLast?' checked':'')+'> Proteger una copia adicional a las expuestas</span></label><p class="small">Las piezas expuestas en el Museo nunca se venden ni se intercambian sin retirarlas antes.</p>'+
      '<details><summary>Encargos de coleccionistas</summary>'+commissionList().map(d=>{const pl=commissionPlan(d);return '<div class="mec02-row"><span><b>'+U.esc(d.label)+'</b> · '+U.esc(d.text)+' → pieza de «'+U.esc(d.reward)+'»'+(pl.ok?'':' · falta: '+U.esc(pl.reasons.join(', ')))+'</span>'+b('mec03-commission',d.id,'Entregar',pl.ok)+'</div>';}).join('')+'</details>'+
      findsHtml('piezas de comerciantes regionales y coleccionistas',['comercio','encargos'])+'</section>');
    }
@@ -11255,7 +11260,15 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const place=artifactConfig(id)?artifactLocation(id):null;
   return {id,category:category(id),name:title(id),count:artifactConfig(id)?Number(!!place):state.inventory[id]||0,rarityIndex:pieceConfig(id)?.rarity,art:size=>art(id,size)};
  };
- const stockRows=()=>[...new Set([...Object.keys(state.inventory),...configIds()])].filter(id=>(ITEMS[id]||artifactConfig(id))&&!ITEMS[id]?.slot).map(itemTile).filter(m=>m.count>0);
+ // B5. El coste Q0 ya salió de la bolsa. Solo se suma al total informativo.
+ const commitments=()=>{
+  const items={};
+  for(const j of [...runningB4().map(x=>x.meta),...bookB4().waiting]){
+   for(const [id,n] of Object.entries(j?.cost?.items||{}))items[id]=(items[id]||0)+n;
+  }
+  return items;
+ };
+ const stockRows=held=>[...new Set([...Object.keys(held),...Object.keys(state.inventory),...configIds()])].filter(id=>(ITEMS[id]||artifactConfig(id))&&!ITEMS[id]?.slot).map(itemTile).filter(m=>m.count>0||held[m.id]>0);
 
  function detailModel(id){
   const tile=itemTile(id),cfg=artifactConfig(id),piece=pieceStatus(id),links=[],add=(type,key,label)=>{if(!links.some(x=>x[0]===type&&x[1]===key))links.push([type,key,label]);};
@@ -11278,7 +11291,8 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   }
   const reserve=cfg?0:supplyReserve3390()[id]||0;
   const owned=piece?.owned??tile.count,exhibited=piece?.exhibited;
-  return {...tile,count:owned,exhibited,reserved:reserve,
+  const committed=commitments()[id]||0;
+  return {...tile,count:owned,committed,protected:piece?.protected,tradable:piece?.tradable,exhibited,reserved:reserve,
    available:cfg?undefined:Math.max(0,(piece?.available??owned)-reserve),location:placeName(location),
    family:cfg?.family,places:cfg&&[...new Set(['almacen',...cfg.places])].map(placeName),
    rarity:piece?.rarity,origin:piece?.origin||piece?.continent,accredited:tile.category==='keys'&&state.craftedItems[id],
@@ -11287,7 +11301,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    uses:[...new Set([...uses.map(u=>u.name),...(scientific?.uses||[]).map(u=>u.label)])]};
  }
  let observer,gridSignature,gridStock,dialogStamp;
- const detailStamp=id=>[state.inventory[id],artifactLocation(id),Object.values(state.museum.cabinets||{}).some(ids=>ids.includes(id)),supplyReserve3390()[id]||0].join('|');
+ const detailStamp=id=>[commitments()[id],state.collectionPrefs?.protectLast,state.inventory[id],artifactLocation(id),Object.values(state.museum.cabinets||{}).some(ids=>ids.includes(id)),supplyReserve3390()[id]||0].join('|');
  const currentView=()=>state.inventoryView==='equipo'?'equipo':'bolsa';
  const workshopSections={fabrication:'Fabricación',instruments:'Instrumentos',studies:'Estudios',preparations:'Preparaciones'};
  function workshopView(){
@@ -11373,10 +11387,11 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  function updateGrid(surface,force=false){
   const grid=surface?.querySelector('.bag-grid');
   if(!grid)return;
-  const stock=listValues(state.inventory)+'#'+Object.keys(state.museum.collections||{}).join('|')+'#'+ui.fLimit;
+  const held=commitments();
+  const stock=listValues(held)+'#'+listValues(state.inventory)+'#'+Object.keys(state.museum.collections||{}).join('|')+'#'+ui.fLimit;
   if(!force&&gridStock===stock)return;
   gridStock=stock;
-  const rows=F.selected(stockRows(),ui),visible=rows.slice(0,ui.fLimit),ids=visible.map(x=>x.id);
+  const rows=F.selected(stockRows(held),ui),visible=rows.slice(0,ui.fLimit),ids=visible.map(x=>x.id);
   const signature=JSON.stringify(ids);
   if(force||gridSignature!==signature){
    const old=[...grid.children].map(x=>x.dataset.id);
@@ -12216,7 +12231,7 @@ function rosterB4(f){
  const history=bookB4().history.filter(j=>j.facility===f).reverse();
  const line=(j,text)=>'<p class="small"><strong>'+esc(j.label)+'</strong><br>'+text+'</p>';
  let html='<section class="card b4-orders" style="overflow-wrap:anywhere"><strong>En curso '+rows.length+'/'+c.simultaneous+' · En espera '+queue.length+'/'+c.queue.total+'</strong>';
- for(const {job,meta} of rows)if(meta)html+=line(meta,'Termina en '+timer(job.endAt)+' '+cancel(meta));
+ for(const {job,meta} of rows)if(meta)html+=line(meta,price(meta)+'<br>Termina en '+timer(job.endAt)+' '+cancel(meta));
  for(const {j,start,end} of queue)html+=line(j,price(j)+'<br>Inicio en '+timer(start)+' · fin en '+timer(end)+' '+cancel(j));
  if(f==='shipyard'){
   html+='<details data-b4-campaigns><summary>Campañas científicas · '+esc(currentRegion().name)+'</summary>';

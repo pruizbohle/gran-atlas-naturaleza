@@ -47,7 +47,10 @@ function selected(rows,ui){
 }
 function detail(m){
  const destinations=links=>links.map(([type,id,label])=>`<button type="button" class="ux3410-link" data-action="ux-open" data-id="${esc(type+'|'+id)}">${esc(label)}</button>`).join('');
- const facts=[['Posesión total',quantity(m.count)]];
+ const facts=[['Posesión total',quantity(m.count+(m.committed||0))]];
+ if(m.committed)facts.push(['En actividades (ya descontadas)',quantity(m.committed)],['En bolsa',quantity(m.count)]);
+ if(m.protected)facts.push(['Protegidas para colección',quantity(m.protected)]);
+ if(m.tradable!==undefined)facts.push(['Para intercambio',quantity(m.tradable)]);
  if(m.exhibited!==undefined)facts.push(['Expuestas',quantity(m.exhibited)]);
  if(m.reserved>0)facts.push(['Reservadas para suministros',quantity(m.reserved)]);
  if(m.available!==undefined)facts.push(['Disponibles',quantity(m.available)]);

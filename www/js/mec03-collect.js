@@ -126,7 +126,7 @@ function create(catalog,options={}){
  const prefs=state=>{state.collectionPrefs=plain(state.collectionPrefs)?state.collectionPrefs:{};if(typeof state.collectionPrefs.protectLast!=='boolean')state.collectionPrefs.protectLast=true;return state.collectionPrefs;};
  function stock(state,id,reserved){
   const owned=count(state.inventory?.[id]),exhibited=Math.min(owned,reserved(id)),available=owned-exhibited;
-  const keep=prefs(state).protectLast&&owned>0&&exhibited===0?1:0;
+  const keep=Object.hasOwn(P,id)&&prefs(state).protectLast&&available>0?1:0;
   return {owned,exhibited,available,tradable:Math.max(0,available-keep),protected:keep};
  }
  // Selección automática de duplicados para un intercambio: misma colección o gabinete,

@@ -1,6 +1,6 @@
 importScripts('./js/naturalist-assets-v400.js','./js/art-obj-12-assets.js','./art-camp-02/assets.js');
-const RELEASE={version:'5.7.0',manifestDigest:'8f1ba1c4fbce789ed0c1e116c23edd6ed63649f67fb7fdcd9566a6bb0c4d1193'};
-const CACHE='gran-atlas-v5.7.0-naturalist-7239adb0f08f';
+const RELEASE={version:'5.7.0',manifestDigest:'f997eae224c9e56e24f3294d89ac877dcb4e9857364aedcc7a901a18c4059841'};
+const CACHE='gran-atlas-v5.7.0-naturalist-caf2318afa23';
 const CORE=[
   './js/paleo-science-ux02f.js',
   './iconoteca/arte/fossil_vertebra.webp',
