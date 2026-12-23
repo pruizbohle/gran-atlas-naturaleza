@@ -52,8 +52,8 @@ function detail(m){
  if(m.protected)facts.push(['Protegidas para colección',quantity(m.protected)]);
  if(m.tradable!==undefined)facts.push(['Para intercambio',quantity(m.tradable)]);
  if(m.exhibited!==undefined)facts.push(['Expuestas',quantity(m.exhibited)]);
- if(m.reserved>0)facts.push(['Reservadas para suministros',quantity(m.reserved)]);
- if(m.available!==undefined)facts.push(['Disponibles',quantity(m.available)]);
+ if(m.reserved>0)facts.push(['Reservadas para suministros',quantity(Math.min(m.count,m.reserved))]);
+ if(m.available!==undefined)facts.push([m.tradable!==undefined?'Sin exponer':'Disponibles',quantity(m.available)]);
  if(m.location)facts.push(['Ubicación',m.location]);
  if(m.origin)facts.push(['Procedencia',m.origin]);
  if(m.family)facts.push(['Familia',m.family]);

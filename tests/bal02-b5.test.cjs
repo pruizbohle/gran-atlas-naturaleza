@@ -74,3 +74,21 @@ test('Mercado, conversión, contrato y claves con listas cerradas',()=>{
  assert.ok(g.deliverContract3390(d.id,0));assert.equal(g.deliverContract3390(d.id,0),false);
  assert.equal(s.money,1e6-240+d.money);assert.ok(Object.values(s.inventory).every(n=>n>=0));
 });
+for(const [i,n] of [1,2,2,3,4].entries())test('Caravana '+(i+1)+' · capacidad real, cola completa y orden de llegada',()=>{
+ const h=game(i+1),g=h.g,s=g.state,wait=Math.max(0,i-1);
+ for(let j=0;j<n+wait;j++)assert.ok(g.startTrade3300('coastal_trade'));
+ assert.equal(s.commerce.jobs.length,n);
+ assert.equal(s.bal02.orders.waiting.length,wait);
+ const money=s.money;
+ assert.equal(g.startTrade3300('coastal_trade'),false);
+ assert.equal(s.money,money);
+ const b=H.play({...h.store},h.now+9*hour);b.g.tick();
+ const receipts=b.g.state.commerce.tradeReceipts;
+ assert.equal(receipts.length,n+wait);
+ for(let j=0;j<receipts.length;j++){
+  assert.equal(receipts[j].id,j+1);
+  assert.equal(receipts[j].at,h.now+(j<n?4:8)*hour);
+ }
+ assert.equal(b.g.state.bal02.orders.waiting.length,0);
+ assert.equal(b.g.state.commerce.jobs.length,0);
+});

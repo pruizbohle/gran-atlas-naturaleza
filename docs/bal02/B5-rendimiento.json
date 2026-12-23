@@ -1,0 +1,2391 @@
+{
+ "activities": [
+  {
+   "id": "coast",
+   "hours": 0.025,
+   "slots": 1,
+   "cost": 35,
+   "K": 10,
+   "returnGBP": 65,
+   "returnK": 25,
+   "net": 30,
+   "netK": 15,
+   "perSlotHour": 1200,
+   "perCalendarHour": {
+    "3": 10,
+    "6": 5,
+    "24": 1.25
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "pressed_flower",
+     5
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "map_fragment",
+     3
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "north",
+   "hours": 0.05,
+   "slots": 1,
+   "cost": 90,
+   "K": 35,
+   "returnGBP": 150,
+   "returnK": 70,
+   "net": 60,
+   "netK": 35,
+   "perSlotHour": 1200,
+   "perCalendarHour": {
+    "3": 20,
+    "6": 10,
+    "24": 2.5
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "polished_lens",
+     5
+    ],
+    [
+     "map_fragment",
+     5
+    ]
+   ],
+   "charts": [
+    "asia_map",
+    "polar_map"
+   ]
+  },
+  {
+   "id": "alps",
+   "hours": 0.08333333333333333,
+   "slots": 1,
+   "cost": 180,
+   "K": 75,
+   "returnGBP": 260,
+   "returnK": 125,
+   "net": 80,
+   "netK": 50,
+   "perSlotHour": 960,
+   "perCalendarHour": {
+    "3": 26.667,
+    "6": 13.333,
+    "24": 3.333
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "fossil_fragment",
+     7
+    ],
+    [
+     "river_pebble",
+     3
+    ]
+   ],
+   "charts": [
+    "asia_map",
+    "oceania_map",
+    "polar_map"
+   ]
+  },
+  {
+   "id": "carpathians",
+   "hours": 0.11666666666666667,
+   "slots": 1,
+   "cost": 260,
+   "K": 110,
+   "returnGBP": 380,
+   "returnK": 180,
+   "net": 120,
+   "netK": 70,
+   "perSlotHour": 1028.571,
+   "perCalendarHour": {
+    "3": 40,
+    "6": 20,
+    "24": 5
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "animal_trace",
+     4
+    ]
+   ],
+   "charts": [
+    "africa_map"
+   ]
+  },
+  {
+   "id": "balkans",
+   "hours": 0.14444444444444443,
+   "slots": 1,
+   "cost": 340,
+   "K": 150,
+   "returnGBP": 500,
+   "returnK": 250,
+   "net": 160,
+   "netK": 100,
+   "perSlotHour": 1107.692,
+   "perCalendarHour": {
+    "3": 53.333,
+    "6": 26.667,
+    "24": 6.667
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "map_fragment",
+     5
+    ]
+   ],
+   "charts": [
+    "africa_map"
+   ]
+  },
+  {
+   "id": "ethiopia_survey",
+   "hours": 0.16666666666666666,
+   "slots": 1,
+   "cost": 950,
+   "K": 380,
+   "returnGBP": 1400,
+   "returnK": 700,
+   "net": 450,
+   "netK": 320,
+   "perSlotHour": 2700,
+   "perCalendarHour": {
+    "3": 150,
+    "6": 75,
+    "24": 18.75
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "animal_trace",
+     7
+    ],
+    [
+     "fossil_fragment",
+     5
+    ]
+   ],
+   "sample": "animal_trace",
+   "charts": []
+  },
+  {
+   "id": "namib_survey",
+   "hours": 0.2,
+   "slots": 1,
+   "cost": 1250,
+   "K": 460,
+   "returnGBP": 1750,
+   "returnK": 900,
+   "net": 500,
+   "netK": 440,
+   "perSlotHour": 2500,
+   "perCalendarHour": {
+    "3": 166.667,
+    "6": 83.333,
+    "24": 20.833
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "fossil_fragment",
+     7
+    ],
+    [
+     "brass_shard",
+     5
+    ]
+   ],
+   "sample": "fossil_fragment",
+   "charts": []
+  },
+  {
+   "id": "atlantic_survey",
+   "hours": 0.2,
+   "slots": 1,
+   "cost": 1700,
+   "K": 650,
+   "returnGBP": 2050,
+   "returnK": 850,
+   "net": 350,
+   "netK": 200,
+   "perSlotHour": 1750,
+   "perCalendarHour": {
+    "3": 116.667,
+    "6": 58.333,
+    "24": 14.583
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ],
+    [
+     "map_fragment",
+     7
+    ],
+    [
+     "polished_lens",
+     4
+    ]
+   ],
+   "sample": "north_america_map_piece",
+   "charts": [
+    "north_america_map",
+    "south_america_map",
+    "oceania_map"
+   ]
+  },
+  {
+   "id": "mesoamerica_survey",
+   "hours": 0.21666666666666667,
+   "slots": 1,
+   "cost": 1500,
+   "K": 560,
+   "returnGBP": 1900,
+   "returnK": 880,
+   "net": 400,
+   "netK": 320,
+   "perSlotHour": 1846.154,
+   "perCalendarHour": {
+    "3": 133.333,
+    "6": 66.667,
+    "24": 16.667
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "asia_survey",
+   "hours": 0.21666666666666667,
+   "slots": 1,
+   "cost": 1300,
+   "K": 520,
+   "returnGBP": 1700,
+   "returnK": 850,
+   "net": 400,
+   "netK": 330,
+   "perSlotHour": 1846.154,
+   "perCalendarHour": {
+    "3": 133.333,
+    "6": 66.667,
+    "24": 16.667
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "andes_survey",
+   "hours": 0.23333333333333334,
+   "slots": 1,
+   "cost": 1900,
+   "K": 640,
+   "returnGBP": 2300,
+   "returnK": 980,
+   "net": 400,
+   "netK": 340,
+   "perSlotHour": 1714.286,
+   "perCalendarHour": {
+    "3": 133.333,
+    "6": 66.667,
+    "24": 16.667
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "pacific_survey",
+   "hours": 0.25,
+   "slots": 1,
+   "cost": 2300,
+   "K": 760,
+   "returnGBP": 2800,
+   "returnK": 1150,
+   "net": 500,
+   "netK": 390,
+   "perSlotHour": 2000,
+   "perCalendarHour": {
+    "3": 166.667,
+    "6": 83.333,
+    "24": 20.833
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "polar_survey",
+   "hours": 0.26666666666666666,
+   "slots": 1,
+   "cost": 2800,
+   "K": 900,
+   "returnGBP": 3300,
+   "returnK": 1300,
+   "net": 500,
+   "netK": 400,
+   "perSlotHour": 1875,
+   "perCalendarHour": {
+    "3": 166.667,
+    "6": 83.333,
+    "24": 20.833
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "himalaya_survey",
+   "hours": 0.23333333333333334,
+   "slots": 1,
+   "cost": 1600,
+   "K": 560,
+   "returnGBP": 1950,
+   "returnK": 900,
+   "net": 350,
+   "netK": 340,
+   "perSlotHour": 1500,
+   "perCalendarHour": {
+    "3": 116.667,
+    "6": 58.333,
+    "24": 14.583
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "malay_survey",
+   "hours": 0.25,
+   "slots": 1,
+   "cost": 1800,
+   "K": 600,
+   "returnGBP": 2100,
+   "returnK": 950,
+   "net": 300,
+   "netK": 350,
+   "perSlotHour": 1200,
+   "perCalendarHour": {
+    "3": 100,
+    "6": 50,
+    "24": 12.5
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "amazon_survey",
+   "hours": 0.23333333333333334,
+   "slots": 1,
+   "cost": 1850,
+   "K": 620,
+   "returnGBP": 2250,
+   "returnK": 960,
+   "net": 400,
+   "netK": 340,
+   "perSlotHour": 1714.286,
+   "perCalendarHour": {
+    "3": 133.333,
+    "6": 66.667,
+    "24": 16.667
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "nz_survey",
+   "hours": 0.25,
+   "slots": 1,
+   "cost": 2200,
+   "K": 740,
+   "returnGBP": 2700,
+   "returnK": 1100,
+   "net": 500,
+   "netK": 360,
+   "perSlotHour": 2000,
+   "perCalendarHour": {
+    "3": 166.667,
+    "6": 83.333,
+    "24": 20.833
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "antarctic_survey",
+   "hours": 0.2777777777777778,
+   "slots": 1,
+   "cost": 2900,
+   "K": 920,
+   "returnGBP": 3400,
+   "returnK": 1350,
+   "net": 500,
+   "netK": 430,
+   "perSlotHour": 1800,
+   "perCalendarHour": {
+    "3": 166.667,
+    "6": 83.333,
+    "24": 20.833
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "indian_ocean_survey",
+   "hours": 0.26666666666666666,
+   "slots": 1,
+   "cost": 2600,
+   "K": 820,
+   "returnGBP": 3100,
+   "returnK": 1200,
+   "net": 500,
+   "netK": 380,
+   "perSlotHour": 1875,
+   "perCalendarHour": {
+    "3": 166.667,
+    "6": 83.333,
+    "24": 20.833
+   },
+   "loot": [
+    [
+     "map_fragment",
+     8
+    ],
+    [
+     "parchment_scrap",
+     7
+    ],
+    [
+     "pressed_flower",
+     7
+    ],
+    [
+     "river_pebble",
+     5
+    ],
+    [
+     "animal_trace",
+     6
+    ],
+    [
+     "ancient_coin",
+     3
+    ],
+    [
+     "polished_lens",
+     4
+    ],
+    [
+     "fossil_fragment",
+     3
+    ],
+    [
+     "old_ink",
+     2
+    ],
+    [
+     "brass_shard",
+     2
+    ],
+    [
+     "carved_wood",
+     3
+    ],
+    [
+     "heron_feather",
+     2
+    ]
+   ],
+   "charts": []
+  },
+  {
+   "id": "mod_intermedia/flora",
+   "hours": 0.75,
+   "slots": 1,
+   "cost": 120,
+   "K": 0,
+   "returnGBP": 100,
+   "returnK": 15,
+   "net": -20,
+   "netK": 15,
+   "perSlotHour": -26.667,
+   "perCalendarHour": {
+    "3": -6.667,
+    "6": -3.333,
+    "24": -0.833
+   },
+   "requires": {
+    "parchment_scrap": 2
+   },
+   "rolls": 3,
+   "weights": {
+    "pressed_flower": 0.5,
+    "parchment_scrap": 0.2,
+    "river_pebble": 0.15,
+    "carved_wood": 0.15
+   },
+   "extraFirst": 6,
+   "chartRolls": 0,
+   "tooth": 0
+  },
+  {
+   "id": "mod_intermedia/fauna",
+   "hours": 0.75,
+   "slots": 1,
+   "cost": 120,
+   "K": 0,
+   "returnGBP": 100,
+   "returnK": 15,
+   "net": -20,
+   "netK": 15,
+   "perSlotHour": -26.667,
+   "perCalendarHour": {
+    "3": -6.667,
+    "6": -3.333,
+    "24": -0.833
+   },
+   "requires": {
+    "parchment_scrap": 2
+   },
+   "rolls": 3,
+   "weights": {
+    "animal_trace": 0.5,
+    "pressed_flower": 0.15,
+    "river_pebble": 0.15,
+    "parchment_scrap": 0.2
+   },
+   "extraFirst": 6,
+   "chartRolls": 0,
+   "tooth": 0
+  },
+  {
+   "id": "mod_intermedia/levantamiento",
+   "hours": 0.75,
+   "slots": 1,
+   "cost": 120,
+   "K": 0,
+   "returnGBP": 100,
+   "returnK": 15,
+   "net": -20,
+   "netK": 15,
+   "perSlotHour": -26.667,
+   "perCalendarHour": {
+    "3": -6.667,
+    "6": -3.333,
+    "24": -0.833
+   },
+   "requires": {
+    "parchment_scrap": 2
+   },
+   "rolls": 3,
+   "weights": {
+    "parchment_scrap": 0.35,
+    "river_pebble": 0.3,
+    "polished_lens": 0.15,
+    "carved_wood": 0.2
+   },
+   "extraFirst": 6,
+   "chartRolls": 1,
+   "tooth": 0
+  },
+  {
+   "id": "mod_extendida/regional",
+   "hours": 3,
+   "slots": 1,
+   "cost": 500,
+   "K": 0,
+   "returnGBP": 400,
+   "returnK": 30,
+   "net": -100,
+   "netK": 30,
+   "perSlotHour": -33.333,
+   "perCalendarHour": {
+    "3": -33.333,
+    "6": -16.667,
+    "24": -4.167
+   },
+   "requires": {
+    "parchment_scrap": 3,
+    "river_pebble": 2
+   },
+   "rolls": 6,
+   "weights": {
+    "parchment_scrap": 0.3,
+    "river_pebble": 0.25,
+    "polished_lens": 0.2,
+    "carved_wood": 0.15,
+    "old_ink": 0.1
+   },
+   "extraFirst": 12,
+   "chartRolls": 2,
+   "tooth": 0.005
+  },
+  {
+   "id": "mod_extendida/abastecimiento",
+   "hours": 3,
+   "slots": 1,
+   "cost": 500,
+   "K": 0,
+   "returnGBP": 400,
+   "returnK": 30,
+   "net": -100,
+   "netK": 30,
+   "perSlotHour": -33.333,
+   "perCalendarHour": {
+    "3": -33.333,
+    "6": -16.667,
+    "24": -4.167
+   },
+   "requires": {
+    "parchment_scrap": 3,
+    "river_pebble": 2
+   },
+   "rolls": 6,
+   "weights": {
+    "brass_shard": 0.15,
+    "old_ink": 0.15,
+    "polished_lens": 0.1,
+    "carved_wood": 0.3,
+    "parchment_scrap": 0.2,
+    "river_pebble": 0.1
+   },
+   "extraFirst": 12,
+   "chartRolls": 0,
+   "tooth": 0.005
+  },
+  {
+   "id": "mod_extendida/geologica",
+   "hours": 3,
+   "slots": 1,
+   "cost": 500,
+   "K": 0,
+   "returnGBP": 400,
+   "returnK": 30,
+   "net": -100,
+   "netK": 30,
+   "perSlotHour": -33.333,
+   "perCalendarHour": {
+    "3": -33.333,
+    "6": -16.667,
+    "24": -4.167
+   },
+   "requires": {
+    "parchment_scrap": 3,
+    "river_pebble": 2
+   },
+   "rolls": 6,
+   "weights": {
+    "river_pebble": 0.45,
+    "polished_lens": 0.25,
+    "brass_shard": 0.2,
+    "carved_wood": 0.1
+   },
+   "extraFirst": 12,
+   "chartRolls": 0,
+   "tooth": 0.005
+  },
+  {
+   "id": "mod_nocturna/censo",
+   "hours": 8,
+   "slots": 1,
+   "cost": 700,
+   "K": 0,
+   "returnGBP": 450,
+   "returnK": 40,
+   "net": -250,
+   "netK": 40,
+   "perSlotHour": -31.25,
+   "perCalendarHour": {
+    "3": -27.778,
+    "6": -20.833,
+    "24": -10.417
+   },
+   "requires": {
+    "polished_lens": 1,
+    "parchment_scrap": 2
+   },
+   "rolls": 8,
+   "weights": {
+    "animal_trace": 0.45,
+    "pressed_flower": 0.1,
+    "polished_lens": 0.15,
+    "old_ink": 0.1,
+    "river_pebble": 0.2
+   },
+   "guaranteed": {
+    "animal_trace": 2
+   },
+   "extraFirst": 16,
+   "chartRolls": 0,
+   "tooth": 0.005
+  },
+  {
+   "id": "mod_nocturna/conducta",
+   "hours": 8,
+   "slots": 1,
+   "cost": 700,
+   "K": 0,
+   "returnGBP": 450,
+   "returnK": 40,
+   "net": -250,
+   "netK": 40,
+   "perSlotHour": -31.25,
+   "perCalendarHour": {
+    "3": -27.778,
+    "6": -20.833,
+    "24": -10.417
+   },
+   "requires": {
+    "polished_lens": 1,
+    "parchment_scrap": 2
+   },
+   "rolls": 8,
+   "weights": {
+    "animal_trace": 0.35,
+    "old_ink": 0.25,
+    "parchment_scrap": 0.25,
+    "polished_lens": 0.15
+   },
+   "guaranteed": {
+    "animal_trace": 2
+   },
+   "extraFirst": 16,
+   "chartRolls": 0,
+   "tooth": 0.005
+  },
+  {
+   "id": "mod_largo/oceano",
+   "hours": 12,
+   "slots": 1,
+   "cost": 1400,
+   "K": 40,
+   "returnGBP": 900,
+   "returnK": 60,
+   "net": -500,
+   "netK": 20,
+   "perSlotHour": -41.667,
+   "perCalendarHour": {
+    "3": -41.667,
+    "6": -41.667,
+    "24": -20.833
+   },
+   "requires": {
+    "brass_shard": 1,
+    "carved_wood": 2
+   },
+   "rolls": 11,
+   "weights": {
+    "river_pebble": 0.2,
+    "polished_lens": 0.25,
+    "brass_shard": 0.2,
+    "old_ink": 0.2,
+    "carved_wood": 0.15
+   },
+   "extraFirst": 22,
+   "chartRolls": 0,
+   "tooth": 0
+  },
+  {
+   "id": "mod_largo/paleo",
+   "hours": 12,
+   "slots": 1,
+   "cost": 1400,
+   "K": 40,
+   "returnGBP": 900,
+   "returnK": 60,
+   "net": -500,
+   "netK": 20,
+   "perSlotHour": -41.667,
+   "perCalendarHour": {
+    "3": -41.667,
+    "6": -41.667,
+    "24": -20.833
+   },
+   "requires": {
+    "brass_shard": 1,
+    "carved_wood": 2
+   },
+   "rolls": 11,
+   "weights": {
+    "fossil_fragment": 0.5,
+    "river_pebble": 0.15,
+    "animal_trace": 0.15,
+    "brass_shard": 0.1,
+    "polished_lens": 0.1
+   },
+   "extraFirst": 22,
+   "chartRolls": 0,
+   "tooth": 0.12
+  },
+  {
+   "id": "mod_gran/cartografico",
+   "hours": 24,
+   "slots": 1,
+   "cost": 2000,
+   "K": 100,
+   "returnGBP": 1300,
+   "returnK": 120,
+   "net": -700,
+   "netK": 20,
+   "perSlotHour": -29.167,
+   "perCalendarHour": {
+    "3": -29.167,
+    "6": -29.167,
+    "24": -29.167
+   },
+   "requires": {
+    "polished_lens": 2,
+    "old_ink": 2,
+    "brass_shard": 1
+   },
+   "rolls": 14,
+   "weights": {
+    "parchment_scrap": 0.3,
+    "old_ink": 0.25,
+    "polished_lens": 0.25,
+    "river_pebble": 0.2
+   },
+   "extraFirst": 28,
+   "chartRolls": 3,
+   "tooth": 0
+  },
+  {
+   "id": "mod_gran/cientifico",
+   "hours": 24,
+   "slots": 1,
+   "cost": 2000,
+   "K": 100,
+   "returnGBP": 1300,
+   "returnK": 120,
+   "net": -700,
+   "netK": 20,
+   "perSlotHour": -29.167,
+   "perCalendarHour": {
+    "3": -29.167,
+    "6": -29.167,
+    "24": -29.167
+   },
+   "requires": {
+    "polished_lens": 2,
+    "old_ink": 2,
+    "brass_shard": 1
+   },
+   "rolls": 14,
+   "weights": {
+    "animal_trace": 0.25,
+    "pressed_flower": 0.2,
+    "polished_lens": 0.2,
+    "old_ink": 0.2,
+    "brass_shard": 0.15
+   },
+   "extraFirst": 28,
+   "chartRolls": 0,
+   "tooth": 0
+  },
+  {
+   "id": "mod_gran/historico",
+   "hours": 24,
+   "slots": 1,
+   "cost": 2000,
+   "K": 100,
+   "returnGBP": 1300,
+   "returnK": 120,
+   "net": -700,
+   "netK": 20,
+   "perSlotHour": -29.167,
+   "perCalendarHour": {
+    "3": -29.167,
+    "6": -29.167,
+    "24": -29.167
+   },
+   "requires": {
+    "polished_lens": 2,
+    "old_ink": 2,
+    "brass_shard": 1
+   },
+   "rolls": 14,
+   "weights": {
+    "old_ink": 0.4,
+    "parchment_scrap": 0.35,
+    "brass_shard": 0.25
+   },
+   "extraFirst": 28,
+   "chartRolls": 0,
+   "tooth": 0
+  },
+  {
+   "id": "coastal_trade",
+   "hours": 4,
+   "slots": 1,
+   "cost": 120,
+   "K": 20,
+   "returnGBP": 180,
+   "returnK": 0,
+   "net": 60,
+   "netK": -20,
+   "perSlotHour": 15,
+   "perCalendarHour": {
+    "3": 10,
+    "6": 10,
+    "24": 2.5
+   },
+   "requires": {},
+   "rewards": {
+    "parchment_scrap": 3,
+    "pressed_flower": 2,
+    "river_pebble": 3
+   },
+   "prestige": 0
+  },
+  {
+   "id": "coastal_trade/documentation",
+   "hours": 4,
+   "slots": 1,
+   "cost": 120,
+   "K": 20,
+   "returnGBP": 280,
+   "returnK": 70,
+   "net": 160,
+   "netK": 50,
+   "perSlotHour": 40,
+   "perCalendarHour": {
+    "3": 26.667,
+    "6": 26.667,
+    "24": 6.667
+   },
+   "requires": {
+    "parchment_scrap": 4,
+    "old_ink": 1
+   },
+   "rewards": {
+    "parchment_scrap": 3,
+    "pressed_flower": 2,
+    "river_pebble": 3
+   },
+   "prestige": 0
+  },
+  {
+   "id": "coastal_trade/10%",
+   "hours": 4,
+   "slots": 1,
+   "cost": 108,
+   "K": 20,
+   "returnGBP": 180,
+   "returnK": 0,
+   "net": 72,
+   "netK": -20,
+   "perSlotHour": 18,
+   "perCalendarHour": {
+    "3": 12,
+    "6": 12,
+    "24": 3
+   },
+   "requires": {},
+   "rewards": {
+    "parchment_scrap": 3,
+    "pressed_flower": 2,
+    "river_pebble": 3
+   },
+   "prestige": 0
+  },
+  {
+   "id": "coastal_trade/10%/documentation",
+   "hours": 4,
+   "slots": 1,
+   "cost": 108,
+   "K": 20,
+   "returnGBP": 280,
+   "returnK": 70,
+   "net": 172,
+   "netK": 50,
+   "perSlotHour": 43,
+   "perCalendarHour": {
+    "3": 28.667,
+    "6": 28.667,
+    "24": 7.167
+   },
+   "requires": {
+    "parchment_scrap": 4,
+    "old_ink": 1
+   },
+   "rewards": {
+    "parchment_scrap": 3,
+    "pressed_flower": 2,
+    "river_pebble": 3
+   },
+   "prestige": 0
+  },
+  {
+   "id": "workshop_trade",
+   "hours": 8,
+   "slots": 1,
+   "cost": 280,
+   "K": 50,
+   "returnGBP": 420,
+   "returnK": 0,
+   "net": 140,
+   "netK": -50,
+   "perSlotHour": 17.5,
+   "perCalendarHour": {
+    "3": 15.556,
+    "6": 11.667,
+    "24": 5.833
+   },
+   "requires": {},
+   "rewards": {
+    "polished_lens": 2,
+    "brass_shard": 2,
+    "carved_wood": 3
+   },
+   "prestige": 10
+  },
+  {
+   "id": "workshop_trade/instruments",
+   "hours": 8,
+   "slots": 1,
+   "cost": 280,
+   "K": 50,
+   "returnGBP": 540,
+   "returnK": 80,
+   "net": 260,
+   "netK": 30,
+   "perSlotHour": 32.5,
+   "perCalendarHour": {
+    "3": 28.889,
+    "6": 21.667,
+    "24": 10.833
+   },
+   "requires": {
+    "polished_lens": 1,
+    "brass_shard": 1
+   },
+   "rewards": {
+    "polished_lens": 2,
+    "brass_shard": 2,
+    "carved_wood": 3
+   },
+   "prestige": 10
+  },
+  {
+   "id": "workshop_trade/10%",
+   "hours": 8,
+   "slots": 1,
+   "cost": 252,
+   "K": 50,
+   "returnGBP": 420,
+   "returnK": 0,
+   "net": 168,
+   "netK": -50,
+   "perSlotHour": 21,
+   "perCalendarHour": {
+    "3": 18.667,
+    "6": 14,
+    "24": 7
+   },
+   "requires": {},
+   "rewards": {
+    "polished_lens": 2,
+    "brass_shard": 2,
+    "carved_wood": 3
+   },
+   "prestige": 10
+  },
+  {
+   "id": "workshop_trade/10%/instruments",
+   "hours": 8,
+   "slots": 1,
+   "cost": 252,
+   "K": 50,
+   "returnGBP": 540,
+   "returnK": 80,
+   "net": 288,
+   "netK": 30,
+   "perSlotHour": 36,
+   "perCalendarHour": {
+    "3": 32,
+    "6": 24,
+    "24": 12
+   },
+   "requires": {
+    "polished_lens": 1,
+    "brass_shard": 1
+   },
+   "rewards": {
+    "polished_lens": 2,
+    "brass_shard": 2,
+    "carved_wood": 3
+   },
+   "prestige": 10
+  },
+  {
+   "id": "archive_trade",
+   "hours": 12,
+   "slots": 1,
+   "cost": 500,
+   "K": 90,
+   "returnGBP": 750,
+   "returnK": 0,
+   "net": 250,
+   "netK": -90,
+   "perSlotHour": 20.833,
+   "perCalendarHour": {
+    "3": 20.833,
+    "6": 20.833,
+    "24": 10.417
+   },
+   "requires": {},
+   "rewards": {
+    "old_ink": 2,
+    "parchment_scrap": 5,
+    "brass_shard": 3,
+    "polished_lens": 2
+   },
+   "prestige": 53
+  },
+  {
+   "id": "archive_trade/natural",
+   "hours": 12,
+   "slots": 1,
+   "cost": 500,
+   "K": 90,
+   "returnGBP": 850,
+   "returnK": 100,
+   "net": 350,
+   "netK": 10,
+   "perSlotHour": 29.167,
+   "perCalendarHour": {
+    "3": 29.167,
+    "6": 29.167,
+    "24": 14.583
+   },
+   "requires": {
+    "pressed_flower": 5,
+    "river_pebble": 6
+   },
+   "rewards": {
+    "old_ink": 2,
+    "parchment_scrap": 5,
+    "brass_shard": 3,
+    "polished_lens": 2
+   },
+   "prestige": 53
+  },
+  {
+   "id": "ocean_trade",
+   "hours": 24,
+   "slots": 1,
+   "cost": 900,
+   "K": 160,
+   "returnGBP": 1350,
+   "returnK": 0,
+   "net": 450,
+   "netK": -160,
+   "perSlotHour": 18.75,
+   "perCalendarHour": {
+    "3": 18.75,
+    "6": 18.75,
+    "24": 18.75
+   },
+   "requires": {},
+   "rewards": {
+    "brass_shard": 5,
+    "polished_lens": 4,
+    "old_ink": 3,
+    "carved_wood": 6
+   },
+   "prestige": 125
+  },
+  {
+   "id": "ocean_trade/museum",
+   "hours": 24,
+   "slots": 1,
+   "cost": 900,
+   "K": 160,
+   "returnGBP": 1500,
+   "returnK": 120,
+   "net": 600,
+   "netK": -40,
+   "perSlotHour": 25,
+   "perCalendarHour": {
+    "3": 25,
+    "6": 25,
+    "24": 25
+   },
+   "requires": {
+    "carved_wood": 4,
+    "fossil_fragment": 4
+   },
+   "rewards": {
+    "brass_shard": 5,
+    "polished_lens": 4,
+    "old_ink": 3,
+    "carved_wood": 6
+   },
+   "prestige": 125
+  }
+ ],
+ "probabilities": {
+  "perfil": [
+   2,
+   0.65,
+   1
+  ],
+  "rareza": [
+   1,
+   0.55,
+   0.15
+  ],
+  "evidencia": 0.6,
+  "tope": 20
+ },
+ "charts": [
+  {
+   "cantidad": 10,
+   "max": 10,
+   "tipo": "key",
+   "rutas": [
+    "north",
+    "alps"
+   ],
+   "principal": 0.35,
+   "secundaria": 0.4025,
+   "extra": 0.002,
+   "investigacion": 0.02
+  },
+  {
+   "cantidad": 10,
+   "max": 10,
+   "tipo": "key",
+   "rutas": [
+    "carpathians",
+    "balkans"
+   ],
+   "principal": 0.35,
+   "secundaria": 0.4025,
+   "extra": 0.002,
+   "investigacion": 0.02
+  },
+  {
+   "cantidad": 10,
+   "max": 10,
+   "tipo": "key",
+   "rutas": [
+    "atlantic_survey"
+   ],
+   "principal": 0.35,
+   "secundaria": 0.4025,
+   "extra": 0.002,
+   "investigacion": 0.02
+  },
+  {
+   "cantidad": 10,
+   "max": 10,
+   "tipo": "key",
+   "rutas": [
+    "atlantic_survey"
+   ],
+   "principal": 0.35,
+   "secundaria": 0.4025,
+   "extra": 0.002,
+   "investigacion": 0.02
+  },
+  {
+   "cantidad": 10,
+   "max": 10,
+   "tipo": "key",
+   "rutas": [
+    "atlantic_survey",
+    "alps"
+   ],
+   "principal": 0.35,
+   "secundaria": 0.4025,
+   "extra": 0.002,
+   "investigacion": 0.02
+  },
+  {
+   "cantidad": 10,
+   "max": 10,
+   "tipo": "key",
+   "rutas": [
+    "alps",
+    "north"
+   ],
+   "principal": 0.35,
+   "secundaria": 0.21,
+   "extra": 0.002,
+   "investigacion": 0.02
+  }
+ ],
+ "market": {
+  "parchment_scrap": 45,
+  "pressed_flower": 40,
+  "river_pebble": 30,
+  "carved_wood": 80,
+  "polished_lens": 160,
+  "brass_shard": 200,
+  "old_ink": 180
+ },
+ "barters": [
+  {
+   "id": "stone_lens",
+   "requires": {
+    "river_pebble": 8
+   },
+   "rewards": {
+    "polished_lens": 1
+   }
+  },
+  {
+   "id": "coin_brass",
+   "requires": {
+    "ancient_coin": 4
+   },
+   "rewards": {
+    "brass_shard": 1
+   }
+  },
+  {
+   "id": "flower_ink",
+   "requires": {
+    "pressed_flower": 6
+   },
+   "rewards": {
+    "old_ink": 1
+   }
+  },
+  {
+   "id": "wood_paper",
+   "requires": {
+    "carved_wood": 3
+   },
+   "rewards": {
+    "parchment_scrap": 2
+   }
+  },
+  {
+   "id": "trace_feather",
+   "requires": {
+    "animal_trace": 6
+   },
+   "rewards": {
+    "owl_feather": 1
+   }
+  }
+ ],
+ "contracts": [
+  {
+   "id": "herbarium",
+   "group": "cabinet",
+   "institution": "Gabinete de Botánica",
+   "name": "Pliegos para el herbario",
+   "description": "Remitir plantas prensadas y papel para ordenar el archivo botánico.",
+   "requires": {
+    "pressed_flower": 4,
+    "parchment_scrap": 3
+   },
+   "prestige": 0,
+   "money": 70,
+   "knowledge": 60
+  },
+  {
+   "id": "tracks",
+   "group": "cabinet",
+   "institution": "Sociedad de Naturalistas",
+   "name": "Archivo comparado de rastros",
+   "description": "Entregar huellas y sedimentos para el estudio de campo.",
+   "requires": {
+    "animal_trace": 4,
+    "river_pebble": 3
+   },
+   "prestige": 0,
+   "money": 60,
+   "knowledge": 80
+  },
+  {
+   "id": "fossils",
+   "group": "museum",
+   "institution": "Gabinete Paleontológico",
+   "name": "Serie de fragmentos",
+   "description": "Ceder fragmentos y soportes para una colección de enseñanza.",
+   "requires": {
+    "fossil_fragment": 5,
+    "carved_wood": 2
+   },
+   "prestige": 10,
+   "money": 110,
+   "knowledge": 100
+  },
+  {
+   "id": "teeth",
+   "group": "museum",
+   "institution": "Museo de Historia Natural",
+   "name": "Dentición comparada",
+   "description": "Documentar una serie de dientes fósiles en láminas de estudio.",
+   "requires": {
+    "fossil_tooth": 3,
+    "parchment_scrap": 2
+   },
+   "prestige": 10,
+   "money": 80,
+   "knowledge": 80
+  },
+  {
+   "id": "optics",
+   "group": "workshop",
+   "institution": "Taller de Instrumentos",
+   "name": "Banco de óptica",
+   "description": "Suministrar lentes y latón para el banco de instrumentos científicos.",
+   "requires": {
+    "polished_lens": 2,
+    "brass_shard": 1
+   },
+   "prestige": 53,
+   "money": 100,
+   "knowledge": 100
+  },
+  {
+   "id": "binding",
+   "group": "workshop",
+   "institution": "Archivo del Instituto",
+   "name": "Encuadernación del archivo",
+   "description": "Proveer tinta y madera para conservar los cuadernos de expedición.",
+   "requires": {
+    "old_ink": 2,
+    "carved_wood": 3
+   },
+   "prestige": 53,
+   "money": 130,
+   "knowledge": 100
+  },
+  {
+   "id": "crates",
+   "group": "expedition",
+   "institution": "Junta de Expediciones",
+   "name": "Cajas y etiquetas",
+   "description": "Preparar madera y pergaminos para identificar las remesas científicas.",
+   "requires": {
+    "carved_wood": 4,
+    "parchment_scrap": 4
+   },
+   "prestige": 125,
+   "money": 140,
+   "knowledge": 90
+  },
+  {
+   "id": "field",
+   "group": "expedition",
+   "institution": "Estación de Campo",
+   "name": "Serie de referencia natural",
+   "description": "Remitir muestras vegetales y piedras pulidas para comparar hallazgos.",
+   "requires": {
+    "pressed_flower": 4,
+    "river_pebble": 6
+   },
+   "prestige": 125,
+   "money": 90,
+   "knowledge": 100
+  },
+  {
+   "id": "archive_supply",
+   "group": "cabinet",
+   "institution": "Secretaría de la Sociedad",
+   "name": "Suministro de correspondencia",
+   "description": "Reponer papel y pliegos botánicos; cada entrega exige nuevas mercancías.",
+   "requires": {
+    "parchment_scrap": 6,
+    "pressed_flower": 4
+   },
+   "prestige": 53,
+   "money": 60,
+   "knowledge": 80,
+   "repeatable": true
+  },
+  {
+   "id": "museum_supply",
+   "group": "museum",
+   "institution": "Taller del Museo",
+   "name": "Soportes de gabinete",
+   "description": "Reponer madera y piedras de apoyo para el trabajo del conservador.",
+   "requires": {
+    "carved_wood": 4,
+    "river_pebble": 8
+   },
+   "prestige": 125,
+   "money": 90,
+   "knowledge": 100,
+   "repeatable": true
+  }
+ ]
+}

@@ -45,3 +45,9 @@ if(Math.abs(log.initial.money+net-prev.cash)>.01)throw Error('Libro sin concilia
 const report={config,initial:log.initial,final:log.final,gross,spent,net,expenses,peaks,offline,obtained,used,actions:log.actions,
  milestones:log.milestones.map(({id,step,day,detail})=>({id,step,day,detail})),checkpoints};
 fs.writeFileSync(out+'.json',JSON.stringify(report,null,1)+'\n');
+// Estado sintético para repetir operaciones o ramificar el ensayo con run({resume}).
+// La rama de continuación de MEC09B inicia otra secuencia aleatoria.
+if(profile==='regular'&&policy==='C'||process.env.B5_SAVE){
+ const save={config,at:h.now,start:Date.UTC(2027,2,1,12),log,raw:JSON.stringify(h.g.state)};
+ fs.writeFileSync(out+'.checkpoint.json.gz',require('node:zlib').gzipSync(JSON.stringify(save)));
+}
