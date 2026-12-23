@@ -1,0 +1,419 @@
+{
+ "tipo": "sintético; días contados desde el acceso a Norteamérica",
+ "politicas": {
+  "moderada": [
+   8,
+   14,
+   21
+  ],
+  "intensiva": [
+   7,
+   8.5,
+   10,
+   11.5,
+   13,
+   14.5,
+   16,
+   17.5,
+   19,
+   20.5,
+   22,
+   23
+  ]
+ },
+ "ejecuciones": [
+  {
+   "politica": "moderada",
+   "semilla": 31,
+   "diasSimulados": 64,
+   "hitos": {
+    "primeraExcavacion": 1,
+    "primeraReconstruccion": 1,
+    "primerNivelII": 1,
+    "primerNivelIII": 2,
+    "primeraReplica": 2,
+    "primerNivelIV": 2,
+    "primerNivelV": 5,
+    "diezNivelI": 7,
+    "treintaNivelI": 18,
+    "diezNivelIII": 29,
+    "treintaNivelV": 64,
+    "todasReplicas": 64
+   },
+   "excavaciones": 756,
+   "gasto": {
+    "libras": 573640,
+    "conocimiento": 171988,
+    "librasReplicas": 26270
+   },
+   "obtenido": {
+    "fossil_fragment": 6283,
+    "fossil_tooth": 289,
+    "fossil_track": 376,
+    "fossil_claw": 140,
+    "fossil_skull": 42,
+    "fossil_horn": 6,
+    "fossil_sail": 1
+   },
+   "instalado": {
+    "bone_short": 708,
+    "fossil_feather_impression": 32,
+    "fossil_hollow_bone": 215,
+    "fossil_claw": 125,
+    "fossil_track": 339,
+    "fossil_tooth": 40,
+    "bone_long": 675,
+    "fossil_plate": 36,
+    "carnivore_skull": 12,
+    "fossil_rib": 212,
+    "hard_bone": 44,
+    "fossil_horn": 20,
+    "herbivore_skull": 10,
+    "fossil_vertebra": 301,
+    "fossil_cranial_crest": 12,
+    "fossil_bony_fin": 71,
+    "fossil_sail": 7
+   },
+   "excedente": {
+    "fossil_fragment": 15,
+    "fossil_tooth": 37,
+    "fossil_track": 5,
+    "fossil_claw": 15,
+    "fossil_skull": 20
+   },
+   "porExcavacion": {
+    "canadian_rocks/estandar": 724,
+    "canadian_rocks/craneal": 16,
+    "namib_rocks/denticion": 16
+   },
+   "prestigioHitos": 7
+  },
+  {
+   "politica": "moderada",
+   "semilla": 47,
+   "diasSimulados": 64,
+   "hitos": {
+    "primeraExcavacion": 1,
+    "primeraReconstruccion": 1,
+    "primerNivelII": 1,
+    "primeraReplica": 2,
+    "primerNivelIII": 2,
+    "primerNivelIV": 2,
+    "diezNivelI": 6,
+    "primerNivelV": 8,
+    "treintaNivelI": 18,
+    "diezNivelIII": 29,
+    "treintaNivelV": 63,
+    "todasReplicas": 64
+   },
+   "excavaciones": 760,
+   "gasto": {
+    "libras": 569752,
+    "conocimiento": 170896,
+    "librasReplicas": 26270
+   },
+   "obtenido": {
+    "fossil_fragment": 6282,
+    "fossil_tooth": 298,
+    "fossil_track": 371,
+    "fossil_skull": 25,
+    "fossil_claw": 154,
+    "fossil_horn": 13,
+    "fossil_sail": 1
+   },
+   "instalado": {
+    "bone_short": 708,
+    "fossil_feather_impression": 32,
+    "fossil_hollow_bone": 215,
+    "fossil_track": 339,
+    "fossil_claw": 125,
+    "bone_long": 675,
+    "fossil_tooth": 40,
+    "fossil_horn": 20,
+    "herbivore_skull": 10,
+    "fossil_plate": 36,
+    "fossil_rib": 212,
+    "hard_bone": 44,
+    "carnivore_skull": 12,
+    "fossil_vertebra": 301,
+    "fossil_cranial_crest": 12,
+    "fossil_bony_fin": 71,
+    "fossil_sail": 7
+   },
+   "excedente": {
+    "fossil_fragment": 38,
+    "fossil_tooth": 58,
+    "fossil_claw": 29,
+    "fossil_skull": 3,
+    "fossil_horn": 1
+   },
+   "porExcavacion": {
+    "canadian_rocks/estandar": 716,
+    "canadian_rocks/craneal": 16,
+    "namib_rocks/denticion": 16,
+    "alpine_basin/huellas": 12
+   },
+   "prestigioHitos": 7
+  },
+  {
+   "politica": "moderada",
+   "semilla": 59,
+   "diasSimulados": 63,
+   "hitos": {
+    "primeraExcavacion": 1,
+    "primeraReconstruccion": 1,
+    "primerNivelII": 2,
+    "primeraReplica": 2,
+    "primerNivelIII": 2,
+    "primerNivelIV": 2,
+    "diezNivelI": 7,
+    "primerNivelV": 9,
+    "treintaNivelI": 18,
+    "diezNivelIII": 29,
+    "treintaNivelV": 63,
+    "todasReplicas": 63
+   },
+   "excavaciones": 752,
+   "gasto": {
+    "libras": 566900,
+    "conocimiento": 169940,
+    "librasReplicas": 26270
+   },
+   "obtenido": {
+    "fossil_fragment": 6256,
+    "fossil_tooth": 316,
+    "fossil_claw": 140,
+    "fossil_track": 374,
+    "fossil_horn": 10,
+    "fossil_skull": 26,
+    "fossil_sail": 1
+   },
+   "instalado": {
+    "bone_short": 708,
+    "fossil_feather_impression": 32,
+    "fossil_hollow_bone": 215,
+    "fossil_track": 339,
+    "fossil_claw": 125,
+    "bone_long": 675,
+    "fossil_horn": 20,
+    "herbivore_skull": 10,
+    "fossil_tooth": 40,
+    "fossil_plate": 36,
+    "fossil_rib": 212,
+    "hard_bone": 44,
+    "fossil_vertebra": 301,
+    "carnivore_skull": 12,
+    "fossil_cranial_crest": 12,
+    "fossil_bony_fin": 71,
+    "fossil_sail": 7
+   },
+   "excedente": {
+    "fossil_tooth": 70,
+    "fossil_track": 3,
+    "fossil_claw": 15,
+    "fossil_skull": 4,
+    "fossil_horn": 1
+   },
+   "porExcavacion": {
+    "canadian_rocks/estandar": 724,
+    "namib_rocks/denticion": 20,
+    "canadian_rocks/craneal": 8
+   },
+   "prestigioHitos": 7
+  },
+  {
+   "politica": "intensiva",
+   "semilla": 31,
+   "diasSimulados": 17,
+   "hitos": {
+    "primeraExcavacion": 1,
+    "primeraReconstruccion": 1,
+    "primerNivelII": 1,
+    "primeraReplica": 1,
+    "primerNivelIII": 1,
+    "primerNivelIV": 1,
+    "diezNivelI": 2,
+    "primerNivelV": 3,
+    "treintaNivelI": 6,
+    "diezNivelIII": 8,
+    "treintaNivelV": 17,
+    "todasReplicas": 17
+   },
+   "excavaciones": 784,
+   "gasto": {
+    "libras": 634800,
+    "conocimiento": 190440,
+    "librasReplicas": 26270
+   },
+   "obtenido": {
+    "fossil_fragment": 6283,
+    "fossil_tooth": 299,
+    "fossil_track": 380,
+    "fossil_claw": 158,
+    "fossil_skull": 24,
+    "fossil_horn": 5
+   },
+   "instalado": {
+    "bone_short": 708,
+    "fossil_feather_impression": 32,
+    "fossil_hollow_bone": 215,
+    "fossil_track": 339,
+    "fossil_claw": 125,
+    "fossil_tooth": 40,
+    "bone_long": 675,
+    "fossil_horn": 20,
+    "herbivore_skull": 10,
+    "fossil_plate": 36,
+    "fossil_rib": 212,
+    "hard_bone": 44,
+    "fossil_vertebra": 301,
+    "carnivore_skull": 12,
+    "fossil_cranial_crest": 12,
+    "fossil_bony_fin": 71,
+    "fossil_sail": 7
+   },
+   "excedente": {
+    "fossil_fragment": 4,
+    "fossil_tooth": 43,
+    "fossil_track": 9,
+    "fossil_claw": 33,
+    "fossil_skull": 2
+   },
+   "porExcavacion": {
+    "canadian_rocks/estandar": 680,
+    "canadian_rocks/craneal": 104
+   },
+   "prestigioHitos": 7
+  },
+  {
+   "politica": "intensiva",
+   "semilla": 47,
+   "diasSimulados": 16,
+   "hitos": {
+    "primeraExcavacion": 1,
+    "primeraReconstruccion": 1,
+    "primerNivelII": 1,
+    "primeraReplica": 1,
+    "primerNivelIII": 1,
+    "primerNivelIV": 1,
+    "diezNivelI": 2,
+    "primerNivelV": 2,
+    "treintaNivelI": 5,
+    "diezNivelIII": 8,
+    "treintaNivelV": 16,
+    "todasReplicas": 16
+   },
+   "excavaciones": 752,
+   "gasto": {
+    "libras": 563020,
+    "conocimiento": 168724,
+    "librasReplicas": 26270
+   },
+   "obtenido": {
+    "fossil_fragment": 6278,
+    "fossil_tooth": 324,
+    "fossil_track": 384,
+    "fossil_claw": 135,
+    "fossil_skull": 27,
+    "fossil_horn": 6
+   },
+   "instalado": {
+    "bone_short": 708,
+    "fossil_feather_impression": 32,
+    "fossil_hollow_bone": 215,
+    "fossil_track": 339,
+    "fossil_claw": 125,
+    "bone_long": 675,
+    "fossil_tooth": 40,
+    "fossil_horn": 20,
+    "herbivore_skull": 10,
+    "fossil_plate": 36,
+    "fossil_rib": 212,
+    "hard_bone": 44,
+    "carnivore_skull": 12,
+    "fossil_vertebra": 301,
+    "fossil_cranial_crest": 12,
+    "fossil_bony_fin": 71,
+    "fossil_sail": 7
+   },
+   "excedente": {
+    "fossil_fragment": 3,
+    "fossil_tooth": 70,
+    "fossil_track": 13,
+    "fossil_claw": 10,
+    "fossil_skull": 5
+   },
+   "porExcavacion": {
+    "canadian_rocks/estandar": 724,
+    "namib_rocks/denticion": 28
+   },
+   "prestigioHitos": 7
+  },
+  {
+   "politica": "intensiva",
+   "semilla": 59,
+   "diasSimulados": 16,
+   "hitos": {
+    "primeraExcavacion": 1,
+    "primeraReconstruccion": 1,
+    "primerNivelII": 1,
+    "primeraReplica": 1,
+    "primerNivelIII": 1,
+    "primerNivelIV": 1,
+    "primerNivelV": 2,
+    "diezNivelI": 2,
+    "treintaNivelI": 5,
+    "diezNivelIII": 8,
+    "treintaNivelV": 16,
+    "todasReplicas": 16
+   },
+   "excavaciones": 756,
+   "gasto": {
+    "libras": 569760,
+    "conocimiento": 170772,
+    "librasReplicas": 26270
+   },
+   "obtenido": {
+    "fossil_fragment": 6268,
+    "fossil_tooth": 307,
+    "fossil_track": 383,
+    "fossil_claw": 146,
+    "fossil_horn": 15,
+    "fossil_skull": 33
+   },
+   "instalado": {
+    "bone_short": 708,
+    "fossil_feather_impression": 32,
+    "fossil_hollow_bone": 215,
+    "fossil_track": 339,
+    "fossil_claw": 125,
+    "fossil_tooth": 40,
+    "bone_long": 675,
+    "fossil_plate": 36,
+    "fossil_rib": 212,
+    "hard_bone": 44,
+    "carnivore_skull": 12,
+    "fossil_horn": 20,
+    "fossil_vertebra": 301,
+    "herbivore_skull": 10,
+    "fossil_cranial_crest": 12,
+    "fossil_bony_fin": 71,
+    "fossil_sail": 7
+   },
+   "excedente": {
+    "fossil_fragment": 17,
+    "fossil_tooth": 65,
+    "fossil_track": 12,
+    "fossil_claw": 21,
+    "fossil_skull": 11,
+    "fossil_horn": 3
+   },
+   "porExcavacion": {
+    "canadian_rocks/estandar": 724,
+    "namib_rocks/denticion": 24,
+    "canadian_rocks/craneal": 8
+   },
+   "prestigioHitos": 7
+  }
+ ]
+}

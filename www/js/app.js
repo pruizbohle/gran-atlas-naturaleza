@@ -4205,14 +4205,14 @@ const PALEO_STAGE_B6=4; // visita a Norteamérica
 const PALEO_SITES_B6=Object.freeze(Object.fromEntries([
  ['british_cliffs',.1277,.2128,.0346,.004,'fossil_bony_fin','Jurásico temprano · Cretácico temprano','Reptiles marinos y ornitópodos'],
  ['alpine_basin',.1517,.4552,.0569,.009,'fossil_feather_impression','Jurásico tardío','Impresiones finas y huellas'],
- ['namib_rocks',.3489,.3334,.1008,.025,'fossil_sail','Pérmico–Cretácico temprano','Dientes y espinas'],
- ['canadian_rocks',.3175,.4134,.2117,.035,'fossil_horn','Cretácico tardío','Cuernos, garras y cráneos'],
- ['anatolia_strata',.2755,.3756,.151,.028,'fossil_hollow_bone','Cretácico tardío','Huesos huecos'],
- ['andes_strata',.3073,.444,.1858,.035,'fossil_horn','Cretácico','Grandes dinosaurios del sur'],
- ['australia_strata',.3198,.5942,.181,.04,'fossil_bony_fin','Cretácico temprano','Reptiles marinos y huellas'],
- ['siwalik_beds',.3756,.3756,.1963,.034,'fossil_claw','Mioceno–Plioceno','Dientes y garras'],
- ['punta_alta',.3264,.4352,.1741,.032,'fossil_rib','Pleistoceno','Costillas de megafauna'],
- ['moa_deposits',.2794,.4233,.254,.036,'fossil_hollow_bone','Cuaternario','Huesos huecos y garras de aves']
+ ['namib_rocks',.3635,.2805,.1454,.025,'fossil_sail','Pérmico–Cretácico temprano','Dientes y espinas'],
+ ['canadian_rocks',.4178,.4018,.1446,.035,'fossil_horn','Cretácico tardío','Cuernos, garras y cráneos'],
+ ['anatolia_strata',.2181,.4749,.0775,.02,'fossil_hollow_bone','Cretácico tardío','Huesos huecos'],
+ ['andes_strata',.2414,.2704,.1622,.02,'fossil_horn','Cretácico','Grandes dinosaurios del sur'],
+ ['australia_strata',.3355,.3355,.1198,.025,'fossil_bony_fin','Cretácico temprano','Reptiles marinos y huellas'],
+ ['siwalik_beds',.198,.3427,.1333,.02,'fossil_claw','Mioceno–Plioceno','Dientes y garras'],
+ ['punta_alta',.3261,.3432,.0963,.02,'fossil_rib','Pleistoceno','Costillas de megafauna'],
+ ['moa_deposits',.0993,.3312,.1674,.02,'fossil_hollow_bone','Cuaternario','Huesos huecos y garras de aves']
 ].map(([id,tooth,track,claw,skull,item,period,speciality])=>[id,Object.freeze({tooth,track,claw,skull,item,part:.015,period,speciality})])));
 const PALEO_ORIENT_B6=Object.freeze(Object.fromEntries([
  ['estandar','Estándar',[],1,1,1,1,1,1,1,1,'Perfil base del yacimiento.'],

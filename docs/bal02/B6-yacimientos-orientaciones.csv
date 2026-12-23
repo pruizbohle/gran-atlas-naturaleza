@@ -1,0 +1,61 @@
+yacimiento,nombre,continente,periodo,especialidad,orientacion,investigacion,libras,conocimiento,segundos,frag_min,frag_max,factor_frag,diente,huella,garra,craneo,pieza,prob_pieza
+british_cliffs,Estratos de las Islas Británicas,undefined,Jurásico temprano · Cretácico temprano,Reptiles marinos y ornitópodos,Estándar,,55,15,180,2,3,1,0.1277,0.2128,0.0346,0.004,fossil_bony_fin,0.015
+british_cliffs,Estratos de las Islas Británicas,undefined,Jurásico temprano · Cretácico temprano,Reptiles marinos y ornitópodos,Cata de dentición,paleontologia_2,72,20,234,2,3,0.6,0.2554,0.2128,0.0346,0.004,fossil_bony_fin,0.015
+british_cliffs,Estratos de las Islas Británicas,undefined,Jurásico temprano · Cretácico temprano,Reptiles marinos y ornitópodos,Levantamiento de huellas,preparacion_fosiles_1,72,20,234,2,3,0.7,0.1022,0.383,0.0346,0.004,fossil_bony_fin,0.015
+british_cliffs,Estratos de las Islas Británicas,undefined,Jurásico temprano · Cretácico temprano,Reptiles marinos y ornitópodos,Extracción de garras,paleontologia_3,77,21,252,2,3,0.6,0.1022,0.2128,0.0692,0.004,fossil_bony_fin,0.015
+british_cliffs,Estratos de las Islas Británicas,undefined,Jurásico temprano · Cretácico temprano,Reptiles marinos y ornitópodos,Prospección craneal,paleontologia_3 + n_montaje_na,88,24,288,2,3,0.5,0.0639,0.1702,0.0277,0.008,fossil_bony_fin,0.015
+british_cliffs,Estratos de las Islas Británicas,undefined,Jurásico temprano · Cretácico temprano,Reptiles marinos y ornitópodos,Hallazgo preparado,n_montaje_na,72,20,234,2,3,0.7,0.1149,0.1915,0.0311,0.004,fossil_bony_fin,0.045
+alpine_basin,Cuenca sedimentaria alpina,undefined,Jurásico tardío,Impresiones finas y huellas,Estándar,,135,45,300,3,5,1,0.1517,0.4552,0.0569,0.009,fossil_feather_impression,0.015
+alpine_basin,Cuenca sedimentaria alpina,undefined,Jurásico tardío,Impresiones finas y huellas,Cata de dentición,paleontologia_2,176,59,390,3,5,0.6,0.3034,0.4552,0.0569,0.009,fossil_feather_impression,0.015
+alpine_basin,Cuenca sedimentaria alpina,undefined,Jurásico tardío,Impresiones finas y huellas,Levantamiento de huellas,preparacion_fosiles_1,176,59,390,3,5,0.7,0.1214,0.8194,0.0569,0.009,fossil_feather_impression,0.015
+alpine_basin,Cuenca sedimentaria alpina,undefined,Jurásico tardío,Impresiones finas y huellas,Extracción de garras,paleontologia_3,189,63,420,3,5,0.6,0.1214,0.4552,0.1138,0.009,fossil_feather_impression,0.015
+alpine_basin,Cuenca sedimentaria alpina,undefined,Jurásico tardío,Impresiones finas y huellas,Prospección craneal,paleontologia_3 + n_montaje_na,216,72,480,3,5,0.5,0.0759,0.3642,0.0455,0.018,fossil_feather_impression,0.015
+alpine_basin,Cuenca sedimentaria alpina,undefined,Jurásico tardío,Impresiones finas y huellas,Hallazgo preparado,n_montaje_na,176,59,390,3,5,0.7,0.1365,0.4097,0.0512,0.009,fossil_feather_impression,0.045
+namib_rocks,Estratos del desierto del Namib,undefined,Pérmico–Cretácico temprano,Dientes y espinas,Estándar,,550,160,540,5,8,1,0.3635,0.2805,0.1454,0.025,fossil_sail,0.015
+namib_rocks,Estratos del desierto del Namib,undefined,Pérmico–Cretácico temprano,Dientes y espinas,Cata de dentición,paleontologia_2,715,208,702,5,8,0.6,0.727,0.2805,0.1454,0.025,fossil_sail,0.015
+namib_rocks,Estratos del desierto del Namib,undefined,Pérmico–Cretácico temprano,Dientes y espinas,Levantamiento de huellas,preparacion_fosiles_1,715,208,702,5,8,0.7,0.2908,0.5049,0.1454,0.025,fossil_sail,0.015
+namib_rocks,Estratos del desierto del Namib,undefined,Pérmico–Cretácico temprano,Dientes y espinas,Extracción de garras,paleontologia_3,770,224,756,5,8,0.6,0.2908,0.2805,0.2908,0.025,fossil_sail,0.015
+namib_rocks,Estratos del desierto del Namib,undefined,Pérmico–Cretácico temprano,Dientes y espinas,Prospección craneal,paleontologia_3 + n_montaje_na,880,256,864,5,8,0.5,0.1817,0.2244,0.1163,0.05,fossil_sail,0.015
+namib_rocks,Estratos del desierto del Namib,undefined,Pérmico–Cretácico temprano,Dientes y espinas,Hallazgo preparado,n_montaje_na,715,208,702,5,8,0.7,0.3271,0.2525,0.1309,0.025,fossil_sail,0.045
+canadian_rocks,Sedimentos de Columbia Británica,undefined,Cretácico tardío,"Cuernos, garras y cráneos",Estándar,,750,225,660,6,9,1,0.4178,0.4018,0.1446,0.035,fossil_horn,0.015
+canadian_rocks,Sedimentos de Columbia Británica,undefined,Cretácico tardío,"Cuernos, garras y cráneos",Cata de dentición,paleontologia_2,975,293,858,6,9,0.6,0.8356,0.4018,0.1446,0.035,fossil_horn,0.015
+canadian_rocks,Sedimentos de Columbia Británica,undefined,Cretácico tardío,"Cuernos, garras y cráneos",Levantamiento de huellas,preparacion_fosiles_1,975,293,858,6,9,0.7,0.3342,0.7232,0.1446,0.035,fossil_horn,0.015
+canadian_rocks,Sedimentos de Columbia Británica,undefined,Cretácico tardío,"Cuernos, garras y cráneos",Extracción de garras,paleontologia_3,1050,315,924,6,9,0.6,0.3342,0.4018,0.2892,0.035,fossil_horn,0.015
+canadian_rocks,Sedimentos de Columbia Británica,undefined,Cretácico tardío,"Cuernos, garras y cráneos",Prospección craneal,paleontologia_3 + n_montaje_na,1200,360,1056,6,9,0.5,0.2089,0.3214,0.1157,0.07,fossil_horn,0.015
+canadian_rocks,Sedimentos de Columbia Británica,undefined,Cretácico tardío,"Cuernos, garras y cráneos",Hallazgo preparado,n_montaje_na,975,293,858,6,9,0.7,0.376,0.3616,0.1301,0.035,fossil_horn,0.045
+anatolia_strata,Estratos de Anatolia,undefined,Cretácico tardío,Huesos huecos,Estándar,,600,180,600,4,7,1,0.2181,0.4749,0.0775,0.02,fossil_hollow_bone,0.015
+anatolia_strata,Estratos de Anatolia,undefined,Cretácico tardío,Huesos huecos,Cata de dentición,paleontologia_2,780,234,780,4,7,0.6,0.4362,0.4749,0.0775,0.02,fossil_hollow_bone,0.015
+anatolia_strata,Estratos de Anatolia,undefined,Cretácico tardío,Huesos huecos,Levantamiento de huellas,preparacion_fosiles_1,780,234,780,4,7,0.7,0.1745,0.8548,0.0775,0.02,fossil_hollow_bone,0.015
+anatolia_strata,Estratos de Anatolia,undefined,Cretácico tardío,Huesos huecos,Extracción de garras,paleontologia_3,840,252,840,4,7,0.6,0.1745,0.4749,0.155,0.02,fossil_hollow_bone,0.015
+anatolia_strata,Estratos de Anatolia,undefined,Cretácico tardío,Huesos huecos,Prospección craneal,paleontologia_3 + n_montaje_na,960,288,960,4,7,0.5,0.109,0.3799,0.062,0.04,fossil_hollow_bone,0.015
+anatolia_strata,Estratos de Anatolia,undefined,Cretácico tardío,Huesos huecos,Hallazgo preparado,n_montaje_na,780,234,780,4,7,0.7,0.1963,0.4274,0.0698,0.02,fossil_hollow_bone,0.045
+andes_strata,Estratos andinos,undefined,Cretácico,Grandes dinosaurios del sur,Estándar,,750,220,660,4,7,1,0.2414,0.2704,0.1622,0.02,fossil_horn,0.015
+andes_strata,Estratos andinos,undefined,Cretácico,Grandes dinosaurios del sur,Cata de dentición,paleontologia_2,975,286,858,4,7,0.6,0.4828,0.2704,0.1622,0.02,fossil_horn,0.015
+andes_strata,Estratos andinos,undefined,Cretácico,Grandes dinosaurios del sur,Levantamiento de huellas,preparacion_fosiles_1,975,286,858,4,7,0.7,0.1931,0.4867,0.1622,0.02,fossil_horn,0.015
+andes_strata,Estratos andinos,undefined,Cretácico,Grandes dinosaurios del sur,Extracción de garras,paleontologia_3,1050,308,924,4,7,0.6,0.1931,0.2704,0.3244,0.02,fossil_horn,0.015
+andes_strata,Estratos andinos,undefined,Cretácico,Grandes dinosaurios del sur,Prospección craneal,paleontologia_3 + n_montaje_na,1200,352,1056,4,7,0.5,0.1207,0.2163,0.1298,0.04,fossil_horn,0.015
+andes_strata,Estratos andinos,undefined,Cretácico,Grandes dinosaurios del sur,Hallazgo preparado,n_montaje_na,975,286,858,4,7,0.7,0.2173,0.2434,0.146,0.02,fossil_horn,0.045
+australia_strata,Estratos del desierto australiano,undefined,Cretácico temprano,Reptiles marinos y huellas,Estándar,,850,260,720,5,8,1,0.3355,0.3355,0.1198,0.025,fossil_bony_fin,0.015
+australia_strata,Estratos del desierto australiano,undefined,Cretácico temprano,Reptiles marinos y huellas,Cata de dentición,paleontologia_2,1105,338,936,5,8,0.6,0.671,0.3355,0.1198,0.025,fossil_bony_fin,0.015
+australia_strata,Estratos del desierto australiano,undefined,Cretácico temprano,Reptiles marinos y huellas,Levantamiento de huellas,preparacion_fosiles_1,1105,338,936,5,8,0.7,0.2684,0.6039,0.1198,0.025,fossil_bony_fin,0.015
+australia_strata,Estratos del desierto australiano,undefined,Cretácico temprano,Reptiles marinos y huellas,Extracción de garras,paleontologia_3,1190,364,1008,5,8,0.6,0.2684,0.3355,0.2396,0.025,fossil_bony_fin,0.015
+australia_strata,Estratos del desierto australiano,undefined,Cretácico temprano,Reptiles marinos y huellas,Prospección craneal,paleontologia_3 + n_montaje_na,1360,416,1152,5,8,0.5,0.1678,0.2684,0.0958,0.05,fossil_bony_fin,0.015
+australia_strata,Estratos del desierto australiano,undefined,Cretácico temprano,Reptiles marinos y huellas,Hallazgo preparado,n_montaje_na,1105,338,936,5,8,0.7,0.302,0.302,0.1078,0.025,fossil_bony_fin,0.045
+siwalik_beds,Colinas de Siwalik,undefined,Mioceno–Plioceno,Dientes y garras,Estándar,,680,200,640,4,7,1,0.198,0.3427,0.1333,0.02,fossil_claw,0.015
+siwalik_beds,Colinas de Siwalik,undefined,Mioceno–Plioceno,Dientes y garras,Cata de dentición,paleontologia_2,884,260,832,4,7,0.6,0.396,0.3427,0.1333,0.02,fossil_claw,0.015
+siwalik_beds,Colinas de Siwalik,undefined,Mioceno–Plioceno,Dientes y garras,Levantamiento de huellas,preparacion_fosiles_1,884,260,832,4,7,0.7,0.1584,0.6169,0.1333,0.02,fossil_claw,0.015
+siwalik_beds,Colinas de Siwalik,undefined,Mioceno–Plioceno,Dientes y garras,Extracción de garras,paleontologia_3,952,280,896,4,7,0.6,0.1584,0.3427,0.2666,0.02,fossil_claw,0.015
+siwalik_beds,Colinas de Siwalik,undefined,Mioceno–Plioceno,Dientes y garras,Prospección craneal,paleontologia_3 + n_montaje_na,1088,320,1024,4,7,0.5,0.099,0.2742,0.1066,0.04,fossil_claw,0.015
+siwalik_beds,Colinas de Siwalik,undefined,Mioceno–Plioceno,Dientes y garras,Hallazgo preparado,n_montaje_na,884,260,832,4,7,0.7,0.1782,0.3084,0.12,0.02,fossil_claw,0.045
+punta_alta,Barrancas de Punta Alta,undefined,Pleistoceno,Costillas de megafauna,Estándar,,720,210,660,4,7,1,0.3261,0.3432,0.0963,0.02,fossil_rib,0.015
+punta_alta,Barrancas de Punta Alta,undefined,Pleistoceno,Costillas de megafauna,Cata de dentición,paleontologia_2,936,273,858,4,7,0.6,0.6522,0.3432,0.0963,0.02,fossil_rib,0.015
+punta_alta,Barrancas de Punta Alta,undefined,Pleistoceno,Costillas de megafauna,Levantamiento de huellas,preparacion_fosiles_1,936,273,858,4,7,0.7,0.2609,0.6178,0.0963,0.02,fossil_rib,0.015
+punta_alta,Barrancas de Punta Alta,undefined,Pleistoceno,Costillas de megafauna,Extracción de garras,paleontologia_3,1008,294,924,4,7,0.6,0.2609,0.3432,0.1926,0.02,fossil_rib,0.015
+punta_alta,Barrancas de Punta Alta,undefined,Pleistoceno,Costillas de megafauna,Prospección craneal,paleontologia_3 + n_montaje_na,1152,336,1056,4,7,0.5,0.1631,0.2746,0.077,0.04,fossil_rib,0.015
+punta_alta,Barrancas de Punta Alta,undefined,Pleistoceno,Costillas de megafauna,Hallazgo preparado,n_montaje_na,936,273,858,4,7,0.7,0.2935,0.3089,0.0867,0.02,fossil_rib,0.045
+moa_deposits,Depósitos de moa de Nueva Zelanda,undefined,Cuaternario,Huesos huecos y garras de aves,Estándar,,800,240,700,4,7,1,0.0993,0.3312,0.1674,0.02,fossil_hollow_bone,0.015
+moa_deposits,Depósitos de moa de Nueva Zelanda,undefined,Cuaternario,Huesos huecos y garras de aves,Cata de dentición,paleontologia_2,1040,312,910,4,7,0.6,0.1986,0.3312,0.1674,0.02,fossil_hollow_bone,0.015
+moa_deposits,Depósitos de moa de Nueva Zelanda,undefined,Cuaternario,Huesos huecos y garras de aves,Levantamiento de huellas,preparacion_fosiles_1,1040,312,910,4,7,0.7,0.0794,0.5962,0.1674,0.02,fossil_hollow_bone,0.015
+moa_deposits,Depósitos de moa de Nueva Zelanda,undefined,Cuaternario,Huesos huecos y garras de aves,Extracción de garras,paleontologia_3,1120,336,980,4,7,0.6,0.0794,0.3312,0.3348,0.02,fossil_hollow_bone,0.015
+moa_deposits,Depósitos de moa de Nueva Zelanda,undefined,Cuaternario,Huesos huecos y garras de aves,Prospección craneal,paleontologia_3 + n_montaje_na,1280,384,1120,4,7,0.5,0.0496,0.265,0.1339,0.04,fossil_hollow_bone,0.015
+moa_deposits,Depósitos de moa de Nueva Zelanda,undefined,Cuaternario,Huesos huecos y garras de aves,Hallazgo preparado,n_montaje_na,1040,312,910,4,7,0.7,0.0894,0.2981,0.1507,0.02,fossil_hollow_bone,0.045

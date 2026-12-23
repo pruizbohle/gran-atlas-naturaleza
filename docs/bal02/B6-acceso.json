@@ -1,0 +1,39 @@
+{
+ "perfil": "regular C, semilla 31, 60 días",
+ "B5": {
+  "milestones": {
+   "visita-Europa": 0.25,
+   "region-Europa": 4.26,
+   "mapa-asia_map": 13.28,
+   "investigacion-Asia": 14.03,
+   "region-Asia": 28.06,
+   "visita-Asia": 28.06,
+   "mapa-africa_map": 29.57,
+   "investigacion-África": 29.82
+  },
+  "final": {
+   "day": 60.13,
+   "prestige": 31,
+   "money": 298754,
+   "knowledge": 5332
+  }
+ },
+ "B6": {
+  "milestones": {
+   "visita-Europa": 0.25,
+   "region-Europa": 4.26,
+   "mapa-asia_map": 13.28,
+   "investigacion-Asia": 14.03,
+   "region-Asia": 28.06,
+   "visita-Asia": 28.06,
+   "mapa-africa_map": 29.57,
+   "investigacion-África": 29.82
+  },
+  "final": {
+   "day": 60.13,
+   "prestige": 31,
+   "money": 298754,
+   "knowledge": 5332
+  }
+ }
+}

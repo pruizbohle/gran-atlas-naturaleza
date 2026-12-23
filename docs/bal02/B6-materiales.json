@@ -1,0 +1,345 @@
+{
+ "nota": "Totales de las 30 muestras. Los niveles son acumulados (V incluye I–IV).",
+ "porNivel": {
+  "1": {
+   "componentes": {
+    "bone_long": 169,
+    "bone_short": 178,
+    "carnivore_skull": 3,
+    "fossil_horn": 8,
+    "herbivore_skull": 3,
+    "fossil_plate": 9,
+    "fossil_sail": 3,
+    "fossil_rib": 34,
+    "hard_bone": 10,
+    "fossil_claw": 9,
+    "fossil_feather_impression": 9,
+    "fossil_hollow_bone": 41,
+    "fossil_vertebra": 53,
+    "fossil_tooth": 12,
+    "fossil_cranial_crest": 7,
+    "fossil_bony_fin": 17
+   },
+   "brutos": {
+    "fossil_fragment": 1459,
+    "fossil_skull": 6,
+    "fossil_tooth": 83,
+    "river_pebble": 20,
+    "fossil_claw": 9,
+    "fossil_track": 9
+   }
+  },
+  "2": {
+   "componentes": {
+    "bone_long": 253,
+    "bone_short": 263,
+    "carnivore_skull": 3,
+    "fossil_horn": 11,
+    "herbivore_skull": 3,
+    "fossil_plate": 14,
+    "fossil_sail": 4,
+    "fossil_rib": 53,
+    "hard_bone": 15,
+    "fossil_claw": 14,
+    "fossil_feather_impression": 14,
+    "fossil_hollow_bone": 74,
+    "fossil_vertebra": 81,
+    "fossil_tooth": 17,
+    "fossil_cranial_crest": 8,
+    "fossil_bony_fin": 26
+   },
+   "brutos": {
+    "fossil_fragment": 2202,
+    "fossil_skull": 6,
+    "fossil_tooth": 97,
+    "river_pebble": 30,
+    "fossil_claw": 14,
+    "fossil_track": 14
+   }
+  },
+  "3": {
+   "componentes": {
+    "bone_long": 383,
+    "bone_short": 396,
+    "carnivore_skull": 3,
+    "fossil_vertebra": 165,
+    "fossil_horn": 14,
+    "fossil_rib": 95,
+    "herbivore_skull": 3,
+    "fossil_plate": 20,
+    "hard_bone": 24,
+    "fossil_sail": 5,
+    "fossil_claw": 17,
+    "fossil_feather_impression": 19,
+    "fossil_hollow_bone": 117,
+    "fossil_tooth": 26,
+    "fossil_cranial_crest": 9,
+    "fossil_bony_fin": 41
+   },
+   "brutos": {
+    "fossil_fragment": 3484,
+    "fossil_skull": 6,
+    "fossil_tooth": 115,
+    "river_pebble": 48,
+    "fossil_claw": 17,
+    "fossil_track": 19
+   }
+  },
+  "4": {
+   "componentes": {
+    "bone_long": 518,
+    "bone_short": 542,
+    "carnivore_skull": 3,
+    "fossil_claw": 28,
+    "fossil_rib": 158,
+    "fossil_vertebra": 232,
+    "fossil_horn": 16,
+    "herbivore_skull": 3,
+    "fossil_plate": 27,
+    "hard_bone": 33,
+    "fossil_sail": 6,
+    "fossil_feather_impression": 27,
+    "fossil_hollow_bone": 166,
+    "fossil_tooth": 33,
+    "fossil_cranial_crest": 11,
+    "fossil_bony_fin": 54
+   },
+   "brutos": {
+    "fossil_fragment": 4833,
+    "fossil_skull": 6,
+    "fossil_tooth": 130,
+    "fossil_claw": 28,
+    "river_pebble": 66,
+    "fossil_track": 27
+   }
+  },
+  "5": {
+   "componentes": {
+    "bone_long": 675,
+    "bone_short": 708,
+    "carnivore_skull": 12,
+    "fossil_claw": 38,
+    "fossil_rib": 212,
+    "fossil_vertebra": 301,
+    "fossil_horn": 20,
+    "herbivore_skull": 10,
+    "fossil_plate": 36,
+    "hard_bone": 44,
+    "fossil_sail": 7,
+    "fossil_feather_impression": 32,
+    "fossil_hollow_bone": 215,
+    "fossil_tooth": 40,
+    "fossil_cranial_crest": 12,
+    "fossil_bony_fin": 71
+   },
+   "brutos": {
+    "fossil_fragment": 6299,
+    "fossil_skull": 22,
+    "fossil_tooth": 266,
+    "fossil_claw": 38,
+    "river_pebble": 88,
+    "fossil_track": 32
+   }
+  }
+ },
+ "replicas": {
+  "R1": {
+   "fossil_track": 134,
+   "fossil_claw": 33,
+   "libras": 10650
+  },
+  "R2": {
+   "fossil_track": 205,
+   "fossil_claw": 54,
+   "libras": 15620
+  }
+ },
+ "componentes": {
+  "bone_long": {
+   "montajes": 21,
+   "nivelI": 169,
+   "nivelV": 675,
+   "fuentes": [
+    "Taller del Museo: Hueso largo"
+   ]
+  },
+  "bone_short": {
+   "montajes": 16,
+   "nivelI": 178,
+   "nivelV": 708,
+   "fuentes": [
+    "Taller del Museo: Hueso corto"
+   ]
+  },
+  "carnivore_skull": {
+   "montajes": 12,
+   "nivelI": 3,
+   "nivelV": 12,
+   "fuentes": [
+    "Taller del Museo: Cráneo carnívoro"
+   ]
+  },
+  "fossil_bony_fin": {
+   "montajes": 4,
+   "nivelI": 17,
+   "nivelV": 71,
+   "fuentes": [
+    "Taller del Museo: Aleta ósea fósil"
+   ]
+  },
+  "fossil_claw": {
+   "montajes": 13,
+   "nivelI": 9,
+   "nivelV": 38,
+   "fuentes": [
+    "Hallazgo raro en excavaciones; preparación para el Museo"
+   ]
+  },
+  "fossil_cranial_crest": {
+   "montajes": 4,
+   "nivelI": 7,
+   "nivelV": 12,
+   "fuentes": [
+    "Taller del Museo: Cresta craneal fósil"
+   ]
+  },
+  "fossil_feather_impression": {
+   "montajes": 7,
+   "nivelI": 9,
+   "nivelV": 32,
+   "fuentes": [
+    "Taller del Museo: Impresión de pluma fósil"
+   ]
+  },
+  "fossil_hollow_bone": {
+   "montajes": 11,
+   "nivelI": 41,
+   "nivelV": 215,
+   "fuentes": [
+    "Taller del Museo: Hueso hueco"
+   ]
+  },
+  "fossil_horn": {
+   "montajes": 3,
+   "nivelI": 8,
+   "nivelV": 20,
+   "fuentes": [
+    "Fabricación en Museo: 4 fragmentos y 2 dientes fósiles",
+    "Taller del Museo: Cuerno fósil"
+   ]
+  },
+  "fossil_plate": {
+   "montajes": 2,
+   "nivelI": 9,
+   "nivelV": 36,
+   "fuentes": [
+    "Taller del Museo: Placa fósil dorsal"
+   ]
+  },
+  "fossil_rib": {
+   "montajes": 19,
+   "nivelI": 34,
+   "nivelV": 212,
+   "fuentes": [
+    "Reconstrucción de fósiles con fragmentos en el Taller del Museo",
+    "Taller del Museo: Costilla fósil"
+   ]
+  },
+  "fossil_sail": {
+   "montajes": 1,
+   "nivelI": 3,
+   "nivelV": 7,
+   "fuentes": [
+    "Taller del Museo: Espina de vela fósil"
+   ]
+  },
+  "fossil_tooth": {
+   "montajes": 7,
+   "nivelI": 12,
+   "nivelV": 40,
+   "fuentes": [
+    "Excavaciones y expediciones",
+    "Misión científica: Rastros del pasado · 2 unidades (premio único)",
+    "Misión científica: Primera prospección paleontológica · 3 unidades (premio único)",
+    "Encargo científico: Doble excavación documentada · 2 unidades (premio único)"
+   ]
+  },
+  "fossil_vertebra": {
+   "montajes": 19,
+   "nivelI": 53,
+   "nivelV": 301,
+   "fuentes": [
+    "Taller del Museo: Vértebra fósil"
+   ]
+  },
+  "hard_bone": {
+   "montajes": 3,
+   "nivelI": 10,
+   "nivelV": 44,
+   "fuentes": [
+    "Fabricación en Museo: 6 fragmentos y 2 piedras de río",
+    "Taller del Museo: Hueso duro"
+   ]
+  },
+  "herbivore_skull": {
+   "montajes": 10,
+   "nivelI": 3,
+   "nivelV": 10,
+   "fuentes": [
+    "Taller del Museo: Cráneo herbívoro"
+   ]
+  }
+ },
+ "yacimientos": {
+  "british_cliffs": {
+   "nombre": "Estratos de las Islas Británicas",
+   "pieza": "fossil_bony_fin",
+   "probabilidadPieza": 0.015
+  },
+  "alpine_basin": {
+   "nombre": "Cuenca sedimentaria alpina",
+   "pieza": "fossil_feather_impression",
+   "probabilidadPieza": 0.015
+  },
+  "namib_rocks": {
+   "nombre": "Estratos del desierto del Namib",
+   "pieza": "fossil_sail",
+   "probabilidadPieza": 0.015
+  },
+  "canadian_rocks": {
+   "nombre": "Sedimentos de Columbia Británica",
+   "pieza": "fossil_horn",
+   "probabilidadPieza": 0.015
+  },
+  "anatolia_strata": {
+   "nombre": "Estratos de Anatolia",
+   "pieza": "fossil_hollow_bone",
+   "probabilidadPieza": 0.015
+  },
+  "andes_strata": {
+   "nombre": "Estratos andinos",
+   "pieza": "fossil_horn",
+   "probabilidadPieza": 0.015
+  },
+  "australia_strata": {
+   "nombre": "Estratos del desierto australiano",
+   "pieza": "fossil_bony_fin",
+   "probabilidadPieza": 0.015
+  },
+  "siwalik_beds": {
+   "nombre": "Colinas de Siwalik",
+   "pieza": "fossil_claw",
+   "probabilidadPieza": 0.015
+  },
+  "punta_alta": {
+   "nombre": "Barrancas de Punta Alta",
+   "pieza": "fossil_rib",
+   "probabilidadPieza": 0.015
+  },
+  "moa_deposits": {
+   "nombre": "Depósitos de moa de Nueva Zelanda",
+   "pieza": "fossil_hollow_bone",
+   "probabilidadPieza": 0.015
+  }
+ }
+}

@@ -158,3 +158,10 @@ test('MG-02/MG-03: reconstrucciones antiguas quedan en I sin cobrar ni perder; m
  const b=game({store:{...a.store}});
  assert.deepEqual(clone(b.s.bal02.paleo),clone(a.s.bal02.paleo));assert.equal(b.s.prestige,a.s.prestige);
 });
+test('las probabilidades P3 de los 10 yacimientos coinciden fila por fila con E.10',()=>{
+ const {x}=game(),expected={
+  british_cliffs:[.1277,.2128,.0346,.004],alpine_basin:[.1517,.4552,.0569,.009],namib_rocks:[.3635,.2805,.1454,.025],
+  canadian_rocks:[.4178,.4018,.1446,.035],anatolia_strata:[.2181,.4749,.0775,.02],andes_strata:[.2414,.2704,.1622,.02],
+  australia_strata:[.3355,.3355,.1198,.025],siwalik_beds:[.198,.3427,.1333,.02],punta_alta:[.3261,.3432,.0963,.02],moa_deposits:[.0993,.3312,.1674,.02]};
+ for(const [id,row] of Object.entries(expected)){const p=x.PALEO_SITES_B6[id];assert.deepEqual([p.tooth,p.track,p.claw,p.skull,p.part],[...row,.015],id);}
+});
