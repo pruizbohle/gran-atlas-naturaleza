@@ -3,6 +3,9 @@ const fs=require('node:fs'),H=require('../tests/helpers/bal02-research.cjs');
 const h=H.play(),g=h.g,dir='docs/bal02/';
 const write=(id,data)=>fs.writeFileSync(dir+'B5-'+id+'.json',JSON.stringify(data,null,1)+'\n');
 const activities=[];
+const ui={AtlasMEC06:h.x.AtlasMEC06,AtlasMEC03Catalog:h.x.AtlasMEC03Catalog};
+require('node:vm').runInNewContext(fs.readFileSync('www/js/inventory-ux01f.js','utf8'),ui);
+const regular=JSON.parse(fs.readFileSync(dir+'B5-regular-B.json'));
 function row(id,hours,cost,K,returnGBP,returnK,extra){
  const net=returnGBP-cost;
  activities.push({id,hours,slots:1,cost,K,returnGBP,returnK,net,netK:returnK-K,
@@ -40,9 +43,11 @@ for(const r of g.TRADE_ROUTES){
 for(const d of g.SUPPLY_CONTRACTS3390)for(const id of Object.keys(d.requires))add(id,'uses',d.name,'comercial');
 for(const d of g.REGIONAL_BARTERS3400)add(d.material,'uses',d.id+' ×'+d.quantity,'comercial');
 for(const [id,r] of Object.entries(g.RECIPES))for(const k of Object.keys(r.requires))add(k,'uses',id,'fabricación');
-for(const d of g.CARTOGRAPHY3400)for(const id of [d.piece,d.map])matrix.get(id).functions.add('clave');
+
 for(const r of matrix.values()){
  const {id,category:c,functions:f}=r;
+ r.inventory=ui.AtlasInventoryF.category(id,g.ITEMS[id]);
+ if(r.inventory==='keys')f.add('clave');
  if(c==='material fósil'){f.add('paleontológico');r.future.push('B6 · revisar consumo repetido');}
  if(c==='equipamiento')r.future.push('B7 · revisar efectos');
  if(c==='coleccionable'){f.add('coleccionable');r.uses.push('Gabinete');r.future.push('B8 · excedentes');}
@@ -51,7 +56,11 @@ for(const r of matrix.values()){
  if(/mercancía/.test(c)||r.uses.some(x=>/trueque|mercado|Caravana/i.test(x)))f.add('comercial');
  if(!f.size||/animal|componente/.test(c))f.add('especializado');
  r.functions=[...f];
+ r.inRegular=regular.obtained[id]||0;r.outRegular=regular.used[id]||0;
  r.class=r.uses.length?(r.sources.length?'A':'D'):r.future.length?'B':'C';
+ if(r.inRegular>=50&&r.outRegular*10<r.inRegular){
+  r.class='D';r.review='Acumulación en regular B';
+ }
 }
 write('materiales',[...matrix.values()]);
 write('rendimiento',{activities,probabilities:g.TABLE_B4['Recompensas L3'],charts:g.CARTOGRAPHY3400.map(d=>g.TABLE_B4[d.map]),market:g.TRADE_MARKET,barters:g.TRADE_BARTERS,contracts:g.SUPPLY_CONTRACTS3390});

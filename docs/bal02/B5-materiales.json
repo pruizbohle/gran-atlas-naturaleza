@@ -24,6 +24,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -52,6 +55,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -74,6 +80,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -97,6 +106,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -119,6 +131,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -142,6 +157,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -180,6 +198,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -205,6 +226,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -228,6 +252,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -251,6 +278,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -274,6 +304,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -297,6 +330,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -318,6 +354,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -339,6 +378,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -391,7 +433,11 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
-  "class": "A"
+  "inventory": "fossils",
+  "inRegular": 602,
+  "outRegular": 1,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "fossil_skull",
@@ -412,6 +458,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 16,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -446,7 +495,11 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
-  "class": "A"
+  "inventory": "fossils",
+  "inRegular": 257,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "bone_short",
@@ -479,6 +532,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -518,6 +574,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -539,6 +598,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -560,6 +622,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -580,6 +645,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -599,6 +667,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -639,6 +710,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 33,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -693,7 +767,11 @@
    "común"
   ],
   "future": [],
-  "class": "A"
+  "inventory": "materials",
+  "inRegular": 395,
+  "outRegular": 8,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ancient_coin",
@@ -723,6 +801,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "materials",
+  "inRegular": 6,
+  "outRegular": 3,
   "class": "A"
  },
  {
@@ -759,6 +840,9 @@
    "fabricación"
   ],
   "future": [],
+  "inventory": "materials",
+  "inRegular": 33,
+  "outRegular": 4,
   "class": "A"
  },
  {
@@ -779,6 +863,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 10,
+  "outRegular": 10,
   "class": "A"
  },
  {
@@ -802,6 +889,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -822,6 +912,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -847,6 +940,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -867,6 +963,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -890,6 +989,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -921,9 +1023,13 @@
   ],
   "level": 1,
   "functions": [
+   "clave",
    "especializado"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1011,7 +1117,11 @@
    "científico"
   ],
   "future": [],
-  "class": "A"
+  "inventory": "materials",
+  "inRegular": 573,
+  "outRegular": 5,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "river_pebble",
@@ -1070,7 +1180,11 @@
    "científico"
   ],
   "future": [],
-  "class": "A"
+  "inventory": "materials",
+  "inRegular": 558,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "heron_feather",
@@ -1091,6 +1205,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 7,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1163,6 +1280,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "materials",
+  "inRegular": 13,
+  "outRegular": 6,
   "class": "A"
  },
  {
@@ -1247,7 +1367,11 @@
    "común"
   ],
   "future": [],
-  "class": "A"
+  "inventory": "materials",
+  "inRegular": 89,
+  "outRegular": 8,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "old_ink",
@@ -1306,7 +1430,11 @@
    "científico"
   ],
   "future": [],
-  "class": "A"
+  "inventory": "materials",
+  "inRegular": 57,
+  "outRegular": 1,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "carved_wood",
@@ -1380,7 +1508,11 @@
    "común"
   ],
   "future": [],
-  "class": "A"
+  "inventory": "materials",
+  "inRegular": 82,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "wolf_tooth",
@@ -1403,6 +1535,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 7,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -1432,6 +1567,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 16,
+  "outRegular": 2,
   "class": "A"
  },
  {
@@ -1454,6 +1592,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 36,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1477,6 +1618,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 2,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -1497,6 +1641,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 15,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1520,6 +1667,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1554,6 +1704,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1586,6 +1739,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1607,6 +1763,9 @@
   "future": [
    "B7 · revisar efectos"
   ],
+  "inventory": "equipment",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1628,6 +1787,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 11,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -1646,6 +1808,9 @@
    "fabricación"
   ],
   "future": [],
+  "inventory": "materials",
+  "inRegular": 10,
+  "outRegular": 1,
   "class": "A"
  },
  {
@@ -1667,6 +1832,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1690,6 +1858,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1719,6 +1890,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1741,6 +1915,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1762,6 +1939,9 @@
   "future": [
    "B6 · revisar consumo repetido"
   ],
+  "inventory": "fossils",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1784,9 +1964,13 @@
   ],
   "level": 1,
   "functions": [
+   "clave",
    "especializado"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1805,9 +1989,13 @@
   ],
   "level": 1,
   "functions": [
+   "clave",
    "especializado"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1828,6 +2016,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1850,6 +2041,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1870,6 +2064,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1892,6 +2089,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1912,6 +2112,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1934,6 +2137,9 @@
    "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1949,9 +2155,12 @@
   ],
   "level": 1,
   "functions": [
-   "especializado"
+   "clave"
   ],
   "future": [],
+  "inventory": "keys",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1969,6 +2178,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -1986,6 +2198,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2003,6 +2218,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2020,6 +2238,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2037,6 +2258,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2054,6 +2278,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2071,6 +2298,9 @@
    "comercial"
   ],
   "future": [],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2093,7 +2323,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 249,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "BOT-02",
@@ -2115,7 +2349,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 237,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "BOT-03",
@@ -2137,6 +2375,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2159,6 +2400,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2181,6 +2425,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2203,6 +2450,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2225,6 +2475,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2247,6 +2500,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2269,6 +2525,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2291,6 +2550,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2313,6 +2575,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 49,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2334,6 +2599,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2357,7 +2625,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 236,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "SEM-02",
@@ -2380,7 +2652,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 246,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "SEM-03",
@@ -2403,7 +2679,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 229,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "SEM-04",
@@ -2426,6 +2706,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2449,6 +2732,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2472,6 +2758,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2495,6 +2784,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2518,6 +2810,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2541,6 +2836,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2564,6 +2862,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2587,6 +2888,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2610,6 +2914,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2633,6 +2940,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 9,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2656,6 +2966,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2679,6 +2992,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2702,6 +3018,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2725,6 +3044,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2748,6 +3070,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2771,6 +3096,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2794,6 +3122,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2817,6 +3148,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2840,6 +3174,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2863,6 +3200,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2886,6 +3226,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2909,6 +3252,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2932,6 +3278,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2955,6 +3304,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -2978,6 +3330,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3001,6 +3356,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3024,6 +3382,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3047,6 +3408,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3070,6 +3434,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3093,6 +3460,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3116,6 +3486,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3139,6 +3512,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3162,6 +3538,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3184,6 +3563,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3206,6 +3588,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3228,6 +3613,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3250,6 +3638,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3272,6 +3663,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3294,6 +3688,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3316,6 +3713,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3338,6 +3738,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3360,6 +3763,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3382,6 +3788,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3404,6 +3813,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3425,6 +3837,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3446,6 +3861,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3467,6 +3885,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3488,6 +3909,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3509,6 +3933,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3530,6 +3957,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3551,6 +3981,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3572,6 +4005,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3593,6 +4029,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3614,6 +4053,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3635,6 +4077,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3656,6 +4101,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3677,6 +4125,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3698,6 +4149,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 4,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3719,6 +4173,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 11,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3740,6 +4197,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 7,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3761,6 +4221,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3782,6 +4245,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3803,6 +4269,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3824,6 +4293,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3845,6 +4317,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3866,6 +4341,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3887,6 +4365,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3908,6 +4389,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3929,6 +4413,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3950,6 +4437,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3971,6 +4461,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -3992,6 +4485,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4013,6 +4509,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4034,6 +4533,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4055,6 +4557,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4076,6 +4581,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4096,6 +4604,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4116,6 +4627,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4136,6 +4650,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4156,6 +4673,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4176,6 +4696,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4197,7 +4720,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 226,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "CON-02",
@@ -4218,7 +4745,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 225,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "CON-03",
@@ -4239,6 +4770,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4260,6 +4794,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4281,6 +4818,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4302,7 +4842,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 86,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "CON-07",
@@ -4323,6 +4867,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4344,6 +4891,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4365,6 +4915,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4386,6 +4939,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4407,6 +4963,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4428,6 +4987,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4451,6 +5013,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4474,6 +5039,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4497,6 +5065,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4520,6 +5091,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4543,6 +5117,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4566,6 +5143,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4589,6 +5169,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4612,6 +5195,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4635,6 +5221,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4658,6 +5247,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4681,6 +5273,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4704,6 +5299,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4725,6 +5323,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4746,6 +5347,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4767,6 +5371,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4788,6 +5395,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4809,6 +5419,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4830,6 +5443,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4851,6 +5467,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4872,6 +5491,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4893,6 +5515,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4914,6 +5539,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4935,6 +5563,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4956,6 +5587,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -4979,6 +5613,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5002,6 +5639,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5025,6 +5665,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5048,6 +5691,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5071,6 +5717,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5094,6 +5743,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5117,6 +5769,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5140,6 +5795,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5163,6 +5821,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5186,6 +5847,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5209,6 +5873,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5232,6 +5899,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5253,6 +5923,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 12,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5274,6 +5947,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5295,6 +5971,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 8,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5316,6 +5995,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5337,6 +6019,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5358,6 +6043,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5379,6 +6067,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5400,6 +6091,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5421,6 +6115,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5442,6 +6139,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5463,6 +6163,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5484,6 +6187,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5507,6 +6213,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5530,6 +6239,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5553,6 +6265,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5576,6 +6291,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5599,6 +6317,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5622,6 +6343,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5645,6 +6369,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5668,6 +6395,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5691,6 +6421,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5714,6 +6447,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5737,6 +6473,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5760,6 +6499,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5783,6 +6525,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 8,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5806,6 +6551,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5829,6 +6577,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5852,6 +6603,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5875,6 +6629,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5898,6 +6655,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5921,6 +6681,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5944,6 +6707,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5967,6 +6733,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -5990,6 +6759,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6013,6 +6785,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6036,6 +6811,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6059,6 +6837,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 10,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6082,6 +6863,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 2,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6105,6 +6889,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6128,6 +6915,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 10,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6151,6 +6941,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6174,6 +6967,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6197,6 +6993,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6220,6 +7019,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6243,6 +7045,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6266,6 +7071,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6289,6 +7097,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6312,6 +7123,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6336,6 +7150,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6360,6 +7177,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6384,6 +7204,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 21,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6408,6 +7231,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6432,6 +7258,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6456,6 +7285,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6480,6 +7312,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6504,6 +7339,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6528,6 +7366,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6552,6 +7393,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6576,6 +7420,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6599,6 +7446,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6621,6 +7471,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6643,6 +7496,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6665,6 +7521,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6687,6 +7546,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6709,6 +7571,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6731,6 +7596,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6753,6 +7621,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6775,6 +7646,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6797,6 +7671,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6819,6 +7696,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6841,6 +7721,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6862,6 +7745,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6885,6 +7771,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6908,6 +7797,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 8,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6931,6 +7823,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6954,6 +7849,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -6977,6 +7875,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 2,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7000,6 +7901,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 3,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7023,6 +7927,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7046,6 +7953,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 3,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7069,6 +7979,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 3,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7092,6 +8005,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7115,6 +8031,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7138,6 +8057,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7161,6 +8083,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7184,6 +8109,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7207,6 +8135,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7230,6 +8161,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7253,6 +8187,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7276,6 +8213,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7299,6 +8239,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7322,6 +8265,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7345,6 +8291,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7368,6 +8317,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7391,6 +8343,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7414,6 +8369,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7435,6 +8393,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7456,6 +8417,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7477,7 +8441,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 238,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HOJ-04",
@@ -7498,7 +8466,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 240,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HOJ-05",
@@ -7519,6 +8491,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7540,6 +8515,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7561,6 +8539,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7582,6 +8563,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7603,6 +8587,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7624,6 +8611,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 30,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7645,6 +8635,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7666,6 +8659,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7687,7 +8683,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 203,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ROC-02",
@@ -7708,7 +8708,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 198,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ROC-03",
@@ -7729,7 +8733,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 225,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ROC-04",
@@ -7750,7 +8758,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 215,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ROC-05",
@@ -7771,6 +8783,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7792,6 +8807,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7813,6 +8831,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7834,6 +8855,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7855,7 +8879,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 113,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ROC-10",
@@ -7876,6 +8904,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7897,6 +8928,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7918,6 +8952,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 7,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7939,6 +8976,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -7960,7 +9000,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 192,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ALG-03",
@@ -7981,7 +9025,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 248,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ALG-04",
@@ -8002,6 +9050,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8023,7 +9074,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 209,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ALG-06",
@@ -8044,6 +9099,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8065,6 +9123,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8086,6 +9147,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8107,6 +9171,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8128,6 +9195,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8149,6 +9219,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8170,6 +9243,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8193,6 +9269,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8216,6 +9295,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8239,6 +9321,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8262,6 +9347,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8285,6 +9373,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8308,6 +9399,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8331,6 +9425,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8354,6 +9451,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8377,6 +9477,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8400,6 +9503,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8423,6 +9529,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8446,6 +9555,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8467,6 +9579,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8488,6 +9603,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8509,7 +9627,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 325,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "ARQ-04",
@@ -8529,6 +9651,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8549,6 +9674,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8570,6 +9698,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8591,6 +9722,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8612,6 +9746,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8632,6 +9769,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8652,6 +9792,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8672,6 +9815,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 40,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8693,6 +9839,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8715,6 +9864,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8737,6 +9889,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8759,6 +9914,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8781,6 +9939,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8803,6 +9964,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8825,6 +9989,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8847,6 +10014,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8869,6 +10039,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8893,6 +10066,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8917,6 +10093,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8941,6 +10120,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8965,6 +10147,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -8989,6 +10174,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9013,6 +10201,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9037,6 +10228,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9061,7 +10255,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 90,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "MAD-09",
@@ -9085,6 +10283,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9109,6 +10310,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9133,6 +10337,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9157,6 +10364,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 47,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9178,7 +10388,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 235,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HEL-02",
@@ -9199,7 +10413,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 243,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HEL-03",
@@ -9220,7 +10438,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 219,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HEL-04",
@@ -9241,7 +10463,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 216,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HEL-05",
@@ -9262,6 +10488,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9283,6 +10512,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9304,7 +10536,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 116,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HEL-08",
@@ -9325,6 +10561,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9346,7 +10585,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 94,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "HEL-10",
@@ -9367,6 +10610,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 34,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9388,6 +10634,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9409,6 +10658,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9432,6 +10684,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9455,6 +10710,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9478,6 +10736,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9501,6 +10762,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9524,6 +10788,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9547,6 +10814,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9570,6 +10840,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9593,6 +10866,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9616,6 +10892,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9639,6 +10918,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9662,6 +10944,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9685,6 +10970,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9708,6 +10996,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9731,6 +11022,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9754,6 +11048,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9777,6 +11074,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9800,6 +11100,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9823,6 +11126,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9846,6 +11152,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9869,6 +11178,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9890,6 +11202,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9911,6 +11226,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9932,6 +11250,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9953,7 +11274,11 @@
   "future": [
    "B8 · excedentes"
   ],
-  "class": "A"
+  "inventory": "collectibles",
+  "inRegular": 214,
+  "outRegular": 0,
+  "class": "D",
+  "review": "Acumulación en regular B"
  },
  {
   "id": "CON-17",
@@ -9974,6 +11299,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -9995,6 +11323,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10016,6 +11347,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10037,6 +11371,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 34,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10058,6 +11395,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10079,6 +11419,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10100,6 +11443,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10121,6 +11467,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10142,6 +11491,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10163,6 +11515,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10184,6 +11539,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10205,6 +11563,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10228,6 +11589,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10251,6 +11615,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10274,6 +11641,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10297,6 +11667,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10320,6 +11693,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10343,6 +11719,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10366,6 +11745,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10389,6 +11771,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10410,6 +11795,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10431,6 +11819,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 2,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10452,6 +11843,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10473,6 +11867,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10494,6 +11891,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10515,6 +11915,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10536,6 +11939,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10557,6 +11963,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10578,6 +11987,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10599,6 +12011,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10620,6 +12035,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 7,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10641,6 +12059,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10662,6 +12083,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10683,6 +12107,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10704,6 +12131,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10728,6 +12158,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10752,6 +12185,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10776,6 +12212,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 7,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10800,6 +12239,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10824,6 +12266,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10848,6 +12293,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10872,6 +12320,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10896,6 +12347,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10920,6 +12374,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 4,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10944,6 +12401,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 4,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10968,6 +12428,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -10992,6 +12455,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 3,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11016,6 +12482,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 5,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11040,6 +12509,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 7,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11064,6 +12536,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11088,6 +12563,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11112,6 +12590,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11136,6 +12617,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11160,6 +12644,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11184,6 +12671,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11208,6 +12698,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11232,6 +12725,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11256,6 +12752,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11280,6 +12779,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11304,6 +12806,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11328,6 +12833,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11352,6 +12860,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11375,6 +12886,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11392,6 +12906,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11409,6 +12926,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11426,6 +12946,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11443,6 +12966,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11460,6 +12986,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11477,6 +13006,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11494,6 +13026,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11511,6 +13046,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11528,6 +13066,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11545,6 +13086,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11563,6 +13107,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11581,6 +13128,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11599,6 +13149,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11617,6 +13170,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11635,6 +13191,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11652,6 +13211,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11670,6 +13232,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11687,6 +13252,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11704,6 +13272,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "animals",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11728,6 +13299,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 4,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11752,6 +13326,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11776,6 +13353,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11800,6 +13380,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 34,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11824,6 +13407,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 18,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11848,6 +13434,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 2,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11872,6 +13461,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11896,6 +13488,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11920,6 +13515,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11944,6 +13542,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11968,6 +13569,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 6,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -11992,6 +13596,9 @@
   "future": [
    "B8 · excedentes"
   ],
+  "inventory": "collectibles",
+  "inRegular": 3,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12017,6 +13624,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "components",
+  "inRegular": 1,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12035,6 +13645,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "components",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12056,6 +13669,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "components",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12074,6 +13690,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "components",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12091,6 +13710,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "components",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12114,6 +13736,9 @@
    "especializado"
   ],
   "future": [],
+  "inventory": "components",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12134,6 +13759,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12151,6 +13779,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12168,6 +13799,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12185,6 +13819,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12202,6 +13839,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12219,6 +13859,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12236,6 +13879,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12255,6 +13901,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12272,6 +13921,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12289,6 +13941,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12308,6 +13963,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12327,6 +13985,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12347,6 +14008,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12366,6 +14030,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12383,6 +14050,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12400,6 +14070,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12417,6 +14090,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12434,6 +14110,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12451,6 +14130,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  },
  {
@@ -12468,6 +14150,9 @@
    "científico"
   ],
   "future": [],
+  "inventory": "artifacts",
+  "inRegular": 0,
+  "outRegular": 0,
   "class": "A"
  }
 ]

@@ -92,3 +92,27 @@ for(const [i,n] of [1,2,2,3,4].entries())test('Caravana '+(i+1)+' · capacidad r
  assert.equal(b.g.state.bal02.orders.waiting.length,0);
  assert.equal(b.g.state.commerce.jobs.length,0);
 });
+test('Respaldo de Caravana · espera, exposición, contrato y retorno sin duplicar',()=>{
+ const h=game(),s=h.g.state,id='BOT-01',d=h.g.SUPPLY_CONTRACTS3390[0];
+ h.g.addInventory(id,2);assert.ok(h.M.expose(s,h.A.catalog,id,20).ok);
+ for(const key of Object.keys(d.requires))s.inventory[key]=1000;
+ assert.ok(h.g.deliverContract3390(d.id,0));
+ Object.assign(s.inventory,{old_ink:100,parchment_scrap:100});
+ for(let i=0;i<3;i++)assert.ok(h.g.startTrade3300('coastal_trade','documentation'));
+ const backup=h.window.AtlasSaveBridge.getSaveData(),b=H.play({},h.now);
+ b.window.AtlasSaveBridge.restoreGame(backup);
+ const t=b.g.state;
+ assert.equal(t.commerce.deliveries.length,1);
+ assert.equal(t.bal02.orders.waiting.length,1);
+ assert.equal(t.commerce.jobs.length,2);
+ assert.equal(t.money,s.money);
+ assert.equal(t.inventory.old_ink,97);
+ assert.equal(b.x.AtlasMEC03Actions.stock(id).exhibited,1);
+ assert.equal(b.x.AtlasMEC03Actions.stock(id).tradable,0);
+ b.now+=10*hour;b.g.tick();assert.equal(t.commerce.tradeReceipts.length,3);
+ const paid=b.window.AtlasSaveBridge.getSaveData();
+ b.window.AtlasSaveBridge.restoreGame(paid);b.g.tick();
+ assert.equal(b.g.state.commerce.tradeReceipts.length,3);
+ assert.equal(b.g.state.inventory.parchment_scrap,97);
+ assert.equal(b.g.state.moneyLedger.bySource.comercio,d.money+3*280);
+});
