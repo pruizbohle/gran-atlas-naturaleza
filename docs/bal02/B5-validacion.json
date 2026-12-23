@@ -1,0 +1,168 @@
+{
+ "base": "05a3328abc1f580ea0dd5000bb5d7c91931547b8",
+ "motor": "93d8e0d1",
+ "checks": [
+  "{\"version\":\"5.7.0\",\"offlineFiles\":9168,\"naturalistFiles\":6776,\"relictFiles\":80,\"reviewFiles\":1000,\"reviewBytes\":16485490,\"revision\":\"gran-atlas-v5.7.0-naturalist-2c7b0b53bc40\"}",
+  "386 parámetros verificados. Recursos comprobados: 9168 430",
+  "E.10 · 10/10 registros B1, 7001 importes S2, 10402 factores C y 6 puntos SCI"
+ ],
+ "release:verify": {
+  "tests": 302,
+  "pass": 302,
+  "fail": 0,
+  "cancelled": 0,
+  "skipped": 0
+ },
+ "BAL02-MEC09D-E": {
+  "tests": 374,
+  "pass": 374,
+  "fail": 0,
+  "cancelled": 0,
+  "skipped": 0
+ },
+ "B5 incluido en BAL02": 13,
+ "comercio LOG INV cp4": {
+  "tests": 114,
+  "pass": 108,
+  "fail": 6,
+  "cancelled": 0,
+  "skipped": 0
+ },
+ "comercio LOG INV y B5": {
+  "tests": 127,
+  "pass": 121,
+  "fail": 6,
+  "cancelled": 0,
+  "skipped": 0
+ },
+ "fallos comunes": [
+  "new game gates require four different crafted objects cumulatively; Asia remains exempt",
+  "continental formula follows historical threshold order and prestige is never spent",
+  "INV04 las investigaciones cartográficas nuevas conservan precios, cadenas, efectos y prestigio",
+  "INV07 catálogos científicos, contratos, conversiones y economía anterior no cambian",
+  "INV07 la matriz documenta 68 fuentes reales y el plan no muta al mostrar todos los objetos",
+  "LOG06 catálogo, recetas, rutas, costos y premios anteriores idénticos a3.38"
+ ],
+ "movil": [
+  "320 edición, subvención y recarga correctas",
+  "390 edición, subvención y recarga correctas"
+ ],
+ "inicial con carga": {
+  "tests": 302,
+  "pass": 301,
+  "fail": 1,
+  "cancelled": 0,
+  "skipped": 0
+ },
+ "MEC09C-11": "Atlas 369 ms en primera pasada. Segunda completa con simulador pausado durante la prueba, menos de 250 ms por pestaña.",
+ "visita inmediata": [
+  {
+   "id": "primera-expedicion",
+   "detail": "",
+   "step": 2,
+   "day": 0.02,
+   "money": 470,
+   "knowledge": 235,
+   "prestige": 0,
+   "discovered": 30,
+   "published": 0,
+   "regions": 1,
+   "visited": 1,
+   "purchases": 8,
+   "rank": 1,
+   "pieces": 4,
+   "camp": "1/1/1/1/1",
+   "wing": 1
+  },
+  {
+   "id": "primera-monografia",
+   "detail": "",
+   "step": 235,
+   "day": 5.01,
+   "money": 49800,
+   "knowledge": 576,
+   "prestige": 2,
+   "discovered": 33,
+   "published": 1,
+   "regions": 3,
+   "visited": 1,
+   "purchases": 8,
+   "rank": 1,
+   "pieces": 74,
+   "camp": "1/1/1/1/1",
+   "wing": 1
+  },
+  {
+   "id": "mapa-asia_map",
+   "detail": "",
+   "step": 256,
+   "day": 5.45,
+   "money": 54215,
+   "knowledge": 289,
+   "prestige": 5,
+   "discovered": 62,
+   "published": 2,
+   "regions": 4,
+   "visited": 2,
+   "purchases": 26,
+   "rank": 1,
+   "pieces": 77,
+   "camp": "2/1/2/1/1",
+   "wing": 2
+  },
+  {
+   "id": "region-Asia",
+   "detail": "",
+   "step": 436,
+   "day": 9.3,
+   "money": 196626,
+   "knowledge": 156,
+   "prestige": 10,
+   "discovered": 70,
+   "published": 6,
+   "regions": 11,
+   "visited": 3,
+   "purchases": 27,
+   "rank": 2,
+   "pieces": 88,
+   "camp": "2/1/2/1/1",
+   "wing": 3
+  },
+  {
+   "id": "visita-Asia",
+   "detail": "HX-03-13",
+   "step": 436,
+   "day": 9.3,
+   "money": 196626,
+   "knowledge": 156,
+   "prestige": 12,
+   "discovered": 70,
+   "published": 6,
+   "regions": 11,
+   "visited": 4,
+   "purchases": 27,
+   "rank": 2,
+   "pieces": 88,
+   "camp": "2/1/2/1/1",
+   "wing": 3
+  },
+  {
+   "id": "rango-4",
+   "detail": "",
+   "step": 507,
+   "day": 10.82,
+   "money": 270812,
+   "knowledge": 575,
+   "prestige": 25,
+   "discovered": 77,
+   "published": 15,
+   "regions": 18,
+   "visited": 4,
+   "purchases": 42,
+   "rank": 4,
+   "pieces": 94,
+   "camp": "3/3/3/1/1",
+   "wing": 3
+  }
+ ]
+}

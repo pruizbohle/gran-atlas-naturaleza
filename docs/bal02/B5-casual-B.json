@@ -1,0 +1,2322 @@
+{
+ "config": {
+  "profile": "casual",
+  "policy": "B",
+  "maxSteps": 60,
+  "stepMinutes": 1440,
+  "seed": 31,
+  "searches": 12,
+  "m3": true,
+  "reservePublication": true,
+  "visitNew": false,
+  "informed": false
+ },
+ "initial": {
+  "money": 420,
+  "knowledge": 0,
+  "prestige": 0,
+  "region": "HX-01-09",
+  "discovered": 0,
+  "purchases": 0,
+  "inventory": 0,
+  "unlocked": [
+   "HX-01-09"
+  ],
+  "helpers": 0
+ },
+ "final": {
+  "step": 60,
+  "day": 60.03,
+  "money": 15038,
+  "knowledge": 6247,
+  "prestige": 4,
+  "discovered": 63,
+  "published": 2,
+  "regions": 5,
+  "visited": 3,
+  "purchases": 27,
+  "rank": 2,
+  "pieces": 59,
+  "camp": {
+   "shipyard": 2,
+   "caravan": 1,
+   "workshop": 2,
+   "excavations": 1,
+   "surveys": 1
+  },
+  "wing": 2,
+  "continents": [
+   "Europa"
+  ],
+  "crafted": [
+   "field_hat",
+   "rain_hood",
+   "engranaje",
+   "asia_map",
+   "brass_compass",
+   "amber_charm"
+  ],
+  "earned": {
+   "descubrimientos": 945,
+   "subvenciones": 18356,
+   "encargos": 1440,
+   "canjeNotas": 3300,
+   "expediciones": 28345,
+   "publicaciones": 180,
+   "museo": 5760.000000000002,
+   "comercio": 3600,
+   "recompensas": 150
+  },
+  "collectionsComplete": 0,
+  "legendary": 0,
+  "relicts": 0,
+  "records": 0,
+  "behaviors": 0
+ },
+ "gross": 62076,
+ "spent": 47458.00000000011,
+ "net": 14617.99999999989,
+ "expenses": {
+  "equipo": 0,
+  "campo y publicaciones": 18883.00000000005,
+  "investigaciones": 5629.999999999993,
+  "fabricación": 0,
+  "territorios": 0,
+  "museo": 390,
+  "instalaciones": 1000,
+  "sociedad": 0,
+  "expediciones": 19155.000000000022,
+  "comercio": 2400,
+  "otros": 0,
+  "ausencia": 4.18367562815547e-11
+ },
+ "peaks": {
+  "otros": {
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0
+  },
+  "ausencia": {
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0
+  }
+ },
+ "offline": {
+  "income": 38094.99999999998,
+  "K": 263204
+ },
+ "obtained": {
+  "HEL-03": 48,
+  "fossil_fragment": 122,
+  "ROC-09": 27,
+  "HEL-02": 59,
+  "HOJ-03": 60,
+  "CON-16": 54,
+  "BOT-11": 7,
+  "BOT-01": 49,
+  "SEM-01": 55,
+  "MAD-08": 19,
+  "CON-02": 60,
+  "ROC-01": 41,
+  "ARQ-03": 82,
+  "CON-01": 55,
+  "SEM-03": 53,
+  "BOT-02": 53,
+  "SEM-02": 60,
+  "MAD-12": 8,
+  "HEL-01": 59,
+  "parchment_scrap": 75,
+  "pressed_flower": 42,
+  "HOJ-04": 58,
+  "ROC-04": 50,
+  "ALG-02": 55,
+  "fossil_tooth": 56,
+  "ROC-03": 52,
+  "HEL-04": 55,
+  "HEL-07": 30,
+  "HEL-10": 14,
+  "ALG-03": 57,
+  "ROC-02": 57,
+  "HEL-09": 15,
+  "ARQ-11": 13,
+  "ALG-05": 48,
+  "CON-06": 10,
+  "CON-20": 12,
+  "HOJ-10": 11,
+  "carved_wood": 16,
+  "INS-13": 2,
+  "brass_shard": 16,
+  "MAP-01": 1,
+  "MET-14": 1,
+  "old_ink": 10,
+  "map_fragment": 2,
+  "fossil_skull": 2,
+  "HUE-13": 3,
+  "PIG-02": 2,
+  "PIG-04": 1,
+  "river_pebble": 66,
+  "asia_map_piece": 10,
+  "field_hat": 1,
+  "animal_trace": 4,
+  "rain_hood": 1,
+  "antler_fragment": 7,
+  "CUR-03": 2,
+  "CIV-03": 1,
+  "RAR-09": 2,
+  "ROC-13": 2,
+  "otter_whisker": 3,
+  "engranaje": 1,
+  "MARV-01": 3,
+  "HUE-03": 3,
+  "asia_map": 1,
+  "INS-04": 1,
+  "HUE-14": 1,
+  "MAP-02": 1,
+  "HUE-02": 3,
+  "RAR-04": 5,
+  "CIV-02": 1,
+  "DAG-03": 2,
+  "MAS-02": 3,
+  "ancient_coin": 1,
+  "brass_compass": 1,
+  "CIV-01": 1,
+  "wolf_tooth": 1,
+  "amber_charm": 1,
+  "heron_feather": 1,
+  "MUN-03": 2,
+  "DAG-02": 1,
+  "DAG-04": 1,
+  "MET-02": 1,
+  "INS-07": 1
+ },
+ "used": {
+  "parchment_scrap": 2,
+  "pressed_flower": 4,
+  "animal_trace": 1,
+  "brass_shard": 2,
+  "asia_map_piece": 10,
+  "map_fragment": 1,
+  "ancient_coin": 1,
+  "wolf_tooth": 1
+ },
+ "actions": {
+  "busqueda-manual": 720,
+  "investigacion": 27,
+  "subvencion": 59,
+  "etapa": 169,
+  "encargo": 13,
+  "canje-notas": 132,
+  "expedicion": 101,
+  "monografia": 2,
+  "desbloqueo": 3,
+  "viaje": 2,
+  "exhibicion": 2,
+  "comercio": 20,
+  "fabricacion-preparacion": 3,
+  "museo-ampliacion": 1,
+  "campamento": 2,
+  "fabricacion": 3,
+  "ascenso": 1
+ },
+ "milestones": [
+  {
+   "id": "primer-avistamiento",
+   "step": 1,
+   "day": 0,
+   "detail": ""
+  },
+  {
+   "id": "primera-investigacion",
+   "step": 1,
+   "day": 0,
+   "detail": ""
+  },
+  {
+   "id": "naturalista-contratado",
+   "step": 1,
+   "day": 0,
+   "detail": ""
+  },
+  {
+   "id": "primer-coleccionable",
+   "step": 1,
+   "day": 1,
+   "detail": ""
+  },
+  {
+   "id": "visita-Europa",
+   "step": 1,
+   "day": 1,
+   "detail": ""
+  },
+  {
+   "id": "primera-subvencion",
+   "step": 2,
+   "day": 1,
+   "detail": ""
+  },
+  {
+   "id": "primera-etapa",
+   "step": 2,
+   "day": 1,
+   "detail": ""
+  },
+  {
+   "id": "primer-encargo",
+   "step": 2,
+   "day": 1,
+   "detail": ""
+  },
+  {
+   "id": "primera-expedicion",
+   "step": 9,
+   "day": 8.01,
+   "detail": ""
+  },
+  {
+   "id": "expedicion-coast",
+   "step": 9,
+   "day": 8.01,
+   "detail": ""
+  },
+  {
+   "id": "primera-expedicion-liquidada",
+   "step": 9,
+   "day": 9.01,
+   "detail": ""
+  },
+  {
+   "id": "primera-monografia",
+   "step": 14,
+   "day": 13.01,
+   "detail": ""
+  },
+  {
+   "id": "region-Europa",
+   "step": 14,
+   "day": 13.01,
+   "detail": ""
+  },
+  {
+   "id": "viaje-Europa",
+   "step": 15,
+   "day": 14.01,
+   "detail": ""
+  },
+  {
+   "id": "primera-exhibicion",
+   "step": 20,
+   "day": 19.01,
+   "detail": ""
+  },
+  {
+   "id": "expedicion-north",
+   "step": 23,
+   "day": 22.01,
+   "detail": ""
+  },
+  {
+   "id": "primera-ruta-comercial",
+   "step": 24,
+   "day": 23.01,
+   "detail": ""
+  },
+  {
+   "id": "preparacion-field_hat",
+   "step": 25,
+   "day": 24.01,
+   "detail": ""
+  },
+  {
+   "id": "museo-nivel-2",
+   "step": 25,
+   "day": 24.01,
+   "detail": ""
+  },
+  {
+   "id": "expedicion-alps",
+   "step": 28,
+   "day": 27.02,
+   "detail": ""
+  },
+  {
+   "id": "preparacion-rain_hood",
+   "step": 29,
+   "day": 28.02,
+   "detail": ""
+  },
+  {
+   "id": "campamento-shipyard-2",
+   "step": 35,
+   "day": 34.02,
+   "detail": ""
+  },
+  {
+   "id": "campamento-workshop-2",
+   "step": 36,
+   "day": 35.02,
+   "detail": ""
+  },
+  {
+   "id": "primera-receta",
+   "step": 37,
+   "day": 36.02,
+   "detail": ""
+  },
+  {
+   "id": "mapa-asia_map",
+   "step": 39,
+   "day": 38.02,
+   "detail": ""
+  },
+  {
+   "id": "rango-2",
+   "step": 39,
+   "day": 38.02,
+   "detail": ""
+  },
+  {
+   "id": "expedicion-carpathians",
+   "step": 39,
+   "day": 38.02,
+   "detail": ""
+  },
+  {
+   "id": "investigacion-Asia",
+   "step": 40,
+   "day": 39.02,
+   "detail": ""
+  },
+  {
+   "id": "preparacion-brass_compass",
+   "step": 48,
+   "day": 47.03,
+   "detail": ""
+  }
+ ],
+ "checkpoints": [
+  {
+   "step": 1,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 435,
+   "K": 0,
+   "gross": 105,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 1,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 825,
+   "K": 4982,
+   "gross": 495,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 2,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 570,
+   "K": 128,
+   "gross": 795,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 2,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 570,
+   "K": 5113,
+   "gross": 795,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 3,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 195,
+   "K": 18,
+   "gross": 995,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 3,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 195,
+   "K": 5094,
+   "gross": 995,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 4,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 35,
+   "K": 1559,
+   "gross": 1195,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 4,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 35,
+   "K": 6574,
+   "gross": 1195,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 5,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 35,
+   "K": 4632,
+   "gross": 1395,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 5,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 35,
+   "K": 9660,
+   "gross": 1395,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 6,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 475,
+   "K": 8383,
+   "gross": 2035,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 6,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 475,
+   "K": 13310,
+   "gross": 2035,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 7,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 25,
+   "K": 5364,
+   "gross": 2235,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 7,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 25,
+   "K": 10201,
+   "gross": 2235,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 8,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 15,
+   "K": 8153,
+   "gross": 2435,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 8,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 15,
+   "K": 12922,
+   "gross": 2435,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 9,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 215,
+   "K": 9762,
+   "gross": 3235,
+   "committed": {
+    "money": 70,
+    "K": 20,
+    "items": {}
+   }
+  },
+  {
+   "step": 9,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 345,
+   "K": 14517,
+   "gross": 3365,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 10,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10,
+   "K": 8065,
+   "gross": 3565,
+   "committed": {
+    "money": 35,
+    "K": 10,
+    "items": {}
+   }
+  },
+  {
+   "step": 10,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 75,
+   "K": 12732,
+   "gross": 3630,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 11,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 130,
+   "K": 9989,
+   "gross": 4005,
+   "committed": {
+    "money": 70,
+    "K": 20,
+    "items": {}
+   }
+  },
+  {
+   "step": 11,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 260,
+   "K": 14629,
+   "gross": 4135,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 12,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10,
+   "K": 8685,
+   "gross": 4335,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 12,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10,
+   "K": 13225,
+   "gross": 4335,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 13,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 740,
+   "K": 9981,
+   "gross": 5335,
+   "committed": {
+    "money": 70,
+    "K": 20,
+    "items": {}
+   }
+  },
+  {
+   "step": 13,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 870,
+   "K": 14490,
+   "gross": 5465,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 14,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10,
+   "K": 43,
+   "gross": 5755,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 14,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10,
+   "K": 4448,
+   "gross": 5755,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 15,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 0,
+   "K": 2000,
+   "gross": 6030,
+   "committed": {
+    "money": 35,
+    "K": 10,
+    "items": {}
+   }
+  },
+  {
+   "step": 15,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 65,
+   "K": 6332,
+   "gross": 6095,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 16,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 20,
+   "K": 3400,
+   "gross": 6350,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 16,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 20,
+   "K": 7669,
+   "gross": 6350,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 17,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 5,
+   "K": 5227,
+   "gross": 6585,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 17,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 5,
+   "K": 9468,
+   "gross": 6585,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 18,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 5,
+   "K": 7520,
+   "gross": 6820,
+   "committed": {
+    "money": 35,
+    "K": 10,
+    "items": {}
+   }
+  },
+  {
+   "step": 18,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 70,
+   "K": 11704,
+   "gross": 6885,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 19,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 5,
+   "K": 8762,
+   "gross": 7120,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 19,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 5,
+   "K": 12888,
+   "gross": 7120,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 20,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10,
+   "K": 9633,
+   "gross": 7880,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 20,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 86.8,
+   "K": 13692,
+   "gross": 7956.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 21,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 21.799999999999955,
+   "K": 10546,
+   "gross": 9391.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 21,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 98.59999999999995,
+   "K": 14572,
+   "gross": 9468.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 22,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 17.599999999999966,
+   "K": 9614,
+   "gross": 9807.6,
+   "committed": {
+    "money": 70,
+    "K": 20,
+    "items": {}
+   }
+  },
+  {
+   "step": 22,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 224.39999999999998,
+   "K": 13655,
+   "gross": 10014.4,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 23,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 52.39999999999998,
+   "K": 8567,
+   "gross": 10327.4,
+   "committed": {
+    "money": 125,
+    "K": 45,
+    "items": {}
+   }
+  },
+  {
+   "step": 23,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 344.2,
+   "K": 12642,
+   "gross": 10619.2,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 24,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 3,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 87.20000000000005,
+   "K": 7709,
+   "gross": 11012.2,
+   "committed": {
+    "money": 300,
+    "K": 90,
+    "items": {}
+   }
+  },
+  {
+   "step": 24,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 644,
+   "K": 11822,
+   "gross": 11569,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 25,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 252,
+   "K": 2083,
+   "gross": 12222,
+   "committed": {
+    "money": 35,
+    "K": 10,
+    "items": {}
+   }
+  },
+  {
+   "step": 25,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 393.8,
+   "K": 6060,
+   "gross": 12363.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 26,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 11.799999999999955,
+   "K": 853,
+   "gross": 12676.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 26,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 88.59999999999995,
+   "K": 4811,
+   "gross": 12753.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 27,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 81.59999999999997,
+   "K": 4702,
+   "gross": 13136.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 27,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 235.19999999999996,
+   "K": 8650,
+   "gross": 13290.2,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 28,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 18.199999999999932,
+   "K": 3636,
+   "gross": 13603.2,
+   "committed": {
+    "money": 180,
+    "K": 75,
+    "items": {}
+   }
+  },
+  {
+   "step": 28,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 431.79999999999995,
+   "K": 7706,
+   "gross": 14016.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 29,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 214.79999999999995,
+   "K": 2810,
+   "gross": 14509.8,
+   "committed": {
+    "money": 360,
+    "K": 150,
+    "items": {}
+   }
+  },
+  {
+   "step": 29,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 888.4,
+   "K": 6987,
+   "gross": 15183.4,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 30,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 61.40000000000009,
+   "K": 1474,
+   "gross": 15496.4,
+   "committed": {
+    "money": 270,
+    "K": 110,
+    "items": {}
+   }
+  },
+  {
+   "step": 30,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 625.0000000000001,
+   "K": 5563,
+   "gross": 16060,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 31,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 8.000000000000114,
+   "K": 76,
+   "gross": 16373,
+   "committed": {
+    "money": 215,
+    "K": 85,
+    "items": {}
+   }
+  },
+  {
+   "step": 31,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 486.60000000000014,
+   "K": 4145,
+   "gross": 16851.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 32,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 9.600000000000136,
+   "K": 3533,
+   "gross": 17164.6,
+   "committed": {
+    "money": 35,
+    "K": 10,
+    "items": {}
+   }
+  },
+  {
+   "step": 32,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 228.20000000000013,
+   "K": 7458,
+   "gross": 17383.2,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 33,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 11.20000000000016,
+   "K": 2445,
+   "gross": 17696.2,
+   "committed": {
+    "money": 180,
+    "K": 75,
+    "items": {}
+   }
+  },
+  {
+   "step": 33,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 424.8000000000002,
+   "K": 6460,
+   "gross": 18109.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 34,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 27.800000000000182,
+   "K": 1367,
+   "gross": 18422.8,
+   "committed": {
+    "money": 360,
+    "K": 150,
+    "items": {}
+   }
+  },
+  {
+   "step": 34,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 701.4000000000002,
+   "K": 5509,
+   "gross": 19096.4,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 35,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 3,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 4.400000000000205,
+   "K": 214,
+   "gross": 19409.4,
+   "committed": {
+    "money": 160,
+    "K": 55,
+    "items": {}
+   }
+  },
+  {
+   "step": 35,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 438.0000000000002,
+   "K": 4197,
+   "gross": 19843,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 36,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 146.00000000000023,
+   "K": 3865,
+   "gross": 20276,
+   "committed": {
+    "money": 215,
+    "K": 85,
+    "items": {}
+   }
+  },
+  {
+   "step": 36,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 624.6000000000003,
+   "K": 7872,
+   "gross": 20754.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 37,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 3,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 147.60000000000025,
+   "K": 2824,
+   "gross": 21167.6,
+   "committed": {
+    "money": 540,
+    "K": 225,
+    "items": {}
+   }
+  },
+  {
+   "step": 37,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 1081.2000000000003,
+   "K": 7052,
+   "gross": 22101.2,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 38,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 298.2000000000003,
+   "K": 864,
+   "gross": 22414.2,
+   "committed": {
+    "money": 660,
+    "K": 245,
+    "items": {}
+   }
+  },
+  {
+   "step": 38,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 1411.8000000000002,
+   "K": 5068,
+   "gross": 23527.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 39,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 2,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 1084.8000000000002,
+   "K": 5,
+   "gross": 23990.8,
+   "committed": {
+    "money": 440,
+    "K": 185,
+    "items": {}
+   }
+  },
+  {
+   "step": 39,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 1878.4,
+   "K": 4141,
+   "gross": 24784.399999999998,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 40,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 608.4000000000001,
+   "K": 2820,
+   "gross": 25257.399999999998,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 40,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 2082,
+   "K": 7190,
+   "gross": 26731,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 41,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 1200,
+   "K": 1890,
+   "gross": 27099,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 41,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 2673.6,
+   "K": 6245,
+   "gross": 28572.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 42,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 1818.6,
+   "K": 948,
+   "gross": 28967.6,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 42,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 3292.2,
+   "K": 5295,
+   "gross": 30441.199999999997,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 43,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 2471.2,
+   "K": 5,
+   "gross": 30870.199999999997,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 43,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 3944.7999999999997,
+   "K": 4336,
+   "gross": 32343.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 44,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 3483.7999999999993,
+   "K": 4042,
+   "gross": 32782.8,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 44,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 4957.4,
+   "K": 8725,
+   "gross": 34256.4,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 45,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 1,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 4537.4,
+   "K": 8,
+   "gross": 34684.4,
+   "committed": {
+    "money": 180,
+    "K": 75,
+    "items": {}
+   }
+  },
+  {
+   "step": 45,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 4951,
+   "K": 4614,
+   "gross": 35098,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 46,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 3,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 4601,
+   "K": 15,
+   "gross": 35517,
+   "committed": {
+    "money": 385,
+    "K": 155,
+    "items": {}
+   }
+  },
+  {
+   "step": 46,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 5349.6,
+   "K": 4705,
+   "gross": 36265.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 47,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 4601.6,
+   "K": 1308,
+   "gross": 36684.6,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 47,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 6075.200000000001,
+   "K": 6181,
+   "gross": 38158.2,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 48,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 3,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 5719.200000000001,
+   "K": 3,
+   "gross": 38577.2,
+   "committed": {
+    "money": 330,
+    "K": 130,
+    "items": {}
+   }
+  },
+  {
+   "step": 48,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 6382.800000000001,
+   "K": 4470,
+   "gross": 39240.799999999996,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 49,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 5731.800000000001,
+   "K": 2172,
+   "gross": 39659.799999999996,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 49,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 7205.4000000000015,
+   "K": 6868,
+   "gross": 41133.4,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 50,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 6374.4000000000015,
+   "K": 1567,
+   "gross": 41552.4,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 50,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 7848.000000000002,
+   "K": 6137,
+   "gross": 43026,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 51,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 7017.000000000002,
+   "K": 836,
+   "gross": 43445,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 51,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 8490.600000000002,
+   "K": 5375,
+   "gross": 44918.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 52,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 7659.600000000002,
+   "K": 76,
+   "gross": 45337.6,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 52,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 9133.200000000003,
+   "K": 4552,
+   "gross": 46811.2,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 53,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 8667.200000000003,
+   "K": 4259,
+   "gross": 47245.2,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 53,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10140.800000000003,
+   "K": 8705,
+   "gross": 48718.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 54,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 9305.800000000003,
+   "K": 3306,
+   "gross": 49143.8,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 54,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 10779.400000000003,
+   "K": 7709,
+   "gross": 50617.4,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 55,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 9949.400000000003,
+   "K": 2214,
+   "gross": 51057.4,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 55,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 11423.000000000004,
+   "K": 6607,
+   "gross": 52531,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 56,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 10594.000000000004,
+   "K": 1208,
+   "gross": 52962,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 56,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 12067.600000000004,
+   "K": 5574,
+   "gross": 54435.6,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 57,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 11248.600000000004,
+   "K": 276,
+   "gross": 54866.6,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 57,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 12722.200000000004,
+   "K": 4580,
+   "gross": 56340.2,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 58,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 12253.200000000004,
+   "K": 4278,
+   "gross": 56771.2,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 58,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 13726.800000000005,
+   "K": 8561,
+   "gross": 58244.8,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 59,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 12912.800000000005,
+   "K": 3170,
+   "gross": 58690.8,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 59,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 14386.400000000005,
+   "K": 7417,
+   "gross": 60164.4,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  },
+  {
+   "step": 60,
+   "phase": "otros",
+   "waiting": 0,
+   "active": 4,
+   "caravan": 1,
+   "queuedTrade": 0,
+   "cash": 13564.400000000005,
+   "K": 2017,
+   "gross": 60602.4,
+   "committed": {
+    "money": 900,
+    "K": 350,
+    "items": {}
+   }
+  },
+  {
+   "step": 60,
+   "phase": "ausencia",
+   "waiting": 0,
+   "active": 0,
+   "caravan": 0,
+   "queuedTrade": 0,
+   "cash": 15038.000000000005,
+   "K": 6247,
+   "gross": 62076,
+   "committed": {
+    "money": 0,
+    "K": 0,
+    "items": {}
+   }
+  }
+ ]
+}

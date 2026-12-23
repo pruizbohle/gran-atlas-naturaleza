@@ -1,0 +1,208 @@
+{
+ "base": "05a3328abc1f580ea0dd5000bb5d7c91931547b8",
+ "checks": [
+  "money",
+  "K",
+  "P",
+  "inventory",
+  "commerce",
+  "orders",
+  "income",
+  "camp",
+  "gear",
+  "research"
+ ],
+ "money": [
+  47300,
+  51820
+ ],
+ "K": [
+  49520,
+  49890
+ ],
+ "orders": [
+  {
+   "uid": 1,
+   "kind": "trade",
+   "mode": "coastal_trade",
+   "label": "Cabotaje de suministros",
+   "facility": "caravan",
+   "cost": {
+    "money": 120,
+    "knowledge": 20,
+    "items": {
+     "parchment_scrap": 4,
+     "old_ink": 1
+    }
+   },
+   "startedAt": 1790000000000,
+   "endAt": 1790014400000,
+   "paidAt": 1790172800000,
+   "status": "complete",
+   "settled": true,
+   "money": 280,
+   "knowledge": 70,
+   "items": {
+    "parchment_scrap": 3,
+    "pressed_flower": 2,
+    "river_pebble": 3
+   }
+  },
+  {
+   "uid": 2,
+   "kind": "trade",
+   "mode": "workshop_trade",
+   "label": "Proveedores del taller",
+   "facility": "caravan",
+   "cost": {
+    "money": 280,
+    "knowledge": 50,
+    "items": {
+     "brass_shard": 1,
+     "polished_lens": 1
+    }
+   },
+   "startedAt": 1790000000000,
+   "endAt": 1790028800000,
+   "paidAt": 1790172800000,
+   "status": "complete",
+   "settled": true,
+   "money": 540,
+   "knowledge": 80,
+   "items": {
+    "brass_shard": 2,
+    "polished_lens": 2,
+    "carved_wood": 3
+   }
+  },
+  {
+   "uid": 5,
+   "kind": "trade",
+   "mode": "coastal_trade",
+   "label": "Cabotaje de suministros",
+   "facility": "caravan",
+   "cost": {
+    "money": 120,
+    "knowledge": 20,
+    "items": {}
+   },
+   "startedAt": 1790014400000,
+   "endAt": 1790028800000,
+   "paidAt": 1790172800000,
+   "status": "complete",
+   "settled": true,
+   "money": 180,
+   "knowledge": 0,
+   "items": {
+    "parchment_scrap": 3,
+    "pressed_flower": 2,
+    "river_pebble": 3
+   }
+  },
+  {
+   "uid": 3,
+   "kind": "trade",
+   "mode": "archive_trade",
+   "label": "Caravana de cartógrafos",
+   "facility": "caravan",
+   "cost": {
+    "money": 500,
+    "knowledge": 90,
+    "items": {
+     "pressed_flower": 5,
+     "river_pebble": 6
+    }
+   },
+   "startedAt": 1790000000000,
+   "endAt": 1790043200000,
+   "paidAt": 1790172800000,
+   "status": "complete",
+   "settled": true,
+   "money": 850,
+   "knowledge": 100,
+   "items": {
+    "parchment_scrap": 5,
+    "old_ink": 2,
+    "brass_shard": 3,
+    "polished_lens": 2
+   }
+  },
+  {
+   "uid": 6,
+   "kind": "trade",
+   "mode": "workshop_trade",
+   "label": "Proveedores del taller",
+   "facility": "caravan",
+   "cost": {
+    "money": 280,
+    "knowledge": 50,
+    "items": {}
+   },
+   "startedAt": 1790028800000,
+   "endAt": 1790057600000,
+   "paidAt": 1790172800000,
+   "status": "complete",
+   "settled": true,
+   "money": 420,
+   "knowledge": 0,
+   "items": {
+    "brass_shard": 2,
+    "polished_lens": 2,
+    "carved_wood": 3
+   }
+  },
+  {
+   "uid": 7,
+   "kind": "trade",
+   "mode": "archive_trade",
+   "label": "Caravana de cartógrafos",
+   "facility": "caravan",
+   "cost": {
+    "money": 500,
+    "knowledge": 90,
+    "items": {}
+   },
+   "startedAt": 1790028800000,
+   "endAt": 1790072000000,
+   "paidAt": 1790172800000,
+   "status": "complete",
+   "settled": true,
+   "money": 750,
+   "knowledge": 0,
+   "items": {
+    "parchment_scrap": 5,
+    "old_ink": 2,
+    "brass_shard": 3,
+    "polished_lens": 2
+   }
+  },
+  {
+   "uid": 4,
+   "kind": "trade",
+   "mode": "ocean_trade",
+   "label": "Travesía de abastecimiento",
+   "facility": "caravan",
+   "cost": {
+    "money": 900,
+    "knowledge": 160,
+    "items": {
+     "carved_wood": 4,
+     "fossil_fragment": 4
+    }
+   },
+   "startedAt": 1790000000000,
+   "endAt": 1790086400000,
+   "paidAt": 1790172800000,
+   "status": "complete",
+   "settled": true,
+   "money": 1500,
+   "knowledge": 120,
+   "items": {
+    "old_ink": 3,
+    "brass_shard": 5,
+    "polished_lens": 4,
+    "carved_wood": 6
+   }
+  }
+ ]
+}
