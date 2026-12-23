@@ -1,6 +1,6 @@
-# BAL-02 · Integración hasta B5
+# BAL-02 · Integración hasta B6
 
-[B5 · Comercio, materiales y evaluación económica](B5.md) · [B4 · Expediciones, cartografía y colas](B4.md)
+[B6 · Paleontología, excavaciones, niveles y réplicas](B6.md) · [B5 · Comercio, materiales y evaluación económica](B5.md) · [B4 · Expediciones, cartografía y colas](B4.md)
 
 Informes posteriores a B1: [B2 · Investigaciones](B2.md), [matriz de las 97](B2-matriz.md) y [B3 · Instalaciones y capacidades](B3.md). Lo que sigue describe B0 y B1.
 

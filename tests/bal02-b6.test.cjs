@@ -165,3 +165,32 @@ test('las probabilidades P3 de los 10 yacimientos coinciden fila por fila con E.
   australia_strata:[.3355,.3355,.1198,.025],siwalik_beds:[.198,.3427,.1333,.02],punta_alta:[.3261,.3432,.0963,.02],moa_deposits:[.0993,.3312,.1674,.02]};
  for(const [id,row] of Object.entries(expected)){const p=x.PALEO_SITES_B6[id];assert.deepEqual([p.tooth,p.track,p.claw,p.skull,p.part],[...row,.015],id);}
 });
+test('cola Q0: la reserva en espera conserva orientación, se cancela con devolución íntegra y sobrevive a recargar',()=>{
+ const h=ready(),{x,s}=h;s.purchases.paleontologia_2=true;s.camp.levels.excavations=3;
+ const c=h.window.__mec01.canStartExcavation,opts={orientation:'denticion'};
+ const now=Date.now();let started=0;
+ while(started<10&&c('british_cliffs',opts)&&h.g.startExcavation('british_cliffs',now,opts))started++;
+ const waiting=s.bal02.orders.waiting.filter(j=>j.kind==='dig');
+ assert.equal(waiting.length,1);assert.equal(started,s.museum.excavations.length+1);
+ assert.equal(waiting[0].payload.b6.orientation,'denticion');
+ assert.equal(c('british_cliffs',opts),false,'sin plaza ni cola');
+ const q=x.excavationQuoteB6('british_cliffs','denticion'),money=s.money,k=s.knowledge,running=s.museum.excavations.length;
+ assert.equal(waiting[0].cost.money,q.money);
+ assert(x.cancelB4(waiting[0].uid));
+ assert.equal(s.money-money,q.money);assert.equal(s.knowledge-k,q.knowledge);
+ assert.equal(s.museum.excavations.length,running);assert.equal(x.cancelB4(waiting[0].uid),false);
+ const again=game({store:{...h.store}});
+ assert.deepEqual(clone(again.s.museum.excavations),clone(s.museum.excavations));
+ assert.equal(again.s.bal02.orders.waiting.length,0);
+});
+test('exportar e importar conserva niveles, réplicas, hitos y excavaciones sin volver a pagar',()=>{
+ const h=ready(),{x,s,window}=h;stock(h);s.museum.collections.velociraptor_mount=true;
+ assert(x.upgradeSampleB6('velociraptor_mount',2));assert(x.upgradeSampleB6('velociraptor_mount',3));
+ assert(x.makeReplicaB6('velociraptor_mount',1));assert(h.g.startExcavation('british_cliffs',Date.now()));
+ const data=window.AtlasSaveBridge.getSaveData(),other=ready();
+ other.window.AtlasSaveBridge.restoreGame(clone(data));
+ const t=other.window.__mec01,o=other.window.AtlasSaveBridge.getSaveData();
+ assert.equal(t.sampleLevelB6('velociraptor_mount'),3);assert.equal(t.replicaCountB6('velociraptor_mount'),1);
+ assert.deepEqual(o.bal02.paleo,data.bal02.paleo);assert.deepEqual(o.bal02.paid,data.bal02.paid);
+ assert.deepEqual(o.museum.excavations,data.museum.excavations);assert.equal(o.prestige,data.prestige);
+});
