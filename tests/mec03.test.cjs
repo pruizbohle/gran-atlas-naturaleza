@@ -258,7 +258,8 @@ test('MEC-03 · 15. fallos de guardado al iniciar y al liquidar actividades',()=
  restore();
  // Recuperación: se liquida una vez, completa.
  const f0=s.inventory.fossil_fragment||0;h.rng.queue.push(0,0.99,0.99,0.99,0.99,0.99,0.99,0.99,0.99);
- assert.equal(g.collectExcavation(job.id),true);assert.equal(g.collectExcavation(job.id),false);
+ // BAL-02 B6: sin un azar explícito, la reserva se liquida con su semilla persistida; aquí se inyecta.
+ assert.equal(g.collectExcavation(job.id,undefined,()=>h.rng.queue.length?h.rng.queue.shift():.99),true);assert.equal(g.collectExcavation(job.id),false);
  const site=g.MUSEUM_DIG_SITES.find(x=>x.id==='british_cliffs');
  assert.equal(s.inventory.fossil_fragment-f0,site.fragments[0]+2);
  assert.equal(a.collectProspection(pj.id),true);assert.equal(a.collectProspection(pj.id),false);

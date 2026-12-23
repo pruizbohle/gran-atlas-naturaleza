@@ -25,17 +25,19 @@ for(const [name,n] of [['5.5.1',0],['5.7 casual',1],['regular',80],['intensiva',
   assert.equal(h.store[backup],raw);
   assert.ok(h.g.persist({verify:true}));
   const a=h.window.AtlasSaveBridge.getSaveData();
-  for(const k of ['money','knowledge','prestige'])assert.equal(a[k],fixture[k]);
+  for(const k of ['money','knowledge'])assert.equal(a[k],fixture[k]);
+  // BAL-02 B6: el montaje heredado acredita una sola vez el hito G01 (+1), sin cobro previo posible.
+  assert.equal(a.prestige,fixture.prestige+1);
   assert.ok(a.purchases.sociedad_1&&a.museum.collections.trex_mount);
   assert.equal(a.inventory.old_ink,7);
   const r=play({...h.store}),bridge=r.window.AtlasSaveBridge;
-  assert.deepEqual(copy(r.g.state.bal02),copy(a.bal02));
+  assert.deepEqual(copy(r.g.state.bal02),{...copy(a.bal02),prestigioPiso:n+1});
   bridge.restoreGame(a);
-  assert.deepEqual(copy(r.g.state.bal02),copy(a.bal02));
+  assert.deepEqual(copy(r.g.state.bal02),{...copy(a.bal02),prestigioPiso:n+1});
   assert.ok(bridge.verifySavedGame());
   bridge.restoreGame(JSON.parse(r.store[backup]));
   assert.equal(r.store[backup],raw);
-  assert.equal(r.g.state.prestige,n);
+  assert.equal(r.g.state.prestige,n+1);
  });
 }
 test('B0 · rechazo GM y esquema futuro, sin sobrescritura',()=>{

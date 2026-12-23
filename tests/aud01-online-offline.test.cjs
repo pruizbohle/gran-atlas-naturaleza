@@ -414,6 +414,8 @@ for(const operation of [
     const save=bridge.getSaveData();
     save.money=500;save.knowledge=500;
     if(operation.region)save.regionUnlocked[operation.region]=true;
+    // BAL-02 B6: las excavaciones especializadas exigen haber visitado Norteamérica.
+    if(operation.name==='excavación')save.regionsVisited={...save.regionsVisited,'HX-02-02':true};
     bridge.restoreGame(save);
     const stored=game.h.store[key];
     const start=()=>game.g[operation.start](operation.kind,noon);

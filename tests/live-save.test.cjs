@@ -349,7 +349,7 @@ test('Beta 3.11: 90 fragmentos, 1 cráneo y 10 dientes producen un T. rex único
  assert.match(h.evalInGame('renderMuseumExtraGallery()'),/Reconstrucción de T\. rex/);
  assert.deepEqual(after.sightings,initial.sightings);
  assert.equal(after.money,initial.money);
- assert.equal(after.prestige,initial.prestige);
+ assert.equal(after.prestige,initial.prestige+1); // BAL-02 B6 · hito G01
  assert.equal(h.evalInGame('toggleMuseumDisplay("collection:trex_mount")'),true);
  assert.doesNotMatch(h.evalInGame('renderMuseumExtraGallery()'),/Reconstrucción de T\. rex/);
  assert.equal(h.evalInGame('toggleMuseumDisplay("collection:trex_mount")'),true);
@@ -371,7 +371,7 @@ test('Beta 3.11: relictos no tributan al Atlas y se conservan en JSON',()=>{
  assert.deepEqual(after.sightings,original.sightings);
  assert.deepEqual(after.discovered,original.discovered);
  assert.equal(after.money,original.money);
- assert.equal(after.prestige,original.prestige);
+ assert.equal(after.prestige,original.prestige+1); // BAL-02 B6 · hito G01
  assert.equal(after.museum.relicts.coelacanth_indic,true);
  assert.match(h.evalInGame('renderMuseumRelicts()'),/Celacanto del Índico/);
  assert.match(h.evalInGame('renderMuseumExtraGallery()'),/Celacanto del Índico/);
@@ -452,7 +452,7 @@ test('Beta 3.12: tres dinosaurios nuevos se montan una única vez, sin afectar e
   assert.deepEqual(next.discovered,old.discovered);
   assert.deepEqual(next.sightings,old.sightings);
   assert.equal(next.money,old.money);
-  assert.equal(next.prestige,old.prestige);
+  assert.equal(next.prestige,old.prestige+1); // BAL-02 B6 · hito G01
   h.tick();
   const reboot=harness(h.store);
   assert.equal(JSON.parse(reboot.store[KEY]).museum.collections[id],true);
