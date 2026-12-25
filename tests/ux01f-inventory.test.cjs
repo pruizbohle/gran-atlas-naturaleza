@@ -80,7 +80,11 @@ browserTest('UX-01F · Bolsa mantiene posesión, reserva, rareza, contexto y car
  await closeFilters(page);
  await action(page,'inv-f-item','BOT-01').tap();
  const facts=page.locator('.bag-facts');
- assert.match(await facts.innerText(),/Posesión total\s+15\s+Expuestas\s+1\s+Disponibles\s+14/);
+ // B5 separa la copia sin exponer que se conserva y las copias negociables.
+ const cantidades=await facts.innerText();
+ for(const [etiqueta,n] of [['Posesión total',15],['Expuestas',1],['Sin exponer',14],['Protegidas para colección',1],['Para intercambio',13]]){
+  assert.match(cantidades,new RegExp(etiqueta+'\\s+'+n+'\\b'));
+ }
  assert.match(await page.locator('.bag-dialog').innerText(),/Común/);
  assert.equal(await page.locator('.bag-dialog [data-action="mec01-cab-expose"]').count(),0);
  await close(page);

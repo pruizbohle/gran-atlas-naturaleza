@@ -66,6 +66,8 @@ test('Catalejo fabricado consume prismáticos y desactiva la herramienta anterio
  const x=game();
  Object.assign(x.state.inventory,{binoculars:1,polished_lens:2,brass_shard:2,parchment_scrap:2});
  x.state.equipment.instrument='binoculars';
+ assert.equal(x.canCraft('field_telescope'),false); // Taller bloqueado antes de la visita B2.
+ require('./helpers/bal02-visit.cjs')({g:x});
  assert.equal(x.canCraft('field_telescope'),true);
  x.craftItem('field_telescope');
  assert.equal(x.state.inventory.binoculars,0);
