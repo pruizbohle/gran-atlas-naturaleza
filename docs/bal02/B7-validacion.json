@@ -1,0 +1,205 @@
+{
+ "base": "c0a2786fb4f9d57a82e3e964d90a1194166e7006",
+ "revisionMotor": "gran-atlas-v5.7.0-naturalist-44aba64a5656",
+ "entorno": {
+  "CHROME": "/usr/bin/chromium",
+  "PLAYWRIGHT": "playwright"
+ },
+ "ejecucionesSolapadas": {
+  "B0_B7_y_MEC09DE_antes_de_ultima_sonda_chaleco": {
+   "tests": 409,
+   "pass": 409,
+   "fail": 0,
+   "skipped": 0
+  },
+  "B7_final": {
+   "tests": 22,
+   "pass": 22,
+   "fail": 0,
+   "skipped": 0
+  },
+  "UX01F_final": {
+   "tests": 3,
+   "pass": 3,
+   "fail": 0,
+   "skipped": 0
+  },
+  "contratos_cp6": {
+   "tests": 15,
+   "pass": 15,
+   "fail": 0,
+   "skipped": 0
+  },
+  "contratos_B7": {
+   "tests": 15,
+   "pass": 15,
+   "fail": 0,
+   "skipped": 0
+  },
+  "release_verify_concurrente": {
+   "tests": 302,
+   "pass": 301,
+   "fail": 1,
+   "skipped": 0
+  },
+  "movil": [
+   {
+    "ancho": 320,
+    "alto": 568,
+    "libras": 69,
+    "K": 20,
+    "equipoTrasRecarga": "waterproof_coat"
+   },
+   {
+    "ancho": 390,
+    "alto": 844,
+    "libras": 69,
+    "K": 20,
+    "equipoTrasRecarga": "waterproof_coat"
+   }
+  ]
+ },
+ "integridad": {
+  "parametros": 386,
+  "offline": 9168,
+  "bajoDemanda": 430,
+  "B1": 10,
+  "S2": 7001,
+  "C": 10402,
+  "SCI": 6
+ },
+ "MEC09B_semilla31_dias": {
+  "cp6": {
+   "primera-expedicion": 0.02,
+   "primera-monografia": 5.01,
+   "mapa-asia_map": 5.45,
+   "region-Asia": 9.3,
+   "visita-Asia": 9.3,
+   "rango-4": 10.82
+  },
+  "B7": {
+   "primera-expedicion": 0.02,
+   "primera-monografia": 5.01,
+   "mapa-asia_map": 5.41,
+   "region-Asia": 9.3,
+   "visita-Asia": 9.3,
+   "rango-4": 11.1
+  }
+ },
+ "comparacion": {
+  "criterio": "Mismos nombres de cp6. Reejecuciones de navegador con Playwright explícito. En B7 se sustituye el resultado de los archivos corregidos y se conserva el fallo de rendimiento observado bajo carga en ambas ramas.",
+  "archivosCp6": 100,
+  "casosComunes": 1166,
+  "fallosCp6": 86,
+  "fallosB7": 80,
+  "recuperados": [
+   "AUD-02 contrataciones y capacitación respetan el tope y equipo activo cambia los encuentros",
+   "AUD-02 prismáticos, catalejo y cuaderno cambian el resultado del motor en el umbral anunciado",
+   "Catalejo fabricado consume prismáticos y desactiva la herramienta anterior",
+   "Museum exhibits, fossils, relics, artifacts, inventory equipment and timed expeditions retain their integration",
+   "UX-01F · Bolsa mantiene posesión, reserva, rareza, contexto y carga progresiva",
+   "inventory views use plates and preserve equip, upgrade, consumption and study actions"
+  ],
+  "nuevos": [],
+  "persistentesIncluidoRendimiento": [
+   "3.23.0 South American progress, old regions, inventory, museum, variants and expeditions survive save reload and Android export/import",
+   "332..420 thresholds, five permanent crafts, research after Polos, prestige never spent or access revoked",
+   "475/485 thresholds,research6800/5800 after deep and same six nonconsumed crafts,old unlocks retained",
+   "ACH02 retroactividad real 3.35 conserva campos; sin fecha histórica inventada ni comercio ficticio",
+   "ACH05 exportador auténtico 3.35 e importador 3.36 preservan el guardado y añaden solo reconocimientos",
+   "ACH05 los 80 umbrales tienen testigo alcanzable con acciones reales y prerrequisitos sintéticos explícitos",
+   "AND03 JSON nativo conserva todos los campos de una partida avanzada y la preferencia",
+   "AND08 no se modifica ninguna prueba histórica de 3.41 ni anteriores",
+   "AUD-01 el atraso se guarda con su cursor y continúa tras reiniciar sin repetir búsquedas",
+   "AUD-01 la ausencia de 72 h procesa el mismo máximo de 8 h de búsquedas",
+   "AUD-01 restaurar el cursor conserva las fracciones y el reloj nunca repite un intervalo",
+   "AUD-02 la cola en pantalla avanza en cuadros acotados y se guarda al salir",
+   "Beta 3.12: dos relictos adicionales no entran en estadísticas del Atlas",
+   "ENC05 los24 objetivos y cadenas se alcanzan con acciones reales y cada premio se abona una sola vez",
+   "ENC05 presupuesto finito y conservación de probabilidades, rutas, recetas y costes de3.36",
+   "El avance se adquiere por niveles y las mejoras automáticas no quedan disponibles al inicio",
+   "Excavaciones requieren fondos, región, y solo ocupan una ranura inicialmente",
+   "Fondos científicos IV exige III y desbloquea canje x1000 por £100000",
+   "GM05 actual export/import from3.28 preserves progress and all pending supported jobs",
+   "GM05 actual export/import from3.29 preserves progress and all pending supported jobs",
+   "GM05 actual export/import from3.30 preserves progress and all pending supported jobs",
+   "GM05 actual export/import from3.31 preserves progress and all pending supported jobs",
+   "GM05 actual export/import from3.32 preserves progress and all pending supported jobs",
+   "GM05 actual export/import from3.33 preserves progress and all pending supported jobs",
+   "GM05 actual export/import from3.34 preserves progress and all pending supported jobs",
+   "GM06 preserves 945 full records, 113 stable IDs and every historical access threshold",
+   "INV07 catálogos científicos, contratos, conversiones y economía anterior no cambian",
+   "LOG06 catálogo, recetas, rutas, costos y premios anteriores idénticos a3.38",
+   "M01 encounters,all study requirements and72h offline return equal3.44; Field,Journal,Bestiary,Museum use the new art",
+   "MEC-09C · 11. rendimiento de listas extensas: Bestiario paginado (≤ 40 fichas) y cambio de pestaña < 250 ms con la partida final",
+   "MUS03 retroactividad acredita solo montaje verificable sin fecha inventada ni cambios económicos",
+   "MUS05 doce proyectos alcanzables con estudio, publicación y montaje reales, sin pagos ni propiedad nueva",
+   "MUS05 exportador auténtico 3.28.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.29.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.30.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.31.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.32.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.33.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.34.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.35.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.36.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 exportador auténtico 3.37.0 preserva todas las piezas, avances y campañas pendientes",
+   "MUS05 recetas, conjuntos, capacidad, costes e ingresos permanecen idénticos; equivalencia8h con seis escenarios",
+   "Museum presentation preserves historical 3.19.9 europe through all rooms, native import/export and restoration",
+   "Museum presentation preserves historical 3.21.2 africa through all rooms, native import/export and restoration",
+   "Museum presentation preserves historical 3.22.1 northamerica through all rooms, native import/export and restoration",
+   "Museum presentation preserves historical 3.22.1 variants-monographs through all rooms, native import/export and restoration",
+   "Museum presentation preserves historical 3.23.0 museum through all rooms, native import/export and restoration",
+   "Museum presentation preserves historical 3.23.1 southamerica through all rooms, native import/export and restoration",
+   "PALEO-01 completa los 30 montajes desde una partida ordinaria con una secuencia reproducible",
+   "Paleontología avanzada habilita dos campañas y mejora recompensas",
+   "UX-01E2 · las veinte mejoras ejecutan exactamente MEC-02 y se guardan",
+   "UX03 recetas y materiales seleccionados directamente sin buscar tarjetas antiguas",
+   "UX05 catálogos, recetas, costes, requisitos y rutas coinciden con 3.40",
+   "UX05 fuentes de probabilidad, premios y geometría permanecen intactas",
+   "UX05 misma secuencia económica real produce la misma partida que la base",
+   "V5.0.2 los lotes conservan los sorteos, cupos y la recompensa por identificador de V5.0.1",
+   "V5.0.2 tras perder los cuadros no escritos se recupera desde el último cursor durable",
+   "all eight route previews use original durations/costs/rewards and the same launch guards; guaranteed samples are separate",
+   "all five branches calculate progress from actual nodes and purchases; filters distinguish available,pending and completed",
+   "all prior trade routes, recipes, items, investigations, voyages and global rates exact",
+   "automatic/offline expiry retains old jobs and pays exactly once through the original tick",
+   "commercial routes,recipes,items,old research,old continent requirements and scientific voyages exactly unchanged",
+   "consumable Asia map and nonconsumable Africa/NorthAmerica maps and quadrant retain original costs and semantics",
+   "continental formula follows historical threshold order and prestige is never spent",
+   "current runtime retains old research, recipes, items, probabilities and naturalist intervals",
+   "every reqAll node rejects real purchases until all multiple dependencies are acquired, without spending or applying effects",
+   "exhibit/remove use original eligibility, price, slot guard, rate and no refund",
+   "four commercial routes and all old recipes,items,research,scientific voyages,rates,intervals stay equal",
+   "historical 3.19.9 europe survives startup, native import and exported restoration",
+   "historical 3.21.2 africa survives startup, native import and exported restoration",
+   "historical 3.22.1 northamerica survives startup, native import and exported restoration",
+   "historical 3.22.1 variants-monographs survives startup, native import and exported restoration",
+   "historical 3.23.0 museum survives startup, native import and exported restoration",
+   "historical 3.23.1 southamerica survives startup, native import and exported restoration",
+   "new game gates require four different crafted objects cumulatively; Asia remains exempt",
+   "polar thresholds continue 275 at 282..324, access requires research and all five permanent crafts",
+   "repeatable novice retains its ten levels, existing helpers and exact per-level costs; once nodes cannot be rebought",
+   "research costs6000/5200, surface prerequisite, six permanent crafts and429..465 progression",
+   "v3.19.8 preserves all 52 item definitions, recipes, eight studies and museum data"
+  ]
+ },
+ "rendimientoMs": {
+  "limiteExclusivo": 250,
+  "cp6Concurrente": {
+   "atlas": 453
+  },
+  "B7Concurrente": {
+   "museum": 371
+  },
+  "cp6Aislado": {
+   "journal": 336
+  },
+  "B7Aislado": [
+   {
+    "bestiary": 460
+   },
+   "pasa"
+  ]
+ }
+}
