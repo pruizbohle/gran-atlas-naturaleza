@@ -38,7 +38,18 @@ let P;const pc=()=>P||(P=A.pieces(A.game(),ctl,null));
 test('MEC-09B · 15. las 431 piezas tienen fuente activa (sin el canal experimental)',()=>{const p=pc();assert.equal(p.length,431);assert.equal(none(p).length,0,ids(none(p)));
  assert.ok(p.every(r=>String(r.fuentes_activas).length&&!/Drop de prueba|canal experimental/.test(r.fuentes_activas)));});
 test('MEC-09B · 16. las 32 colecciones son completables',()=>{const C=A.collections(A.game(),pc());assert.equal(C.length,32);assert.equal(none(C).length,0,ids(none(C)));});
-test('MEC-09B · 17. fuentes de materiales: los 524 objetos tienen fuente',()=>{const M=A.materials(A.game(),graph());const extra=require('./helpers/approved-diffs.cjs').PALEO01_COMPONENTS;assert.equal(M.length,524+extra.length);assert.equal(none(M).length,0,ids(none(M)));for(const id of extra)assert.ok(M.some(row=>row.id===id),id);});
+test('MEC-09B · 17. fuentes de materiales: los 524 objetos tienen fuente',()=>{
+ const M=A.materials(A.game(),graph()),extra=require('./helpers/approved-diffs.cjs').PALEO01_COMPONENTS;
+ const torso=['naturalist_vest','exploration_jacket','advanced_expedition_coat','waterproof_coat'];
+ const historicos=M.filter(row=>!torso.includes(row.id));
+ assert.equal(historicos.length,524+extra.length);
+ assert.equal(none(M).length,0,ids(none(M)));
+ for(const id of extra)assert.ok(historicos.some(row=>row.id===id),id);
+ for(const [i,id] of torso.entries()){
+  assert.equal(M.filter(row=>row.id===id&&row.alcanzable==='sí'&&row.receta).length,1,id);
+  assert.ok(graph().nodes.find(n=>n.id==='item:'+id).sources.some(s=>s.req.includes('research:n_equip_'+(i+1))),id);
+ }
+});
 test('MEC-09B · 18. recetas sin ciclos',()=>{assert.equal(graph().cycles.length,0);});
 let W;const ws=()=>W||(W=A.workshop(A.game(),ctl));
 test('MEC-09B · 19. los 20 artefactos se fabrican, catalogan e instalan',()=>{const a=ws().filter(r=>r.tipo==='artefacto');assert.equal(a.length,20);assert.equal(none(a).length,0,ids(none(a)));});

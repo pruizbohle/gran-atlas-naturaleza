@@ -45,7 +45,7 @@ function graph(h){
  // Objetos: recetas y fuentes estructuradas
  const addSrc=(item,src,req=[])=>{const id='item:'+item;if(!nodes.has(id))N(id,'objeto',{name:g.ITEMS[item]?.name});nodes.get(id).sources.push({src,req});};
  for(const id of Object.keys(g.ITEMS))if(!nodes.has('item:'+id))N('item:'+id,'objeto',{name:g.ITEMS[id]?.name});
- for(const [id,r] of Object.entries(g.RECIPES))addSrc(id,'receta',[...Object.keys(r.requires||{}).map(m=>'item:'+m),...((r.minWorkshop||X6.COMPONENTS?.[id]?.minWorkshop)?['facility:workshop:'+(r.minWorkshop||X6.COMPONENTS[id].minWorkshop)]:[])]);
+ for(const [id,r] of Object.entries(g.RECIPES))addSrc(id,'receta',[...(r.node?['research:'+r.node]:[]),...Object.keys(r.requires||{}).map(m=>'item:'+m),...((r.minWorkshop||X6.COMPONENTS?.[id]?.minWorkshop)?['facility:workshop:'+(r.minWorkshop||X6.COMPONENTS[id].minWorkshop)]:[])]);
  for(const v of g.VOYAGES){N('voyage:'+v.id,'expedición',{name:v.name,requires:['research:astillero',...(v.mapItem?['item:'+v.mapItem]:[]),...(v.reqResearch?['research:'+v.reqResearch]:[]),...(v.routeReq?['research:rutas_'+v.routeReq]:[])].filter(r=>!r.startsWith('research:')||nodes.has(r)),resources:{money:v.cost,knowledge:v.knowledge||0,prestige:v.required||0}});
   for(const [it] of [...(g.V316_LOOT_BASE||[]),...(g.V316_LOOT_BY_ROUTE[v.id]||[])])addSrc(it,'expedición '+v.id,['voyage:'+v.id]);if(v.sample)addSrc(v.sample,'expedición '+v.id+' (muestra)',['voyage:'+v.id]);}
  for(const d of g.CARTOGRAPHY3400)for(const r of d.routes||[])addSrc(d.piece,'capa cartográfica '+r,['voyage:'+r,...(d.sourceResearch?['research:'+d.sourceResearch]:[])]);
