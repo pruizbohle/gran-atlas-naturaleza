@@ -2974,8 +2974,8 @@ function autoInterval(){
  return Math.min([5,3,2.5,1.5,1,.75,.5][state.upgrades.autoTier],state.bal02.interval??Infinity);
 }
 function manualEncounterBonus(){return 1 + state.upgrades.prism*0.12+(state.equipment.instrument==='field_telescope'?0.24:state.equipment.instrument==='binoculars'?0.12:0)}
-function knowledgeBonus(){return 1 + state.upgrades.journal*0.25+(state.equipment.hat==='scholar_hat'?0.20:state.equipment.hat==='field_hat'?0.10:0)+relictResearchBonus()+relictAchievementBonus()}
-function helperBonus(){return 1 + Math.min(0.45,state.helpers*0.03+state.upgrades.training*0.08)+(state.equipment.necklace==='amulet'?0.08:0)+(state.equipment.hat==='rain_hood'?0.05:0)}
+function knowledgeBonus(gear=state.equipment){return 1 + state.upgrades.journal*0.25+(gear.hat==='scholar_hat'?0.20:gear.hat==='field_hat'?0.10:0)+relictResearchBonus()+relictAchievementBonus()}
+function helperBonus(gear=state.equipment){return 1 + Math.min(0.45,state.helpers*0.03+state.upgrades.training*0.08)+(gear.necklace==='amulet'?0.08:0)+(gear.hat==='rain_hood'?0.05:0)}
 
 // Indicadores efectivos, calculados directamente de las mismas funciones que resuelven cada búsqueda.
 function pctBuff(value){return (value*100).toFixed(1).replace('.',',')+' %';}
@@ -3187,7 +3187,8 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
   ||(bucket[hour+':'+id]||0)<MAX_AUTOMATIC_SIGHTINGS_PER_SPECIES_PER_HOUR);
  const manual=source==='manual';
  let chanceBase=manual?0.50:0.38;
- chanceBase*=manual?manualEncounterBonus():helperBonus();
+ const gear=automatic?.segment?.gear;
+ chanceBase*=manual?manualEncounterBonus():helperBonus(gear);
  if(manual)chanceBase*=nightBonusB2();
  chanceBase=Math.min(0.96,chanceBase);
  if(!choices.length&&!manual){
@@ -3199,7 +3200,7 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
  const relicConditions=automatic?.segment??state;
  if(!choices.length||(!guaranteed&&Math.random()>chanceBase)){
   searchRelictInField(source,at,relicConditions);
-  const k=fieldKnowledge(manual,Math.round((manual?3:1.5)*knowledgeBonus()),null,at);
+  const k=fieldKnowledge(manual,Math.round((manual?3:1.5)*knowledgeBonus(gear)),null,at);
   state.knowledge+=k;
   // MEC-04: también una búsqueda sin avistamiento permite un hallazgo ambiental (una tirada).
   const ambientNoSighting=mec03AmbientFinds(ambientContextMEC04(source,automatic));
@@ -3218,7 +3219,7 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
  }
  // El conocimiento y los botines del Museo se generan UNA vez por búsqueda,
  // nunca una vez por individuo del censo (evita multiplicar objetos o variantes).
- const knowledgeGain=fieldKnowledge(manual,Math.round((manual?5:3)*knowledgeBonus()),selected,at);
+ const knowledgeGain=fieldKnowledge(manual,Math.round((manual?5:3)*knowledgeBonus(gear)),selected,at);
  state.knowledge+=knowledgeGain;
  const museumFinds=maybeMuseumFieldDiscovery(source,relicConditions);
  const entries=[];
@@ -6461,12 +6462,15 @@ function queueAutomaticSearches(now,elapsed){
  const {currentRegion,season,habitat,time}=state;
  const method=state.deepSurvey?.method;
  const end=first+interval*(attempts-1);
+ // Los lotes offline se procesan en varios fotogramas. Solo intervienen estas dos ranuras.
+ const {hat,necklace}=state.equipment;
  const tail=state.autoPending.at(-1);
- if(tail&&tail.end+interval===first&&tail.interval===interval&&tail.currentRegion===currentRegion&&
+ if(tail?.gear?.version===1&&tail.gear.hat===hat&&tail.gear.necklace===necklace&&
+    tail.end+interval===first&&tail.interval===interval&&tail.currentRegion===currentRegion&&
     tail.season===season&&tail.habitat===habitat&&tail.time===time&&tail.method===method&&end-tail.at<=43200000){
    tail.end=end;
  }else{
-   state.autoPending.push({at:first,end,interval,currentRegion,season,habitat,time,method});
+   state.autoPending.push({gear:{version:1,hat,necklace},at:first,end,interval,currentRegion,season,habitat,time,method});
  }
 }
 function processAutomaticSearches(clock){

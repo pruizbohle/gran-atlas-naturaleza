@@ -166,3 +166,17 @@ test('Migración · prenda antigua sin Sastrería, sin recobro ni cruce GM',()=>
  const r=H.play({...b.store});assert.equal(r.g.state.money,s.money);assert.equal(r.g.state.equipment.torso,'waterproof_coat');
  assert.ok(!r.g.state.purchases.n_equip_4);assert.equal(r.g.state.inventory.waterproof_coat,1);
 });
+test('Ayudantes · el equipo al acumular intentos se conserva entre fotogramas y tras importar',()=>{
+ const h=H.play(),g=h.g,s=g.state;
+ s.helpers=1;s.inventory.amulet=1;g.equipItem('amulet');
+ const dt=h.b.autoInterval()*1000;
+ g.queueAutomaticSearches(h.now-dt,dt);g.equipItem('amulet');
+ g.queueAutomaticSearches(h.now,dt);
+ assert.equal(s.autoPending.length,2);
+ const b=H.play();b.dice.v=.41; // 39,14 % sin colgante y 42,18 % con él.
+ b.window.AtlasSaveBridge.restoreGame(h.window.AtlasSaveBridge.getSaveData());
+ const t=b.g.state;
+ b.g.processAutomaticSearches();
+ assert.equal(t.autoPending.length,0);
+ assert.equal(Object.values(t.sightings).reduce((n,v)=>n+v,0),1);
+});
