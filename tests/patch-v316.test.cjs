@@ -19,7 +19,7 @@ function game(){
  const injected=SRC.replace(/\nrender\(\);\s*\}\)\(\);\s*$/,
   '\nwindow.__v316={SPECIES,REGIONS,ITEMS,RECIPES,V316_MATERIAL_STUDIES,V316_LOOT_BASE,V316_LOOT_BY_ROUTE,'+
    'V316_ORIGINS,rollLoot,canCraft,craftItem,canProcessMaterials,processMaterials,manualEncounterBonus,'+
-   'knowledgeBonus,museumRate,renderObjects,v316ItemUses,get state(){return state}};\n})();');
+   'knowledgeBonus,museumRate,renderObjects,inventoryAction3400,inventoryQuery3400,v316ItemUses,get state(){return state}};\n})();');
  assert.notEqual(injected,SRC,'No se encontró el punto de prueba');
  require('./helpers/runtime-data.cjs').preload(context,injected),vm.runInContext(injected,context,{filename:'app.js'});
  return context.window.__v316;
@@ -118,7 +118,17 @@ test('Inventario móvil ofrece cinco pestañas, origen, usos y estudio ×1/×5',
    assert.match(html,/data-action="process-materials"/);
    assert.match(html,/Estudiar ×1/);
    assert.match(html,/Estudiar ×5/);
-   assert.match(html,/Catalejo de precisión/);
+   // S5 añade cuatro recetas por orden alfabético. El catalejo cambia de página.
+   const {pages}=x.inventoryQuery3400(),catalogo=[html];
+   for(let page=1;page<pages;page++){
+    x.inventoryAction3400('inv-page',String(page));
+    catalogo.push(x.renderObjects());
+   }
+   assert.match(catalogo.join(''),/Catalejo de precisión/);
+   for(const id of ['field_telescope','naturalist_vest','exploration_jacket','advanced_expedition_coat','waterproof_coat']){
+    assert.ok(catalogo.some(row=>row.includes('data-id="'+id+'"')),id);
+   }
+   x.inventoryAction3400('inv-page','0');
   }
   /* MEC-09D: desde 3.40 cada vista es una cuadrícula paginada con ficha; el origen se muestra en la ficha
      («Todas las fuentes documentadas», 3.41) y los raros se agrupan en «Fósiles y raros» dentro de Coleccionables. */
