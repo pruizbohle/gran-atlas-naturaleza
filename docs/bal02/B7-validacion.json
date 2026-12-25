@@ -57,7 +57,13 @@
     "K": 20,
     "equipoTrasRecarga": "waterproof_coat"
    }
-  ]
+  ],
+  "release_verify_sin_otras_baterias": {
+   "tests": 302,
+   "pass": 301,
+   "fail": 1,
+   "skipped": 0
+  }
  },
  "integridad": {
   "parametros": 386,
@@ -200,6 +206,213 @@
     "bestiary": 460
    },
    "pasa"
-  ]
+  ],
+  "B7SinOtrasBaterias": {
+   "atlas": 530
+  },
+  "seriesPorPestana": {
+   "cp6": [
+    {
+     "atlas": 89,
+     "field": 20,
+     "journal": 169,
+     "research": 89,
+     "society": 84,
+     "bestiary": 263,
+     "expeditions": 83,
+     "objects": 112,
+     "museum": 90
+    },
+    {
+     "atlas": 85,
+     "field": 54,
+     "journal": 318,
+     "research": 87,
+     "society": 236,
+     "bestiary": 133,
+     "expeditions": 62,
+     "objects": 155,
+     "museum": 170
+    },
+    {
+     "atlas": 45,
+     "field": 27,
+     "journal": 139,
+     "research": 35,
+     "society": 41,
+     "bestiary": 43,
+     "expeditions": 41,
+     "objects": 101,
+     "museum": 64
+    },
+    {
+     "atlas": 112,
+     "field": 46,
+     "journal": 188,
+     "research": 83,
+     "society": 365,
+     "bestiary": 279,
+     "expeditions": 278,
+     "objects": 164,
+     "museum": 230
+    },
+    {
+     "atlas": 75,
+     "field": 59,
+     "journal": 172,
+     "research": 64,
+     "society": 78,
+     "bestiary": 64,
+     "expeditions": 126,
+     "objects": 195,
+     "museum": 129
+    },
+    {
+     "atlas": 82,
+     "field": 44,
+     "journal": 203,
+     "research": 88,
+     "society": 73,
+     "bestiary": 89,
+     "expeditions": 66,
+     "objects": 101,
+     "museum": 149
+    },
+    {
+     "atlas": 50,
+     "field": 59,
+     "journal": 200,
+     "research": 60,
+     "society": 64,
+     "bestiary": 67,
+     "expeditions": 124,
+     "objects": 174,
+     "museum": 144
+    },
+    {
+     "atlas": 64,
+     "field": 37,
+     "journal": 204,
+     "research": 58,
+     "society": 74,
+     "bestiary": 63,
+     "expeditions": 257,
+     "objects": 116,
+     "museum": 300
+    },
+    {
+     "atlas": 55,
+     "field": 41,
+     "journal": 167,
+     "research": 82,
+     "society": 80,
+     "bestiary": 59,
+     "expeditions": 67,
+     "objects": 333,
+     "museum": 189
+    }
+   ],
+   "B7": [
+    {
+     "atlas": 56,
+     "field": 40,
+     "journal": 231,
+     "research": 88,
+     "society": 119,
+     "bestiary": 81,
+     "expeditions": 350,
+     "objects": 151,
+     "museum": 107
+    },
+    {
+     "atlas": 51,
+     "field": 39,
+     "journal": 123,
+     "research": 36,
+     "society": 56,
+     "bestiary": 97,
+     "expeditions": 547,
+     "objects": 129,
+     "museum": 167
+    },
+    {
+     "atlas": 42,
+     "field": 37,
+     "journal": 148,
+     "research": 41,
+     "society": 62,
+     "bestiary": 82,
+     "expeditions": 79,
+     "objects": 135,
+     "museum": 412
+    },
+    {
+     "atlas": 76,
+     "field": 34,
+     "journal": 156,
+     "research": 58,
+     "society": 52,
+     "bestiary": 94,
+     "expeditions": 71,
+     "objects": 296,
+     "museum": 352
+    },
+    {
+     "atlas": 78,
+     "field": 71,
+     "journal": 197,
+     "research": 78,
+     "society": 93,
+     "bestiary": 167,
+     "expeditions": 67,
+     "objects": 105,
+     "museum": 164
+    },
+    {
+     "atlas": 52,
+     "field": 38,
+     "journal": 120,
+     "research": 60,
+     "society": 67,
+     "bestiary": 88,
+     "expeditions": 363,
+     "objects": 186,
+     "museum": 179
+    },
+    {
+     "atlas": 46,
+     "field": 109,
+     "journal": 228,
+     "research": 82,
+     "society": 51,
+     "bestiary": 81,
+     "expeditions": 54,
+     "objects": 93,
+     "museum": 120
+    },
+    {
+     "atlas": 114,
+     "field": 45,
+     "journal": 120,
+     "research": 50,
+     "society": 44,
+     "bestiary": 58,
+     "expeditions": 71,
+     "objects": 37,
+     "museum": 333
+    },
+    {
+     "atlas": 49,
+     "field": 18,
+     "journal": 120,
+     "research": 41,
+     "society": 74,
+     "bestiary": 81,
+     "expeditions": 58,
+     "objects": 77,
+     "museum": 412
+    }
+   ]
+  }
  }
 }
