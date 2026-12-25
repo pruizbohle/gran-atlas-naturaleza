@@ -131,6 +131,12 @@ for(const [key,classes] of [['masto',['Mammalia']],['ornito',['Aves']],['herpeto
  for(let i=1;i<=2;i++)P[key+'_'+i]=['Peso de especie rara',h=>+h.b.researchRarityWeight(classSample(h.b,classes)).toFixed(4)];
 for(const [id,mode] of Object.entries({d4_campanas:'mod_intermedia',d4_largo:'mod_largo',d4_gran:'mod_gran',n_logistica_1:'mod_extendida'}))P[id]=['Habilita campaña',h=>!h.x.AtlasB4.quote(mode,Object.keys(h.x.TABLE_B4[mode].obj)[0]).missing.includes(h.b.RESEARCH_NODES.find(n=>n.id===id).name)];
 for(const [i,key] of ['as','af',null,'sa','oc','po'].entries())if(key)P['n_cart_'+key]=['Tirada dirigida',h=>Object.keys(h.x.chartB4(null,1,()=>.36)).length];
+for(const [id,r] of Object.entries(play().g.RECIPES).filter(([,r])=>r.node)){
+ P[r.node]=['Habilita la fabricación de '+id,h=>{
+  for(const [key,n] of Object.entries(r.requires))h.g.state.inventory[key]=n;
+  return h.g.canCraft(id);
+ }];
+}
 function run(id){
  const h=play(),b=h.b,s=b.state,node=b.RESEARCH_NODES.find(n=>n.id===id);
  const result={id,name:node.name,branch:node.branch,stage:b.researchStageB2(node),money:node.money,knowledge:node.knowledge,

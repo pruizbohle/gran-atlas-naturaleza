@@ -178,6 +178,8 @@ test('AUD-02 prismáticos, catalejo y cuaderno cambian el resultado del motor en
   assert.equal(s.knowledge, 153);
   assert.equal(g.buyNode('prismaticos_2'), false);
   assert.equal(g.buyNode('prismaticos_1'), true);
+  assert.equal(g.buyNode('prismaticos_2'), false); // B2 exige visita continental.
+  s.regionsVisited[g.REGIONS.slice(1).find(r=>r.continent==='Europa').id]=true;
   assert.equal(g.buyNode('prismaticos_2'), true);
   assert.equal(g.buyNode('cuaderno_1'), true);
   g.equipItem('field_telescope');
@@ -197,11 +199,17 @@ test('AUD-02 contrataciones y capacitación respetan el tope y equipo activo cam
   const game = open({}, () => 0.58);
   const g = game.g;
   const s = g.state;
-  s.money = 1200;
-  s.knowledge = 650;
+  // B2 distribuye las diez plazas de ayudante y el intervalo final entre seis etapas.
+  s.money = s.knowledge = 10000;
+  require('./helpers/bal02-visit.cjs')(game);
   s.inventory.amulet = 1;
   s.inventory.rain_hood = 1;
-  for (let i = 0; i < 10; i++) assert.equal(g.buyNode('novato'), true);
+  for(let tier=0;tier<=4;tier++){
+    if(tier)s.purchases['n_auxiliar_'+(tier-1)]=1;
+    assert.equal(g.buyNode('novato'),true);
+    assert.equal(g.buyNode('novato'),true);
+    assert.equal(g.buyNode('novato'),false);
+  }
   assert.equal(g.buyNode('novato'), false);
   assert.equal(s.helpers, 10);
   assert.equal(g.buyNode('capacitacion_1'), true);
@@ -215,7 +223,10 @@ test('AUD-02 contrataciones y capacitación respetan el tope y equipo activo cam
   g.encounter('auto', noon);
   assert.equal(Object.keys(s.sightings).length, 1);
   assert.equal(g.buyNode('metodo_4'), false);
-  for (const tier of [1, 2, 3, 4]) assert.equal(g.buyNode('metodo_' + tier), true);
+  for (const tier of [1, 2, 3, 4, 5, 6]){
+    assert.equal(g.buyNode('metodo_' + tier), true);
+    assert.equal(g.autoInterval(),[5,3,2.5,1.5,1,.75,.5][tier]);
+  }
   assert.equal(g.autoInterval(), 0.5);
 });
 

@@ -2217,10 +2217,10 @@ const RESEARCH_NEW_B2=[["n_auxiliar_0","Ayudantes de la Sociedad","Permite contr
  ["n_prosp_3","Prospección dirigida","+1 tirada de material en prospecciones especializadas.","museologia",1140,855,["n_prosp_2"],null],
  ["n_taller_1","Aprovechamiento de recortes","Ahorra una unidad del material más abundante en recetas que combinan tres materiales de oficio (hoy, el Equipo de sondeo).","sociedad",345,260,["cuaderno_1"],null],
  ["n_registro","Registro científico final","Concede 2 puntos de prestigio, una sola vez.","sociedad",1625,1220,["exploracion_abisal_1"],null],
- ["n_equip_1","Sastrería · Chaleco de campo","Sastrería: Chaleco de campo.","sociedad",345,260,["n_taller_1"],"B7"],
- ["n_equip_2","Sastrería · Chaqueta de expedición","Sastrería: Chaqueta de expedición.","sociedad",390,290,["n_equip_1"],"B7"],
- ["n_equip_3","Sastrería · Casaca de investigador","Sastrería: Casaca de investigador.","sociedad",435,325,["n_equip_2"],"B7"],
- ["n_equip_4","Sastrería · Abrigo de explorador","Sastrería: Abrigo de explorador.","sociedad",1040,780,["n_equip_3"],"B7"]];
+ ["n_equip_1","Sastrería · Chaleco de campo","Desbloquea Chaleco de campo · Hallazgo ambiental manual +1 pp y alimentación manual +2 pp hasta 10 registros. Pluma de garza en Campo o expediciones.","sociedad",345,260,["n_taller_1"],null],
+ ["n_equip_2","Sastrería · Chaqueta de expedición","Desbloquea Chaqueta de expedición · −10 % de la tarifa base en libras desde Campaña extendida.","sociedad",390,290,["n_equip_1"],null],
+ ["n_equip_3","Sastrería · Casaca de investigador","Desbloquea Casaca de investigador · Evidencia +10 pp en Estudio local y Gran expedición.","sociedad",435,325,["n_equip_2"],null],
+ ["n_equip_4","Sastrería · Abrigo de explorador","Desbloquea Abrigo de explorador · −5 % en libras de excavación especializada.","sociedad",1040,780,["n_equip_3"],null]];
 const VOYAGE_BONUS_B2=Object.freeze({alps:['n_herbario_1','pressed_flower'],pacific_survey:['n_isla_1','parchment_scrap'],indian_ocean_survey:['n_ocean_1','brass_shard']});
 function voyageBonusB2(type){
  const bonus=VOYAGE_BONUS_B2[type];
@@ -2339,7 +2339,7 @@ function publishedMonographA04(id){
 const BAL02=Object.freeze({
  schema:1,
  flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:true,
-  expeditions:true,trade:true,paleo:true,gear:false,museum:false}),
+  expeditions:true,trade:true,paleo:true,gear:true,museum:false}),
  grantMs:900000,
  animalMs:60000,
  points:Object.freeze({map:2,visit:2,collection:2,relict:1,legendary:1}),
@@ -2996,6 +2996,13 @@ function fieldBuffSummaryMarkup(cap=automaticSearchCapacity()){
 }
 function sight(id){return state.sightings[id]||0}
 function stage(id){return state.stages[id]||0}
+function feedChanceB7(manual,count){
+ const base=manual&&state.purchases.n_conducta_1?.15:.12;
+ return manual&&count<10&&state.equipment.torso==='naturalist_vest'?Math.min(.20,base+.02):base;
+}
+function ambientChanceB7(manual,base){
+ return manual&&state.equipment.torso==='naturalist_vest'?Math.min(.08,base+.01):base;
+}
 function feed(id){return state.feedObs[id]||0}
 function specials(id){return state.specialSeen[id]||0}
 function dimorphismProgress(id){
@@ -3234,7 +3241,7 @@ function encounter(source='manual', at=Date.now(), guaranteed=false, automatic=n
   regionalRecordMEC06(relicConditions.currentRegion??state.currentRegion,chosen,at);
   if(first){earnMoney(15,'descubrimientos');pushLog(`Descubrimiento de ${visibleName(chosen)}: la Sociedad entrega £15.`);}
   const note=[];
-  if(Math.random()<(source==='manual'&&state.purchases.n_conducta_1?0.15:0.12)){state.feedObs[chosen]=feed(chosen)+1;note.push('comiendo');}
+  if(Math.random()<feedChanceB7(source==='manual',feed(chosen))){state.feedObs[chosen]=feed(chosen)+1;note.push('comiendo');}
   // MEC-07: récords naturales y conductas (una evaluación por hito elegible y especie observada).
   note.push(...naturalRecordsMEC07(chosen,{source,at,manual,automatic,relic:relicConditions}));
   const sexObservation=recordSexObservation(chosen,manual);
@@ -4223,8 +4230,12 @@ const PALEO_ORIENT_B6=Object.freeze(Object.fromEntries([
  ['componentes','Hallazgo preparado',['n_montaje_na'],1.3,1.3,.7,.9,.9,.9,1,3,'Triple probabilidad de la pieza suelta del sitio; menos fragmentos.']
 ].map(([id,name,req,cost,dur,frag,tooth,track,claw,skull,part,note])=>[id,Object.freeze({id,name,req:Object.freeze(req),cost,dur,frag,tooth,track,claw,skull,part,note})])));
 function paleoPreNAB6(){return BAL02.flags.paleo&&visitStageB2()<PALEO_STAGE_B6;}
-// Gancho único de precio en libras o conocimiento de una excavación. B7 aplicará aquí su descuento (hoy 0 %).
-function excavationPriceB6(amount){return Math.round(amount);}
+// S5 descuenta sobre la tarifa entera de B6, únicamente en libras.
+function discountedB7(base,rate){return Math.ceil(base*(1-Math.min(.30,rate))-1e-8);}
+function excavationPriceB6(amount,currency='money'){
+ const base=Math.round(amount);
+ return currency==='money'&&state.equipment.torso==='waterproof_coat'?discountedB7(base,.05):base;
+}
 function digModeB6(mode){return globalThis.AtlasCampMEC02?.DIG_MODES?.[mode]||(mode==='normal'?{label:'Normal',minLevel:1,costFactor:1,durationFactor:1}:null);}
 function orientationMissingB6(id){return (PALEO_ORIENT_B6[id]?.req||[]).filter(r=>!state.purchases?.[r]);}
 // Cálculo único: lo usan la ficha, la validación, el cobro y la liquidación (instantánea en la reserva).
@@ -4233,7 +4244,7 @@ function excavationQuoteB6(siteId,orientation='estandar',mode='normal'){
  if(!site||!o||!m)return null;
  const profile=BAL02.flags.paleo?PALEO_SITES_B6[siteId]:null,base=profile||site,prep=state.upgrades.specimenPrep;
  return {site:siteId,orientation,mode,
-  money:excavationPriceB6(site.money*m.costFactor*o.cost),knowledge:excavationPriceB6(site.knowledge*m.costFactor*o.cost),
+  money:excavationPriceB6(site.money*m.costFactor*o.cost),knowledge:excavationPriceB6(site.knowledge*m.costFactor*o.cost,'knowledge'),
   seconds:Math.round(site.seconds*m.durationFactor*o.dur),
   odds:{fragments:[...site.fragments],plus:state.upgrades.excavationTier?1:0,frag:o.frag,
    tooth:Math.min(1,base.tooth*o.tooth),track:Math.min(1,(base.track+(prep?.10:0))*o.track),
@@ -5121,7 +5132,7 @@ function oddsTextB6(o){
 }
 function museumSite3270(p){
  const o=museumUI3270.orientation,q=excavationQuoteB6(p.id,o),missing=excavationMissingB6(p.id,o),profile=PALEO_SITES_B6[p.id],region=REGIONS.find(r=>r.id===p.region);
- return {name:p.name,region:(region?.name||'Región no registrada')+(region?.continent?' · '+region.continent:''),period:profile?.period||'',speciality:profile?.speciality||'',
+ return {name:p.name,region:(region?.name||'Región no registrada')+(region?.continent?' · '+region.continent:''),period:profile?.period||'',speciality:(profile?.speciality||'')+(state.equipment.torso==='waterproof_coat'?' · Abrigo −5 % en libras incluido':''),
   minutes:Math.round(q.seconds/6)/10,money:q.money,knowledge:q.knowledge,reward:oddsTextB6(q.odds),missing:missing.join(' · '),
   actions:[{action:'start-excavation',token:museumToken3270('site',p.id),label:missing.length?'Requisitos pendientes':'Iniciar excavación',enabled:canStartExcavation(p.id,{orientation:o})}]};
 }
@@ -5313,7 +5324,13 @@ const ITEMS={
  fossil_horn:{name:'Cuerno fósil',emoji:'🦴',slot:null,bonus:'Pieza ensamblada de fragmentos y dientes; Triceratops y Carnotauro',kind:'fossil'},
  hard_bone:{name:'Hueso duro',emoji:'🪨',slot:null,bonus:'Material fósil denso; Anquilosaurio y Paquicefalosaurio',kind:'fossil'}
 };
-if(globalThis.AtlasInventoryF)Object.assign(ITEMS,globalThis.AtlasInventoryF.garments);
+// S5. Los identificadores de las láminas UX-01F y del guardado no cambian.
+const tailoringB7={
+ naturalist_vest:['n_equip_1','Hallazgo ambiental manual +1 pp · Alimentación manual +2 pp hasta 10 registros',{pressed_flower:4,parchment_scrap:3,river_pebble:2,heron_feather:1}],
+ exploration_jacket:['n_equip_2','−10 % de la tarifa base en libras desde Campaña extendida. Máximo conjunto 30 %',{carved_wood:3,parchment_scrap:3,animal_trace:3,engranaje:1}],
+ advanced_expedition_coat:['n_equip_3','+10 pp de evidencia en Estudio local y Gran expedición. Hasta 20 por especie',{carta_estelar:1,espejo:1,old_ink:1,parchment_scrap:3,pressed_flower:2}],
+ waterproof_coat:['n_equip_4','−5 % en libras de excavación especializada. Sin cambio de duración ni hallazgos',{carved_wood:3,parchment_scrap:3,animal_trace:3,fossil_fragment:6,engranaje:1,polished_lens:1}]
+};
 const SPECIES_DROPS={
  lobo_gris:'wolf_tooth',
  buho_real:'owl_feather',
@@ -5346,6 +5363,33 @@ const RECIPES={
  museum_medallion:{requires:{amulet:1,fossil_amber:1,river_pearl:1,brass_shard:1}},
  oceanic_quadrant:{requires:{brass_shard:3,polished_lens:2,map_fragment:2,parchment_scrap:1}}
 };
+if(BAL02.flags.gear&&globalThis.AtlasMEC06){
+ const garments={};
+ for(const [id,[node,bonus,requires]] of Object.entries(tailoringB7)){
+  const name=RESEARCH_NODES.find(n=>n.id===node).name.split(' · ')[1];
+  ITEMS[id]=garments[id]=Object.freeze({name,kind:'equip',slot:'torso',bonus});
+  RECIPES[id]={requires,node};
+ }
+ if(globalThis.AtlasInventoryF)globalThis.AtlasInventoryF.garments=Object.freeze(garments);
+}
+// El texto histórico de ITEMS queda disponible para lectores de catálogos antiguos.
+function gearTextB7(id){
+ return ({
+  field_hat:'+0,10 al factor de conocimiento de Campo manual y automático',
+  scholar_hat:'+0,20 al factor de conocimiento de Campo manual y automático',
+  rain_hood:'+0,05 al factor de encuentro automático con ayudantes',
+  amulet:'+0,08 al factor de encuentro automático con ayudantes',
+  amber_charm:'+5 % de subvención base antes de los rendimientos decrecientes',
+  shell_necklace:'+5 % al premio clásico y al retorno de campañas científicas',
+  feather_cap:'+6 pp de botín en expediciones clásicas',
+  sturdy_pack:'+3 pp de botín en expediciones clásicas',
+  brass_compass:'+4 % de notas en expediciones clásicas, redondeado'
+ })[id]||ITEMS[id].bonus;
+}
+function tailoringBlockB7(id){
+ const node=RECIPES[id]?.node;
+ return node&&!state.purchases[node]?RESEARCH_NODES.find(n=>n.id===node).name:'';
+}
 // Beta 3.16: botín por tipo de viaje. No aparecen herramientas terminadas al azar.
 const V316_LOOT_BASE=[
  ['map_fragment',8],['parchment_scrap',7],['pressed_flower',7],
@@ -5363,9 +5407,11 @@ const V316_LOOT_BY_ROUTE={
  namib_survey:[['africa_map_piece',22],['fossil_fragment',7],['brass_shard',5]],
  atlantic_survey:[['north_america_map_piece',28],['map_fragment',7],['polished_lens',4]]
 };
-function rollLoot(voyage=null,random=Math.random){
- const chance=0.35 + ((state.equipment.hat==='feather_cap')?0.06:0)
-    + ((state.equipment.instrument==='sturdy_pack')?0.03:0);
+function lootChanceB7(){
+ return .35+(state.equipment.hat==='feather_cap'?.06:0)+(state.equipment.instrument==='sturdy_pack'?.03:0);
+}
+function rollLoot(voyage=null,random=Math.random,job=null){
+ const chance=job?.b4?.gear?.loot??lootChanceB7();
  if(random()>=chance)return null;
  const route=typeof voyage==='string'?voyage:voyage?.id||'';
  const weighted=V316_LOOT_BASE.concat(V316_LOOT_BY_ROUTE[route]||[]);
@@ -5511,7 +5557,7 @@ function maybeSpeciesDrop(id, manual){
 }
 function availableVoyages(){return VOYAGES.filter(v=>(!v.routeReq||(state.upgrades.routeTier||0)>=v.routeReq) && (!v.mapItem || (state.inventory?.[v.mapItem]>0)) && (!v.reqResearch || !!state.purchases[v.reqResearch]))}
 function canCraft(id){
-  const recipe=RECIPES[id]; if(!recipe) return false;
+  const recipe=RECIPES[id]; if(!recipe||tailoringBlockB7(id))return false;
   return Object.entries(recipe.requires).every(([rid,qty])=>(state.inventory[rid]||0)>=qty);
 }
 function craftItem(id){
@@ -5532,7 +5578,7 @@ function craftItem(id){
   pushLog('Fabricado: '+item.name);
   render();
 }
-function equipItem(id){const item=ITEMS[id];if(!item||!item.slot||!(state.inventory[id]||0))return;state.equipment[item.slot]=state.equipment[item.slot]===id?null:id;pushLog('Equipo actualizado: '+item.name);render();}
+function equipItem(id){const item=ITEMS[id];if(!item?.slot||!(state.inventory[id]>0))return;state.equipment[item.slot]=state.equipment[item.slot]===id?null:id;pushLog('Equipo actualizado: '+item.name);render();}
 // v2.3: cuatro subpestañas internas; el Inventario mantiene su botón principal.
 // Presentation only: no inventory or equipment mutations.
 function renderItemArt(id){
@@ -5679,8 +5725,8 @@ function sail(voyageId){
  pushLog('Zarpó una expedición: '+v.name);render();
 }
 // Efectos cuantificables del equipo, reutilizados por interfaz y cálculo de recompensas.
-function voyageMoneyReward(v){return Math.round(v.prize*(1+(state.equipment.necklace==='shell_necklace'?0.05:0)));}
-function voyageKnowledgeReward(v){return v.notes+(state.equipment.instrument==='brass_compass'?Math.round(v.notes*0.04):0);}
+function voyageMoneyReward(v,job){return job?.b4?.gear?.prize??Math.round(v.prize*(1+(state.equipment.necklace==='shell_necklace'?0.05:0)));}
+function voyageKnowledgeReward(v,job){return job?.b4?.gear?.notes??v.notes+(state.equipment.instrument==='brass_compass'?Math.round(v.notes*0.04):0);}
 function resolveVoyageReward(job/* E-3280 BEGIN receipt-time */,resolvedAt=Date.now()/* E-3280 END receipt-time */,random=Math.random){
   const v=VOYAGES.find(x=>x.id===job.type);
   const jobId=scientificVoyageId(job.id);
@@ -5688,13 +5734,13 @@ function resolveVoyageReward(job/* E-3280 BEGIN receipt-time */,resolvedAt=Date.
  // E-3280 BEGIN receipt-before
   const inventoryBefore={...state.inventory};
  // E-3280 END receipt-before
-  let notes=voyageKnowledgeReward(v);
-  const prize=voyageMoneyReward(v);
+  let notes=voyageKnowledgeReward(v,job);
+  const prize=voyageMoneyReward(v,job);
   earnMoney(prize,'expediciones');state.knowledge+=notes;
   // Hallazgo seguro solo en reconocimientos dirigidos; las misiones antiguas no cambian.
   const preNA=paleoPreNAB6();
   if(v.sample && ITEMS[v.sample]&&allowedLootB4(job,v.sample)&&(!preNA||v.sample!=='fossil_fragment'||random()<.04)){addInventory(v.sample,1);pushLog('Muestra recogida: '+ITEMS[v.sample].name+'.');}
-  const loot=rollLoot(v,random);
+  const loot=rollLoot(v,random,job);
   if(loot&&allowedLootB4(job,loot)){addInventory(loot,1); pushLog('Hallazgo: '+ITEMS[loot].name);}
   // Prospección opcional, adicional al botín original. No altera premios de rutas.
   const paleontology=random();
@@ -5831,7 +5877,7 @@ function voyageRoute3280(v){
 }
 function voyageJob3280(job,now=Date.now()){
  const v=VOYAGES.find(v=>v.id===job?.type),valid=Number.isFinite(job?.endAt),start=job?.startedAt,hasStart=valid&&Number.isFinite(start)&&start>0&&start<job.endAt;
- return {id:job?.id,endAt:job?.endAt,name:v?.name||'Ruta histórica no registrada',valid,ready:valid&&now>=job.endAt,remaining:developmentTime3280(job?.endAt,now),date:developmentDate3280(job?.endAt),progress:hasStart?Math.max(0,Math.min(1,(now-start)/(job.endAt-start))):null,reward:v?{money:voyageMoneyReward(v),knowledge:voyageKnowledgeReward(v)}:null};
+ return {id:job?.id,endAt:job?.endAt,name:v?.name||'Ruta histórica no registrada',valid,ready:valid&&now>=job.endAt,remaining:developmentTime3280(job?.endAt,now),date:developmentDate3280(job?.endAt),progress:hasStart?Math.max(0,Math.min(1,(now-start)/(job.endAt-start))):null,reservedGear:!!job?.b4?.gear,reward:v?{money:voyageMoneyReward(v,job),knowledge:voyageKnowledgeReward(v,job)}:null};
 }
 function voyageHistory3280(){return (Array.isArray(state.voyageHistory)?state.voyageHistory:[]).slice(-12).filter(h=>h&&VOYAGES.some(v=>v.id===h.type)&&Number.isFinite(h.at)&&Number.isFinite(h.money)&&Number.isFinite(h.knowledge));}
 function voyageReceipt3280(index,illustrated=false){
@@ -5845,7 +5891,7 @@ function voyageReceipt3280(index,illustrated=false){
 function voyagePossibilities3280(id){
  const v=VOYAGES.find(v=>v.id===id);if(!v)return null;
  const ids=[...new Set(V316_LOOT_BASE.concat(V316_LOOT_BY_ROUTE[v.id]||[]).map(([id])=>id).concat(['fossil_skull','fossil_tooth','brass_shard','old_ink','carved_wood','fossil_amber'],state.upgrades.paleoTier?['fossil_fragment']:[]))];
- const gear=['brass_compass','shell_necklace','sturdy_pack','feather_cap'].filter(id=>state.equipment[ITEMS[id].slot]===id).map(id=>({name:ITEMS[id].name,effect:ITEMS[id].bonus}));
+ const gear=['brass_compass','shell_necklace','sturdy_pack','feather_cap'].filter(id=>state.equipment[ITEMS[id].slot]===id).map(id=>({name:ITEMS[id].name,effect:gearTextB7(id)}));
  const paleo=researchIndex3280.get('paleontologia_'+Math.min(3,Math.max(0,state.upgrades.paleoTier||0)));
  return {items:ids.filter(id=>!id.endsWith("_map_piece")).map(id=>developmentItem3280(id)),gear,paleo:paleo?.desc||'Sin prospección paleontológica adicional. Se conservan los hallazgos fósiles originales.',hull:state.upgrades.voyageTime===1?'Sin reducción de tiempo de casco.':'Duraciones calculadas con Casco aligerado: '+voyageDuration(v.seconds)+' s.'};
 }
@@ -9266,7 +9312,7 @@ if(globalThis.AtlasMuseumCuration3380){
    const rolls=!ok?0:Number.isFinite(job?.mec?.extraLootRolls)?job.mec.extraLootRolls:(C.VOYAGE_MODALITIES[job?.modality]?.extraLootRolls||0);
    if(rolls){
     const v=VOYAGES.find(x=>x.id===job.type),got={};
-    for(let i=0;i<rolls;i++){const loot=rollLoot(v,rest[1]);if(loot&&allowedLootB4(job,loot)){addInventory(loot,1);got[loot]=(got[loot]||0)+1;pushLog('Expedición ampliada · hallazgo adicional: '+ITEMS[loot].name+'.');}}
+    for(let i=0;i<rolls;i++){const loot=rollLoot(v,rest[1],job);if(loot&&allowedLootB4(job,loot)){addInventory(loot,1);got[loot]=(got[loot]||0)+1;pushLog('Expedición ampliada · hallazgo adicional: '+ITEMS[loot].name+'.');}}
     receiptAdd602('voyageHistory',job,{extra:got});
    }
    return ok;
@@ -9323,7 +9369,7 @@ if(globalThis.AtlasMuseumCuration3380){
   const craftTreePlan602=id=>{
    const stock={...state.inventory},steps=[];
    const make=(x,depth)=>{
-    if(depth>8||!RECIPES[x]||!ITEMS[x])return false;
+    if(depth>8||!RECIPES[x]||!ITEMS[x]||tailoringBlockB7(x))return false;
     if(Math.max(1,Math.floor(Number(RECIPES[x].minWorkshop)||1))>C.level(state,'workshop'))return false;
     for(const [mat,q] of Object.entries(RECIPES[x].requires)){
      if(x==='world_map')continue;
@@ -9700,10 +9746,10 @@ if(globalThis.AtlasMuseumCuration3380){
   mec03AmbientFinds=function(ctx){
    // MEC-04: contexto explícito {manual, regionId, habitats}; un booleano conserva el uso anterior.
    const c=typeof ctx==='boolean'||ctx==null?{manual:!!ctx}:ctx;
-   const region=c.regionId?regionById(c.regionId):currentRegion(),out=[],pool=E.ambient(region,c.habitats),base=X.RATES.ambiental[c.manual?'manual':'auto'];
+   const region=c.regionId?regionById(c.regionId):currentRegion(),out=[],pool=E.ambient(region,c.habitats),original=X.RATES.ambiental[c.manual?'manual':'auto'],base=ambientChanceB7(c.manual,original);
    // MEC-05: una sola tirada. Por debajo de la tasa base, pieza del pozo completo (como antes);
    // en las bandas adicionales del Museo (base × bonificación vigente), pieza del gabinete.
-   const bands=museumMEC05?museumMEC05.ambientBands(pool,base):[];
+   const bands=museumMEC05?museumMEC05.ambientBands(pool,original):[];
    if(!bands.length){for(const got of E.roll(pool,{rolls:1,chance:base}))if(grant(got,1,'campo','campo:ambiental',region?.id))out.push(got);return out;}
    let r=Math.random(),got=null;
    if(r<base)got=E.roll(pool,{rolls:1,chance:1})[0]||null;
@@ -9727,10 +9773,10 @@ if(globalThis.AtlasMuseumCuration3380){
    for(const id of E.roll(pool,rest[1]?{...rate,random:rest[1]}:rate))if(grant(id,1,'expediciones','expedicion:'+modality,job.id))got[id]=(got[id]||0)+1;
    // MEC-06: el extra del Museo se calcula sobre el conocimiento BASE de la ruta (v.notes), fijado al
    // zarpar; equipar después la brújula no lo cambia. La brújula conserva su regla histórica
-   // (+4 % si está equipada al liquidar; voyageKnowledgeReward). El recibo muestra total y desglose.
+   // (+4 % al reservar, o al liquidar en salidas anteriores a B7). El recibo muestra total y desglose.
    const kpct=museumMEC05?museumMEC05.value(snap,'conocimiento:expediciones'):0,vk=VOYAGES.find(x=>x.id===job.type);
    if(vk){
-    const base=vk.notes,equip=voyageKnowledgeReward(vk)-base,extraK=kpct>0?Math.round(base*kpct):0;
+    const base=vk.notes,equip=voyageKnowledgeReward(vk,job)-base,extraK=kpct>0?Math.round(base*kpct):0;
     if(extraK>0)state.knowledge+=extraK;
     receipt('voyageHistory',job,{fields:{...(extraK>0?{museumKnowledge:extraK}:{}),knowledgeTotal:base+equip+extraK,knowledgeBreakdown:{base,equipamiento:equip,museo:extraK,instrumentos:0}}});
    }
@@ -11442,6 +11488,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  const pieceConfig=id=>globalThis.AtlasMEC03Catalog?.pieces[id];
  const category=id=>F.category(id,ITEMS[id]);
  const pieceStatus=(id)=>globalThis.AtlasBeta560Actions?.detailModel?.(id);
+ const kitItems=()=>Object.fromEntries(Object.entries(ITEMS).filter(([,it])=>it.slot).map(([id,it])=>[id,{...it,bonus:gearTextB7(id)}]));
  const art=(id,size)=>F.garments[id]?F.garmentArt(id):globalThis.AtlasObjectArt?.image(id,size)||renderItemArt(id);
  const title=id=>ITEMS[id]?.name||MUSEUM_COLLECTIONS.find(x=>x.id===id)?.name||id;
  const configIds=()=>Object.keys(globalThis.AtlasMEC06?.ARTIFACTS||{});
@@ -11503,7 +11550,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
    return `<button class="ux02-library-card" type="button" data-action="inv-f-recipe" data-id="${escape(id)}" aria-haspopup="dialog"><span class="ux02-library-art">${art(id,64)}</span><strong>${escape(title(id))}</strong><small class="ux02-status ${info.style}">${info.label}</small></button>`;
   }).join('');
   return `<section class="workshop-f" data-workshop-section="${section}"><div class="inventory-subtabs" role="tablist" aria-label="Operaciones del Taller">${nav}</div>
-  ${library?`<section class="ux01b-workshop" aria-label="Fabricación"><div class="ux02-library">${library}</div><p class="small">Prendas de torso · recetas y efectos pendientes de BAL-01.</p></section>`:''}
+  ${library?`<section class="ux01b-workshop" aria-label="Fabricación"><div class="ux02-library">${library}</div><p class="small">Las prendas de torso se desbloquean con las investigaciones de Sastrería.</p></section>`:''}
   <div data-workshop-operations></div>
   ${section==='studies'?inventoryStudies3400():''}
   ${section==='instruments'?'<button type="button" class="ux3410-link" data-action="ux-open" data-id="museum-room|artifacts">Consultar artefactos en el Museo</button><button type="button" class="ux3410-link" data-action="inv-f-demos">Consultar demostraciones en el Museo</button>':''}</section>`;
@@ -11513,8 +11560,22 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const required=Math.max(1,Number(RECIPES[id].minWorkshop)||1);
   const done=id==='world_map'&&state.craftedItems[id];
   const ready=canCraft(id);
+  const block=tailoringBlockB7(id)||campBlockB3('workshop');
+  if(block)return {required,ready:false,label:esc(block),style:'locked'};
   return {required,ready,label:ready?'Fabricable':done?'Ensamblado':level<required?'Requisitos pendientes':'Faltan materiales',
    style:ready?'ready':done?'done':level<required?'locked':'materials'};
+ }
+ function gearRequirementsB7(id){
+  const node=RECIPES[id]?.node;
+  if(!node)return '';
+  const n=RESEARCH_NODES.find(x=>x.id===node);
+  const source=id==='naturalist_vest'?' Pluma de garza en avistamientos de garza real con Gabinete de especímenes o como botín de expedición.':'';
+  return '<p class="small">'+esc(n.name)+' · '+esc(BAL02_STAGES[researchStageB2(n)])+' · '+(state.purchases[node]?'Investigada':'Por investigar')+source+'</p>';
+ }
+ function pieceRecipeB7(id){
+  const r=RECIPES[id];if(!r)return '';
+  const inputs=Object.entries(r.requires).map(([k,n])=>esc(ITEMS[k].name)+' '+(state.inventory[k]||0)+'/'+n);
+  return '<details><summary>Fabricación · Taller '+(r.minWorkshop||1)+'</summary>'+gearRequirementsB7(id)+'<p>En bolsa / necesario · '+inputs.join(' · ')+'</p><p>Rareza sin clasificar</p></details>';
  }
  function workshopRecipeDetail02(id,quantity){
   const recipe=RECIPES[id],info=workshopRecipeState02(id),camp=globalThis.AtlasCampMEC02;
@@ -11530,6 +11591,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const cost=recipe.preserveInputs?'Se conservan los documentos.':'Se consumen los ingredientes indicados.';
   return `<section class="inv340-recipe"><div class="ux02-recipe-hero">${art(id,96)}<div><strong class="ux02-status ${info.style}">${info.label}</strong><p>Taller nivel ${info.required} · Sin coste de libras o conocimiento.</p><p>${cost}</p></div></div>
    <label>Cantidad <select data-ux02-craft-quantity>${amounts.map(value=>`<option value="${value}" ${value===qty?'selected':''}>×${value}</option>`).join('')}</select></label>
+   ${ITEMS[id].slot?'<p class="small">'+esc(F.slots[ITEMS[id].slot])+' · '+esc(gearTextB7(id))+'</p>'+gearRequirementsB7(id):''}
    <h3>Ingredientes</h3>${inventoryMaterials3400(ingredients)}
    ${recipeRisk3400(id)?'<p class="inv340-warning">Utiliza materiales reservados. Se pedirá confirmación.</p>':''}
    <button type="button" class="btn" data-action="${qty===1?'inv-craft':'mec02-craft'}" data-id="${id}|${qty===1?sequence:qty}" ${canBatch?'':'disabled'}>Fabricar ×${qty}</button>
@@ -11572,7 +11634,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
  }
  renderObjects=function(){
   if(campBridgeMEC02?.facility()==='workshop')return workshopView();
-  return F.section({...ui,view:currentView()},F.equipment?F.equipment(ITEMS,state,art):'<p>Equipo del naturalista</p>');
+  return F.section({...ui,view:currentView()},F.equipment?F.equipment(kitItems(),state,art):'<p>Equipo del naturalista</p>');
  };
  function updateGrid(surface,force=false){
   const grid=surface?.querySelector('.bag-grid');
@@ -11612,7 +11674,7 @@ if(globalThis.AtlasInventoryF&&typeof document.createElement==='function'){
   const model=id?detailModel(id):null;
   const dialog=document.createElement('dialog');
   dialog.className='bag-dialog';dialog.setAttribute('aria-labelledby','bag-dialog-title');
-  dialog.innerHTML='<button type="button" class="bag-close" aria-label="Cerrar ficha" autofocus>×</button><div class="bag-dialog-content">'+(piece?F.pieceDialog(piece,ITEMS,state,art):slot?F.slotDialog(slot,ITEMS,state,art):F.detail(model))+'</div>';
+  dialog.innerHTML='<button type="button" class="bag-close" aria-label="Cerrar ficha" autofocus>×</button><div class="bag-dialog-content">'+(piece?F.pieceDialog(piece,kitItems(),state,art,pieceRecipeB7(piece)):slot?F.slotDialog(slot,ITEMS,state,art):F.detail(model))+'</div>';
   const previous=document.activeElement;
   dialog.querySelector('.bag-close').addEventListener('click',()=>closeDialog(dialog));
   dialog.addEventListener('cancel',e=>{e.preventDefault();closeDialog(dialog);});
@@ -12209,8 +12271,11 @@ function creditChartB4(parts){
 function campaignB4(mode,target,region=state.currentRegion){
  const m=TABLE_B4[mode],o=m?.obj?.[target],r=REGIONS.find(x=>x.id===region);
  if(!o||!r)return null;
- const price=m.orden<4?(state.purchases.n_logistica_1?.9:1):(state.purchases.n_exp_oc?.8:1);
- const cost={money:Math.ceil(m.costeL*price),knowledge:m.costeK,items:{...m.mats}};
+ const research=m.orden<4?(state.purchases.n_logistica_1?.10:0):(state.purchases.n_exp_oc?.20:0);
+ const jacket=m.orden>=3&&state.equipment.torso==='exploration_jacket'?.10:0;
+ const evidenceChance=TABLE_B4['Recompensas L3'].evidencia+([2,6].includes(m.orden)&&state.equipment.torso==='advanced_expedition_coat'?.10:0);
+ const gear={version:1,slots:{...state.equipment},research,jacket,evidenceChance};
+ const cost={money:discountedB7(m.costeL,research+jacket),knowledge:m.costeK,items:{...m.mats}};
  const missing=[],map=CARTOGRAPHY3400[nextB4()]?.piece;
  if(!state.upgrades.shipyard)missing.push('Astillero básico');
  if(Date.now()<state.lastTick)missing.push('Restablecer la hora del dispositivo');
@@ -12224,7 +12289,7 @@ function campaignB4(mode,target,region=state.currentRegion){
  if(state.knowledge<cost.knowledge)missing.push('Conocimiento');
  for(const [id,n] of Object.entries(cost.items))if(!(state.inventory[id]>=n))missing.push(ITEMS[id].name);
  if(!spaceB4('shipyard'))missing.push('Sin plazas');
- return {mode,target,region,map,cost,missing,duration:m.dur[2]*1000,label:m.nombre+' · '+o.nombre+' · '+r.name,
+ return {mode,target,region,map,cost,gear,missing,duration:m.dur[2]*1000,label:m.nombre+' · '+o.nombre+' · '+r.name,
  money:Math.round(m.ret*(state.equipment.necklace==='shell_necklace'?1.05:1)),knowledge:m.k};
 }
 function planB4(q){
@@ -12242,8 +12307,8 @@ function planB4(q){
   const item=pool[Math.floor(Math.random()*pool.length)];
   if(Math.random()<t.rareza[item.rarity])q.collectible=item.id;
  }
- const species=r.species.find(k=>state.published[k]&&(bookB4().evidence[k]||0)<t.tope)||r.species.find(k=>state.discovered[k]);
- if(species&&Math.random()<t.evidencia)q.evidence={species,n:Math.min(10,m.rolls)};
+ const species=r.species.find(k=>state.published[k]&&(bookB4().evidence[k]||0)<t.tope)||r.species.find(k=>state.discovered[k]&&(bookB4().evidence[k]||0)<t.tope);
+ if(species&&Math.random()<q.gear.evidenceChance)q.evidence={species,n:Math.min(10,m.rolls,t.tope-(bookB4().evidence[species]||0))};
  if(Math.random()<(q.target==='paleo'?.12:m.extra_fosil||0))add('fossil_tooth');
  q.items=items;q.parts=chartB4(null,o.cart||0);
 }
@@ -12319,7 +12384,10 @@ function captureB4(before){
   const label=VOYAGES.find(x=>x.id===job.type)?.name||TRADE_ROUTES.find(x=>x.id===job.route)?.name||
    MUSEUM_DIG_SITES.find(x=>x.id===job.site)?.name||globalThis.AtlasMEC03?.PROSPECTIONS[job.type]?.label||job.relict;
   list.pop();
-  enqueueB4({kind,facility:facilitiesB4[kind],label,mode:job.modality||job.mode||job.type||job.route||job.relict,
+  const v=kind==='voyage'&&VOYAGES.find(r=>r.id===job.type);
+  const gear=v?{version:1,slots:{...before.equipment},loot:lootChanceB7(),prize:voyageMoneyReward(v),notes:voyageKnowledgeReward(v)}:
+   kind==='dig'?{version:1,slots:{...before.equipment},discount:before.equipment.torso==='waterproof_coat'?.05:0}:null;
+  enqueueB4({kind,...(gear?{gear}:{}),facility:facilitiesB4[kind],label,mode:job.modality||job.mode||job.type||job.route||job.relict,
    duration:job.endAt-now,cost:{money:before.money-state.money,knowledge:before.knowledge-state.knowledge,items},
    research:{paleoTier:state.upgrades.paleoTier||0,excavationTier:!!state.upgrades.excavationTier,
     specimenPrep:!!state.upgrades.specimenPrep,relictSurveyTier:!!state.upgrades.relictSurveyTier},
@@ -12380,7 +12448,7 @@ function settleB4({kind,job,meta},now){
  if(!ok)return false;
  if(meta){
   const items=Object.fromEntries(Object.entries(state.inventory).flatMap(([id,n])=>n>(inv[id]||0)?[[id,n-(inv[id]||0)]]:[]));
-  book.history.push({uid:meta.uid,kind,mode:meta.mode,label:meta.label,facility:meta.facility,cost:meta.cost,
+  book.history.push({uid:meta.uid,kind,mode:meta.mode,label:meta.label,facility:meta.facility,cost:meta.cost,...(meta.gear?{gear:meta.gear}:{}),
    startedAt:job.startedAt,endAt:at,paidAt:now,status:'complete',settled:true,evidence:meta.evidence,money:state.money-money,knowledge:state.knowledge-k,items});
   book.history=book.history.slice(-40);
  }
@@ -12416,7 +12484,9 @@ function rosterB4(f){
  const c=campCapacityB3(f),rows=runningB4(f),queue=orderTimesB4(f);
  const timer=at=>'<time data-b4-at="'+at+'">'+formatMuseumTimeRemaining(at)+'</time>';
  const materials=items=>Object.entries(items).map(([k,n])=>n+' × '+esc(ITEMS[k]?.name||k)).join(', ');
- const price=j=>'£'+j.cost.money+' · '+j.cost.knowledge+' K '+materials(j.cost.items);
+ const price=j=>'£'+j.cost.money+' · '+j.cost.knowledge+' K '+materials(j.cost.items)+
+  (j.gear?.discount?' · Abrigo −5 %':'')+(j.gear?.jacket?' · Chaqueta −10 %':'')+
+  (j.gear?.evidenceChance?' · Evidencia si hay especie apta '+Math.round(100*j.gear.evidenceChance)+' %':'');
  const cancel=j=>'<button class="btn alt" data-b4-cancel="'+j.uid+'">'+(j.status==='waiting'?'Cancelar reserva':'Abandonar')+'</button>';
  const history=bookB4().history.filter(j=>j.facility===f).reverse();
  const line=(j,text)=>'<p class="small"><strong>'+esc(j.label)+'</strong><br>'+text+'</p>';

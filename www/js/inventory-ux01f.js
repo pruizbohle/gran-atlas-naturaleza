@@ -73,10 +73,8 @@ Object.assign(F,{esc,art,tile,section,selected,detail,quantity,filtersActive});
 'use strict';
 const F=root.AtlasInventoryF;
 const slots=Object.freeze({hat:'Cabeza',torso:'Torso',instrument:'Instrumento',necklace:'Colgante'});
-const garments=Object.freeze(Object.fromEntries([
- ['naturalist_vest','Chaleco de naturalista'],['exploration_jacket','Chaqueta de exploración'],
- ['waterproof_coat','Abrigo impermeable'],['advanced_expedition_coat','Abrigo de expedición avanzado']
-].map(([id,name])=>[id,Object.freeze({name,kind:'equip',slot:'torso',bonus:'Efectos pendientes de BAL-01.',pendingBalance:true})])));
+// El catálogo del motor completa las cuatro prendas al inicializar S5.
+const garments=Object.freeze({});
 const garmentArt=id=>'<img src="img/equipo-ux01f/'+id+'.webp" alt="" decoding="async" loading="lazy">';
 function kitChoices(slot,items,state,art){
  return Object.entries(items).filter(([id,item])=>item.slot===slot&&state.inventory[id]>0).map(([id,item])=>{
@@ -103,13 +101,14 @@ function equipment(items,state,art){
 }
 function slotDialog(slot,items,state,art){
  const choices=kitChoices(slot,items,state,art);
- return `<h2 id="bag-dialog-title">${slots[slot]}</h2>${choices?`<div class="ux02-kit-items">${choices}</div>`:`<p>${slot==='torso'?'Las prendas de torso están pendientes de BAL-01.':'Sin piezas compatibles en posesión.'}</p><button class="ux3410-link" type="button" data-action="ux-open" data-id="workshop|fabrication">Consultar Taller</button>`}`;
+ return `<h2 id="bag-dialog-title">${slots[slot]}</h2>${choices?`<div class="ux02-kit-items">${choices}</div>`:`<p>${slot==='torso'?'Consulta Sastrería en Investigación y las recetas en el Taller.':'Sin piezas compatibles en posesión.'}</p><button class="ux3410-link" type="button" data-action="ux-open" data-id="workshop|fabrication">Consultar Taller</button>`}`;
 }
-function pieceDialog(id,items,state,art){
+function pieceDialog(id,items,state,art,details=""){
  const item=items[id],active=state.equipment[item.slot],isEquipped=active===id;
  const comparison=isEquipped?'Esta pieza ocupa la ranura.':active?items[active].name+' · '+items[active].bonus:'Ranura vacía';
  return `<header class="bag-sheet-header"><div class="bag-sheet-art">${art(id,128)}</div><div><h2 id="bag-dialog-title">${F.esc(item.name)}</h2><p>${slots[item.slot]} · ${isEquipped?'Equipado':'En posesión'}</p></div></header>
  <p><strong>Bonificación</strong><br>${F.esc(item.bonus)}</p><p><strong>Comparación con el equipo activo</strong><br>${F.esc(comparison)}</p>
+ ${details}
  <button type="button" class="btn" data-action="inv-f-equip" data-id="${F.esc(id)}">${isEquipped?'Desequipar':'Equipar'}</button>`;
 }
 Object.assign(F,{slots,garments,garmentArt,equipment,slotDialog,pieceDialog});

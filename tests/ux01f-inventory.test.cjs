@@ -140,7 +140,11 @@ browserTest('UX-01F · dieciséis piezas de equipo, cuatro ranuras y persistenci
   }
   await openPiece(owned[0]);
   await action(page,'inv-f-equip',owned[0]).tap();
-  if(slot==='torso')assert.match(await page.locator('.bag-dialog').innerText(),/pendientes de BAL-01/);
+  if(slot==='torso'){
+   const dialog=await page.locator('.bag-dialog').innerText();
+   assert.doesNotMatch(dialog,/pendientes de BAL-01/);
+   assert.match(dialog,/Hallazgo ambiental manual \+1 pp/);
+  }
   await close(page);
  }
  const active=(await read(page)).equipment;

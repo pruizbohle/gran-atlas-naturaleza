@@ -254,14 +254,16 @@ test('MEC-06 · 18. bonificaciones y funciones reversibles',()=>{
 test('MEC-06 · 19 y 20. condiciones fijadas al zarpar y recibo con conocimiento total y desglose',()=>{
  const h=game(),g=h.g,s=rich(h),A=A6(h);s.museum.wing=3;build(h,'globo_celeste');assert.ok(A.setLocation('globo_celeste','campamento'));
  for(const id of Object.values(K(h).pieces).filter(p=>p.cabinet==='Historia natural y exploración').slice(0,4).map(p=>p.id)){g.addInventory(id,1);h.M.expose(s,h.A.catalog,id,12);}
+ // S5 congela la brújula igual que el instrumento del Museo.
+ s.inventory.brass_compass=1;s.equipment.instrument='brass_compass';
  const v=g.VOYAGES.find(x=>g.voyageConditions3280(x).every(c=>c.met));assert.ok(g.sail(v.id));const job=s.voyages.at(-1),end=job.endAt;
  const k=job.mec.museum.values['conocimiento:expediciones'];assert.ok(k>0);
  // Cambios después de zarpar: no alteran lo fijado.
  assert.ok(A.setLocation('globo_celeste','almacen'));assert.equal(job.endAt,end);
- s.inventory.brass_compass=1;s.equipment.instrument='brass_compass';
+ s.equipment.instrument=null;
  const k0=s.knowledge;assert.ok(g.resolveVoyageReward(job,job.endAt));
  const r=s.voyageHistory.at(-1),base=v.notes,equip=Math.round(v.notes*0.04),museo=Math.round(base*k);
- deq(r.knowledgeBreakdown,{base,equipamiento:equip,museo,instrumentos:0},'la brújula conserva su regla histórica; el Museo usa la base');
+ deq(r.knowledgeBreakdown,{base,equipamiento:equip,museo,instrumentos:0},'la brújula se conserva al retirarla tras zarpar; el Museo usa la base');
  assert.equal(r.knowledgeTotal,base+equip+museo);assert.equal(s.knowledge-k0,r.knowledgeTotal,'el recibo muestra el total real');
 });
 
