@@ -77,6 +77,7 @@ test('inventory views use plates and preserve equip, upgrade, consumption and st
   for(const {emoji} of Object.values(x.ITEMS))assert.ok(!html.includes('inventory-icon">'+emoji),view);
  }
  for(const id of Object.keys(baseline.ITEMS))x.state.inventory[id]=0;
+ require('./helpers/bal02-visit.cjs')({g:x}); // Etapas visitadas para el Taller B2.
  Object.assign(x.state.inventory,{binoculars:1,polished_lens:2,brass_shard:2,parchment_scrap:2});x.equipItem('binoculars');assert.equal(x.state.equipment.instrument,'binoculars');assert.equal(x.manualEncounterBonus(),1.12);
  x.craftItem('field_telescope');assert.equal(x.state.inventory.binoculars,0);assert.equal(x.state.equipment.instrument,null);assert.equal(x.state.inventory.field_telescope,1);x.equipItem('field_telescope');assert.equal(x.manualEncounterBonus(),1.24);
  Object.assign(x.state.inventory,{pressed_flower:3,parchment_scrap:1});const k=x.state.knowledge;x.processMaterials('herbarium',1);assert.equal(x.state.knowledge,k+40);assert.equal(x.state.inventory.pressed_flower,0);

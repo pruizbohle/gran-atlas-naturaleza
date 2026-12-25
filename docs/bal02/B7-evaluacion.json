@@ -1,0 +1,178 @@
+{
+ "sintetico": {
+  "combinaciones": 256,
+  "rangos": {
+   "encuentro": {
+    "min": 0.5,
+    "max": 0.62,
+    "optimos": 64
+   },
+   "factorK": {
+    "min": 1,
+    "max": 1.2,
+    "optimos": 64
+   },
+   "ambiente": {
+    "min": 0.03,
+    "max": 0.04,
+    "optimos": 64
+   },
+   "alimentacion": {
+    "min": 0.12,
+    "max": 0.13999999999999999,
+    "optimos": 64
+   },
+   "automatico": {
+    "min": 0.4142,
+    "max": 0.46360000000000007,
+    "optimos": 16
+   },
+   "botin": {
+    "min": 0.35,
+    "max": 0.43999999999999995,
+    "optimos": 16
+   },
+   "notas": {
+    "min": 25,
+    "max": 26,
+    "optimos": 64
+   },
+   "premio": {
+    "min": 65,
+    "max": 68,
+    "optimos": 64
+   },
+   "subvencion": {
+    "min": 1117.5,
+    "max": 1156,
+    "optimos": 64
+   },
+   "retorno": {
+    "min": 400,
+    "max": 420,
+    "optimos": 64
+   },
+   "ahorroExtendida": {
+    "min": 0,
+    "max": 50,
+    "optimos": 64
+   },
+   "evidencia": {
+    "min": 0.6,
+    "max": 0.7,
+    "optimos": 64
+   },
+   "ahorroCanada": {
+    "min": 0,
+    "max": 37,
+    "optimos": 64
+   },
+   "museo": {
+    "min": 0.5,
+    "max": 0.55,
+    "optimos": 64
+   }
+  },
+  "universales": 0,
+  "noDominadas": 144,
+  "inferiores": [
+   "binoculars",
+   "field_hat"
+  ],
+  "tarifas": {
+   "mod_intermedia": {
+    "base": 120,
+    "tarifa": 108,
+    "chaqueta": 108,
+    "ahorro": 0
+   },
+   "mod_extendida": {
+    "base": 500,
+    "tarifa": 450,
+    "chaqueta": 400,
+    "ahorro": 50
+   },
+   "mod_nocturna": {
+    "base": 700,
+    "tarifa": 560,
+    "chaqueta": 490,
+    "ahorro": 70
+   },
+   "mod_largo": {
+    "base": 1400,
+    "tarifa": 1120,
+    "chaqueta": 980,
+    "ahorro": 140
+   },
+   "mod_gran": {
+    "base": 2000,
+    "tarifa": 1600,
+    "chaqueta": 1400,
+    "ahorro": 200
+   }
+  }
+ },
+ "regularC": {
+  "antes": [
+   298754,
+   5332,
+   31
+  ],
+  "compras": [
+   {
+    "id": "naturalist_vest",
+    "bloqueo": "",
+    "comprada": true,
+    "fabricada": true,
+    "equipada": true,
+    "faltan": {},
+    "saldo": [
+     298409,
+     5072,
+     31
+    ]
+   },
+   {
+    "id": "exploration_jacket",
+    "bloqueo": "",
+    "comprada": true,
+    "fabricada": true,
+    "equipada": true,
+    "faltan": {},
+    "saldo": [
+     298019,
+     4782,
+     31
+    ]
+   },
+   {
+    "id": "advanced_expedition_coat",
+    "bloqueo": "Requiere visitar África",
+    "comprada": false,
+    "fabricada": false,
+    "equipada": false,
+    "faltan": {},
+    "saldo": [
+     298019,
+     4782,
+     31
+    ]
+   },
+   {
+    "id": "waterproof_coat",
+    "bloqueo": "Requiere visitar Norteamérica",
+    "comprada": false,
+    "fabricada": false,
+    "equipada": false,
+    "faltan": {
+     "engranaje": 1
+    },
+    "saldo": [
+     298019,
+     4782,
+     31
+    ]
+   }
+  ]
+ }
+}

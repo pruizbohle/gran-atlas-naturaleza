@@ -1,0 +1,415 @@
+{
+ "piezas": [
+  {
+   "id": "binoculars",
+   "nombre": "Prismáticos de viaje",
+   "ranura": "instrument",
+   "efecto": "+12 % relativo de probabilidad de encuentro manual",
+   "receta": {
+    "requires": {
+     "polished_lens": 2,
+     "map_fragment": 1
+    }
+   },
+   "expandido": {
+    "polished_lens": 2,
+    "map_fragment": 1
+   },
+   "limitante": "polished_lens"
+  },
+  {
+   "id": "field_telescope",
+   "nombre": "Catalejo de precisión",
+   "ranura": "instrument",
+   "efecto": "+24 % relativo de encuentro manual (sustituye el bono de prismáticos)",
+   "receta": {
+    "requires": {
+     "binoculars": 1,
+     "polished_lens": 2,
+     "brass_shard": 2,
+     "parchment_scrap": 2
+    }
+   },
+   "expandido": {
+    "polished_lens": 4,
+    "map_fragment": 1,
+    "brass_shard": 2,
+    "parchment_scrap": 2
+   },
+   "limitante": "polished_lens"
+  },
+  {
+   "id": "brass_compass",
+   "nombre": "Brújula de latón",
+   "ranura": "instrument",
+   "efecto": "+4 % de notas en expediciones clásicas, redondeado",
+   "receta": {
+    "requires": {
+     "ancient_coin": 1,
+     "map_fragment": 1
+    }
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "map_fragment": 1
+   },
+   "limitante": "ancient_coin"
+  },
+  {
+   "id": "sturdy_pack",
+   "nombre": "Morral reforzado",
+   "ranura": "instrument",
+   "efecto": "+3 pp de botín en expediciones clásicas",
+   "receta": {
+    "requires": {
+     "animal_trace": 2,
+     "beaver_tail_scale": 1
+    }
+   },
+   "expandido": {
+    "animal_trace": 2,
+    "beaver_tail_scale": 1
+   },
+   "limitante": "animal_trace"
+  },
+  {
+   "id": "field_hat",
+   "nombre": "Sombrero de naturalista",
+   "ranura": "hat",
+   "efecto": "+0,10 al factor de conocimiento de Campo manual y automático",
+   "receta": {
+    "requires": {
+     "pressed_flower": 2,
+     "parchment_scrap": 2
+    }
+   },
+   "expandido": {
+    "pressed_flower": 2,
+    "parchment_scrap": 2
+   },
+   "limitante": "pressed_flower"
+  },
+  {
+   "id": "scholar_hat",
+   "nombre": "Sombrero académico",
+   "ranura": "hat",
+   "efecto": "+0,20 al factor de conocimiento de Campo manual y automático",
+   "receta": {
+    "requires": {
+     "field_hat": 1,
+     "feather_cap": 1,
+     "old_ink": 1,
+     "pressed_flower": 3
+    }
+   },
+   "expandido": {
+    "pressed_flower": 6,
+    "parchment_scrap": 2,
+    "owl_feather": 2,
+    "old_ink": 1
+   },
+   "limitante": "pressed_flower"
+  },
+  {
+   "id": "feather_cap",
+   "nombre": "Gorro emplumado",
+   "ranura": "hat",
+   "efecto": "+6 pp de botín en expediciones clásicas",
+   "receta": {
+    "requires": {
+     "owl_feather": 2,
+     "pressed_flower": 1
+    }
+   },
+   "expandido": {
+    "owl_feather": 2,
+    "pressed_flower": 1
+   },
+   "limitante": "pressed_flower"
+  },
+  {
+   "id": "rain_hood",
+   "nombre": "Capucha impermeable",
+   "ranura": "hat",
+   "efecto": "+0,05 al factor de encuentro automático con ayudantes",
+   "receta": {
+    "requires": {
+     "pressed_flower": 1,
+     "animal_trace": 1
+    }
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "animal_trace": 1
+   },
+   "limitante": "animal_trace"
+  },
+  {
+   "id": "amulet",
+   "nombre": "Colgante del explorador",
+   "ranura": "necklace",
+   "efecto": "+0,08 al factor de encuentro automático con ayudantes",
+   "receta": {
+    "requires": {
+     "ancient_coin": 1,
+     "otter_whisker": 1
+    }
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "otter_whisker": 1
+   },
+   "limitante": "ancient_coin"
+  },
+  {
+   "id": "amber_charm",
+   "nombre": "Amuleto de ámbar",
+   "ranura": "necklace",
+   "efecto": "+5 % de subvención base antes de los rendimientos decrecientes",
+   "receta": {
+    "requires": {
+     "pressed_flower": 1,
+     "wolf_tooth": 1
+    }
+   },
+   "expandido": {
+    "pressed_flower": 1,
+    "wolf_tooth": 1
+   },
+   "limitante": "pressed_flower"
+  },
+  {
+   "id": "shell_necklace",
+   "nombre": "Collar de conchas",
+   "ranura": "necklace",
+   "efecto": "+5 % al premio clásico y al retorno de campañas científicas",
+   "receta": {
+    "requires": {
+     "ancient_coin": 1,
+     "fossil_fragment": 1
+    }
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "fossil_fragment": 1
+   },
+   "limitante": "ancient_coin"
+  },
+  {
+   "id": "museum_medallion",
+   "nombre": "Medallón de ámbar",
+   "ranura": "necklace",
+   "efecto": "+10 % de ingresos de las muestras expuestas en el Museo",
+   "receta": {
+    "requires": {
+     "amulet": 1,
+     "fossil_amber": 1,
+     "river_pearl": 1,
+     "brass_shard": 1
+    }
+   },
+   "expandido": {
+    "ancient_coin": 1,
+    "otter_whisker": 1,
+    "fossil_amber": 1,
+    "river_pearl": 1,
+    "brass_shard": 1
+   },
+   "limitante": "brass_shard"
+  },
+  {
+   "id": "naturalist_vest",
+   "nombre": "Chaleco de campo",
+   "ranura": "torso",
+   "efecto": "Hallazgo ambiental manual +1 pp · Alimentación manual +2 pp hasta 10 registros",
+   "receta": {
+    "requires": {
+     "pressed_flower": 4,
+     "parchment_scrap": 3,
+     "river_pebble": 2,
+     "heron_feather": 1
+    },
+    "node": "n_equip_1"
+   },
+   "expandido": {
+    "pressed_flower": 4,
+    "parchment_scrap": 3,
+    "river_pebble": 2,
+    "heron_feather": 1
+   },
+   "limitante": "pressed_flower"
+  },
+  {
+   "id": "exploration_jacket",
+   "nombre": "Chaqueta de expedición",
+   "ranura": "torso",
+   "efecto": "−10 % de la tarifa base en libras desde Campaña extendida. Máximo conjunto 30 %",
+   "receta": {
+    "requires": {
+     "carved_wood": 3,
+     "parchment_scrap": 3,
+     "animal_trace": 3,
+     "engranaje": 1
+    },
+    "node": "n_equip_2"
+   },
+   "expandido": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "brass_shard": 2
+   },
+   "limitante": "carved_wood"
+  },
+  {
+   "id": "advanced_expedition_coat",
+   "nombre": "Casaca de investigador",
+   "ranura": "torso",
+   "efecto": "+10 pp de evidencia en Estudio local y Gran expedición. Hasta 20 por especie",
+   "receta": {
+    "requires": {
+     "carta_estelar": 1,
+     "espejo": 1,
+     "old_ink": 1,
+     "parchment_scrap": 3,
+     "pressed_flower": 2
+    },
+    "node": "n_equip_3"
+   },
+   "expandido": {
+    "parchment_scrap": 4,
+    "old_ink": 2,
+    "polished_lens": 1,
+    "brass_shard": 1,
+    "pressed_flower": 2
+   },
+   "limitante": "old_ink"
+  },
+  {
+   "id": "waterproof_coat",
+   "nombre": "Abrigo de explorador",
+   "ranura": "torso",
+   "efecto": "−5 % en libras de excavación especializada. Sin cambio de duración ni hallazgos",
+   "receta": {
+    "requires": {
+     "carved_wood": 3,
+     "parchment_scrap": 3,
+     "animal_trace": 3,
+     "fossil_fragment": 6,
+     "engranaje": 1,
+     "polished_lens": 1
+    },
+    "node": "n_equip_4"
+   },
+   "expandido": {
+    "carved_wood": 3,
+    "parchment_scrap": 3,
+    "animal_trace": 3,
+    "fossil_fragment": 6,
+    "brass_shard": 2,
+    "polished_lens": 1
+   },
+   "limitante": "carved_wood"
+  }
+ ],
+ "proyectos": [
+  {
+   "id": "n_equip_1",
+   "nombre": "Sastrería · Chaleco de campo",
+   "GBP": 345,
+   "K": 260,
+   "deps": [
+    "n_taller_1"
+   ],
+   "objeto": null,
+   "cantidad": 0,
+   "stage": 1,
+   "efecto": "Desbloquea Chaleco de campo · Hallazgo ambiental manual +1 pp · Registro de alimentación manual +2 pp"
+  },
+  {
+   "id": "n_equip_2",
+   "nombre": "Sastrería · Chaqueta de expedición",
+   "GBP": 390,
+   "K": 290,
+   "deps": [
+    "n_equip_1"
+   ],
+   "objeto": null,
+   "cantidad": 0,
+   "stage": 2,
+   "efecto": "Desbloquea Chaqueta de expedición · −10 % del coste en libras de modalidades prolongadas"
+  },
+  {
+   "id": "n_equip_3",
+   "nombre": "Sastrería · Casaca de investigador",
+   "GBP": 435,
+   "K": 325,
+   "deps": [
+    "n_equip_2"
+   ],
+   "objeto": null,
+   "cantidad": 0,
+   "stage": 3,
+   "efecto": "Desbloquea Casaca de investigador · +10 pp en la tirada de evidencia de modalidades científicas"
+  },
+  {
+   "id": "n_equip_4",
+   "nombre": "Sastrería · Abrigo de explorador",
+   "GBP": 1040,
+   "K": 780,
+   "deps": [
+    "n_equip_3"
+   ],
+   "objeto": null,
+   "cantidad": 0,
+   "stage": 4,
+   "efecto": "Desbloquea Abrigo de explorador · −5 % de libras de excavación"
+  }
+ ],
+ "preparaciones": {
+  "polar_coat": {
+   "requires": {
+    "rain_hood": 1,
+    "sturdy_pack": 1,
+    "carved_wood": 3,
+    "parchment_scrap": 2
+   }
+  },
+  "oceanic_quadrant": {
+   "requires": {
+    "brass_shard": 3,
+    "polished_lens": 2,
+    "map_fragment": 2,
+    "parchment_scrap": 1
+   }
+  },
+  "sounding_kit": {
+   "requires": {
+    "brass_shard": 4,
+    "carved_wood": 4,
+    "parchment_scrap": 3,
+    "sturdy_pack": 1
+   }
+  },
+  "engranaje": {
+   "requires": {
+    "brass_shard": 2
+   },
+   "minWorkshop": 2
+  },
+  "carta_estelar": {
+   "requires": {
+    "parchment_scrap": 1,
+    "old_ink": 1
+   },
+   "minWorkshop": 3
+  },
+  "espejo": {
+   "requires": {
+    "polished_lens": 1,
+    "brass_shard": 1
+   },
+   "minWorkshop": 3
+  }
+ }
+}
