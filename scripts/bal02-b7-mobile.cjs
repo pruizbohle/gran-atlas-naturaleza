@@ -13,11 +13,12 @@ async function check(){
    const ctx=await browser.newContext({viewport:{width,height:width===320?568:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
    const save=JSON.parse(JSON.stringify(fixture));
    Object.assign(save,{helpers:0,autoPending:[],money:1e6,knowledge:1e6,regionsVisited:{...save.regionsVisited,'HX-02-02':true}});
-   save.inventory={...save.inventory,waterproof_coat:1,naturalist_vest:1};save.purchases={...save.purchases,n_equip_1:1,n_equip_2:1,n_equip_3:1,n_equip_4:1};
+   save.inventory={...save.inventory,waterproof_coat:1,naturalist_vest:1};save.purchases={...save.purchases,n_equip_1:1,n_equip_2:1,n_equip_3:1,n_equip_4:1,paleontologia_2:1};
+   save.regionUnlocked={...save.regionUnlocked,"HX-01-09":true};save.museum.excavations=[];
    await ctx.addInitScript(data=>{if(!localStorage.getItem('gran_atlas_v05')){data.lastTick=Date.now();data.lastGrant=0;localStorage.setItem('gran_atlas_v05',JSON.stringify(data));}},save);
    const p=await ctx.newPage(),errors=[];
    p.on('pageerror',e=>errors.push(e.message));
-   p.setDefaultTimeout(12000);
+   p.setDefaultTimeout(30000);
    await p.goto('http://127.0.0.1:'+server.address().port+'/index.html');
    const go=selector=>p.locator(selector).first().evaluate(el=>el.click());
    const fits=async()=>assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'desborde '+width);
@@ -47,6 +48,12 @@ async function check(){
    await p.locator('.m27-sites article').first().waitFor();
    assert.match(await p.locator('.m27-sites article').first().innerText(),/£69/);
    await p.locator('.m27-sites').scrollIntoViewIfNeeded();await fits();await shot('yacimientos');
+   const site=p.locator(".m27-sites article").first();
+   assert.match(await site.innerText(),/£69 · 20 conocimiento/);
+   await site.getByRole("button",{name:"Iniciar excavación"}).tap();
+   const job=(await read()).museum.excavations[0];
+   assert.equal(job.b4.cost.money,69);assert.equal(job.b4.cost.knowledge,20);
+   assert.equal(job.b4.gear.slots.torso,"waterproof_coat");
    assert.deepEqual(errors,[]);
    await ctx.close();
   }

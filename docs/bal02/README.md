@@ -1,4 +1,6 @@
-# BAL-02 · Integración hasta B6
+# BAL-02 · Integración hasta B7
+
+[B7 · Equipamiento S5, especialización e instantáneas](B7.md) · [Objetos e investigaciones](B7-matriz.json) · [Ahorro por orientación](B7-ahorro.csv)
 
 [B6 · Paleontología, excavaciones, niveles y réplicas](B6.md) · [B5 · Comercio, materiales y evaluación económica](B5.md) · [B4 · Expediciones, cartografía y colas](B4.md)
 

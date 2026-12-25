@@ -139,6 +139,15 @@ test('CF-03 / CF-06 · 10 × 6 tarifas y P3, solo libras',()=>{
   assert.equal(b.money,Math.ceil(a.money*95/100));
   assert.deepEqual(copy({...b,money:a.money}),copy(a));
   if(o==='estandar')assert.equal(g.museumSite3270(site).money,b.money);
+  const {money,knowledge}=s;
+  assert.ok(h.x.AtlasCampMEC02Actions.dig(site.id,'normal',o),site.id+' '+o);
+  assert.equal(money-s.money,b.money);assert.equal(knowledge-s.knowledge,b.knowledge);
+  const job=s.museum.excavations[0];
+  assert.equal(job.b4.cost.money,b.money);
+  h.now+=(job.endAt-h.now)/2;
+  s.equipment.torso=null;
+  assert.ok(h.x.AtlasB4.cancel(job.b4.uid,true));
+  near(s.money,money-b.money/2);near(s.knowledge,knowledge-b.knowledge/2);
  }
 });
 test('P7-2 · abrigo, tres excavaciones, cancelación, importación y liquidación reproducible',()=>{
@@ -179,4 +188,18 @@ test('Ayudantes · el equipo al acumular intentos se conserva entre fotogramas y
  b.g.processAutomaticSearches();
  assert.equal(t.autoPending.length,0);
  assert.equal(Object.values(t.sightings).reduce((n,v)=>n+v,0),1);
+});
+test('Chaleco · el umbral cambia el hallazgo real solo en Campo manual',()=>{
+ const h=H.play(),g=h.g,s=g.state;
+ h.dice.v=.038; // Fuera de la banda ambiental ordinaria de la partida inicial.
+ assert.equal(g.mec03AmbientFinds(true).length,0);
+ s.inventory.naturalist_vest=1;g.equipItem('naturalist_vest');
+ assert.equal(g.mec03AmbientFinds(true).length,1);
+ assert.equal(g.mec03AmbientFinds(false).length,0);
+ h.dice.v=.13;
+ g.encounter('manual',h.now,true);
+ assert.equal(Object.values(s.feedObs).reduce((n,v)=>n+v,0),1);
+ g.equipItem('naturalist_vest');
+ g.encounter('manual',h.now,true);
+ assert.equal(Object.values(s.feedObs).reduce((n,v)=>n+v,0),1);
 });
