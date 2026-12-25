@@ -1,6 +1,6 @@
 # BAL-02 B2 · Matriz de las 97 investigaciones
 
-Generada con `node scripts/bal02-b2-matrix.cjs`. 83 operativas, 14 pendientes de bloques posteriores; 39 incorporadas en B2. Para cada operativa: rechazo sin recursos o sin visita (sin cargo), cargo igual al publicado, efecto observado; la recompra y la recarga se comprueban en `tests/bal02-b2.test.cjs`.
+Generada con `node scripts/bal02-b2-matrix.cjs`. 96 operativas, 1 por activar. 40 incorporadas en B2. Se verifica el rechazo sin recursos o sin visita, el coste publicado y el efecto de cada compra. La recompra y la recarga se comprueban en `tests/bal02-b2.test.cjs`.
 
 ## Requisitos, costes y compatibilidad
 
@@ -69,15 +69,15 @@ Generada con `node scripts/bal02-b2-matrix.cjs`. 83 operativas, 14 pendientes de
 | n_series_1 | Series de observación | 4 Norteamérica | 1040 | 780 | censo_campo_2 | — | Pendiente B8 | Nuevo |
 | n_metodo_1 | Estudio comparado de campo | 1 Europa | 745 | 560 | cuaderno_1 | — | Operativa | Nuevo |
 | n_conducta_1 | Registro de conducta | 2 Asia | 845 | 635 | etologia_1 | — | Operativa | Nuevo |
-| d4_campanas | Campañas regionales | 1 Europa | 345 | 260 | astillero | — | Pendiente B4 | Nuevo |
-| d4_largo | Travesías de largo recorrido | 4 Norteamérica | 1040 | 780 | n_logistica_1 | — | Pendiente B4 | Nuevo |
-| d4_gran | Grandes expediciones científicas | 5 Sudamérica | 2100 | 1575 | d4_largo | — | Pendiente B4 | Nuevo |
-| n_logistica_1 | Aprovisionamiento por mayor | 2 Asia | 845 | 635 | astillero, d4_campanas | — | Pendiente B4 | Nuevo |
-| n_cart_as | Informes de viajeros del Oriente | 1 Europa | 140 | 105 | rutas_1 | — | Pendiente B4 | Nuevo |
-| n_cart_af | Informes de las rutas caravaneras | 2 Asia | 155 | 115 | n_caravana_1, asia_1 | — | Pendiente B4 | Nuevo |
-| n_cart_sa | Cartas del istmo | 4 Norteamérica | 190 | 140 | norteamerica_1 | — | Pendiente B4 | Nuevo |
-| n_cart_oc | Cartas del Pacífico | 5 Sudamérica | 210 | 160 | sudamerica_1 | — | Pendiente B4 | Nuevo |
-| n_cart_po | Cartas polares | 6 Oceanía | 230 | 170 | oceania_1 | — | Pendiente B4 | Nuevo |
+| d4_campanas | Campañas regionales | 1 Europa | 345 | 260 | astillero | — | Operativa | Nuevo |
+| d4_largo | Travesías de largo recorrido | 4 Norteamérica | 1040 | 780 | n_logistica_1 | — | Operativa | Nuevo |
+| d4_gran | Grandes expediciones científicas | 5 Sudamérica | 2100 | 1575 | d4_largo | — | Operativa | Nuevo |
+| n_logistica_1 | Aprovisionamiento por mayor | 2 Asia | 845 | 635 | astillero, d4_campanas | — | Operativa | Nuevo |
+| n_cart_as | Informes de viajeros del Oriente | 1 Europa | 140 | 105 | rutas_1 | — | Operativa | Nuevo |
+| n_cart_af | Informes de las rutas caravaneras | 2 Asia | 155 | 115 | n_caravana_1, asia_1 | — | Operativa | Nuevo |
+| n_cart_sa | Cartas del istmo | 4 Norteamérica | 190 | 140 | norteamerica_1 | — | Operativa | Nuevo |
+| n_cart_oc | Cartas del Pacífico | 5 Sudamérica | 210 | 160 | sudamerica_1 | — | Operativa | Nuevo |
+| n_cart_po | Cartas polares | 6 Oceanía | 230 | 170 | oceania_1 | — | Operativa | Nuevo |
 | n_caravana_1 | Caravana regional | 2 Asia | 390 | 290 | — | — | Operativa | Nuevo |
 | n_herbario_1 | Herbario de campo | 2 Asia | 390 | 290 | astillero | — | Operativa | Nuevo |
 | n_exp_oc | Provisiones de largo recorrido | 6 Oceanía | 1235 | 925 | oceania_1 | — | Operativa | Nuevo |
@@ -95,10 +95,10 @@ Generada con `node scripts/bal02-b2-matrix.cjs`. 83 operativas, 14 pendientes de
 | n_prosp_3 | Prospección dirigida | 5 Sudamérica | 1140 | 855 | n_prosp_2 | — | Operativa | Nuevo |
 | n_taller_1 | Aprovechamiento de recortes | 1 Europa | 345 | 260 | cuaderno_1 | — | Operativa | Nuevo |
 | n_registro | Registro científico final | 10 Fosas abisales | 1625 | 1220 | exploracion_abisal_1 | — | Operativa | Nuevo |
-| n_equip_1 | Sastrería · Chaleco de campo | 1 Europa | 345 | 260 | n_taller_1 | — | Pendiente B7 | Nuevo |
-| n_equip_2 | Sastrería · Chaqueta de expedición | 2 Asia | 390 | 290 | n_equip_1 | — | Pendiente B7 | Nuevo |
-| n_equip_3 | Sastrería · Casaca de investigador | 3 África | 435 | 325 | n_equip_2 | — | Pendiente B7 | Nuevo |
-| n_equip_4 | Sastrería · Abrigo de explorador | 4 Norteamérica | 1040 | 780 | n_equip_3 | — | Pendiente B7 | Nuevo |
+| n_equip_1 | Sastrería · Chaleco de campo | 1 Europa | 345 | 260 | n_taller_1 | — | Operativa | Nuevo |
+| n_equip_2 | Sastrería · Chaqueta de expedición | 2 Asia | 390 | 290 | n_equip_1 | — | Operativa | Nuevo |
+| n_equip_3 | Sastrería · Casaca de investigador | 3 África | 435 | 325 | n_equip_2 | — | Operativa | Nuevo |
+| n_equip_4 | Sastrería · Abrigo de explorador | 4 Norteamérica | 1040 | 780 | n_equip_3 | — | Operativa | Nuevo |
 | polos_1 | Exploración de las regiones polares | 6 Oceanía | 4500 | 4000 | oceania_1 | — | Operativa | Conserva ID y compra |
 | mares_superficiales_1 | Navegación de mares superficiales | 7 Polos | 5200 | 4600 | polos_1 | — | Operativa | Conserva ID y compra |
 | exploracion_profunda_1 | Sondeo y muestreo de océanos profundos | 8 Océanos | 6000 | 5200 | mares_superficiales_1 | — | Operativa | Conserva ID y compra |
@@ -153,7 +153,7 @@ Generada con `node scripts/bal02-b2-matrix.cjs`. 83 operativas, 14 pendientes de
 | ictio_2 | Peso relativo de peces: poco común ×1,25, raro ×1,65 y muy raro ×1,45. | Peso de especie rara: 2.34 → 2.97 |
 | etologia_1 | Detección del sexo por encuentro: manual 18 % → 24 %; automático 12 % → 15 %. | Nivel de etología: 0 → 1 |
 | etologia_2 | Detección de sexo: manual 27 %, automático 16,5 %; variantes especiales 1 % → 1,5 %. | Nivel de etología: 1 → 2 |
-| paleontologia_1 | Por viaje, tirada extra: 24 % fragmento fósil o 2,5 % diente (además del botín habitual). | Botín de viaje con seis tiradas: map_fragment+1&fossil_skull+1&brass_shard+1&fossil_amber+1&BOT-01+1/map_fragment+1&brass_shard+1&fossil_tooth+1&PIG-05+1/fossil_tooth+1&parchment_scrap+1&carved_wood+1&CON-02+1/// → map_fragment+1&fossil_skull+1&fossil_tooth+1&brass_shard+1&fossil_amber+1&BOT-01+1/map_fragment+1&fossil_tooth+1&brass_shard+1&fossil_fragment+1&PIG-05+1/fossil_tooth+1&fossil_fragment+1&parchment_scrap+1&carved_wood+1&CON-02+1/// |
+| paleontologia_1 | Por viaje, tirada extra: 24 % fragmento fósil o 2,5 % diente (además del botín habitual). | Botín de viaje con seis tiradas: map_fragment+1&fossil_claw+1&brass_shard+1&BOT-01+1/map_fragment+1&brass_shard+1&PIG-05+1/parchment_scrap+1&carved_wood+1&CON-02+1/// → map_fragment+1&fossil_claw+1&fossil_fragment+1&brass_shard+1&BOT-01+1/map_fragment+1&brass_shard+1&PIG-05+1/parchment_scrap+1&carved_wood+1&CON-02+1/// |
 | paleontologia_2 | Por viaje, tirada extra: 38 % fragmento, 8 % diente o 1,2 % cráneo. | Botín de viaje con seis tiradas: map_fragment+1&fossil_skull+1&fossil_tooth+1&brass_shard+1&fossil_amber+1&BOT-01+1/map_fragment+1&fossil_tooth+1&brass_shard+1&fossil_fragment+1&PIG-05+1/fossil_tooth+1&fossil_fragment+1&parchment_scrap+1&carved_wood+1&CON-02+1/// → map_fragment+1&fossil_skull+2&brass_shard+1&fossil_amber+1&BOT-01+1/map_fragment+1&brass_shard+1&fossil_tooth+1&fossil_fragment+1&PIG-05+1/fossil_tooth+1&fossil_fragment+1&parchment_scrap+1&carved_wood+1&CON-02+1/fossil_fragment+1// |
 | paleontologia_3 | Por viaje, tirada extra: 52 % fragmento, 12 % diente o 2,5 % cráneo. | Botín de viaje con seis tiradas: map_fragment+1&fossil_skull+2&brass_shard+1&fossil_amber+1&BOT-01+1/map_fragment+1&brass_shard+1&fossil_tooth+1&fossil_fragment+1&PIG-05+1/fossil_tooth+1&fossil_fragment+1&parchment_scrap+1&carved_wood+1&CON-02+1/fossil_fragment+1// → map_fragment+1&fossil_skull+2&brass_shard+1&fossil_amber+1&BOT-01+1/map_fragment+1&brass_shard+1&fossil_tooth+2&PIG-05+1/fossil_tooth+1&parchment_scrap+1&fossil_fragment+1&carved_wood+1&CON-02+1/fossil_fragment+1/fossil_fragment+1/ |
 | economia_museo_1 | Aumenta en 15 % el ingreso periódico de exposiciones. | Ingreso animal £/min: 0.24 → 0.276 |
@@ -162,27 +162,27 @@ Generada con `node scripts/bal02-b2-matrix.cjs`. 83 operativas, 14 pendientes de
 | relictos_1 | Permite dos prospecciones simultáneas y un indicio adicional al recogerlas. Al investigar, registra un indicio si hay un expediente accesible. | Prospecciones documentales base: 1 → 2 |
 | relictos_2 | Duplica la probabilidad de hallar indicios en Campo. Al investigar, registra un indicio si hay un expediente accesible. | Indicios en Campo: 0 → 1 |
 | n_auxiliar_0 | Permite contratar hasta 4 ayudantes (antes 2). | Tope de ayudantes: 2 → 4 |
-| n_auxiliar_1 | Permite contratar hasta 6 ayudantes. | Tope de ayudantes: 4 → 6 |
+| n_auxiliar_1 | Hasta 6 ayudantes y 10 h de Campo sin conexión. | Tope de ayudantes: 4 → 6 |
 | n_auxiliar_2 | Permite contratar hasta 8 ayudantes. | Tope de ayudantes: 6 → 8 |
-| n_auxiliar_3 | Permite contratar hasta 10 ayudantes. | Tope de ayudantes: 8 → 10 |
+| n_auxiliar_3 | Hasta 10 ayudantes y 12 h de Campo sin conexión. | Tope de ayudantes: 8 → 10 |
 | metodo_5 | Búsqueda automática cada 0,75 s. | Intervalo automático (s): 1 → 0.75 |
 | metodo_6 | Búsqueda automática cada 0,5 s. | Intervalo automático (s): 0.75 → 0.5 |
-| n_turnos_1 | +15 % relativo a la probabilidad de encuentro en búsquedas manuales nocturnas. | Probabilidad manual de noche: 0.62 → 0.713 |
+| n_turnos_1 | +15 % relativo a la probabilidad de encuentro en búsquedas manuales nocturnas. Habilita expediciones nocturnas de 8 h. | Probabilidad manual de noche: 0.62 → 0.713 |
 | n_series_1 | Series de observación tras publicar. | No se cobra: En preparación: su función aún no está disponible |
 | n_metodo_1 | −15 % del coste en libras de las etapas II y III del Cuaderno. | £ de etapa II/III: 50/100 → 43/85 |
 | n_conducta_1 | +25 % relativo a la probabilidad de observar alimentación en encuentros manuales. | Alimentación observada con tirada 0,13: 0 → 1 |
-| d4_campanas | Modalidad Estudio local en el Astillero. | No se cobra: En preparación: su función aún no está disponible |
-| d4_largo | Modalidad Travesía de largo recorrido en el Astillero. | No se cobra: En preparación: su función aún no está disponible |
-| d4_gran | Modalidad Gran expedición científica en el Astillero. | No se cobra: En preparación: su función aún no está disponible |
-| n_logistica_1 | Aprovisionamiento por mayor y campaña extendida. | No se cobra: En preparación: su función aún no está disponible |
-| n_cart_as | Ruta cartográfica dirigida hacia Asia. | No se cobra: En preparación: su función aún no está disponible |
-| n_cart_af | Ruta cartográfica dirigida hacia África. | No se cobra: En preparación: su función aún no está disponible |
-| n_cart_sa | Ruta cartográfica dirigida hacia Sudamérica. | No se cobra: En preparación: su función aún no está disponible |
-| n_cart_oc | Ruta cartográfica dirigida hacia Oceanía. | No se cobra: En preparación: su función aún no está disponible |
-| n_cart_po | Ruta cartográfica dirigida hacia las regiones polares. | No se cobra: En preparación: su función aún no está disponible |
+| d4_campanas | Modalidad Estudio local en el Astillero. | Habilita campaña: false → true |
+| d4_largo | Modalidad Travesía de largo recorrido en el Astillero. | Habilita campaña: false → true |
+| d4_gran | Modalidad Gran expedición científica en el Astillero. | Habilita campaña: false → true |
+| n_logistica_1 | Campaña extendida y 10 % de ahorro en libras en campañas de hasta 3 h y rutas europeas. | Habilita campaña: false → true |
+| n_cart_as | Ruta cartográfica dirigida hacia Asia. | Tirada dirigida: 0 → 1 |
+| n_cart_af | Ruta cartográfica dirigida hacia África. | Tirada dirigida: 0 → 1 |
+| n_cart_sa | Ruta cartográfica dirigida hacia Sudamérica. | Tirada dirigida: 0 → 1 |
+| n_cart_oc | Ruta cartográfica dirigida hacia Oceanía. | Tirada dirigida: 0 → 1 |
+| n_cart_po | Ruta cartográfica dirigida hacia las regiones polares. | Tirada dirigida: 0 → 1 |
 | n_caravana_1 | −10 % del coste en libras de las rutas comerciales de 4 h y 8 h. | £ de rutas de 4 y 8 h: 120/280 → 108/252 |
-| n_herbario_1 | Una flor prensada adicional al completar la Misión a los Alpes. | Botín de los Alpes: map_fragment+1&fossil_skull+1&brass_shard+1&fossil_amber+1&BOT-01+1/map_fragment+1&brass_shard+1&fossil_tooth+1&PIG-04+1/fossil_tooth+1&parchment_scrap+1&carved_wood+1&MET-14+1/// → map_fragment+1&fossil_skull+1&brass_shard+1&fossil_amber+1&pressed_flower+1&BOT-01+1/map_fragment+1&brass_shard+1&pressed_flower+1&fossil_tooth+1&PIG-04+1/pressed_flower+1&fossil_tooth+1&parchment_scrap+1&carved_wood+1&MET-14+1/pressed_flower+1/pressed_flower+1/pressed_flower+1 |
-| n_exp_oc | −20 % del coste en libras de la expedición a Nueva Zelanda. | £ a Nueva Zelanda: 2200 → 1760 |
+| n_herbario_1 | Una flor prensada adicional al completar la Misión a los Alpes. | Botín de los Alpes: map_fragment+1&fossil_claw+1&brass_shard+1&BOT-01+1/map_fragment+1&brass_shard+1&PIG-04+1/parchment_scrap+1&carved_wood+1&MET-14+1/// → map_fragment+1&fossil_claw+1&brass_shard+1&pressed_flower+1&BOT-01+1/map_fragment+1&brass_shard+1&pressed_flower+1&PIG-04+1/pressed_flower+1&parchment_scrap+1&carved_wood+1&MET-14+1/pressed_flower+1/pressed_flower+1/pressed_flower+1 |
+| n_exp_oc | −20 % del coste en libras de Nueva Zelanda y campañas de 8 a 24 h. | £ a Nueva Zelanda: 2200 → 1760 |
 | n_isla_1 | Un fragmento de pergamino adicional en la ruta del Pacífico. | Botín del Pacífico: map_fragment+1&fossil_skull+1&brass_shard+1&fossil_amber+1&BOT-09+1/map_fragment+1&brass_shard+1&fossil_tooth+1&MAR-04+1/fossil_tooth+1&parchment_scrap+1&carved_wood+1&CON-03+1/// → map_fragment+1&fossil_skull+1&brass_shard+1&fossil_amber+1&parchment_scrap+1&BOT-09+1/map_fragment+1&brass_shard+1&parchment_scrap+1&fossil_tooth+1&MAR-04+1/parchment_scrap+2&fossil_tooth+1&carved_wood+1&CON-03+1/parchment_scrap+1/parchment_scrap+1/parchment_scrap+1 |
 | n_ocean_1 | Una unidad de latón adicional en la ruta del Índico. | Botín del Índico: map_fragment+1&fossil_skull+1&brass_shard+1&fossil_amber+1&MAR-01+1/map_fragment+1&brass_shard+1&fossil_tooth+1&MAR-04+1/fossil_tooth+1&parchment_scrap+1&carved_wood+1&CON-02+1/// → map_fragment+1&fossil_skull+1&brass_shard+2&fossil_amber+1&MAR-01+1/map_fragment+1&brass_shard+2&fossil_tooth+1&MAR-04+1/brass_shard+1&fossil_tooth+1&parchment_scrap+1&carved_wood+1&CON-02+1/brass_shard+1/brass_shard+1/brass_shard+1 |
 | n_polo_equip | −15 % de duración en las expediciones polares y antárticas. | Segundos polar/antártica: 960/1000 → 816/850 |
@@ -197,10 +197,10 @@ Generada con `node scripts/bal02-b2-matrix.cjs`. 83 operativas, 14 pendientes de
 | n_prosp_3 | +1 tirada de material en prospecciones especializadas. | Tiradas especializada: 2 → 3 |
 | n_taller_1 | Ahorra una unidad del material más abundante en recetas que combinan tres materiales de oficio (hoy, el Equipo de sondeo). | Materiales del Equipo de sondeo: 12 → 11 |
 | n_registro | Concede 2 puntos de prestigio, una sola vez. | Prestigio: 0 → 20 |
-| n_equip_1 | Sastrería: Chaleco de campo. | No se cobra: En preparación: su función aún no está disponible |
-| n_equip_2 | Sastrería: Chaqueta de expedición. | No se cobra: En preparación: su función aún no está disponible |
-| n_equip_3 | Sastrería: Casaca de investigador. | No se cobra: En preparación: su función aún no está disponible |
-| n_equip_4 | Sastrería: Abrigo de explorador. | No se cobra: En preparación: su función aún no está disponible |
+| n_equip_1 | Desbloquea Chaleco de campo · Hallazgo ambiental manual +1 pp y alimentación manual +2 pp hasta 10 registros. Pluma de garza en Campo o expediciones. | Habilita la fabricación de naturalist_vest: false → true |
+| n_equip_2 | Desbloquea Chaqueta de expedición · −10 % de la tarifa base en libras desde Campaña extendida. | Habilita la fabricación de exploration_jacket: false → true |
+| n_equip_3 | Desbloquea Casaca de investigador · Evidencia +10 pp en Estudio local y Gran expedición. | Habilita la fabricación de advanced_expedition_coat: false → true |
+| n_equip_4 | Desbloquea Abrigo de explorador · −5 % en libras de excavación especializada. | Habilita la fabricación de waterproof_coat: false → true |
 | polos_1 | Ártico y Antártida: sectores separados. Requiere las cinco preparaciones fabricadas, sin consumirlas. Cartografía permanente: Mapa de regiones polares. Los accesos históricos reconocidos se conservan; no se consumen mapas. | Acceso polar: false/false → true/true |
 | mares_superficiales_1 | Doce sectores de superficie; requiere las cinco preparaciones acreditadas. Se reutiliza el Cuadrante transatlántico. No habilita mares profundos ni abisales. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas. | Mares superficiales: false → 1 |
 | exploracion_profunda_1 | Red vertical, cabo graduado y examen de muestras; no observación directa desde cubierta. Requiere equipo de sondeo fabricado. Cartografía permanente: Mapamundi. Los accesos históricos reconocidos se conservan; no se consumen mapas. | Océanos profundos: false → 1 |

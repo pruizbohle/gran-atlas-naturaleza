@@ -3,7 +3,7 @@
 const fs=require('node:fs');
 const H=require('../tests/helpers/bal02-research.cjs');
 const source=fs.readFileSync('www/js/app.js','utf8');
-const added=new Set([...source.match(/const RESEARCH_NEW_B2=[\s\S]*?\n\];/)[0].matchAll(/\n\s*\["([a-z0-9_]+)"/g)].map(m=>m[1]));
+const added=new Set(JSON.parse(source.match(/const RESEARCH_NEW_B2=([\s\S]*?);\n/)[1]).map(([id])=>id));
 const base=H.play();
 const block=id=>id==='n_series_1'?'B8':id.startsWith('n_equip_')?'B7':'B4';
 const equivalent={fondos_x1:'Se acredita si la partida ya tenía descubrimientos',metodo_4:'Se acredita con autoTier 3',metodo_5:'Se acredita con autoTier ≥4',metodo_6:'Se acredita con autoTier ≥4'};
@@ -22,8 +22,8 @@ for(const node of base.b.RESEARCH_NODES){
 }
 const table=(head,data)=>'| '+head.join(' | ')+' |\n|'+head.map(()=>'---').join('|')+'|\n'+data.map(x=>'| '+x.map(cell).join(' | ')+' |').join('\n')+'\n';
 fs.writeFileSync('docs/bal02/B2-matriz.md','# BAL-02 B2 · Matriz de las 97 investigaciones\n\n'+
- 'Generada con `node scripts/bal02-b2-matrix.cjs`. '+operative+' operativas, '+pending+' pendientes de bloques posteriores; '+news+' incorporadas en B2. '+
- 'Para cada operativa: rechazo sin recursos o sin visita (sin cargo), cargo igual al publicado, efecto observado; la recompra y la recarga se comprueban en `tests/bal02-b2.test.cjs`.\n\n## Requisitos, costes y compatibilidad\n\n'+
+ 'Generada con `node scripts/bal02-b2-matrix.cjs`. '+operative+' operativas, '+pending+' por activar. '+news+' incorporadas en B2. '+
+ 'Se verifica el rechazo sin recursos o sin visita, el coste publicado y el efecto de cada compra. La recompra y la recarga se comprueban en `tests/bal02-b2.test.cjs`.\n\n## Requisitos, costes y compatibilidad\n\n'+
  table(['ID','Nombre','Etapa (visita)','£','K','Dependencias','Objeto','Estado','Partidas anteriores'],rows)+
  '\n## Descripción y efecto observado\n\n'+table(['ID','Descripción','Sonda: antes → después'],detail));
 console.log({operative,pending,news});
