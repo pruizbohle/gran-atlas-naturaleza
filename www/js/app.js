@@ -2188,7 +2188,7 @@ const RESEARCH_NEW_B2=[["n_auxiliar_0","Ayudantes de la Sociedad","Permite contr
  ["metodo_5","Método de rastreo 5","Búsqueda automática cada 0,75 s.","exploracion",480,360,["metodo_4"],null],
  ["metodo_6","Método de rastreo 6","Búsqueda automática cada 0,5 s.","exploracion",850,640,["metodo_5"],null],
  ["n_turnos_1","Guardias nocturnas","+15 % relativo a la probabilidad de encuentro en búsquedas manuales nocturnas. Habilita expediciones nocturnas de 8 h.","exploracion",940,705,["prismaticos_2"],null],
- ["n_series_1","Series de observación","Series de observación tras publicar.","exploracion",1040,780,["censo_campo_2"],"B8"],
+ ["n_series_1","Series de observación","Tras publicar, el estudio poblacional único de cada especie pide 60 individuos adicionales en vez de 100.","exploracion",1040,780,["censo_campo_2"],null],
  ["n_metodo_1","Estudio comparado de campo","−15 % del coste en libras de las etapas II y III del Cuaderno.","naturalismo",745,560,["cuaderno_1"],null],
  ["n_conducta_1","Registro de conducta","+25 % relativo a la probabilidad de observar alimentación en encuentros manuales.","naturalismo",845,635,["etologia_1"],null],
  ["d4_campanas","Campañas regionales","Modalidad Estudio local en el Astillero.","expediciones",345,260,["astillero"],"B4"],
@@ -2339,7 +2339,7 @@ function publishedMonographA04(id){
 const BAL02=Object.freeze({
  schema:1,
  flags:Object.freeze({economy:true,science:true,prestige:true,research:true,camp:true,
-  expeditions:true,trade:true,paleo:true,gear:true,museum:false}),
+  expeditions:true,trade:true,paleo:true,gear:true,museum:true}),
  grantMs:900000,
  animalMs:60000,
  points:Object.freeze({map:2,visit:2,collection:2,relict:1,legendary:1}),
@@ -2400,6 +2400,7 @@ function grantQuote(){
 // Seed existing rights only after MEC-01 and cartography have finished normalization.
 function syncPrestigeB1(){
  if(!bal02Ready||!BAL02.flags.prestige)return;
+ syncMuseumB8();
  const b=state.bal02,history=!b.applied.hitos;
  const award=(kind,id)=>{
   const key=kind+':'+id;
@@ -2560,6 +2561,7 @@ function normalizeBal02(game){
   b.applied.b4={at:Date.now()};
  }
  normalizePaleoB6(game,b,record);
+ if(globalThis.AtlasB8)globalThis.AtlasB8.normalize(b);
  const q=b.orders;
  if(!q||!Number.isSafeInteger(q.seq)||!Array.isArray(q.waiting)||!Array.isArray(q.active)||!Array.isArray(q.history)||!record(q.evidence))throw Error('Reservas B4 inválidas');
  // La referencia a un mismo pedido nunca puede representar dos pagos.
@@ -4523,7 +4525,9 @@ function replicaQuoteB6(id){
  if(!rows)return null;
  const count=replicaCountB6(id);
  if(count>=2)return {id,count,n:null,missing:[],ready:false};
- const [tracks,claws,money]=rows[count],level=count?5:3,stage=count?5:4,missing=[];
+ const [tracks,claws,list]=rows[count],level=count?5:3,stage=count?5:4,missing=[];
+ // B8: máquina electrostática expuesta, −10 % de las libras de la réplica.
+ const money=museoB8()&&artifactAtB8('maquina_electrostatica','museo')?Math.ceil(list*(1-globalThis.AtlasB8.data.extensiones.maquina)):list;
  if(sampleLevelB6(id)<level)missing.push('Original en nivel '+['I','II','III','IV','V'][level-1]);
  if(visitStageB2()<stage)missing.push('Visitar '+BAL02_STAGES[stage]);
  const t=tracks-(state.inventory.fossil_track||0),c=claws-(state.inventory.fossil_claw||0);
@@ -4560,6 +4564,197 @@ function developmentB6(){
  return Object.fromEntries(Object.keys(PALEO_DEV_B6.levels).filter(sampleLevelB6).map(id=>[id,{level:sampleLevelB6(id),replicas:replicaCountB6(id)}]));
 }
 globalThis.AtlasB6=Object.freeze({quote:(...a)=>excavationQuoteB6(...a),sample:id=>sampleQuoteB6(id),replica:id=>replicaQuoteB6(id),development:()=>developmentB6()});
+
+// BAL-02 B8 BEGIN museo. Las reglas viven en bal02-museum.js; aquí solo se leen el estado y los sistemas
+// reales y se ejecutan las decisiones del jugador en una transacción.
+function museoB8(){return BAL02.flags.museum&&globalThis.AtlasB8?state.bal02?.museo||null:null;}
+function artifactAtB8(id,place){return globalThis.AtlasMEC06Actions?.location?.(id)===place;}
+function exhibitedPieceB8(collection){
+ const ids=new Set(globalThis.AtlasBeta560Actions?.catalog?.collections.get(collection)?.ids||[]);
+ return Object.values(state.museum.cabinets||{}).some(list=>Array.isArray(list)&&list.some(id=>ids.has(id)));
+}
+function contextB8(){
+ return {level:sampleLevelB6,replicas:replicaCountB6,visible:id=>museumIsDisplayed('collection',id),
+  relicts:MUSEUM_RELICTS.filter(r=>museumRelictOwned(r.id)&&museumIsDisplayed('relict',r.id)).length,
+  legendaries:Object.values(state.legendaryFound||{}).filter(Boolean).length,
+  automata:artifactAtB8('automata_ave','museo')&&exhibitedPieceB8('Huevos de aves')};
+}
+// Puntos porcentuales nuevos vigentes en `at` (null: solo los permanentes).
+function museumPartsB8(at=Date.now()){
+ const m=museoB8();
+ return m?globalThis.AtlasB8.parts(m,contextB8(),at):null;
+}
+// Ingreso zoológico de [from,to]: tasa sin temporales más la exposición especial solo mientras estuvo activa.
+function museumEarnedB8(from,elapsed){
+ let amount=animalRateB1(null)*(elapsed/BAL02.animalMs);
+ const m=museoB8(),shown=m&&elapsed>0?globalThis.AtlasB8.overlap(m,from,from+elapsed):0;
+ if(shown>0){
+  const base=Object.keys(state.museum.exhibits||{}).reduce((t,id)=>t+animalPriceB1(id),0);
+  amount+=base*museumPartsB8(m.especial.inicio).temporal/100*(shown/BAL02.animalMs);
+ }
+ return amount;
+}
+function cluesB8(){return MUSEUM_RELICTS.reduce((n,r)=>n+Math.min(3,relictLeadCount(r.id)||0),0);}
+function populationContextB8(){
+ return {sight,research:!!state.purchases.n_series_1,evidence:id=>state.bal02.orders?.evidence?.[id]||0};
+}
+function populationB8(id){
+ const m=museoB8();
+ if(!m||!state.published[id])return null;
+ const q=globalThis.AtlasB8.population(m,state,id,populationContextB8());
+ return q;
+}
+const settledB8=new WeakMap();
+// Cobra una sola vez cada derecho de conocimiento pendiente. La primera pasada de una partida anterior es la
+// migración MG-04 (sin bonos de vitrina de artefactos) y queda registrada en bal02.retro.museo.
+function syncMuseumB8(){
+ const m=bal02Ready?museoB8():null,CAT=globalThis.AtlasBeta560Actions?.catalog,M=globalThis.AtlasMEC01;
+ if(!m||!CAT||!M)return;
+ const b=state.bal02,first=!b.applied.b8;
+ M.reconcileRegistry(state,CAT);
+ const clues=cluesB8(),signature=Object.keys(state.collectionRegistry?.pieces||{}).length+'|'+clues;
+ if(first||settledB8.get(m)!==signature){
+  const paid=globalThis.AtlasB8.settle(m,state,{catalog:CAT,discovered:id=>M.discovered(state,id),
+   photo:!first&&artifactAtB8('camara_daguerrotipos','museo'),indicios:clues});
+  settledB8.set(m,signature);
+  if(first){
+   b.retro.museo={at:Date.now(),K:paid.K,n:paid.n};b.applied.b8={at:Date.now()};b.log.push('b8');
+   if(paid.K)pushLog('Sociedad: reconocimiento de tus colecciones ya descubiertas · +'+fmt(paid.K)+' de conocimiento.');
+  }else if(paid.K)pushLog('Reconocimiento científico de colecciones · +'+fmt(paid.K)+' de conocimiento.');
+ }
+ for(const id of globalThis.AtlasB8.settlePopulation(m,state,populationContextB8()))
+  pushLog('Serie poblacional de '+visibleName(id)+' completada · +1 pergamino.');
+}
+function museumOpenB8(){return !!museoB8()&&visitStageB2()>=BAL02_STAGES.indexOf('Norteamérica')&&Object.keys(PALEO_DEV_B6.levels).some(sampleLevelB6);}
+function mountNameB8(id){return MUSEUM_FOSSIL_RECIPES.find(r=>r.id===id)?.name||id;}
+// Actividades voluntarias X1–X7 (la réplica, X1, es la de B6). Devuelven coste, faltantes y si proceden.
+function activityB8(kind,key,now=Date.now()){
+ const m=museoB8(),A=globalThis.AtlasB8?.data.actividades;
+ if(!m||!A)return null;
+ const def={sala:A.sala,estudio:A.estudio,preparacion:A.preparacion,monografia:A.monografia,especial:A.especial,canje:A.canje}[kind];
+ if(!def)return null;
+ const cost={fossil_track:def.huellas,fossil_claw:def.garras},missing=[],D=globalThis.AtlasB8.data;
+ if(!museumOpenB8())missing.push('Visitar Norteamérica y tener un montaje');
+ if(now<state.lastTick)missing.push('Restablecer la hora del dispositivo');
+ const out={kind,key,cost,missing};
+ if(kind==='sala'){
+  const room=D.salas[key];if(!room)return null;
+  out.label=room.name;
+  if(m.salas[key])missing.push('Sala ya abierta');
+  if(!globalThis.AtlasB8.roomReady(contextB8(),key))missing.push('Un montaje de la sala en vitrina');
+ }else if(kind==='estudio'){
+  const serie=D.series.find(x=>x.serie===key);if(!serie)return null;
+  out.label='Estudio comparativo · '+key;out.K=Math.max(def.suelo,Math.round(def.k*def.factor**m.estudios));
+  if(serie.miembros.filter(id=>sampleLevelB6(id)).length<2)missing.push('Dos montajes de la serie');
+ }else if(kind==='preparacion'){
+  out.label='Preparar una muestra';out.ms=def.horas*3600000*(artifactAtB8('microscopio_compuesto','taller')?def.microscopio:1);
+  if(now<m.preparaEn)missing.push('Disponible en '+Math.ceil((m.preparaEn-now)/60000)+' min');
+  if(m.preparadas>=def.maximo)missing.push('Máximo de '+def.maximo+' muestras preparadas');
+ }else if(kind==='monografia'){
+  if(!PALEO_DEV_B6.levels[key])return null;
+  out.label='Monografía paleontológica · '+mountNameB8(key);out.K=def.k;out.money=def.libras;out.prestige=def.prestigio;
+  if(sampleLevelB6(key)<3)missing.push('Montaje en nivel III');
+  if(m.monografias[key])missing.push('Ya publicada');
+  if(Object.keys(m.monografias).length>=def.maximo)missing.push('Máximo de '+def.maximo+' monografías');
+  if(!m.preparadas)missing.push('Una muestra preparada');
+ }else if(kind==='especial'){
+  if(!PALEO_DEV_B6.levels[key])return null;
+  out.label='Exposición especial · '+mountNameB8(key);
+  out.ms=(artifactAtB8('linterna_magica','museo')?def.linterna:def.horas)*3600000;
+  if(sampleLevelB6(key)<3)missing.push('Montaje en nivel III');
+  if(!museumIsDisplayed('collection',key))missing.push('Montaje en vitrina');
+  if(now<m.especial.siguiente)missing.push('Disponible en '+Math.ceil((m.especial.siguiente-now)/60000)+' min');
+ }else{
+  const item=globalThis.AtlasBeta560Actions?.catalog?.items.get(key);
+  out.label='Canje de fósil · '+(item?.name||key);out.period=Math.floor(now/globalThis.AtlasMEC03.MARKET.renewMs);
+  if(!(state.camp?.levels?.caravan>=2))missing.push('Caravana II');
+  if(item?.collection!==def.coleccion||!(item.rarity<=def.rareza))missing.push('Solo fósiles menores comunes o poco comunes');
+  if(m.canje>=out.period)missing.push('Un canje por renovación del mercado');
+ }
+ for(const [id,n] of Object.entries(cost))if(!((state.inventory[id]||0)>=n))missing.push(ITEMS[id].name+' '+(state.inventory[id]||0)+'/'+n);
+ return out;
+}
+function runActivityB8(kind,key,now=Date.now()){
+ const q=activityB8(kind,key,now);
+ if(!q||q.missing.length)return false;
+ const done=tradeTransaction3300(()=>{
+  const m=state.bal02.museo;
+  for(const [id,n] of Object.entries(q.cost))state.inventory[id]-=n;
+  if(kind==='sala')m.salas[key]=true;
+  else if(kind==='estudio'){m.estudios++;state.knowledge+=q.K;}
+  else if(kind==='preparacion'){m.preparadas++;m.preparaEn=now+q.ms;}
+  else if(kind==='monografia'){m.preparadas--;m.monografias[key]=true;state.prestige+=q.prestige;state.knowledge+=q.K;earnMoney(q.money,'publicaciones');}
+  else if(kind==='especial')m.especial={montaje:key,inicio:now,fin:now+q.ms,siguiente:now+globalThis.AtlasB8.data.actividades.especial.espera*3600000};
+  else{if(!globalThis.AtlasMEC03Actions.grant(key,1,'comercio','comercio',q.period))return false;m.canje=q.period;}
+  pushLog('Museo · '+q.label+(q.K?' · +'+q.K+' de conocimiento':'')+'.');
+  return true;
+ });
+ if(done)render();
+ return done;
+}
+// Disponible para donar o estudiar: se respeta lo expuesto y, salvo permiso del jugador, la última unidad.
+function spareB8(id){
+ if(!globalThis.AtlasBeta560Actions?.catalog?.items.get(id)?.collectible)return 0;
+ return globalThis.AtlasMEC03Actions?.stock(id)?.tradable||0;
+}
+function donationB8(id){
+ const m=museoB8();
+ if(!m)return null;
+ const D=globalThis.AtlasB8.data,item=globalThis.AtlasBeta560Actions?.catalog?.items.get(id);
+ if(!item?.collectible)return null;
+ const n=m.donado[id]||0,spare=spareB8(id),missing=[];
+ if(n>=D.donacion.length)missing.push('Máximo de '+D.donacion.length+' donaciones');
+ if(!spare)missing.push('Sin duplicado libre');
+ const K=n<D.donacion.length?Math.max(1,Math.round(D.kRareza[item.rarity]*D.recompensas.donacion*D.donacion[n]*D.escala)):0;
+ return {id,n,spare,K,missing};
+}
+function donatePieceB8(id){
+ const q=donationB8(id);
+ if(!q||q.missing.length)return false;
+ const done=tradeTransaction3300(()=>{
+  const m=state.bal02.museo,D=globalThis.AtlasB8.data;
+  state.inventory[id]--;m.donado[id]=q.n+1;
+  globalThis.AtlasB8.pay(m,state,'donacion/'+id+'/'+q.n,D.kRareza[globalThis.AtlasBeta560Actions.catalog.items.get(id).rarity]*D.recompensas.donacion*D.donacion[q.n]);
+  pushLog('Donación a la Sociedad · +'+q.K+' de conocimiento.');return true;
+ });
+ if(done)render();
+ return done;
+}
+function masteryB8(collection){
+ const m=museoB8(),c=globalThis.AtlasBeta560Actions?.catalog?.collections.get(collection);
+ if(!m||!c)return null;
+ const D=globalThis.AtlasB8.data,n=m.maestria[collection]||0,missing=[],cost={};
+ if(n>=D.maestria.alas.length)missing.push('Maestría completa');
+ else if(state.museum.wing<D.maestria.alas[n])missing.push('Galería nivel '+D.maestria.alas[n]);
+ let left=D.maestria.coste;
+ for(const id of c.ids){const take=Math.min(left,spareB8(id));if(take>0){cost[id]=take;left-=take;}if(!left)break;}
+ if(left)missing.push('Faltan '+left+' duplicados libres de la colección');
+ return {collection,n,cost,missing,pp:D.maestria.pp};
+}
+function studyCollectionB8(collection){
+ const q=masteryB8(collection);
+ if(!q||q.missing.length)return false;
+ const done=tradeTransaction3300(()=>{
+  for(const [id,n] of Object.entries(q.cost))state.inventory[id]-=n;
+  state.bal02.museo.maestria[collection]=q.n+1;
+  pushLog('Maestría '+(q.n+1)+' · '+collection+'.');return true;
+ });
+ if(done)render();
+ return done;
+}
+function featureCollectionB8(collection,now=Date.now()){
+ const m=museoB8(),D=globalThis.AtlasB8?.data;
+ if(!m||!D.colecciones[collection]||state.museum.wing<3||!exhibitedPieceB8(collection)||now<state.lastTick)return false;
+ const done=tradeTransaction3300(()=>{
+  state.bal02.museo.destacada={coleccion:collection,hasta:now+D.gabinete.dias*86400000};
+  pushLog('Exposición destacada: '+collection+'.');return true;
+ });
+ if(done)render();
+ return done;
+}
+globalThis.AtlasB8Actions=Object.freeze({parts:at=>museumPartsB8(at),activity:(k,key)=>activityB8(k,key),run:(k,key)=>runActivityB8(k,key),
+ donation:id=>donationB8(id),donate:id=>donatePieceB8(id),mastery:c=>masteryB8(c),study:c=>studyCollectionB8(c),feature:c=>featureCollectionB8(c),population:id=>populationB8(id)});
+// BAL-02 B8 END museo
 
 // Relictos 5.0. Los indicios y el descubrimiento se guardan por separado.
 function normalizeRelictLeads(value){return Math.min(3,Math.max(0,Math.floor(Number(value)||0)));}
@@ -4985,7 +5180,7 @@ function regionBonusB2(){
  return Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+
   (REGIONS.some(r=>r.species.includes(id)&&r.species.every(k=>state.published[k]))?animalPriceB1(id)*.1:0),0);
 }
-function animalRateB1(){const base=Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+animalPriceB1(id),0);return base*(1+(state.upgrades.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus:0)+(state.equipment.necklace==='museum_medallion'?0.10:0)+museumFossilSetBonus()+museumCurationBonus()+museumRelictSetBonus())+regionBonusB2();}
+function animalRateB1(at=Date.now()){const base=Object.keys(state.museum.exhibits||{}).reduce((total,id)=>total+animalPriceB1(id),0);return base*(1+(state.upgrades.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus:0)+(state.equipment.necklace==='museum_medallion'?0.10:0)+museumFossilSetBonus()+museumCurationBonus()+museumRelictSetBonus()+(museumPartsB8(at)?.total||0)/100)+regionBonusB2();}
 // Orden de mayor precio de muestra a menor, sin cambiar la economía.
 function museumValueSort(a,b){return exhibitPrice(b)-exhibitPrice(a)||exhibitIncome(b)-exhibitIncome(a)||SPECIES[a].name.localeCompare(SPECIES[b].name,'es');}
 function museumCapacity(){return MUSEUM_LEVELS.find(l=>l.level===state.museum.wing)?.animalSlots || 12;}
@@ -6564,8 +6759,8 @@ function tick(){
    autoDiaryBuffer={searches:0,hits:0,knowledge:0};
    lastAutoDiaryFlush=now;
  }
- const animalPerMinute=animalRateB1();
- if(animalPerMinute>0)earnMoney(animalPerMinute*(elapsed/BAL02.animalMs),'museo');
+ const museumEarned=museumEarnedB8(previous,elapsed);
+ if(museumEarned>0)earnMoney(museumEarned,'museo');
  artifactIncomeMEC06(elapsed);
  globalThis.AtlasMEC08Actions?.tick?.();
  const returns=drainB4(now);
@@ -10207,8 +10402,13 @@ if(globalThis.AtlasMuseumCuration3380){
   let memo={key:null,model:null};
   const model=()=>{
    M.normalizeCabinets(state,CAT,slots());
-   const key=state.museum.wing+'|'+JSON.stringify(state.museum.cabinets||{});
-   if(memo.key!==key)memo={key,model:X5.compute(state,CAT,slots())};
+   const b8=museoB8(),featured=b8?.destacada&&b8.destacada.hasta>Date.now()?b8.destacada.coleccion:null;
+   const key=state.museum.wing+'|'+JSON.stringify(state.museum.cabinets||{})+'|'+(b8?featured+'|'+Object.keys(state.collectionRegistry?.pieces||{}).length:'');
+   if(memo.key!==key){
+    let model=X5.compute(state,CAT,slots());
+    if(b8)model=globalThis.AtlasB8.enhance(model,{featured,benefits:X5.BENEFITS,caps:globalThis.AtlasB8.cabinetCaps(CAT,id=>M.discovered(state,id))});
+    memo={key,model};
+   }
    return memo.model;
   };
   const live=activity=>model().activities[activity]?.total||0;
@@ -10247,8 +10447,10 @@ if(globalThis.AtlasMuseumCuration3380){
     {id:'curaduria',label:'Proyectos curatoriales (histórico)',value:museumCurationBonus()},
     {id:'relictos',label:'Conjuntos de relictos (histórico)',value:museumRelictSetBonus()}
    ];
-   const sum=existing.reduce((a,p)=>a+p.value,0),total=museumRate();
-   return {base,existing,existingTotal:sum,newBonuses:[],total,perHour:total*3600,offlineHours:MAX_OFFLINE_MS/3600000,offlineMax:total*MAX_OFFLINE_MS/1000,consistent:Math.abs(base*(1+sum)-total)<1e-9};
+   const sum=existing.reduce((a,p)=>a+p.value,0),total=museumRate(),b8=museumPartsB8();
+   const newBonuses=b8?[['desarrollo','Desarrollo de reconstrucciones'],['series','Series anatómicas'],['replicas','Réplicas'],['salas','Salas temáticas'],['maestria','Maestría de colecciones'],['reconocimiento','Relictos y legendarios'],['automata','Autómata y huevos']].map(([id,label])=>({id,label,value:b8[id]/100})):[];
+   const newTotal=(b8?.total||0)/100,regional=regionBonusB2()*1000/BAL02.animalMs;
+   return {base,existing,existingTotal:sum,newBonuses,newTotal,museum:b8,regional,total,perHour:total*3600,offlineHours:MAX_OFFLINE_MS/3600000,offlineMax:museumEarnedB8(Date.now(),MAX_OFFLINE_MS),consistent:Math.abs(base*(1+sum+newTotal)+regional-total)<1e-9};
   };
   // Colecciones: descubierta (registro permanente), poseída ahora y expuesta ahora.
   const collections=()=>[...CAT.collections.values()].map(c=>{
@@ -12293,8 +12495,9 @@ function campaignB4(mode,target,region=state.currentRegion){
  if(state.knowledge<cost.knowledge)missing.push('Conocimiento');
  for(const [id,n] of Object.entries(cost.items))if(!(state.inventory[id]>=n))missing.push(ITEMS[id].name);
  if(!spaceB4('shipyard'))missing.push('Sin plazas');
- return {mode,target,region,map,cost,gear,missing,duration:m.dur[2]*1000,label:m.nombre+' · '+o.nombre+' · '+r.name,
- money:Math.round(m.ret*(state.equipment.necklace==='shell_necklace'?1.05:1)),knowledge:m.k};
+ const ext=globalThis.AtlasB8?.data.extensiones,astrolabe=museoB8()&&artifactAtB8('astrolabio_laton','museo'),coil=museoB8()&&m.orden>=3&&artifactAtB8('induccion_farad','museo');
+ return {mode,target,region,map,cost,gear,missing,duration:Math.round(m.dur[2]*1000*(coil?1-ext.bobina:1)),label:m.nombre+' · '+o.nombre+' · '+r.name,
+ money:Math.round(m.ret*(state.equipment.necklace==='shell_necklace'?1.05:1)),knowledge:Math.round(m.k*(astrolabe?1+ext.astrolabio:1))};
 }
 function planB4(q){
  const m=TABLE_B4[q.mode],o=m.obj[q.target],r=REGIONS.find(x=>x.id===q.region);
