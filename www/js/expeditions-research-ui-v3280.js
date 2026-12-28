@@ -35,7 +35,16 @@
  function treeStatus(node){
   if(node.complete)return node.repeat?'Nivel máximo':'Completada';
   if(node.ready)return 'Disponible';
-  return node.pending?'En preparación':'Bloqueada';
+  return node.pending?'En preparación':blockReason(node);
+ }
+ // B9: siempre el motivo real que aplica el motor, no solo «Bloqueada».
+ function blockReason(node){
+  if(node.notice)return node.notice;
+  const need=(node.requirements||[]).find(r=>!r.met);
+  if(need)return 'Requiere '+need.name;
+  if(node.material&&!node.material.met)return 'Falta '+(node.material.name||'material');
+  const lack=[node.missingMoney?'£'+number(node.missingMoney):'',node.missingKnowledge?number(node.missingKnowledge)+' K':''].filter(Boolean);
+  return lack.length?'Faltan '+lack.join(' y '):'Bloqueada';
  }
  function treeState(node){return node.complete?(node.repeat?'max':'done'):node.ready?'ready':'locked';}
  function matchesTreeFilter(node,filter){return filter==='available'?node.ready:filter==='pending'?!node.complete:filter==='completed'?node.complete:true;}
