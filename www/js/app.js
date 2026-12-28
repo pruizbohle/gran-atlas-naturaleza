@@ -4767,8 +4767,8 @@ const needB8=q=>q.missing.length?'<p class="small">Falta: '+q.missing.map(escB8)
 function activityRowB8(kind,key,now){
  const q=activityB8(kind,key,now);
  if(!q)return '';
- const cost=Object.entries(q.cost).map(([id,n])=>n+' '+ITEMS[id].name).join(' + ');
- return '<div class="req"><strong>'+escB8(q.label)+'</strong><p class="small">Coste: '+escB8(cost)+(q.K?' · +'+q.K+' de conocimiento':'')+(q.money?' · £'+q.money:'')+(q.prestige?' · +'+q.prestige+' de prestigio':'')+'</p>'+needB8(q)+buttonB8({sala:'Abrir sala',preparacion:'Preparar',monografia:'Publicar',especial:'Exponer',canje:'Canjear',estudio:'Estudiar'}[kind],'run',kind+'|'+key,!q.missing.length)+'</div>';
+ const cost=Object.entries(q.cost).map(([id,n])=>n+' '+ITEMS[id].name).join(' + ')+(kind==='monografia'?' + 1 muestra preparada':'');
+ return '<div class="req"><strong>'+escB8(q.label)+'</strong><p class="small">Coste: '+escB8(cost)+(q.K?' · +'+q.K+' de conocimiento':'')+(q.money?' · +£'+q.money:'')+(q.prestige?' · +'+q.prestige+' de prestigio':'')+'</p>'+needB8(q)+buttonB8({sala:'Abrir sala',preparacion:'Preparar',monografia:'Publicar',especial:'Exponer',canje:'Canjear',estudio:'Estudiar'}[kind],'run',kind+'|'+key,!q.missing.length)+'</div>';
 }
 function economyB8(){
  const base=Object.keys(state.museum.exhibits||{}).reduce((t,id)=>t+animalPriceB1(id),0),q=museumPartsB8();
@@ -4799,7 +4799,7 @@ function scienceB8(){
  html+=built.filter(id=>sampleLevelB6(id)>=3&&!m.monografias[id]).slice(0,6).map(id=>activityRowB8('monografia',id,now)).join('');
  html+='<h4>Series anatómicas</h4>'+D.series.map(r=>{
   const have=r.miembros.filter(id=>sampleLevelB6(id)).length,low=Math.min(...r.miembros.map(sampleLevelB6));
-  return '<p class="small"><strong>'+escB8(r.serie)+'</strong> · '+have+'/'+r.miembros.length+' montajes · '+(low>=5?'nivel V: +'+ppB8(r.V):low>=3?'nivel III: +'+ppB8(r.III):'todos en III: +'+ppB8(r.III))+'</p>'+(have>=2?buttonB8('Estudio comparativo','run','estudio|'+r.serie,!activityB8('estudio',r.serie,now).missing.length):'');
+  return '<p class="small"><strong>'+escB8(r.serie)+'</strong> · '+have+'/'+r.miembros.length+' montajes · '+(low>=5?'nivel V: +'+ppB8(r.V):low>=3?'nivel III: +'+ppB8(r.III):'todos en III: +'+ppB8(r.III))+'</p>'+(have>=2?activityRowB8('estudio',r.serie,now):'');
  }).join('');
  const fossils=[...(globalThis.AtlasBeta560Actions?.catalog?.collections.get(D.actividades.canje.coleccion)?.ids||[])].filter(id=>globalThis.AtlasBeta560Actions.catalog.items.get(id).rarity<=1&&!state.inventory[id]).slice(0,3);
  html+='<h4>Canje de fósiles menores</h4>'+(fossils.length?fossils.map(id=>activityRowB8('canje',id,now)).join(''):'<p class="small">No falta ningún fósil común o poco común.</p>');

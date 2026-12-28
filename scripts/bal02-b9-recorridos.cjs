@@ -26,8 +26,7 @@ fs.mkdirSync(shots,{recursive:true});
   await steps(api);
   out.push({recorrido:name,estado:state,sintetico:true,pasos:log,errores:errors});await ctx.close();
  }
- await journey('A · inicio','A',async j=>{await j.tab('field');await j.shot('campo');await j.click('Observar fauna','[data-action="search"],[data-action="observe"],[data-action="field-observe"]',true);
-  await j.page.getByRole('button',{name:/Observar fauna/}).first().click({force:true});await j.page.waitForTimeout(3500);await j.tab('journal');await j.shot('cuaderno');await j.tab('atlas');await j.shot('atlas');});
+ await journey('A · inicio','A',async j=>{await j.tab('field');await j.shot('campo');await j.click('Observar fauna','[data-action="search-manual"]');await j.page.waitForTimeout(3500);await j.tab('journal');await j.shot('cuaderno');await j.tab('atlas');await j.shot('atlas');});
  await journey('B · territorial','C',async j=>{await j.tab('research');await j.shot('investigaciones');await j.click('rama Expediciones','[data-action="research-branch"]:not(.selected)');
   await j.click('abrir proyecto','main#panel [data-action="er28-project"]');await j.page.keyboard.press('Escape');await j.tab('atlas');await j.fits('atlas');await j.tab('bestiary');await j.shot('bestiario');});
  await journey('C · expediciones','I',async j=>{await j.tab('expeditions');await j.shot('campamento');await j.click('Astillero','[data-cp-open="shipyard"]');
