@@ -169,3 +169,10 @@ main#panel details>summary{min-height:40px;box-sizing:border-box;padding-top:10p
 .b9-return-notice button{border:0;background:transparent;color:#293c2e;min-height:44px;cursor:pointer;font:14px/1.25 system-ui}
 .b9-return-notice .b9-open{flex:1;text-align:left;padding:6px 12px}
 .b9-return-notice .b9-dismiss{min-width:44px;font-size:20px}
+/* B9 · mínimos táctiles detectados en la auditoría. */
+main#panel button.subtab{min-height:40px}
+main#panel button.btn{min-width:40px}
+main#panel .ux02-edge-links button{min-height:36px}
+main#panel .mec01-filters input,main#panel .mec01-filters select{min-height:40px}
+main#panel button:focus-visible,main#panel summary:focus-visible,main#panel select:focus-visible,.b9-return button:focus-visible,.b9-return summary:focus-visible,.b9-return-notice button:focus-visible{outline:3px solid #b8862b;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.b9-return,.b9-return-notice{animation:none;transition:none}}
