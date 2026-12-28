@@ -90,3 +90,7 @@ node -e "const {log}=require('./scripts/mec09b-progression.cjs').run({seed:31,ma
 4. Sigue pendiente validar en Android físico la suspensión, recuperación con poco espacio, lector de pantalla y almacenamiento. La cobertura de Chromium no sustituye esa prueba. Continúan las reservas de E.10 sobre el ritmo paleontológico, los usos opcionales y las colas. No se cambian sus parámetros en B1.
 
 No se inició B2. No se generó APK ni se modificaron main, Android, recursos gráficos, monetización o partidas reales.
+
+## B9 · Consolidación de interfaz
+
+Informe: [B9.md](B9.md) (matriz `B9-problemas.csv`, rendimiento, recorridos, pruebas históricas y capturas).

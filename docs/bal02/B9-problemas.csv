@@ -1,0 +1,12 @@
+id,prioridad,modulo,estado_auditado,problema,causa,correccion,situacion
+P01,P1,Regreso,J,No había resumen al volver tras una ausencia,Nunca se implementó,Aviso no bloqueante y resumen agrupado,corregido
+P02,P1,Paleontología,A-J,Tarjetas de reconstrucción usaban 2/5 del ancho y los nombres se desbordaban (ya en cp8),Regla móvil de dos columnas sobre tarjetas de un solo elemento,Lámina a todo el ancho,corregido
+P03,P1,Investigaciones,A-I,Decía solo «Bloqueada»,El árbol no usaba el motivo que aplica el motor,Motivo territorial / requisito / material / importe que falta,corregido
+P04,P2,Museo,A-I,Resumen económico y actividades al final de catálogos largos,Bloque B8 añadido tras la sala,Bajo las pestañas de sala; efectivo y límite primero; desglose plegado,corregido
+P05,P2,Museo,I,Salas y artefactos repetían requisitos o listaban piezas sin catalogar,Una fila por actividad bloqueada,Un solo requisito y recuento de pendientes,corregido
+P06,P2,Museo,A-J,Botones «Realizar» sin decir qué hacen,Etiqueta genérica,Verbo por actividad,corregido
+P07,P2,Gabinetes,I,El foco saltaba al redibujar un gabinete abierto (MEC-09D.6 INT-02),El redibujado de la misma vista no restauraba el foco del plegable,Restauración de foco,corregido
+P08,P2,Varios,A-I,Controles de 16-30 px,Plegables y enlaces sin altura mínima,Mínimos táctiles y foco visible,corregido
+P09,P3,Investigaciones,A,«Requiere X» repetido en el nodo y en su enlace,El enlace de dependencia se conserva,Sin cambio,B10
+P10,P3,Astillero,I,Tarjetas de campaña con mucho texto,Coste y condiciones en una línea,Sin cambio,B10
+P11,P3,Varios,A-J,El aviso de evento tapa temporalmente el pie de la pantalla,Aviso flotante existente,Sin cambio,B10
