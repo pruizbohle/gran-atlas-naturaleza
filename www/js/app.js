@@ -6856,6 +6856,9 @@ function returnCheckB9(now=Date.now()){
  if(returnPendingB9||!globalThis.AtlasReturn||!state.bal02?.orders)return;
  const away=now-(Number.isFinite(state.lastTick)?state.lastTick:now);
  if(away>=globalThis.AtlasReturn.MIN_AWAY)returnBeginB10(away,now,returnSnapshotB9());
+ else if(state.bal02.returnNotice?.partial===true&&globalThis.AtlasReturn.valid(state.bal02.returnNotice)){
+  returnBeginB10(0,now,returnSnapshotB9());
+ }
 }
 function returnBeginB10(away,at,before){
  returnPendingB9={game:state,away,at,before,prior:state.bal02.returnNotice};
@@ -6866,7 +6869,10 @@ function returnRecordB10(){
  if(!p||p.game!==state)return;
  const api=globalThis.AtlasReturn;
  const delta=api.diff(p.before,returnSnapshotB9(),p.away);
- if(!api.empty(delta))state.bal02.returnNotice=api.consolidate(p.prior,delta,p.at);
+ if(!api.empty(delta)||!p.away){
+  const combined=api.consolidate(p.prior,delta,p.at);
+  if(combined!==p.prior)state.bal02.returnNotice={...combined,partial:state.autoPending.length>0};
+ }
 }
 function readReturnB10(d=returnLastB9){
  if(!d||state.bal02.returnNotice!==d)return;
@@ -6878,7 +6884,7 @@ function returnRestoreB10(){
  returnPendingB9=returnHiddenB9=returnLastB9=null;
  document.getElementById?.('b9-return-notice')?.remove?.();
  const d=state.bal02?.returnNotice;
- if(!globalThis.AtlasReturn?.valid(d))return;
+ if(!globalThis.AtlasReturn?.valid(d)||d.partial)return;
  returnLastB9=d;
  globalThis.AtlasReturn.show(d,{
   read:()=>readReturnB10(d),
@@ -6890,7 +6896,11 @@ function returnVisibilityB9(){
  if(!globalThis.AtlasReturn||!state.bal02?.orders)return;
  if(document.hidden){returnHiddenB9={at:Date.now(),before:returnSnapshotB9()};return;}
  const hidden=returnHiddenB9;returnHiddenB9=null;
- if(hidden&&Date.now()-hidden.at>=globalThis.AtlasReturn.MIN_AWAY)returnBeginB10(Date.now()-hidden.at,Date.now(),hidden.before);
+ if(hidden&&Date.now()-hidden.at>=globalThis.AtlasReturn.MIN_AWAY){
+  // Una pestaña en segundo plano puede haber ejecutado ticks y anotado ya el tramo.
+  const previous=state.bal02.returnNotice;
+  if(!(previous?.until>hidden.at))returnBeginB10(Date.now()-hidden.at,Date.now(),hidden.before);
+ }
 }
 function tick(){
  const now=Date.now();
@@ -6959,7 +6969,7 @@ function tick(){
  if(returns&&['museum','expeditions'].includes(tab)&&!campBridgeMEC02?.overview())renderPanel();
  if(persist({skipUnchanged:true}))automaticProgressUnwritten=false;
  scheduleAutomaticFrame();
- if(returnPendingB9&&(!state.autoPending.length||now-returnPendingB9.at>=20000))returnRestoreB10();
+ if(returnPendingB9&&!state.autoPending.length)returnRestoreB10();
 }
 // BAL-02 B2 · descuentos y ahorros. El valor base queda en el dato; la investigación se aplica al leerlo.
 function discountB2(target,key,apply){
@@ -12865,7 +12875,7 @@ function rosterB4(f){
   (j.gear?.evidenceChance?' · Evidencia si hay especie apta '+Math.round(100*j.gear.evidenceChance)+' %':'');
  const cancel=j=>'<button class="btn alt" data-b4-cancel="'+j.uid+'">'+(j.status==='waiting'?'Cancelar reserva':'Abandonar')+'</button>';
  const history=bookB4().history.filter(j=>j.facility===f).reverse();
- const line=(j,text)=>'<p class="small"><strong>'+esc(j.label)+'</strong><br>'+text+'</p>';
+ const line=(j,text)=>'<div class="small"><strong>'+esc(j.label)+'</strong><br>'+text+'</div>';
  let html='<section class="card b4-orders" style="overflow-wrap:anywhere"><strong>En curso '+rows.length+'/'+c.simultaneous+' · En espera '+queue.length+'/'+c.queue.total+'</strong>';
  for(const {job,meta} of rows)if(meta)html+=line(meta,price(meta)+'<br>Termina en '+timer(job.endAt)+' '+cancel(meta));
  for(const {j,start,end} of queue)html+=line(j,price(j)+'<br>Inicio en '+timer(start)+' · fin en '+timer(end)+' '+cancel(j));

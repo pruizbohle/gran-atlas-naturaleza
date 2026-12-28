@@ -73,3 +73,19 @@ test('B10 · diez importaciones mantienen el reconocimiento, las reservas y los 
  assert.equal(h.g.state.bal02.extensionPrueba.dato,19);
  assert.ok(h.g.state.bal02.orders.waiting.length);
 });
+test('B10 · el parte continúa desde el cursor durable tras cerrar a mitad de lote',()=>{
+ const h=make({full:true,headless:true,now,rng:()=>.99});
+ h.g.state.helpers=1;
+ const initial=h.g.state.knowledge;
+ h.now=now+hour;h.x.tick();
+ const partial=JSON.parse(h.store[key]);
+ assert.ok(partial.autoPending.length);
+ assert.equal(partial.bal02.returnNotice.partial,true);
+ const next=open(partial,h.now);
+ advance(next,h.now);
+ const d=next.x.returnLastB9;
+ assert.equal(d.periods,1);assert.equal(d.away,hour);
+ assert.equal(d.knowledge,next.g.state.knowledge-initial);
+ assert.ok(d.knowledge>partial.bal02.returnNotice.knowledge);
+ assert.equal(d.partial,false);
+});

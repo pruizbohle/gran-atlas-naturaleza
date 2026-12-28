@@ -37,8 +37,10 @@ function valid(d){
 }
 function consolidate(previous,d,until){
  const old=valid(previous)?previous:null;
- if(old&&old.until>=until)return old;
- const out={...d,schema:1,until,count:(old?.count||0)+d.completed.length,periods:(old?.periods||0)+1};
+ const resume=old?.partial===true&&d.away===0;
+ if(old&&old.until>=until&&!resume)return old;
+ if(resume)until=Math.max(until,old.until);
+ const out={...d,schema:1,until,count:(old?.count||0)+d.completed.length,periods:(old?.periods||0)+(resume?0:1)};
  for(const k of ['away','money','knowledge','sightings','published','started'])out[k]+=old?.[k]||0;
  for(const k of ['field','museum'])out[k]={...d[k],used:d[k].used+(old?.[k].used||0)};
  for(const k of ['items','income','evidence']){
