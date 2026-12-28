@@ -1,0 +1,110 @@
+{
+ "tipo": "escenarios sintéticos; no son campañas ni partidas",
+ "unidad": "£/min de muestras animales; los artefactos (£/s) no cambian",
+ "escenarios": [
+  {
+   "id": "A",
+   "escenario": "Inicial",
+   "base_libras_min": 0.9,
+   "historico_pp": 0,
+   "nuevo_bruto_pp": 0,
+   "nuevo_permanente_pp": 0,
+   "temporal_pp": 0,
+   "efectivo_libras_min": 0.9,
+   "cp7_libras_min": 0.9,
+   "diferencia_libras_min": 0,
+   "diferencia_8h_libras": 0
+  },
+  {
+   "id": "B",
+   "escenario": "Intermedio",
+   "base_libras_min": 2.42,
+   "historico_pp": 12.5,
+   "nuevo_bruto_pp": 0.266,
+   "nuevo_permanente_pp": 0.266,
+   "temporal_pp": 0,
+   "efectivo_libras_min": 2.729,
+   "cp7_libras_min": 2.723,
+   "diferencia_libras_min": 0.006,
+   "diferencia_8h_libras": 3.09
+  },
+  {
+   "id": "C",
+   "escenario": "Avanzado",
+   "base_libras_min": 4.92,
+   "historico_pp": 12.5,
+   "nuevo_bruto_pp": 2.007,
+   "nuevo_permanente_pp": 2.007,
+   "temporal_pp": 0,
+   "efectivo_libras_min": 5.634,
+   "cp7_libras_min": 5.535,
+   "diferencia_libras_min": 0.099,
+   "diferencia_8h_libras": 47.407
+  },
+  {
+   "id": "D",
+   "escenario": "Reconstrucciones desarrolladas",
+   "base_libras_min": 4.92,
+   "historico_pp": 12.5,
+   "nuevo_bruto_pp": 5.3,
+   "nuevo_permanente_pp": 5.3,
+   "temporal_pp": 0,
+   "efectivo_libras_min": 5.796,
+   "cp7_libras_min": 5.535,
+   "diferencia_libras_min": 0.261,
+   "diferencia_8h_libras": 125.165
+  },
+  {
+   "id": "E",
+   "escenario": "Réplicas",
+   "base_libras_min": 4.92,
+   "historico_pp": 12.5,
+   "nuevo_bruto_pp": 6.49,
+   "nuevo_permanente_pp": 6.49,
+   "temporal_pp": 0,
+   "efectivo_libras_min": 5.854,
+   "cp7_libras_min": 5.535,
+   "diferencia_libras_min": 0.319,
+   "diferencia_8h_libras": 153.258
+  },
+  {
+   "id": "F",
+   "escenario": "Series científicas (nivel III)",
+   "base_libras_min": 4.92,
+   "historico_pp": 12.5,
+   "nuevo_bruto_pp": 3.659,
+   "nuevo_permanente_pp": 3.659,
+   "temporal_pp": 0,
+   "efectivo_libras_min": 5.715,
+   "cp7_libras_min": 5.535,
+   "diferencia_libras_min": 0.18,
+   "diferencia_8h_libras": 86.418
+  },
+  {
+   "id": "G",
+   "escenario": "Todos los permanentes",
+   "base_libras_min": 4.92,
+   "historico_pp": 12.5,
+   "nuevo_bruto_pp": 9.39,
+   "nuevo_permanente_pp": 9.39,
+   "temporal_pp": 0,
+   "efectivo_libras_min": 6.317,
+   "cp7_libras_min": 5.855,
+   "diferencia_libras_min": 0.462,
+   "diferencia_8h_libras": 221.745
+  },
+  {
+   "id": "H",
+   "escenario": "Temporal y medallón",
+   "base_libras_min": 4.92,
+   "historico_pp": 22.5,
+   "nuevo_bruto_pp": 9.39,
+   "nuevo_permanente_pp": 9.39,
+   "temporal_pp": 0.61,
+   "efectivo_libras_min": 6.839,
+   "cp7_libras_min": 6.347,
+   "diferencia_libras_min": 0.492,
+   "diferencia_8h_libras": 236.16
+  }
+ ]
+}

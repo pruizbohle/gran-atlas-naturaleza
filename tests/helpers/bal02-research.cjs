@@ -5,7 +5,7 @@ const EXPOSE='RESEARCH_NODES,REGIONS,VOYAGES,TRADE_ROUTES,RECIPES,MUSEUM_FOSSIL_
  'canBuy,buyNode,researchBlockB2,researchVisibleB2,researchHintB2,visitStageB2,researchStageB2,manualSearchChance,automaticSearchChance,knowledgeBonus,autoInterval,'+
  'grantQuote,exchangeNotes,voyageDuration,maxVoyages,maxExcavations,maxRelictSurveys,regionRequirementsMet,spendMoneyForKnowledge,researchEncounterTargets,'+
  'researchCensusCount,researchRarityWeight,taxonomyInfo,resolveVoyageReward,voyageBonusB2,animalRateB1,stageRequirements,prospectionB2,deepSecondsB2,helperCapB2,'+
- 'encounter,processDeep3330,cartographicContinent3400,craftedRequirements3300,CONTINENT_RESEARCH3300,CARTOGRAPHIC_GATES3400';
+ 'populationB8,encounter,processDeep3330,cartographicContinent3400,craftedRequirements3300,CONTINENT_RESEARCH3300,CARTOGRAPHIC_GATES3400';
 const app=fs.readFileSync('www/js/app.js','utf8').replace(/\n\}\)\(\);\s*$/,
  '\nwindow.b2={'+EXPOSE.split(',').map(n=>'get '+n+'(){return '+n+'}').join(',')+',get state(){return state}};\n})();');
 const T=1790000000000;
@@ -114,6 +114,7 @@ const P={
  n_dragado_1:['Segundos de sondeo profundo',h=>h.b.deepSecondsB2(h.b.DEEP_METHODS3330.muestreo,'ninguna')],
  n_hadal_1:['Pergaminos al liquidar un sondeo abisal',h=>h.b.state.purchases.n_hadal_1?1:0],
  n_museo_1:['Ingreso animal £/min',exhibit],
+ n_series_1:['Individuos del estudio poblacional',h=>{const s=h.b.state,id=Object.keys(h.b.SPECIES)[0],was=s.published[id];s.published[id]=true;const need=h.b.populationB8(id).base;s.published[id]=was;delete s.bal02.museo.poblacion.inicio[id];return need;}],
  n_paleo_cons:['Fragmentos del hueso largo',h=>h.b.MUSEUM_FOSSIL_RECIPES.find(r=>r.id==='bone_long').requires.fossil_fragment],
  n_montaje_na:['Fragmentos de preparaciones grandes',h=>['hard_bone','fossil_plate','fossil_sail'].map(id=>h.b.MUSEUM_FOSSIL_RECIPES.find(r=>r.id===id).requires.fossil_fragment).join('/')],
  n_prosp_1:['Tiradas regional/geológica',h=>['regional','geologica'].map(t=>price(h,t).rolls).join('/')],

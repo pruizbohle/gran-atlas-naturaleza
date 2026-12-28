@@ -3,7 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict');
 const H=require('./helpers/bal02-research.cjs');
 const catalog=H.play().b.RESEARCH_NODES;
 const ids=catalog.map(n=>n.id);
-const PENDING=['n_series_1'];
+const PENDING=[]; // B8 activó n_series_1: 97 investigaciones operativas.
 const json=x=>JSON.parse(JSON.stringify(x));
 const numbers=x=>Object.fromEntries(Object.entries(x).map(([k,v])=>[k,typeof v==='boolean'?+v:v]));
 

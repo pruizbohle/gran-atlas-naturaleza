@@ -214,7 +214,8 @@ test('MEC-03 · 12. prospecciones geológicas y regionales completas',()=>{
  assert.equal(a.collectProspection(j1.id),false,'no termina antes de tiempo');
  h.now=j2.endAt;h.rng.queue.push(...Array(20).fill(0.01));
  const k1=s.knowledge;assert.equal(a.collectProspection(j1.id),true);assert.equal(a.collectProspection(j2.id),true);
- assert.equal(s.knowledge,k1+X3.PROSPECTIONS.regional.knowledgeReward+X3.PROSPECTIONS.geologica.knowledgeReward);
+ // B8/MG-04: además, 10 K por el primer hallazgo (una sola vez) de la pieza nueva obtenida.
+ assert.equal(s.knowledge,k1+X3.PROSPECTIONS.regional.knowledgeReward+X3.PROSPECTIONS.geologica.knowledgeReward+10);
  const hist=a.prospections().history;assert.equal(hist.length,2);
  const geo=Object.keys(hist[1].collectibles);assert.ok(geo.length);for(const id of geo)assert.ok(K(h).pieces[id].sources.prospecciones);
  // Los relictos siguen siendo hallazgos de campo.

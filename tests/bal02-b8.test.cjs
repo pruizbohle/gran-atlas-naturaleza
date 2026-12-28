@@ -296,7 +296,7 @@ test('activo y sin conexión usan el mismo cálculo; la temporal solo paga su in
  const rate=g.museumRate();close(tickOnce(f,H),rate*3600+art()*3600);
  const tracks=s.inventory.fossil_track;assert(run(f,'especial',first));assert.equal(tracks-s.inventory.fossil_track,12);
  assert.equal(run(f,'especial',first),false,'no se cobra otra vez');assert.equal(tracks-s.inventory.fossil_track,12);
- const withShow=g.museumRate(),without=g.museumRate()-base(f)*parts(f).temporal/100*1000/60000;
+ const withShow=g.museumRate(),without=g.museumRate()-base(f)*parts(f).temporal/100;
  g.persist({verify:true});
  // Cerrar y volver 30 horas después: se acreditan 8 h, de las cuales 8 dentro de la exposición (12 h).
  const later=f.h.now+30*H,copy=open({store:{...f.store},now:later});
@@ -391,4 +391,18 @@ test('familias y gabinetes no otorgan prestigio; el prestigio previo no baja',()
  fill(f);
  const added=Object.keys(s.bal02.paid).filter(k=>k.startsWith('collection:')).length-coll;
  assert.equal(s.prestige-p,added*2,'solo el sello histórico de B1');
+});
+
+test('interfaz: los pliegues viven en las salas existentes y solo calculan lo abierto',()=>{
+ const f=fixture(),{s,g,h}=f,first=ids(f)[0];grow(f,3,[first]);
+ s.inventory['BOT-01']=3;s.published[g.REGIONS[0].species[0]]=true;g.persist();
+ const panel=room=>{g.navigate?.('museum');s.museumView=room;return h.window.__mec01.renderMuseum();};
+ const closed=panel('samples');assert.match(closed,/Ingresos del Museo/);assert.doesNotMatch(closed,/Series poblacionales/);
+ const folds=h.window.__mec01.museumUI3270.folds;
+ Object.assign(folds,{'b8-economia':true,'b8-salas':true,'b8-ciencia':true,'b8-colecciones':true,'b8-artefactos':true});
+ folds['b8-c-'+g.AtlasBeta560Actions.catalog.items.get('BOT-01').collection]=true;
+ assert.match(panel('samples'),/Donar 1[\s\S]*Series poblacionales/);
+ assert.match(panel('exhibitions'),/Museo nuevo efectivo[\s\S]*exposición especial/i);
+ assert.match(panel('fossils'),/Series anatómicas/);
+ assert.match(panel('artifacts'),/vitrina o instrumento/i);
 });

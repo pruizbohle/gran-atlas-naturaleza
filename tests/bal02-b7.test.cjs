@@ -13,13 +13,14 @@ function rich(){
  for(const n of h.g.RESEARCH_NODES)if(!n.pending)s.purchases[n.id]=1;
  for(const r of h.g.REGIONS)s.regionUnlocked[r.id]=true;
  for(const id of Object.keys(h.g.ITEMS))s.inventory[id]=100;
+ h.g.persist(); // B8: liquida una vez el reconocimiento de las piezas inyectadas antes de medir saldos.
  return h;
 }
-test('S5 · 386 parámetros, 16 objetos, 4 ranuras, 96 investigaciones, 16 recetas y derechos territoriales',()=>{
+test('S5 · 386 parámetros, 16 objetos, 4 ranuras, 97 investigaciones, 16 recetas y derechos territoriales',()=>{
  const h=H.play(),g=h.g;
  assert.equal(params.length,386);assert.equal(gear.length,16);
- assert.equal(g.RESEARCH_NODES.filter(n=>!n.pending).length,96);
- assert.deepEqual(Array.from(g.RESEARCH_NODES.filter(n=>n.pending),n=>n.id),['n_series_1']);
+ assert.equal(g.RESEARCH_NODES.filter(n=>!n.pending).length,97); // B8 activó n_series_1
+ assert.deepEqual(Array.from(g.RESEARCH_NODES.filter(n=>n.pending),n=>n.id),[]);
  for(const slot of ['hat','instrument','necklace','torso'])assert.equal(Object.values(g.ITEMS).filter(x=>x.slot===slot).length,4);
  for(const {id,recomendado:r} of gear){
   assert.equal(g.ITEMS[id].slot,r.slot);assert.ok(!g.ITEMS[id].pendingBalance);

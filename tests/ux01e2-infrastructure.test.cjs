@@ -41,6 +41,8 @@ async function load(page, changes = {}) {
    save.prospections.jobs=[{id:save.prospections.seq+1,type:'regional',region:save.currentRegion,startedAt:now,endAt:now+1200000}];
   }
   AtlasSaveBridge.restoreGame(save);
+  // B8/MG-04: la primera carga reconoce una vez las colecciones ya descubiertas; fija los saldos después.
+  AtlasSaveBridge.restoreGame(Object.assign(AtlasSaveBridge.getSaveData(),{money,knowledge}));
  },{fixture,changes,ids});
 }
 async function choose(page,id) {

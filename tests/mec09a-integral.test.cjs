@@ -67,7 +67,9 @@ const facts=st=>({money:Math.floor(st.money),knowledge:Math.floor(st.knowledge),
 for(const c of [...stability.map(x=>({label:x.version+' '+x.scenario,raw:typeof x.raw==='string'?x.raw:JSON.stringify(x.raw)})),...corpus])
  test('MEC-09A · M '+c.label+': migra sin perder progreso, sin ingresos nuevos y de forma idempotente',()=>{
   const old=JSON.parse(c.raw),h=game({store:{[KEY]:c.raw}}),st=h.g.state,f=facts(old),now=facts(st);
-  for(const k of ['money','knowledge','prestige','sightings','published'])assert.equal(now[k],f[k],k);
+  // B8/MG-04: único ingreso permitido, el reconocimiento único de colecciones ya descubiertas.
+  const retro=st.bal02?.retro?.museo?.K||0;
+  for(const k of ['money','knowledge','prestige','sightings','published'])assert.equal(now[k],f[k]+(k==='knowledge'?retro:0),k);
   for(const id of f.discovered)if(h.g.SPECIES[id])assert.ok(st.discovered[id],'descubierta '+id);
   for(const id of f.purchases)assert.ok(st.purchases[id]!==undefined,'investigación '+id);
   for(const [id,n] of Object.entries(f.inventory))if(h.g.ITEMS[id])assert.ok((st.inventory[id]||0)>=n,'inventario '+id);

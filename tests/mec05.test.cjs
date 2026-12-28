@@ -268,6 +268,7 @@ test('MEC-05 · 16. reorganizar exposiciones no repite recompensas',()=>{
  s.discovered[sp]=true;s.published[sp]=true;s.stages[sp]=5;
  const snapshot=()=>J({prestige:s.prestige,knowledge:s.knowledge,ledger:s.moneyLedger.total,cur:s.museum.curationPoints,ach:s.achievements3360||null,society:s.society.history.length});
  for(const id of ids)g.addInventory(id,1);
+ g.persist(); // B8/MG-04: el primer hallazgo se reconoce una sola vez, antes de reorganizar.
  const base=snapshot();
  for(let i=0;i<5;i++){expose(h,ids);withdraw(h,ids);}
  deq(snapshot(),base,'gabinetes: sin prestigio, conocimiento ni ingresos acumulables');

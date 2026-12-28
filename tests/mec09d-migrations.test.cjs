@@ -66,7 +66,9 @@ for (const [group, cases] of [
    await restore(h, raw);
    assert.match(h.elements.saveManagerStatus.textContent, /Restauración confirmada/, label);
    const live = h.g.state;
-   for (const key of ['money', 'knowledge', 'prestige']) assert.equal(live[key], original[key], label + ' ' + key);
+   // B8/MG-04: único ingreso permitido, el reconocimiento único de colecciones ya descubiertas.
+   const retro = original.bal02?.applied?.b8 ? 0 : live.bal02?.retro?.museo?.K || 0;
+   for (const key of ['money', 'knowledge', 'prestige']) assert.equal(live[key], original[key] + (key === 'knowledge' ? retro : 0), label + ' ' + key);
    for (const key of ['discovered', 'sightings', 'purchases', 'published', 'equipment']) {
     for (const [id, value] of Object.entries(original[key] || {})) assert.deepEqual(live[key][id], value, label + ' ' + key + ' ' + id);
    }
