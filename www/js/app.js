@@ -9031,6 +9031,8 @@ renderPanel=function(){
  const navigationScroll=uxRuntime3410.nextScroll;
  const moduleScroll=tab==='museum'?museumUI3270.restore:
   tab==='bestiary'?bestiaryReturnScroll3260:developmentUI3280.restore;
+ // B9 (MEC-09D.6 INT-02): un redibujado de la misma vista no debe quitar el foco de un plegable.
+ const focusedFold=active?.tagName==='SUMMARY'?['data-mec01-cabinet','data-b8-fold','data-m27-fold'].map(k=>[k,active.parentElement?.getAttribute?.(k)]).find(([,v])=>v):null;
  const itemToReveal=tab==='objects'?developmentUI3280.item:null;
  uxRuntime3410.nextScroll=null;
  developmentUI3280.restore=null;
@@ -9039,6 +9041,7 @@ renderPanel=function(){
  if(itemToReveal)developmentUI3280.item=null;
  renderBeforeContinuity3410();uxRuntime3410.viewKey=next;document.body.classList.add('experience-v3410');document.body.setAttribute?.('data-ux-module',tab);
  const folds=uxRuntime3410.folds.get(next);if(folds)uxManagedFolds3410().forEach((el,i)=>{const value=folds.get(uxFoldKey3410(el,i));if(value!==undefined&&el.open!==value)el.open=value;});
+ if(focusedFold&&old===next)[...panel.querySelectorAll('['+focusedFold[0]+']')].find(n=>n.getAttribute(focusedFold[0])===focusedFold[1])?.querySelector('summary')?.focus({preventScroll:true});
  if(uxRuntime3410.frame)globalThis.cancelAnimationFrame?.(uxRuntime3410.frame);
  const restored=navigationScroll??moduleScroll??(old===next?top:uxRuntime3410.scrolls.get(next)||0);
  uxRuntime3410.pendingScroll=null;
