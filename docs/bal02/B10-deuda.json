@@ -10,8 +10,10 @@
   "clase": "D",
   "causa": "Se intenta comprar sin acreditar las visitas continentales anteriores.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar visitas y comprobar el gasto real, las preparaciones y el prestigio.",
-  "resultado": "pendiente"
+  "correccion": "Umbrales 475/485, kit y acceso abisal. Cargo de 6.800 £ y 5.800 K.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/abyssal-v3340.test.cjs · 475/485 thresholds,research6800/5800 after deep and same six nonconsumed crafts,old unlocks retained"
  },
  {
   "id": "H02",
@@ -24,8 +26,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Comparar navegación científica, recetas, preparaciones y umbrales contra cp9, incluidos los mapas permanentes.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/abyssal-v3340.test.cjs · commercial routes,recipes,items,old research,old continent requirements and scientific voyages exactly unchanged"
  },
  {
   "id": "H03",
@@ -38,8 +42,10 @@
   "clase": "D",
   "causa": "El testigo intenta fabricar o investigar antes de las visitas o sin el orden de preparación necesario.",
   "autorizacion": "B1–B4, B6",
-  "correccion": "Ejecutar acciones ordinarias con recursos y visitas de prerrequisito explícitos.",
-  "resultado": "pendiente"
+  "correccion": "Investigar y fabricar al cambiar de etapa, también entre superficie, profundidad y fosas. Se desbloquean 80 logros con acciones del motor.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ach3360-attainability.test.cjs · ACH05 los 80 umbrales tienen testigo alcanzable con acciones reales y prerrequisitos sintéticos explícitos"
  },
  {
   "id": "H04",
@@ -52,8 +58,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ach3360-runtime.test.cjs · ACH02 retroactividad real 3.35 conserva campos; sin fecha histórica inventada ni comercio ficticio"
  },
  {
   "id": "H05",
@@ -66,8 +74,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ach3360-runtime.test.cjs · ACH05 exportador auténtico 3.35 e importador 3.36 preservan el guardado y añaden solo reconocimientos"
  },
  {
   "id": "H06",
@@ -80,8 +90,10 @@
   "clase": "D",
   "causa": "Falta la marca de trazabilidad de los cambios en las pruebas antiguas.",
   "autorizacion": "MEC-09D, B7",
-  "correccion": "Anotar procedencia y conservar control de títulos y archivos.",
-  "resultado": "pendiente"
+  "correccion": "Auditar las marcas MEC-09D y la conservación de todos los títulos en su archivo.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/and3420-release.test.cjs · AND08 no se modifica ninguna prueba histórica de 3.41 ni anteriores"
  },
  {
   "id": "H07",
@@ -94,8 +106,10 @@
   "clase": "A",
   "causa": "El piso durable se actualiza al importar pero no al acreditar hitos.",
   "autorizacion": "B0, B1 MG-09",
-  "correccion": "Actualizar el piso al consolidar el prestigio antes de escribir.",
-  "resultado": "pendiente"
+  "correccion": "Guardar el nuevo piso tras acreditar hitos y comprobar el viaje completo por JSON nativo.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/and3420-save.test.cjs · AND03 JSON nativo conserva todos los campos de una partida avanzada y la preferencia"
  },
  {
   "id": "H08",
@@ -108,8 +122,10 @@
   "clase": "D",
   "causa": "La compra omite visitas exigidas por la etapa.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar las visitas manteniendo rechazo sin prerrequisitos y cargo exacto.",
-  "resultado": "pendiente"
+  "correccion": "Preparar la visita y diez partes de Norteamérica. Verificar que los mapas y el cuadrante no se consumen.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/atlas-v314.test.cjs · Investigaciones encadenadas requieren artefacto y mapa, sin consumirlos"
  },
  {
   "id": "H09",
@@ -122,8 +138,10 @@
   "clase": "B",
   "causa": "El coste cartográfico pasa de ocho a diez fragmentos.",
   "autorizacion": "B4",
-  "correccion": "Comprobar diez y mantener las identidades africanas.",
-  "resultado": "pendiente"
+  "correccion": "Exigir diez partes para Norteamérica y conservar los códigos de África.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/atlas-v314.test.cjs · Las investigaciones nuevas no modifican los códigos de África"
  },
  {
   "id": "H10",
@@ -136,8 +154,10 @@
   "clase": "B",
   "causa": "La prueba usa 2 K por intento automático sin aplicar el 60 % ni los microcréditos.",
   "autorizacion": "B1 SCI, B4",
-  "correccion": "Comprobar K y fracción además del cursor, los intervalos y el reinicio.",
-  "resultado": "pendiente"
+  "correccion": "Verificar el cursor tras 500 intentos y 600 K, con 864 K tras 720 intentos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/aud01-online-offline.test.cjs · AUD-01 el atraso se guarda con su cursor y continúa tras reiniciar sin repetir búsquedas"
  },
  {
   "id": "H11",
@@ -150,8 +170,10 @@
   "clase": "B",
   "causa": "La prueba usa 2 K por intento automático sin aplicar el 60 % ni los microcréditos.",
   "autorizacion": "B1 SCI, B4",
-  "correccion": "Comprobar K y fracción además del cursor, los intervalos y el reinicio.",
-  "resultado": "pendiente"
+  "correccion": "Agotar solo la ventana de 8 h en 72 h de ausencia y conservar el cursor.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/aud01-online-offline.test.cjs · AUD-01 la ausencia de 72 h procesa el mismo máximo de 8 h de búsquedas"
  },
  {
   "id": "H12",
@@ -164,8 +186,10 @@
   "clase": "B",
   "causa": "La prueba usa 2 K por intento automático sin aplicar el 60 % ni los microcréditos.",
   "autorizacion": "B1 SCI, B4",
-  "correccion": "Comprobar K y fracción además del cursor, los intervalos y el reinicio.",
-  "resultado": "pendiente"
+  "correccion": "Conservar 1 K más 200.000 microcréditos, sin repetir intervalos al retroceder.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/aud01-online-offline.test.cjs · AUD-01 restaurar el cursor conserva las fracciones y el reloj nunca repite un intervalo"
  },
  {
   "id": "H13",
@@ -178,8 +202,10 @@
   "clase": "B",
   "causa": "La prueba usa 2 K por intento automático sin aplicar el 60 % ni los microcréditos.",
   "autorizacion": "B1 SCI, B4",
-  "correccion": "Comprobar K y fracción además del cursor, los intervalos y el reinicio.",
-  "resultado": "pendiente"
+  "correccion": "Comprobar el tope de 720 intentos por hora y 864 K al reiniciar.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/aud01-online-offline.test.cjs · AUD-02 la cola en pantalla avanza en cuadros acotados y se guarda al salir"
  },
  {
   "id": "H14",
@@ -192,8 +218,10 @@
   "clase": "F",
   "causa": "Igualdad con rendimiento anterior a SCI y hallazgos P3.",
   "autorizacion": "B1 SCI y C, B6",
-  "correccion": "Mantener sorteo, cupos, accesibilidad y comprobar liquidación a la tasa vigente.",
-  "resultado": "pendiente"
+  "correccion": "Igualar sorteos, registros y cursores contra 4d3737d y toda la partida contra cp9 salvo el piso corregido. Verificar SCI, fracción y fósiles.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/aud01-online-offline.test.cjs · V5.0.2 los lotes conservan los sorteos, cupos y la recompensa por identificador de V5.0.1"
  },
  {
   "id": "H15",
@@ -206,8 +234,10 @@
   "clase": "B",
   "causa": "La prueba usa 2 K por intento automático sin aplicar el 60 % ni los microcréditos.",
   "autorizacion": "B1 SCI, B4",
-  "correccion": "Comprobar K y fracción además del cursor, los intervalos y el reinicio.",
-  "resultado": "pendiente"
+  "correccion": "Descartar cuadros sin escribir y recuperar exactamente 864 K desde disco.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/aud01-online-offline.test.cjs · V5.0.2 tras perder los cuadros no escritos se recupera desde el último cursor durable"
  },
  {
   "id": "H16",
@@ -220,8 +250,10 @@
   "clase": "D",
   "causa": "La compra omite visitas exigidas por la etapa.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar las visitas manteniendo rechazo sin prerrequisitos y cargo exacto.",
-  "resultado": "pendiente"
+  "correccion": "Acreditar visita y comprobar las cuatro preparaciones acumulativas con fabricación efectiva.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/commerce-v3300.test.cjs · new game gates require four different crafted objects cumulatively; Asia remains exempt"
  },
  {
   "id": "H17",
@@ -234,8 +266,10 @@
   "clase": "B",
   "causa": "El saldo incluye el reconocimiento único de visitas o preparaciones.",
   "autorizacion": "B1 MG-07",
-  "correccion": "Separar acreditación y umbral del coste del acceso.",
-  "resultado": "pendiente"
+  "correccion": "Marcar como reconocidos los mapas de la partida sintética. Exigir el umbral y que no se descuente prestigio.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/commerce-v3300.test.cjs · continental formula follows historical threshold order and prestige is never spent"
  },
  {
   "id": "H18",
@@ -248,8 +282,10 @@
   "clase": "D",
   "causa": "Se intenta comprar sin acreditar las visitas continentales anteriores.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar visitas y comprobar el gasto real, las preparaciones y el prestigio.",
-  "resultado": "pendiente"
+  "correccion": "Kit de sondeo y acceso a profundidad por 6.000 £ y 5.200 K, sin consumir la preparación.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/deep-v3330.test.cjs · research costs6000/5200, surface prerequisite, six permanent crafts and429..465 progression"
  },
  {
   "id": "H19",
@@ -262,8 +298,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Comparar todas las rutas, objetos, requisitos y tasas de búsqueda con cp9.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/deep-v3330.test.cjs · all prior trade routes, recipes, items, investigations, voyages and global rates exact"
  },
  {
   "id": "H20",
@@ -276,8 +314,10 @@
   "clase": "D",
   "causa": "El fragmento de motor del arnés omite la configuración BAL02 leída por stageRequirements.",
   "autorizacion": "B1",
-  "correccion": "Cargar la configuración junto a la función.",
-  "resultado": "pendiente"
+  "correccion": "Inyectar el indicador de economía al evaluar la función aislada de cuaderno.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/dimorphism-v3195.test.cjs · new observations progress 0/2 → 1/2 → 2/2 with reward completion flag; existing records unchanged"
  },
  {
   "id": "H21",
@@ -290,8 +330,10 @@
   "clase": "D",
   "causa": "El fragmento de motor del arnés omite la configuración BAL02 leída por stageRequirements.",
   "autorizacion": "B1",
-  "correccion": "Cargar la configuración junto a la función.",
-  "resultado": "pendiente"
+  "correccion": "Conservar la prueba de dimorfismo con la dependencia de configuración que exige stageRequirements.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/dimorphism-v3195.test.cjs · legacy completion migrates without completing new species; 10 feeds remain an alternative"
  },
  {
   "id": "H22",
@@ -304,8 +346,10 @@
   "clase": "D",
   "causa": "El testigo intenta fabricar o investigar antes de las visitas o sin el orden de preparación necesario.",
   "autorizacion": "B1–B4, B6",
-  "correccion": "Ejecutar acciones ordinarias con recursos y visitas de prerrequisito explícitos.",
-  "resultado": "pendiente"
+  "correccion": "Con recursos y visitas previos, ejecutar los pasos de 24 encargos y cobrar 24 veces en total.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/enc3370-playability.test.cjs · ENC05 los24 objetivos y cadenas se alcanzan con acciones reales y cada premio se abona una sola vez"
  },
  {
   "id": "H23",
@@ -318,8 +362,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Conservar el presupuesto finito y contrastar contra cp9 recetas, rutas, tasas y costes.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/enc3370-playability.test.cjs · ENC05 presupuesto finito y conservación de probabilidades, rutas, recetas y costes de3.36"
  },
  {
   "id": "H24",
@@ -332,8 +378,10 @@
   "clase": "B",
   "causa": "La vista histórica promete partes sin aplicar la elegibilidad cartográfica.",
   "autorizacion": "B4",
-  "correccion": "Cotejar la oferta con el destino válido.",
-  "resultado": "pendiente"
+  "correccion": "La muestra fija excluye fragmentos de mapa. Comprobar los sorteos condicionales aparte en bal02-b4.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/expeditions-research-v3280.test.cjs · all eight route previews use original durations/costs/rewards and the same launch guards; guaranteed samples are separate"
  },
  {
   "id": "H25",
@@ -346,8 +394,10 @@
   "clase": "B",
   "causa": "El recibo registra el vencimiento y no la hora posterior de recogida.",
   "autorizacion": "B4 Q0",
-  "correccion": "Exigir la hora efectiva del trabajo.",
-  "resultado": "pendiente"
+  "correccion": "Exigir recibo al segundo 30 y pago único incluso si se regresa ocho horas después.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/expeditions-research-v3280.test.cjs · automatic/offline expiry retains old jobs and pays exactly once through the original tick"
  },
  {
   "id": "H26",
@@ -360,8 +410,10 @@
   "clase": "B",
   "causa": "El número de dependencias y la visibilidad cambiaron con el grafo de 97 nodos y sus etapas.",
   "autorizacion": "B2",
-  "correccion": "Recorrer las dependencias efectivas y verificar los filtros y el acceso.",
-  "resultado": "pendiente"
+  "correccion": "Ejercitar las ocho dependencias múltiples y el rechazo sin consumo antes de satisfacerlas.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/expeditions-research-v3280.test.cjs · every reqAll node rejects real purchases until all multiple dependencies are acquired, without spending or applying effects"
  },
  {
   "id": "H27",
@@ -374,8 +426,10 @@
   "clase": "D",
   "causa": "La compra omite visitas exigidas por la etapa.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar las visitas manteniendo rechazo sin prerrequisitos y cargo exacto.",
-  "resultado": "pendiente"
+  "correccion": "Preparar la visita, preservar mapas permanentes y comprobar cada regla de consumo.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/expeditions-research-v3280.test.cjs · consumable Asia map and nonconsumable Africa/NorthAmerica maps and quadrant retain original costs and semantics"
  },
  {
   "id": "H28",
@@ -388,8 +442,10 @@
   "clase": "D",
   "causa": "El ayudante inicial solo admite dos plazas sin las ampliaciones.",
   "autorizacion": "B2",
-  "correccion": "Habilitar las cuatro ampliaciones y mantener el coste por contratación.",
-  "resultado": "pendiente"
+  "correccion": "Comprar diez niveles con las cuatro ampliaciones, sin admitir el undécimo.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/expeditions-research-v3280.test.cjs · repeatable novice retains its ten levels, existing helpers and exact per-level costs; once nodes cannot be rebought"
  },
  {
   "id": "H29",
@@ -402,8 +458,10 @@
   "clase": "B",
   "causa": "El número de dependencias y la visibilidad cambiaron con el grafo de 97 nodos y sus etapas.",
   "autorizacion": "B2",
-  "correccion": "Recorrer las dependencias efectivas y verificar los filtros y el acceso.",
-  "resultado": "pendiente"
+  "correccion": "Comprobar totales y filtros sobre todas las ramas con la última etapa visible.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/expeditions-research-v3280.test.cjs · all five branches calculate progress from actual nodes and purchases; filters distinguish available,pending and completed"
  },
  {
   "id": "H30",
@@ -416,8 +474,10 @@
   "clase": "F",
   "causa": "Igualdad con rendimiento anterior a SCI y hallazgos P3.",
   "autorizacion": "B1 SCI y C, B6",
-  "correccion": "Mantener sorteo, cupos, accesibilidad y comprobar liquidación a la tasa vigente.",
-  "resultado": "pendiente"
+  "correccion": "Verificar incrementos en microcréditos, 5 K manual y 1,8 K automático por caso.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/global-v3240.test.cjs · every one of the 1460 regional presences supports manual and automatic encounters with original rewards"
  },
  {
   "id": "H31",
@@ -430,8 +490,10 @@
   "clase": "B",
   "causa": "El número de dependencias y la visibilidad cambiaron con el grafo de 97 nodos y sus etapas.",
   "autorizacion": "B2",
-  "correccion": "Recorrer las dependencias efectivas y verificar los filtros y el acceso.",
-  "resultado": "pendiente"
+  "correccion": "Recorrer Europa y los continentes en orden, obtener las partes con viajes reales y verificar ambos tipos de arista del grafo.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/global-v3240.test.cjs · all research prerequisites are acyclic and every continent can be unlocked and travelled without spending prestige"
  },
  {
   "id": "H32",
@@ -444,8 +506,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-compatibility.test.cjs · GM05 actual export/import from3.28 preserves progress and all pending supported jobs"
  },
  {
   "id": "H33",
@@ -458,8 +522,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-compatibility.test.cjs · GM05 actual export/import from3.29 preserves progress and all pending supported jobs"
  },
  {
   "id": "H34",
@@ -472,8 +538,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-compatibility.test.cjs · GM05 actual export/import from3.30 preserves progress and all pending supported jobs"
  },
  {
   "id": "H35",
@@ -486,8 +554,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-compatibility.test.cjs · GM05 actual export/import from3.31 preserves progress and all pending supported jobs"
  },
  {
   "id": "H36",
@@ -500,8 +570,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-compatibility.test.cjs · GM05 actual export/import from3.32 preserves progress and all pending supported jobs"
  },
  {
   "id": "H37",
@@ -514,8 +586,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-compatibility.test.cjs · GM05 actual export/import from3.33 preserves progress and all pending supported jobs"
  },
  {
   "id": "H38",
@@ -528,8 +602,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-compatibility.test.cjs · GM05 actual export/import from3.34 preserves progress and all pending supported jobs"
  },
  {
   "id": "H39",
@@ -542,8 +618,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Revisar definiciones económicas y tasas contra cp9 para cada especie.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm05-economy.test.cjs · GM05 preserves all economic definitions, rates, five stage costs and research prices from9da9808"
  },
  {
   "id": "H40",
@@ -556,8 +634,10 @@
   "clase": "C",
   "causa": "La revisión previa del gestor de guardado carece de los campos y garantías de BAL-02.",
   "autorizacion": "B0",
-  "correccion": "Conservar identidad histórica y comparar el contrato vigente de importación.",
-  "resultado": "pendiente"
+  "correccion": "Conservar la identidad nativa, validar el gestor previo en 6af842b4 y exigir igualdad del gestor BAL-02 con cp9.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm06-release.test.cjs · GM06 preserves Android signing, workflows, Capacitor configuration and native save code"
  },
  {
   "id": "H41",
@@ -570,8 +650,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Mantener el cotejo de las especies, regiones y economías del motor base con los módulos de ampliación activos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm06.test.cjs · GM06 preserves 945 full records, 113 stable IDs and every historical access threshold"
  },
  {
   "id": "H42",
@@ -584,8 +666,10 @@
   "clase": "C",
   "causa": "Se exige identidad de algoritmos o saldos anteriores al libro, liquidación al vencimiento y divisor del Museo.",
   "autorizacion": "B1, B3, B4, B8",
-  "correccion": "Preservar la secuencia antigua y comprobar el equivalente económico de BAL-02.",
-  "resultado": "pendiente"
+  "correccion": "Contrastar 72 horas, 32 perfiles y sus cinco etapas con cp9 y comprobar las ilustraciones en los cuatro módulos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/gm07-m01.test.cjs · M01 encounters,all study requirements and72h offline return equal3.44; Field,Journal,Bestiary,Museum use the new art"
  },
  {
   "id": "H43",
@@ -598,8 +682,10 @@
   "clase": "C",
   "causa": "El precio de metodo_3 y otros proyectos se compara con la tabla anterior.",
   "autorizacion": "B2",
-  "correccion": "Conservar la comparación histórica y verificar costes de E.10.",
-  "resultado": "pendiente"
+  "correccion": "Contrastar costes, dependencias, límites y funciones de cada investigación con cp9 y con la matriz E.10.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/inv3400-access.test.cjs · INV04 las investigaciones cartográficas nuevas conservan precios, cadenas, efectos y prestigio"
  },
  {
   "id": "H44",
@@ -612,8 +698,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Exigir recetas de cp9, integridad de contratos y componentes paleontológicos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/inv3400-integration.test.cjs · INV07 catálogos científicos, contratos, conversiones y economía anterior no cambian"
  },
  {
   "id": "H45",
@@ -626,8 +714,10 @@
   "clase": "C",
   "causa": "La lista fija de fuentes es anterior a la cartografía y el comercio vigentes.",
   "autorizacion": "B4, B5",
-  "correccion": "Conservar evidencia histórica y verificar fuentes actuales.",
-  "resultado": "pendiente"
+  "correccion": "Verificar que las 68 claves originales tienen fuentes y comprobar la lista vigente de cada una con cp9.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/inv3400-release.test.cjs · INV07 la matriz documenta 68 fuentes reales y el plan no muta al mostrar todos los objetos"
  },
  {
   "id": "H46",
@@ -640,8 +730,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Recorrer todas las claves de la fixture 3.19.7 con el valor de cp9 y conservar las pruebas de ranura y estudios.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/items-v3198.test.cjs · v3.19.8 preserves all 52 item definitions, recipes, eight studies and museum data"
  },
  {
   "id": "H47",
@@ -654,8 +746,10 @@
   "clase": "B",
   "causa": "El objetivo presenta 350 en vez de 500 para Cuaderno IV.",
   "autorizacion": "B1",
-  "correccion": "Contrastar con el coste de etapa de E.10.",
-  "resultado": "pendiente"
+  "correccion": "Exigir 350 y 700 £ en IV y V y comprobar el cargo exacto al avanzar.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/journal-v3250.test.cjs · objectives show the exact real costs, thresholds and fulfilled/pending states; five stages preserve all original rewards"
  },
  {
   "id": "H48",
@@ -667,9 +761,11 @@
   "referencia": "6af842b4",
   "clase": "D",
   "causa": "La compra omite visitas exigidas por la etapa.",
-  "autorizacion": "B2, B4",
-  "correccion": "Preparar las visitas manteniendo rechazo sin prerrequisitos y cargo exacto.",
-  "resultado": "pendiente"
+  "autorizacion": "B2 etapa 8",
+  "correccion": "Acreditar etapa oceánica. Conservar el rechazo sin III y la conversión de 100.000 £ en 70.000 K.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/live-save.test.cjs · Fondos científicos IV exige III y desbloquea canje x1000 por £100000"
  },
  {
   "id": "H49",
@@ -682,8 +778,10 @@
   "clase": "B",
   "causa": "Cada nuevo relicto acredita un punto de prestigio.",
   "autorizacion": "B1",
-  "correccion": "Comprobar dos puntos por los dos hallazgos sin duplicación.",
-  "resultado": "pendiente"
+  "correccion": "Exigir dos puntos nuevos por los dos relictos sin alterar el censo del Atlas.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/live-save.test.cjs · Beta 3.12: dos relictos adicionales no entran en estadísticas del Atlas"
  },
  {
   "id": "H50",
@@ -696,8 +794,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Cotejar comercio, recetas y recompensas con cp9, preservando el contrato de relictos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/log3390-integrity.test.cjs · LOG06 catálogo, recetas, rutas, costos y premios anteriores idénticos a3.38"
  },
  {
   "id": "H51",
@@ -710,8 +810,10 @@
   "clase": "D",
   "causa": "Se intenta comprar sin acreditar las visitas continentales anteriores.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar visitas y comprobar el gasto real, las preparaciones y el prestigio.",
-  "resultado": "pendiente"
+  "correccion": "Acreditar visitas para mares superficiales, conservar el abrigo polar y los umbrales sin gasto de prestigio.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/marine-v3320.test.cjs · 332..420 thresholds, five permanent crafts, research after Polos, prestige never spent or access revoked"
  },
  {
   "id": "H52",
@@ -724,8 +826,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Contrastar catálogo marino, rutas y tasas con cp9.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/marine-v3320.test.cjs · four commercial routes and all old recipes,items,research,scientific voyages,rates,intervals stay equal"
  },
  {
   "id": "H53",
@@ -736,10 +840,12 @@
   "observado": "3.28.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.28.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H54",
@@ -750,10 +856,12 @@
   "observado": "3.29.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.29.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H55",
@@ -764,10 +872,12 @@
   "observado": "3.30.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.30.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H56",
@@ -778,10 +888,12 @@
   "observado": "3.31.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.31.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H57",
@@ -792,10 +904,12 @@
   "observado": "3.32.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.32.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H58",
@@ -806,10 +920,12 @@
   "observado": "3.33.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.33.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H59",
@@ -820,10 +936,12 @@
   "observado": "3.34.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.34.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H60",
@@ -834,10 +952,12 @@
   "observado": "3.35.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.35.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H61",
@@ -848,10 +968,12 @@
   "observado": "3.36.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.36.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H62",
@@ -862,10 +984,12 @@
   "observado": "3.37.0:prestige 601 !== 600",
   "referencia": "6af842b4",
   "clase": "B",
-  "causa": "El montaje existente acredita un punto al migrar.",
-  "autorizacion": "B6 G01, MG-02",
-  "correccion": "Exigir el reconocimiento una sola vez y conservar el resto del guardado.",
-  "resultado": "pendiente"
+  "causa": "El montaje existente acredita un punto al migrar. Q0 liquida al vencer, antes de la recogida manual.",
+  "autorizacion": "B2, B4 Q0, B6 G01",
+  "correccion": "Verificar G01 (+1), equivalencias B2 y liquidación automática de la excavación y del rastreo. Rechazar ambos cobros manuales repetidos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-compatibility.test.cjs · MUS05 exportador auténtico 3.37.0 preserva todas las piezas, avances y campañas pendientes"
  },
  {
   "id": "H63",
@@ -878,8 +1002,10 @@
   "clase": "D",
   "causa": "El testigo intenta fabricar o investigar antes de las visitas o sin el orden de preparación necesario.",
   "autorizacion": "B1–B4, B6",
-  "correccion": "Ejecutar acciones ordinarias con recursos y visitas de prerrequisito explícitos.",
-  "resultado": "pendiente"
+  "correccion": "Ejercer estudio, publicación, montaje y doce proyectos con acceso avanzado sintético.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-playability.test.cjs · MUS05 doce proyectos alcanzables con estudio, publicación y montaje reales, sin pagos ni propiedad nueva"
  },
  {
   "id": "H64",
@@ -892,8 +1018,10 @@
   "clase": "C",
   "causa": "Se exige identidad de algoritmos o saldos anteriores al libro, liquidación al vencimiento y divisor del Museo.",
   "autorizacion": "B1, B3, B4, B8",
-  "correccion": "Preservar la secuencia antigua y comprobar el equivalente económico de BAL-02.",
-  "resultado": "pendiente"
+  "correccion": "Exigir igualdad del motor de Museo con cp9, las 945 tarifas de esta base y seis escenarios de ocho horas.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-playability.test.cjs · MUS05 recetas, conjuntos, capacidad, costes e ingresos permanecen idénticos; equivalencia8h con seis escenarios"
  },
  {
   "id": "H65",
@@ -906,8 +1034,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/mus3380-state.test.cjs · MUS03 retroactividad acredita solo montaje verificable sin fecha inventada ni cambios económicos"
  },
  {
   "id": "H66",
@@ -918,10 +1048,12 @@
   "observado": "+ 0.013666666666666669 - 0.013666666666666666 ^",
   "referencia": "6af842b4",
   "clase": "D",
-  "causa": "Una unidad de último lugar por convertir a segundos antes o después de sumar.",
+  "causa": "La fórmula por milisegundos de B1 y la suma histórica por segundos difieren en una unidad de último lugar.",
   "autorizacion": "B1",
-  "correccion": "Verificar las unidades y la suma a precisión de máquina.",
-  "resultado": "pendiente"
+  "correccion": "Acotar exclusivamente la conversión de unidades del ingreso a dos épsilon relativos y mantener los demás controles exactos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/museum-v3270.test.cjs · exhibit/remove use original eligibility, price, slot guard, rate and no refund"
  },
  {
   "id": "H67",
@@ -934,8 +1066,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/museum-v3270.test.cjs · Museum presentation preserves historical 3.19.9 europe through all rooms, native import/export and restoration"
  },
  {
   "id": "H68",
@@ -948,8 +1082,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/museum-v3270.test.cjs · Museum presentation preserves historical 3.21.2 africa through all rooms, native import/export and restoration"
  },
  {
   "id": "H69",
@@ -962,8 +1098,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/museum-v3270.test.cjs · Museum presentation preserves historical 3.22.1 northamerica through all rooms, native import/export and restoration"
  },
  {
   "id": "H70",
@@ -976,8 +1114,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/museum-v3270.test.cjs · Museum presentation preserves historical 3.23.1 southamerica through all rooms, native import/export and restoration"
  },
  {
   "id": "H71",
@@ -990,8 +1130,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/museum-v3270.test.cjs · Museum presentation preserves historical 3.23.0 museum through all rooms, native import/export and restoration"
  },
  {
   "id": "H72",
@@ -1004,8 +1146,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/museum-v3270.test.cjs · Museum presentation preserves historical 3.22.1 variants-monographs through all rooms, native import/export and restoration"
  },
  {
   "id": "H73",
@@ -1018,8 +1162,10 @@
   "clase": "F",
   "causa": "El controlador usa subvención cada minuto y un único yacimiento antes de Norteamérica.",
   "autorizacion": "B1, B6",
-  "correccion": "Conservar la campaña histórica y probar el ciclo P3 con acceso previo y suministros finitos.",
-  "resultado": "pendiente"
+  "correccion": "Precondiciones sintéticas de acceso y presupuesto finito. Comprar las piedras, excavar en diez sitios con semilla 0x507001 y ensamblar 30 reconstrucciones. La partida ordinaria original se verifica solo en 6af842b4.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/paleo01.test.cjs · PALEO-01 completa los 30 montajes desde una partida ordinaria con una secuencia reproducible"
  },
  {
   "id": "H74",
@@ -1030,10 +1176,12 @@
   "observado": "false !== true",
   "referencia": "6af842b4",
   "clase": "D",
-  "causa": "Excavación especializada antes de visitar Norteamérica.",
+  "causa": "Excavación especializada antes de visitar Norteamérica. Además, Q0 no permite iniciar antes del último tick.",
   "autorizacion": "B6",
-  "correccion": "Preparar la visita y región y verificar capacidad y cobro.",
-  "resultado": "pendiente"
+  "correccion": "Preparar visita a Norteamérica. Probar 180 s desde el inicio real de Q0, el rechazo prematuro y el recibo único.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/patch-v317.test.cjs · Excavaciones requieren fondos, región, y solo ocupan una ranura inicialmente"
  },
  {
   "id": "H75",
@@ -1044,10 +1192,12 @@
   "observado": "false !== true",
   "referencia": "6af842b4",
   "clase": "D",
-  "causa": "Excavación especializada antes de visitar Norteamérica.",
+  "causa": "Excavación especializada antes de visitar Norteamérica. Además, Q0 no permite iniciar antes del último tick.",
   "autorizacion": "B6",
-  "correccion": "Preparar la visita y región y verificar capacidad y cobro.",
-  "resultado": "pendiente"
+  "correccion": "Preparar visita, mantener las dos plazas de investigación y comprobar cuatro fragmentos al vencimiento real.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/patch-v317.test.cjs · Paleontología avanzada habilita dos campañas y mejora recompensas"
  },
  {
   "id": "H76",
@@ -1060,8 +1210,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/persistence-v3240.test.cjs · historical 3.19.9 europe survives startup, native import and exported restoration"
  },
  {
   "id": "H77",
@@ -1074,8 +1226,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/persistence-v3240.test.cjs · historical 3.21.2 africa survives startup, native import and exported restoration"
  },
  {
   "id": "H78",
@@ -1088,8 +1242,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/persistence-v3240.test.cjs · historical 3.22.1 northamerica survives startup, native import and exported restoration"
  },
  {
   "id": "H79",
@@ -1102,8 +1258,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/persistence-v3240.test.cjs · historical 3.23.1 southamerica survives startup, native import and exported restoration"
  },
  {
   "id": "H80",
@@ -1116,8 +1274,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/persistence-v3240.test.cjs · historical 3.23.0 museum survives startup, native import and exported restoration"
  },
  {
   "id": "H81",
@@ -1130,8 +1290,10 @@
   "clase": "B",
   "causa": "El cotejo de compras rechaza la acreditación de fondos_x1 por descubrimientos históricos.",
   "autorizacion": "B2 MG-01",
-  "correccion": "Calcular las equivalencias autorizadas a partir del original y comprobar íntegramente las demás claves.",
-  "resultado": "pendiente"
+  "correccion": "Conservar campos históricos, comprobar la equivalencia fondos_x1 y excluir cualquier compra no autorizada con el oráculo B2.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/persistence-v3240.test.cjs · historical 3.22.1 variants-monographs survives startup, native import and exported restoration"
  },
  {
   "id": "H82",
@@ -1144,8 +1306,10 @@
   "clase": "D",
   "causa": "Se intenta comprar sin acreditar las visitas continentales anteriores.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar visitas y comprobar el gasto real, las preparaciones y el prestigio.",
-  "resultado": "pendiente"
+  "correccion": "Acreditar visitas para comprobar preparaciones polares y mantener el prestigio de acceso.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/polar-v3310.test.cjs · polar thresholds continue 275 at 282..324, access requires research and all five permanent crafts"
  },
  {
   "id": "H83",
@@ -1158,8 +1322,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Contrastar recetas, objetos e investigaciones polares con cp9 y conservar las identidades científicas.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/polar-v3310.test.cjs · current runtime retains old research, recipes, items, probabilities and naturalist intervals"
  },
  {
   "id": "H84",
@@ -1172,8 +1338,10 @@
   "clase": "D",
   "causa": "La compra omite visitas exigidas por la etapa.",
   "autorizacion": "B2, B4",
-  "correccion": "Preparar las visitas manteniendo rechazo sin prerrequisitos y cargo exacto.",
-  "resultado": "pendiente"
+  "correccion": "Acreditar visitas sin omitir la secuencia de requisitos de grupos y censos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/research-v315.test.cjs · El avance se adquiere por niveles y las mejoras automáticas no quedan disponibles al inicio"
  },
  {
   "id": "H85",
@@ -1186,8 +1354,10 @@
   "clase": "B",
   "causa": "La migración acredita hitos y equivalencias omitidos por la comparación.",
   "autorizacion": "B1, B2",
-  "correccion": "Verificar las altas documentadas y todos los derechos previos.",
-  "resultado": "pendiente"
+  "correccion": "Acreditar como visitada la región actual del guardado antiguo para aislar la comparación de derechos.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/southamerica-v3231.test.cjs · 3.23.0 South American progress, old regions, inventory, museum, variants and expeditions survive save reload and Android export/import"
  },
  {
   "id": "H86",
@@ -1200,8 +1370,10 @@
   "clase": "D",
   "causa": "La partida de prueba no cumple el piso de visita de Excavaciones V.",
   "autorizacion": "B3",
-  "correccion": "Visitar las etapas requeridas en la partida de prueba.",
-  "resultado": "pendiente"
+  "correccion": "Acreditar la visita polar antes de la secuencia de veinte mejoras sin eliminar el control de etapa de B3.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ux01e2-infrastructure.test.cjs · UX-01E2 · las veinte mejoras ejecutan exactamente MEC-02 y se guardan"
  },
  {
   "id": "H87",
@@ -1214,8 +1386,10 @@
   "clase": "C",
   "causa": "La huella compara recetas, objetos o nodos anteriores a los diez fragmentos, a su protección o a los precios aprobados.",
   "autorizacion": "B1–B8, E.10",
-  "correccion": "Conservar catálogo histórico y cotejar la versión integrada con cp9, E.10 y las suites por bloque.",
-  "resultado": "pendiente"
+  "correccion": "Comparar el catálogo UX, requisitos y rutas con cp9 conservando el control de presencias.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ux3410-integrity.test.cjs · UX05 catálogos, recetas, costes, requisitos y rutas coinciden con 3.40"
  },
  {
   "id": "H88",
@@ -1228,8 +1402,10 @@
   "clase": "C",
   "causa": "Se exige identidad de algoritmos o saldos anteriores al libro, liquidación al vencimiento y divisor del Museo.",
   "autorizacion": "B1, B3, B4, B8",
-  "correccion": "Preservar la secuencia antigua y comprobar el equivalente económico de BAL-02.",
-  "resultado": "pendiente"
+  "correccion": "Contrastar las funciones vigentes completas de probabilidad, fabricación, acceso, comercio y premios con cp9.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ux3410-integrity.test.cjs · UX05 fuentes de probabilidad, premios y geometría permanecen intactas"
  },
  {
   "id": "H89",
@@ -1240,10 +1416,12 @@
   "observado": "... Skipped lines { achievements: { counters: { barter: 40, market: 40, ... }, + paid: { + 'map:africa_map': 2, + 'map:asia_map': 2, + 'map:north",
   "referencia": "6af842b4",
   "clase": "C",
-  "causa": "Se exige identidad de algoritmos o saldos anteriores al libro, liquidación al vencimiento y divisor del Museo.",
+  "causa": "Se exige identidad de algoritmos o saldos anteriores al libro, liquidación al vencimiento y divisor del Museo. B10 también consolida el piso de prestigio.",
   "autorizacion": "B1, B3, B4, B8",
-  "correccion": "Preservar la secuencia antigua y comprobar el equivalente económico de BAL-02.",
-  "resultado": "pendiente"
+  "correccion": "Comparar la partida completa contra cp9, con recibo y piso corregido, y repetir el procesamiento sin cobrar de nuevo.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ux3410-integrity.test.cjs · UX05 misma secuencia económica real produce la misma partida que la base"
  },
  {
   "id": "H90",
@@ -1256,8 +1434,10 @@
   "clase": "B",
   "causa": "Los fragmentos son objetos clave y se ordenan fuera de coleccionables.",
   "autorizacion": "B4, UX-01F",
-  "correccion": "Probar la categoría de destino y selección real.",
-  "resultado": "pendiente"
+  "correccion": "Navegar al fragmento clave en Expedición y verificar que permanece seleccionado.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ux3410-navigation.test.cjs · UX03 recetas y materiales seleccionados directamente sin buscar tarjetas antiguas"
  },
  {
   "id": "H91",
@@ -1270,7 +1450,9 @@
   "clase": "D",
   "causa": "Falta la marca de trazabilidad de los cambios en las pruebas antiguas.",
   "autorizacion": "MEC-09D, B7",
-  "correccion": "Anotar procedencia y conservar control de títulos y archivos.",
-  "resultado": "pendiente"
+  "correccion": "Mantener la auditoría completa de archivos y títulos anteriores y justificar las adaptaciones.",
+  "resultado": "Pasa en ejecución dirigida B10",
+  "historica": "Pasa en 6af842b4",
+  "vigente": "tests/ux3410-release.test.cjs · UX07 ningún intervalo nuevo ni alteración de las suites históricas"
  }
 ]
