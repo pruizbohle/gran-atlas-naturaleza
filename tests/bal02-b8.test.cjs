@@ -406,3 +406,13 @@ test('interfaz: los pliegues viven en las salas existentes y solo calculan lo ab
  assert.match(panel('fossils'),/Series anatómicas/);
  assert.match(panel('artifacts'),/vitrina o instrumento/i);
 });
+
+test('importación/exportación conserva el Museo sin repagar; una partida de Game Master se rechaza',()=>{
+ const f=fixture(),{s,h}=f;
+ const data=clone(h.window.AtlasSaveBridge.getSaveData()),K=data.knowledge,museo=clone(data.bal02.museo);
+ h.window.AtlasSaveBridge.restoreGame(clone(data));h.window.AtlasSaveBridge.restoreGame(clone(data));
+ const after=clone(h.window.AtlasSaveBridge.getSaveData());
+ assert.equal(after.knowledge,K,'sin doble cargo ni pago');assert.deepEqual(after.bal02.museo,museo);
+ assert.throws(()=>h.window.AtlasSaveBridge.restoreGame({...clone(data),gmTest:true,money:1}),/otro canal/);
+ assert.equal(clone(h.window.AtlasSaveBridge.getSaveData()).money,after.money,'producción intacta');
+});

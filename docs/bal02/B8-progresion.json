@@ -1,0 +1,262 @@
+[
+ {
+  "arbol": "cp7",
+  "perfil": "serie",
+  "semilla": 31,
+  "pasos": 700,
+  "dias": {
+   "visita-Europa": 0.02,
+   "primera-expedicion": 0.02,
+   "primera-monografia": 5.01,
+   "mapa-asia_map": 5.41,
+   "region-Asia": 9.3,
+   "rango-4": 12.51
+  },
+  "final": {
+   "day": 14.97,
+   "money": 449776,
+   "knowledge": 934,
+   "prestige": 34,
+   "discovered": 87,
+   "published": 30,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 0
+  }
+ },
+ {
+  "arbol": "B8",
+  "perfil": "serie",
+  "semilla": 31,
+  "pasos": 700,
+  "dias": {
+   "visita-Europa": 0.02,
+   "primera-expedicion": 0.02,
+   "primera-monografia": 4.98,
+   "mapa-asia_map": 5.45,
+   "region-Asia": 9.56,
+   "rango-4": 12.77
+  },
+  "final": {
+   "day": 14.97,
+   "money": 444032,
+   "knowledge": 1358,
+   "prestige": 36,
+   "discovered": 87,
+   "published": 30,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 99
+  }
+ },
+ {
+  "arbol": "cp7",
+  "perfil": "serie",
+  "semilla": 29,
+  "pasos": 700,
+  "dias": {
+   "visita-Europa": 0.02,
+   "primera-expedicion": 0.02,
+   "primera-monografia": 5.09,
+   "mapa-asia_map": 5.88,
+   "region-Asia": 9.67,
+   "rango-4": 12.45
+  },
+  "final": {
+   "day": 14.97,
+   "money": 441124,
+   "knowledge": 967,
+   "prestige": 35,
+   "discovered": 87,
+   "published": 30,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 0
+  }
+ },
+ {
+  "arbol": "B8",
+  "perfil": "serie",
+  "semilla": 29,
+  "pasos": 700,
+  "dias": {
+   "visita-Europa": 0.02,
+   "primera-expedicion": 0.02,
+   "primera-monografia": 5.07,
+   "mapa-asia_map": 5.95,
+   "region-Asia": 10.4,
+   "rango-4": 13.18
+  },
+  "final": {
+   "day": 14.97,
+   "money": 439770,
+   "knowledge": 3154,
+   "prestige": 33,
+   "discovered": 70,
+   "published": 28,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 96
+  }
+ },
+ {
+  "arbol": "cp7",
+  "perfil": "regular",
+  "semilla": 31,
+  "pasos": 240,
+  "dias": {
+   "visita-Europa": 0.25,
+   "primera-expedicion": 2,
+   "primera-monografia": 3.26,
+   "mapa-asia_map": 11.53,
+   "region-Asia": 22.8,
+   "rango-4": 48.11
+  },
+  "final": {
+   "day": 60.13,
+   "money": 266430,
+   "knowledge": 3147,
+   "prestige": 37,
+   "discovered": 73,
+   "published": 33,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 0
+  }
+ },
+ {
+  "arbol": "B8",
+  "perfil": "regular",
+  "semilla": 31,
+  "pasos": 240,
+  "dias": {
+   "visita-Europa": 0.25,
+   "primera-expedicion": 0.25,
+   "primera-monografia": 3.76,
+   "mapa-asia_map": 13.78,
+   "region-Asia": 22.05,
+   "rango-4": 34.58
+  },
+  "final": {
+   "day": 60.13,
+   "money": 256356,
+   "knowledge": 2837,
+   "prestige": 37,
+   "discovered": 73,
+   "published": 33,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 89
+  }
+ },
+ {
+  "arbol": "cp7",
+  "perfil": "casual",
+  "semilla": 31,
+  "pasos": 60,
+  "dias": {
+   "visita-Europa": 1,
+   "primera-expedicion": 8.01,
+   "primera-monografia": 13.01,
+   "mapa-asia_map": 42.02
+  },
+  "final": {
+   "day": 60.03,
+   "money": 13325,
+   "knowledge": 5909,
+   "prestige": 4,
+   "discovered": 61,
+   "published": 2,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 0
+  }
+ },
+ {
+  "arbol": "B8",
+  "perfil": "casual",
+  "semilla": 31,
+  "pasos": 60,
+  "dias": {
+   "visita-Europa": 1,
+   "primera-expedicion": 1,
+   "primera-monografia": 15.01,
+   "mapa-asia_map": 38.02
+  },
+  "final": {
+   "day": 60.03,
+   "money": 7672,
+   "knowledge": 6340,
+   "prestige": 4,
+   "discovered": 65,
+   "published": 1,
+   "purchases": 28
+  },
+  "museo": {
+   "primerHallazgo": 63
+  }
+ },
+ {
+  "arbol": "cp7",
+  "perfil": "intensivo",
+  "semilla": 31,
+  "pasos": 480,
+  "dias": {
+   "visita-Europa": 0.13,
+   "primera-expedicion": 0.13,
+   "primera-monografia": 2.13,
+   "mapa-asia_map": 7.66,
+   "region-Asia": 18.46,
+   "rango-4": 24.73,
+   "visita-Asia": 37.16,
+   "visita-África": 40.05
+  },
+  "final": {
+   "day": 60.27,
+   "money": 534780,
+   "knowledge": 3301,
+   "prestige": 74,
+   "discovered": 162,
+   "published": 56,
+   "purchases": 59
+  },
+  "museo": {
+   "primerHallazgo": 0
+  }
+ },
+ {
+  "arbol": "B8",
+  "perfil": "intensivo",
+  "semilla": 31,
+  "pasos": 480,
+  "dias": {
+   "visita-Europa": 0.13,
+   "primera-expedicion": 0.13,
+   "primera-monografia": 2.64,
+   "mapa-asia_map": 7.41,
+   "region-Asia": 16.95,
+   "rango-4": 23.86,
+   "visita-Asia": 36.03,
+   "visita-África": 38.92
+  },
+  "final": {
+   "day": 60.27,
+   "money": 538120,
+   "knowledge": 7509,
+   "prestige": 74,
+   "discovered": 162,
+   "published": 54,
+   "purchases": 59
+  },
+  "museo": {
+   "primerHallazgo": 136
+  }
+ }
+]
