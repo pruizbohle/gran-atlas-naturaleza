@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -31,13 +32,13 @@ test('AUD-01 el atraso se guarda con su cursor y continúa tras reiniciar sin re
   const first = open();
   first.g.state.helpers = 1;
   first.at(noon + hour);
-  assert.equal(first.g.state.knowledge, 1000);
+  assert.equal(first.g.state.knowledge, 600);
   assert.ok(JSON.parse(first.h.store[key]).autoPending.length);
   const reopened = open(first.h.store);
   reopened.drain(noon + hour);
-  assert.equal(reopened.g.state.knowledge, 720 * 2);
+  assert.equal(reopened.g.state.knowledge, 720 * 1.2);
   reopened.at(noon + hour);
-  assert.equal(reopened.g.state.knowledge, 720 * 2);
+  assert.equal(reopened.g.state.knowledge, 720 * 1.2);
 });
 
 test('AUD-01 un cupo agotado en la hora actual o anterior no cancela las demás horas', () => {
@@ -64,8 +65,8 @@ test('AUD-01 la ausencia de 72 h procesa el mismo máximo de 8 h de búsquedas',
     game.drain(noon + hours * hour);
     return game.g.state.knowledge;
   }
-  assert.equal(knowledgeAfter(8), 5760 * 2);
-  assert.equal(knowledgeAfter(72), 5760 * 2);
+  assert.equal(knowledgeAfter(8), 5760 * 1.2);
+  assert.equal(knowledgeAfter(72), 5760 * 1.2);
 });
 
 test('AUD-01 restaurar el cursor conserva las fracciones y el reloj nunca repite un intervalo', () => {
@@ -78,7 +79,8 @@ test('AUD-01 restaurar el cursor conserva las fracciones y el reloj nunca repite
   restarted.at(noon + 5000);
   restarted.at(noon + 1000);
   restarted.at(noon + 5000);
-  assert.equal(restarted.g.state.knowledge, 2);
+  assert.equal(restarted.g.state.knowledge, 1);
+  assert.equal(restarted.g.state.bal02.microK,200000);
 });
 
 test('AUD-01 el lote pendiente conserva región y estación al cambiar de zona', () => {
@@ -366,12 +368,12 @@ test('AUD-02 la cola en pantalla avanza en cuadros acotados y se guarda al salir
   assert.equal(game.h.imported.knowledge, game.g.state.knowledge);
   assert.equal(game.h.imported.autoPending[0].at, game.g.state.autoPending[0].at);
   for (let i = 0; i < 1000 && frames.length; i++) frames.shift()();
-  assert.equal(game.g.state.knowledge, 720 * 2);
+  assert.equal(game.g.state.knowledge, 720 * 1.2);
   assert.equal(game.g.state.autoPending.length, 0);
   events.pagehide();
   const reopened = open(game.h.store);
   reopened.at(noon + hour);
-  assert.equal(reopened.g.state.knowledge, 720 * 2);
+  assert.equal(reopened.g.state.knowledge, 720 * 1.2);
 });
 
 test('V5.0.2 los lotes conservan los sorteos, cupos y la recompensa por identificador de V5.0.1', () => {
@@ -392,7 +394,15 @@ test('V5.0.2 los lotes conservan los sorteos, cupos y la recompensa por identifi
     game.drain(noon + 2 * hour);
     return {state:game.h.window.AtlasSaveBridge.getSaveData(),draws};
   };
-  assert.deepEqual(run(gameSource),run(baseline));
+  const live=run(gameSource),old=run(baseline);
+  assert.equal(live.draws,old.draws);
+  for(const k of ['sightings','discovered','autoHourly','autoPending','autoRemainder','lastTick','feedObs','sexSeen'])
+    assert.deepEqual(live.state[k],old.state[k],k);
+  // B1 SCI y curva C, B6 reduce fósiles incidentales antes de Norteamérica. Semilla 12345.
+  assert.equal(live.state.knowledge,8596);
+  assert.equal(live.state.bal02.microK,36500);
+  assert.equal(live.state.bal02.science,3300);
+  assert.deepEqual(live.state.inventory,{});
 });
 
 test('V5.0.2 tras perder los cuadros no escritos se recupera desde el último cursor durable', () => {
@@ -409,7 +419,7 @@ test('V5.0.2 tras perder los cuadros no escritos se recupera desde el último cu
   assert.ok(game.g.state.knowledge>JSON.parse(durable).knowledge);
   const restarted=open({[key]:durable});
   restarted.drain(noon+hour);
-  assert.equal(restarted.g.state.knowledge,1440);
+  assert.equal(restarted.g.state.knowledge,864);
   assert.equal(restarted.g.state.autoPending.length,0);
 });
 

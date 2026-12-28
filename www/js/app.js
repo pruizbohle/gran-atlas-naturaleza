@@ -2419,6 +2419,7 @@ function syncPrestigeB1(){
   if(!Object.hasOwn(b.paid,'collection:'+id)&&c.ids.every(k=>globalThis.AtlasMEC01.discovered(state,k)))award('collection',id);
  }
  settlePaleoB6();
+ b.prestigioPiso=Math.max(b.prestigioPiso,state.prestige);
  if(history)b.applied.hitos={at:Date.now(),desde:b.schema};
 }
 function nextAtlasB1(){

@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 const {normalizedRecord}=require('./helpers/variant-labels.cjs');
 'use strict';
 /* MEC-09D: pruebas de identidad histórica ancladas a la revisión en que su garantía se verificó por última vez (helpers/at-revision.cjs; justificación y equivalente vigente en docs/mec09d/matriz-221.csv) */const test=require('./helpers/at-revision.cjs').anchored(require('node:test'),{"laboratory is reproducible and cannot bootstrap game/save side effects": "e0db247"}),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
@@ -7,7 +8,7 @@ const added=['af_leon','af_mandril','af_babuino_hamadryas','af_gelada','asia_esp
 const context=vm.createContext({});for(const n of ['herp-art-v3192','bird-art-v3193','mammal-art-v3194','lab/dimorphism-production'])vm.runInContext(fs.readFileSync('www/js/'+n+'.js','utf8'),context);
 const art=context.ATLAS_DIMORPHISM_LAB;
 function behavior(saved){
- const ctx=vm.createContext({state:saved});vm.runInContext(catalogSource(source)+'\n'+source.slice(source.indexOf('function sight(id)'),source.indexOf('function visibleName(id)'))+'\n'+source.slice(source.indexOf('function stageRequirements('),source.indexOf('function stageRequirements(')+source.slice(source.indexOf('function stageRequirements(')).indexOf('\nfunction ',1))+'\nglobalThis.api={dimorphismProgress,hasDimorphism,recordSexObservation,stageRequirements};',ctx);
+ const ctx=vm.createContext({state:saved,BAL02:{flags:{economy:true}}});vm.runInContext(catalogSource(source)+'\n'+source.slice(source.indexOf('function sight(id)'),source.indexOf('function visibleName(id)'))+'\n'+source.slice(source.indexOf('function stageRequirements('),source.indexOf('function stageRequirements(')+source.slice(source.indexOf('function stageRequirements(')).indexOf('\nfunction ',1))+'\nglobalThis.api={dimorphismProgress,hasDimorphism,recordSexObservation,stageRequirements};',ctx);
  return {api:ctx.api,random:(values)=>{ctx.samples=values;vm.runInContext('Math.random=()=>samples.shift()',ctx);},ctx};
 }
 const fresh=()=>({sexSeen:{},dimorphism:{},upgrades:{ethology:0},feedObs:{},specialSeen:{},sightings:{},stages:{}});
