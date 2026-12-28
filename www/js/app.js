@@ -4772,7 +4772,7 @@ function economyB8(){
  const historic=(state.upgrades.museumIncomeTier?RESEARCH_V315_BALANCE.museumIncomeBonus:0)+(state.equipment.necklace==='museum_medallion'?.10:0)+museumFossilSetBonus()+museumCurationBonus()+museumRelictSetBonus();
  const rows=[['desarrollo','Desarrollo I–V'],['series','Series anatómicas'],['replicas','Réplicas'],['salas','Salas temáticas'],['maestria','Maestría'],['reconocimiento','Relictos y legendarios'],['automata','Autómata y huevos']].filter(([k])=>q[k]);
  return '<dl class="b9-ledger"><div><dt>Muestras expuestas (base)</dt><dd>£'+numB8(base)+'/min</dd></div><div><dt>Bonificaciones anteriores</dt><dd>+'+numB8(historic*100)+' %</dd></div>'+
-  '<div><dt>Museo nuevo (límite '+q.tope+' pp)</dt><dd>+'+ppB8(q.permanente)+'</dd></div>'+(q.temporal?'<div><dt>Exposición especial (temporal)</dt><dd>+'+ppB8(q.temporal)+'</dd></div>':'')+
+  '<div><dt>Museo nuevo efectivo (límite '+q.tope+' pp)</dt><dd>+'+ppB8(q.permanente)+'</dd></div>'+(q.temporal?'<div><dt>Exposición especial (temporal)</dt><dd>+'+ppB8(q.temporal)+'</dd></div>':'')+
   (regionBonusB2()?'<div><dt>Catalogación de vitrinas</dt><dd>+£'+numB8(regionBonusB2())+'/min</dd></div>':'')+'<div class="b9-total"><dt>Ingreso efectivo</dt><dd>£'+numB8(animalRateB1())+'/min</dd></div></dl>'+
   (q.recortado?'<p class="small">Límite alcanzado: '+ppB8(q.recortado)+' no se aplican. Las actividades siguen dando reconocimiento y conocimiento.</p>':'')+
   '<details class="b9-detail"><summary>Desglose</summary><ul class="small">'+rows.map(([k,l])=>'<li>'+l+': '+ppB8(q[k])+'</li>').join('')+(rows.length?'':'<li>Aún no hay beneficios nuevos activos.</li>')+
@@ -6837,8 +6837,40 @@ function scheduleAutomaticFrame(){
    scheduleAutomaticFrame();
  });
 }
+// BAL-02 B9.17 · resumen de regreso: fotografiar antes de liquidar, mostrar después.
+let returnPendingB9=null,returnHiddenB9=null,returnLastB9=null;
+function returnSnapshotB9(){
+ const book=bookB4();
+ return {money:state.money,knowledge:state.knowledge,sightings:{...state.sightings},discovered:{...state.discovered},published:{...state.published},
+  inventory:{...state.inventory},income:{...state.moneyLedger?.bySource},
+  fieldMs:fieldHoursB4()*3600000,museumMs:MAX_OFFLINE_MS,
+  jobs:runningB4().map(x=>({key:x.kind+':'+x.job.id,kind:x.kind,tracked:!!x.meta,label:x.meta?.label||VOYAGES.find(v=>v.id===x.job.type)?.name||'Trabajo'})),
+  history:book.history.map(h=>h.uid),historyRows:book.history.map(h=>({uid:h.uid,kind:h.kind,label:h.label})),
+  waiting:book.waiting.map(j=>j.uid)};
+}
+function returnCheckB9(now=Date.now()){
+ if(returnPendingB9||!globalThis.AtlasReturn||!state.bal02?.orders)return;
+ const away=now-(Number.isFinite(state.lastTick)?state.lastTick:now);
+ if(away>=globalThis.AtlasReturn.MIN_AWAY)returnPendingB9={away,at:now,before:returnSnapshotB9()};
+}
+function returnFlushB9(now=Date.now()){
+ if(!returnPendingB9||(state.autoPending.length&&now-returnPendingB9.at<20000))return;
+ const {before,away}=returnPendingB9;returnPendingB9=null;
+ returnLastB9=globalThis.AtlasReturn.diff(before,returnSnapshotB9(),away);
+ globalThis.AtlasReturn.show(returnLastB9,{
+  item:id=>ITEMS[id]?.name||globalThis.AtlasBeta560Actions?.catalog?.items.get(id)?.name||id,
+  species:id=>SPECIES[id]?visibleName(id):id,
+  source:key=>globalThis.AtlasMEC01?.INCOME_SOURCES?.[key]||key});
+}
+function returnVisibilityB9(){
+ if(!globalThis.AtlasReturn||!state.bal02?.orders)return;
+ if(document.hidden){returnHiddenB9={at:Date.now(),before:returnSnapshotB9()};return;}
+ const hidden=returnHiddenB9;returnHiddenB9=null;
+ if(hidden&&Date.now()-hidden.at>=globalThis.AtlasReturn.MIN_AWAY)returnPendingB9={away:Date.now()-hidden.at,at:Date.now(),before:hidden.before};
+}
 function tick(){
  const now=Date.now();
+ returnCheckB9(now);
  const previous=Number.isFinite(state.lastTick)?state.lastTick:now;
  const elapsed=Math.min(MAX_OFFLINE_MS,Math.max(0,now-previous));
  state.lastTick=Math.max(previous,now);
@@ -6903,6 +6935,7 @@ function tick(){
  if(returns&&['museum','expeditions'].includes(tab)&&!campBridgeMEC02?.overview())renderPanel();
  if(persist({skipUnchanged:true}))automaticProgressUnwritten=false;
  scheduleAutomaticFrame();
+ returnFlushB9(now);
 }
 // BAL-02 B2 · descuentos y ahorros. El valor base queda en el dato; la investigación se aplica al leerlo.
 function discountB2(target,key,apply){
@@ -6932,6 +6965,7 @@ function installDiscountsB2(){
 }
 setInterval(tick,1000);
 document.addEventListener('visibilitychange',scheduleAutomaticFrame);
+document.addEventListener('visibilitychange',returnVisibilityB9);
 window.addEventListener?.('pagehide',()=>{
  if(automaticProgressUnwritten&&persist())automaticProgressUnwritten=false;
 });
@@ -12837,6 +12871,7 @@ document.addEventListener('click',e=>{
 installDiscountsB2();
 installCampGatesB3();
 bal02Ready=true;
+returnCheckB9();
 syncPrestigeB1();
 render();
 })();

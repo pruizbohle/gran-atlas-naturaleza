@@ -151,3 +151,17 @@ main#panel details>summary{min-height:40px;box-sizing:border-box;padding-top:10p
 .ux02-node-button .ux02-status{overflow-wrap:anywhere}
 .m27-mounts>.m27-piece>.m27-plate>.m27-art{display:block;width:100%;height:104px;overflow:hidden}
 .m27-mounts>.m27-piece>.m27-plate>.m27-art>img{width:100%;height:100%;max-height:none;object-fit:contain}
+/* Resumen de regreso. */
+.b9-return{box-sizing:border-box;width:min(94vw,420px);max-height:86vh;overflow:auto;padding:14px 16px;border:1px solid #9d8a62;border-radius:10px;background:#f7f0dd;color:#293c2e}
+.b9-return::backdrop{background:rgba(30,35,28,.55)}
+.b9-return h2{margin:0 0 4px;font-family:Georgia,serif}
+.b9-return summary{min-height:40px;padding-top:10px;box-sizing:border-box;cursor:pointer}
+.b9-return ul{margin:4px 0 8px;padding-left:20px;font-size:.85rem}
+.b9-return form button{width:100%;min-height:44px;margin-top:8px}
+/* Resumen de regreso. */
+.b9-return{box-sizing:border-box;width:min(94vw,420px);max-height:86vh;overflow:auto;padding:14px 16px;border:1px solid #9d8a62;border-radius:10px;background:#f7f0dd;color:#293c2e}
+.b9-return::backdrop{background:rgba(30,35,28,.55)}
+.b9-return h2{margin:0 0 4px;font-family:Georgia,serif}
+.b9-return summary{min-height:40px;padding-top:10px;box-sizing:border-box;cursor:pointer}
+.b9-return ul{margin:4px 0 8px;padding-left:20px;font-size:.85rem}
+.b9-return form button{width:100%;min-height:44px;margin-top:8px}

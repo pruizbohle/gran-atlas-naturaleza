@@ -30,12 +30,17 @@ module.exports=function states(now=Date.UTC(2027,9,30,15)){
  for(const n of h.g.RESEARCH_NODES)if(!n.pending)s.purchases[n.id]=1;
  for(const k of Object.keys(s.camp.levels))s.camp.levels[k]=3;
  const x=h.window.__mec01;
- for(const mode of ['mod_local','mod_extendida','mod_local','mod_local','mod_extendida'])
-  for(const t of ['flora','fauna','cartografia','materiales','colecciones','fosiles','rastros','geologia','ciencia'])if(x.reserveCampaignB4(mode,t))break;
+ let reserved=0;
+ for(const mode of ['mod_intermedia','mod_extendida','mod_intermedia','mod_extendida','mod_intermedia'])
+  for(const t of Object.keys(x.TABLE_B4[mode].obj))if(x.reserveCampaignB4(mode,t)){reserved++;break;}
+ if(reserved<3)throw Error('El estado I debe tener campañas en curso y en cola: '+reserved);
  for(let i=0;i<3;i++)h.g.sail?.('coast');
  out.I=saveOf(h);
  const j=JSON.parse(JSON.stringify(out.I));
  for(const [k,v] of Object.entries(out))if(v){v.lastTick=now;}
- j.lastTick=now-30*3600000;out.J=j;
+ j.lastTick=now-30*3600000;
+ // Los plazos se trasladan 30 h atrás: en J ya han vencido al volver.
+ const back=r=>{for(const k of ['startedAt','endAt','createdAt'])if(Number.isFinite(r?.[k]))r[k]-=30*3600000;};
+ [...(j.voyages||[]),...j.bal02.orders.active,...j.bal02.orders.waiting].forEach(back);out.J=j;
  return out;
 };
