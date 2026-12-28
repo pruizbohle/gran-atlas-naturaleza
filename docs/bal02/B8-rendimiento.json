@@ -1,0 +1,317 @@
+{
+ "criterio_ms": 250,
+ "resumen": {
+  "abrir Museo": {
+   "cp7": {
+    "max": 87,
+    "min": 70.1
+   },
+   "B8": {
+    "max": 86.4,
+    "min": 82.5
+   }
+  },
+  "sección samples": {
+   "cp7": {
+    "max": 86.7,
+    "min": 80.3
+   },
+   "B8": {
+    "max": 103.2,
+    "min": 78.7
+   }
+  },
+  "sección fossils": {
+   "cp7": {
+    "max": 46.1,
+    "min": 41.2
+   },
+   "B8": {
+    "max": 67.7,
+    "min": 40.2
+   }
+  },
+  "sección relicts": {
+   "cp7": {
+    "max": 44.5,
+    "min": 25.1
+   },
+   "B8": {
+    "max": 32.5,
+    "min": 25.1
+   }
+  },
+  "sección artifacts": {
+   "cp7": {
+    "max": 54.3,
+    "min": 27
+   },
+   "B8": {
+    "max": 33.5,
+    "min": 24.3
+   }
+  },
+  "sección exhibitions": {
+   "cp7": {
+    "max": 78.6,
+    "min": 47.3
+   },
+   "B8": {
+    "max": 50.2,
+    "min": 44
+   }
+  },
+  "nodos en #panel (Exposiciones, plegado)": {
+   "cp7": {
+    "max": 562,
+    "min": 562
+   },
+   "B8": {
+    "max": 569,
+    "min": 569
+   }
+  },
+  "abrir gabinete": {
+   "cp7": {
+    "max": 11.9,
+    "min": 5.1
+   },
+   "B8": {
+    "max": 21.9,
+    "min": 11.8
+   }
+  },
+  "abrir ficha de pieza": {
+   "cp7": {
+    "max": 27.8,
+    "min": 25.2
+   },
+   "B8": {
+    "max": 145.4,
+    "min": 27
+   }
+  },
+  "exponer/retirar (mediana de 6)": {
+   "cp7": {
+    "max": -1,
+    "min": -1
+   },
+   "B8": {
+    "max": -1,
+    "min": -1
+   }
+  },
+  "desplegar b8-economia": {
+   "cp7": {
+    "max": -1,
+    "min": -1
+   },
+   "B8": {
+    "max": 47.7,
+    "min": 37.7
+   }
+  },
+  "desplegar b8-salas": {
+   "cp7": {
+    "max": -1,
+    "min": -1
+   },
+   "B8": {
+    "max": 45,
+    "min": 40.6
+   }
+  },
+  "desplegar b8-colecciones": {
+   "cp7": {
+    "max": -1,
+    "min": -1
+   },
+   "B8": {
+    "max": 58.8,
+    "min": 41.5
+   }
+  },
+  "desplegar b8-ciencia": {
+   "cp7": {
+    "max": -1,
+    "min": -1
+   },
+   "B8": {
+    "max": 58.1,
+    "min": 31.5
+   }
+  },
+  "desplegar b8-artefactos": {
+   "cp7": {
+    "max": -1,
+    "min": -1
+   },
+   "B8": {
+    "max": 32.5,
+    "min": 23.9
+   }
+  },
+  "CPU en reposo 5 s": {
+   "cp7": {
+    "max": 509.6,
+    "min": 150.7
+   },
+   "B8": {
+    "max": 245.1,
+    "min": 214.8
+   }
+  },
+  "memoria JS (MB)": {
+   "cp7": {
+    "max": 44.5,
+    "min": 28.1
+   },
+   "B8": {
+    "max": 22.1,
+    "min": 18
+   }
+  },
+  "nodos DOM": {
+   "cp7": {
+    "max": 21227,
+    "min": 17620
+   },
+   "B8": {
+    "max": 2534,
+    "min": 2197
+   }
+  }
+ },
+ "series": {
+  "cp7": [
+   {
+    "abrir Museo": 84.5,
+    "sección samples": 85.3,
+    "sección fossils": 46.1,
+    "sección relicts": 44.5,
+    "sección artifacts": 28.6,
+    "sección exhibitions": 48.2,
+    "nodos en #panel (Exposiciones, plegado)": 562,
+    "abrir gabinete": 11.9,
+    "abrir ficha de pieza": 25.2,
+    "exponer/retirar (mediana de 6)": null,
+    "desplegar b8-economia": null,
+    "desplegar b8-salas": null,
+    "desplegar b8-colecciones": null,
+    "desplegar b8-ciencia": null,
+    "desplegar b8-artefactos": null,
+    "CPU en reposo 5 s": 215.3,
+    "memoria JS (MB)": 44.5,
+    "nodos DOM": 21227,
+    "errores": []
+   },
+   {
+    "abrir Museo": 70.1,
+    "sección samples": 86.7,
+    "sección fossils": 41.2,
+    "sección relicts": 25.1,
+    "sección artifacts": 27,
+    "sección exhibitions": 78.6,
+    "nodos en #panel (Exposiciones, plegado)": 562,
+    "abrir gabinete": 5.1,
+    "abrir ficha de pieza": 27.8,
+    "exponer/retirar (mediana de 6)": null,
+    "desplegar b8-economia": null,
+    "desplegar b8-salas": null,
+    "desplegar b8-colecciones": null,
+    "desplegar b8-ciencia": null,
+    "desplegar b8-artefactos": null,
+    "CPU en reposo 5 s": 150.7,
+    "memoria JS (MB)": 33.6,
+    "nodos DOM": 17620,
+    "errores": []
+   },
+   {
+    "abrir Museo": 87,
+    "sección samples": 80.3,
+    "sección fossils": 45.7,
+    "sección relicts": 40.8,
+    "sección artifacts": 54.3,
+    "sección exhibitions": 47.3,
+    "nodos en #panel (Exposiciones, plegado)": 562,
+    "abrir gabinete": 6.7,
+    "abrir ficha de pieza": 27,
+    "exponer/retirar (mediana de 6)": null,
+    "desplegar b8-economia": null,
+    "desplegar b8-salas": null,
+    "desplegar b8-colecciones": null,
+    "desplegar b8-ciencia": null,
+    "desplegar b8-artefactos": null,
+    "CPU en reposo 5 s": 509.6,
+    "memoria JS (MB)": 28.1,
+    "nodos DOM": 17946,
+    "errores": []
+   }
+  ],
+  "B8": [
+   {
+    "abrir Museo": 84.6,
+    "sección samples": 103.2,
+    "sección fossils": 40.2,
+    "sección relicts": 25.1,
+    "sección artifacts": 33.5,
+    "sección exhibitions": 44,
+    "nodos en #panel (Exposiciones, plegado)": 569,
+    "abrir gabinete": 11.8,
+    "abrir ficha de pieza": 27,
+    "exponer/retirar (mediana de 6)": null,
+    "desplegar b8-economia": 45.9,
+    "desplegar b8-salas": 45,
+    "desplegar b8-colecciones": 58.8,
+    "desplegar b8-ciencia": 31.5,
+    "desplegar b8-artefactos": 30.2,
+    "CPU en reposo 5 s": 245.1,
+    "memoria JS (MB)": 18,
+    "nodos DOM": 2197,
+    "errores": []
+   },
+   {
+    "abrir Museo": 86.4,
+    "sección samples": 78.7,
+    "sección fossils": 67.7,
+    "sección relicts": 32.5,
+    "sección artifacts": 24.3,
+    "sección exhibitions": 48.3,
+    "nodos en #panel (Exposiciones, plegado)": 569,
+    "abrir gabinete": 21.9,
+    "abrir ficha de pieza": 145.4,
+    "exponer/retirar (mediana de 6)": null,
+    "desplegar b8-economia": 47.7,
+    "desplegar b8-salas": 40.6,
+    "desplegar b8-colecciones": 55.2,
+    "desplegar b8-ciencia": 46.4,
+    "desplegar b8-artefactos": 23.9,
+    "CPU en reposo 5 s": 228.4,
+    "memoria JS (MB)": 22.1,
+    "nodos DOM": 2534,
+    "errores": []
+   },
+   {
+    "abrir Museo": 82.5,
+    "sección samples": 87.1,
+    "sección fossils": 54,
+    "sección relicts": 27,
+    "sección artifacts": 26.9,
+    "sección exhibitions": 50.2,
+    "nodos en #panel (Exposiciones, plegado)": 569,
+    "abrir gabinete": 18.3,
+    "abrir ficha de pieza": 59.5,
+    "exponer/retirar (mediana de 6)": null,
+    "desplegar b8-economia": 37.7,
+    "desplegar b8-salas": 41.2,
+    "desplegar b8-colecciones": 41.5,
+    "desplegar b8-ciencia": 58.1,
+    "desplegar b8-artefactos": 32.5,
+    "CPU en reposo 5 s": 214.8,
+    "memoria JS (MB)": 18,
+    "nodos DOM": 2197,
+    "errores": []
+   }
+  ]
+ }
+}

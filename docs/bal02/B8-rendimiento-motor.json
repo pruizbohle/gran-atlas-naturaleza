@@ -1,0 +1,31 @@
+{
+ "unidad": "ms",
+ "cp7": {
+  "exponer+retirar y guardar": {
+   "mediana": 8.6,
+   "p95": 11.39
+  },
+  "actualizar beneficios (tick)": {
+   "mediana": 17.59,
+   "p95": 27.73
+  },
+  "pintar Museo": {
+   "mediana": 1.55,
+   "p95": 2.65
+  }
+ },
+ "B8": {
+  "exponer+retirar y guardar": {
+   "mediana": 11.45,
+   "p95": 13.51
+  },
+  "actualizar beneficios (tick)": {
+   "mediana": 18.7,
+   "p95": 29.02
+  },
+  "pintar Museo": {
+   "mediana": 1.05,
+   "p95": 1.9
+  }
+ }
+}
