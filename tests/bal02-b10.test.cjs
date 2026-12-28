@@ -53,3 +53,23 @@ test('B10 · un cursor repetido no acumula y el detalle tiene límite',()=>{
  assert.equal(api.consolidate(notice,d,70),notice);
  assert.equal(api.valid({...notice,evidence:[null]}),false);
 });
+test('B10 · diez importaciones mantienen el reconocimiento, las reservas y los datos ajenos',()=>{
+ const save=require('./helpers/bal02-b9-states.cjs')(now).I;
+ save.bal02.extensionPrueba={dato:19};
+ save.inventory['BOT-01']=3;
+ delete save.bal02.museo;
+ const h=open(save,now);
+ const bridge=h.window.AtlasSaveBridge;
+ const snapshot=()=>{
+  const s=bridge.getSaveData();
+  return JSON.stringify([s.money,s.knowledge,s.prestige,s.inventory,s.bal02,s.purchases,s.museum,s.equipment,s.voyages,s.commerce]);
+ };
+ bridge.restoreGame(save);
+ const first=snapshot();
+ for(let i=2;i<=10;i++){
+  bridge.restoreGame(bridge.getSaveData());
+  assert.equal(snapshot()===first,true,'Restauración '+i);
+ }
+ assert.equal(h.g.state.bal02.extensionPrueba.dato,19);
+ assert.ok(h.g.state.bal02.orders.waiting.length);
+});

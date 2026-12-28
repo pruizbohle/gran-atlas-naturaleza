@@ -395,6 +395,10 @@ test('V5.0.2 los lotes conservan los sorteos, cupos y la recompensa por identifi
     return {state:game.h.window.AtlasSaveBridge.getSaveData(),draws};
   };
   const live=run(gameSource),old=run(baseline);
+  const cp9=run([...scripts.slice(0,-1).map(name=>fs.readFileSync('www/js/'+name+'.js','utf8')),
+    require('./helpers/bal02-b10-reference.cjs')].join('\n'));
+  cp9.state.bal02.prestigioPiso=Math.max(cp9.state.bal02.prestigioPiso,cp9.state.prestige);
+  assert.deepEqual(live,cp9,'partida completa y sorteos, salvo consolidación del piso');
   assert.equal(live.draws,old.draws);
   for(const k of ['sightings','discovered','autoHourly','autoPending','autoRemainder','lastTick','feedObs','sexSeen'])
     assert.deepEqual(live.state[k],old.state[k],k);

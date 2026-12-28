@@ -43,6 +43,6 @@ fs.mkdirSync(shots,{recursive:true});
   await j.page.setViewportSize({width:844,height:390});await j.page.waitForTimeout(500);await j.fits('horizontal');await j.tab('museum');await j.fits('museo horizontal');
   await j.page.setViewportSize({width:390,height:844});await j.page.waitForTimeout(500);await j.fits('vertical');await j.tab('society');await j.fits('sociedad');});
  await browser.close();srv.close();
- fs.writeFileSync(path.resolve(__dirname,'..','docs/bal02/B9-recorridos.json'),JSON.stringify(out,null,1));
+ fs.writeFileSync(path.resolve(__dirname,'..',process.env.ATLAS_REPORT||'docs/bal02/B9-recorridos.json'),JSON.stringify(out,null,1));
  for(const r of out)console.log(r.recorrido,r.pasos.length,'pasos',r.errores.length?r.errores:'ok');
 })().catch(e=>{console.error(e);process.exit(1);});

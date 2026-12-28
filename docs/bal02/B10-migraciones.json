@@ -1,0 +1,117 @@
+{
+ "origen": "Partidas sintéticas exportadas por cada web histórica",
+ "fields": [
+  "money",
+  "knowledge",
+  "prestige",
+  "inventory",
+  "equipment",
+  "sightings",
+  "discovered",
+  "published",
+  "regionUnlocked",
+  "regionsVisited",
+  "craftedItems",
+  "currentRegion",
+  "voyages",
+  "helpers"
+ ],
+ "results": [
+  {
+   "ref": "660d7407",
+   "commit": "660d7407bcf9b267141978fb014f5adce47b90c4",
+   "version": "4.9.6",
+   "campos": 52,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "6af842b4",
+   "commit": "6af842b49f48068e3062a571d40c354d87a2e24f",
+   "version": "5.7.0",
+   "campos": 66,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "f042b5b4",
+   "commit": "f042b5b4e62993be38f5f9f3ddc45c615d73448f",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "714ed3ef",
+   "commit": "714ed3ef37937be8bd067daef1b4638684172ec1",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp2",
+   "commit": "d7100302eb3094f4670b20ad9574aa9efdb37cdf",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp3",
+   "commit": "97719625a4727129c7b58f23e9c54c15b62f5d9f",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp4",
+   "commit": "05a3328abc1f580ea0dd5000bb5d7c91931547b8",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp5",
+   "commit": "a163ce2dee6aec7ccd77b1e1bce077cc2c59865d",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp6",
+   "commit": "c0a2786fb4f9d57a82e3e964d90a1194166e7006",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp7",
+   "commit": "80919267dc53621e2ddcdcf85423e6b614ac3be3",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp8",
+   "commit": "9b6ce3b67a18c63291b513c3a3cc53c6d2c81c3e",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  },
+  {
+   "ref": "bal02-cp9",
+   "commit": "c46c16b15b783611d501b851a5254ee0947a15d3",
+   "version": "5.7.0",
+   "campos": 67,
+   "esquema": 1,
+   "reimportacion": true
+  }
+ ]
+}

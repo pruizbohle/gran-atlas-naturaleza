@@ -11,8 +11,10 @@ async function worker(www,reps,out){
  const {chromium}=require(process.env.PLAYWRIGHT||'playwright'),{serve}=require('./mec09c-capture.cjs');
  const states=require('../tests/helpers/bal02-b9-states.cjs')(NOW);
  const srv=await serve(),browser=await chromium.launch({executablePath:process.env.CHROME,args:['--no-sandbox','--no-proxy-server']});
- const rows={};const add=(k,v)=>(rows[k]??=[]).push(v);
+ const rows={};let state;
+ const add=(k,v)=>(rows[process.env.B10_PERF?state+' · '+k:k]??=[]).push(v);
  for(const id of STATES){
+  state=id;
   const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
   await context.addInitScript(([save,now])=>{if(!sessionStorage.getItem('b9')){localStorage.clear();localStorage.setItem('gran_atlas_v05',save);sessionStorage.setItem('b9','1');}
    const D=Date,s=D.now();globalThis.Date=class extends D{constructor(...a){super(...(a.length?a:[now+D.now()-s]));}static now(){return now+D.now()-s;}};},[JSON.stringify(states[id]),NOW]);
@@ -39,6 +41,12 @@ async function worker(www,reps,out){
    await put('investigación · rama','[data-action="research-branch"]:not(.selected)');
    add('guardar (exportación)',await page.evaluate(()=>{const t=performance.now();JSON.stringify(AtlasSaveBridge.getSaveData());return performance.now()-t;}));
   }
+  if(process.env.B10_PERF){
+   add('restaurar',await page.evaluate(()=>{const s=AtlasSaveBridge.getSaveData(),t=performance.now();AtlasSaveBridge.restoreGame(s);return performance.now()-t;}));
+   await page.evaluate(save=>localStorage.setItem('gran_atlas_v05',JSON.stringify(save)),states.J);
+   await page.reload();await page.waitForSelector('.b9-open',{timeout:45000});
+   await put('resumen de regreso','.b9-open');
+  }
   await context.close();
  }
  await browser.close();srv.close();fs.writeFileSync(out,JSON.stringify(rows));
@@ -46,17 +54,20 @@ async function worker(www,reps,out){
 const stats=v=>{const s=[...v].sort((a,b)=>a-b),at=q=>s[Math.min(s.length-1,Math.ceil(q*s.length)-1)];return {n:s.length,min:s[0],mediana:at(.5),p95:at(.95),max:s.at(-1),mas250:s.filter(x=>x>250).length};};
 if(args[0]==='--worker'){worker(args[1],Number(args[2]),args[3]).catch(e=>{console.error(e);process.exit(1);});}
 else{
+ const current=args.includes('--b10');if(current)process.env.B10_PERF='1';
  const series=Number(arg('--series',3)),reps=Number(arg('--reps',7)),builds={cp8:path.join(path.resolve(arg('--base','/tmp/cp8')),'www'),b9:path.join(root,'www')},all={cp8:{},b9:{}},byserie=[];
  for(let i=0;i<series;i++)for(const k of i%2?['b9','cp8']:['cp8','b9']){
   const tmp='/tmp/perf-'+k+'-'+i+'.json',r=spawnSync(process.execPath,[__filename,'--worker',builds[k],String(reps),tmp],{stdio:'inherit',env:process.env});
   if(r.status)process.exit(r.status);
   const rows=JSON.parse(fs.readFileSync(tmp,'utf8'));
-  for(const [op,v] of Object.entries(rows)){(all[k][op]??=[]).push(...v);byserie.push([i+1,k,op,...Object.values(stats(v))]);}
+  for(const [op,v] of Object.entries(rows)){(all[k][op]??=[]).push(...v);byserie.push([i+1,current?(k==="cp8"?"cp9":"b10"):k,op,...Object.values(stats(v))]);}
   console.log('serie',i+1,k,'lista');
  }
  const out=path.resolve(root,arg('--out','docs/bal02'));
  const table=Object.keys(all.cp8).map(op=>({operacion:op,cp8:stats(all.cp8[op]),b9:all.b9[op]?stats(all.b9[op]):null}));
- fs.writeFileSync(path.join(out,'B9-rendimiento.json'),JSON.stringify({entorno:{node:process.version,cpu:require('node:os').cpus().length,viewport:'390x844',estrangulamiento:'ninguno',estados:STATES,series,reps,sintetico:true},resultados:table},null,1));
- fs.writeFileSync(path.join(out,'B9-rendimiento-series.csv'),'serie,version,operacion,n,min,mediana,p95,max,mas250\n'+byserie.map(r=>r.map((x,i)=>typeof x==='number'&&i>3?x.toFixed(1):typeof x==='string'?'"'+x+'"':x).join(',')).join('\n')+'\n');
+ const prefix=current?'B10':'B9';
+ const resultados=current?table.map(({operacion,cp8,b9})=>({operacion,cp9:cp8,b10:b9})):table;
+ fs.writeFileSync(path.join(out,prefix+'-rendimiento.json'),JSON.stringify({entorno:{node:process.version,cpu:require('node:os').cpus().length,viewport:'390x844',estrangulamiento:'ninguno',estados:STATES,series,reps,sintetico:true},resultados},null,1));
+ fs.writeFileSync(path.join(out,prefix+'-rendimiento-series.csv'),'serie,version,operacion,n,min,mediana,p95,max,mas250\n'+byserie.map(r=>r.map((x,i)=>typeof x==='number'&&i>3?x.toFixed(1):typeof x==='string'?'"'+x+'"':x).join(',')).join('\n')+'\n');
  for(const r of table)console.log(r.operacion.padEnd(34),['cp8','b9'].map(k=>r[k]?r[k].mediana.toFixed(0)+'/'+r[k].p95.toFixed(0)+'/'+r[k].max.toFixed(0)+' >250:'+r[k].mas250:'-').join('   '));
 }
