@@ -1,4 +1,6 @@
-# BAL-02 · Integración hasta B7
+# BAL-02 · Integración hasta B8
+
+[B8 · Museo moderado](B8.md) · [Matriz de beneficios](B8-beneficios.csv) · [Parámetros E.10](B8-parametros.csv)
 
 [B7 · Equipamiento S5, especialización e instantáneas](B7.md) · [Objetos e investigaciones](B7-matriz.json) · [Ahorro por orientación](B7-ahorro.csv)
 

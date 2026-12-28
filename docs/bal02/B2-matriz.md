@@ -1,6 +1,6 @@
 # BAL-02 B2 · Matriz de las 97 investigaciones
 
-Generada con `node scripts/bal02-b2-matrix.cjs`. 96 operativas, 1 por activar. 40 incorporadas en B2. Se verifica el rechazo sin recursos o sin visita, el coste publicado y el efecto de cada compra. La recompra y la recarga se comprueban en `tests/bal02-b2.test.cjs`.
+Generada con `node scripts/bal02-b2-matrix.cjs`. 97 operativas, 0 por activar. 40 incorporadas en B2. Se verifica el rechazo sin recursos o sin visita, el coste publicado y el efecto de cada compra. La recompra y la recarga se comprueban en `tests/bal02-b2.test.cjs`.
 
 ## Requisitos, costes y compatibilidad
 
@@ -66,7 +66,7 @@ Generada con `node scripts/bal02-b2-matrix.cjs`. 96 operativas, 1 por activar. 4
 | metodo_5 | Método de rastreo 5 | 4 Norteamérica | 480 | 360 | metodo_4 | — | Operativa | Se acredita con autoTier ≥4 |
 | metodo_6 | Método de rastreo 6 | 5 Sudamérica | 850 | 640 | metodo_5 | — | Operativa | Se acredita con autoTier ≥4 |
 | n_turnos_1 | Guardias nocturnas | 3 África | 940 | 705 | prismaticos_2 | — | Operativa | Nuevo |
-| n_series_1 | Series de observación | 4 Norteamérica | 1040 | 780 | censo_campo_2 | — | Pendiente B8 | Nuevo |
+| n_series_1 | Series de observación | 4 Norteamérica | 1040 | 780 | censo_campo_2 | — | Operativa | Nuevo |
 | n_metodo_1 | Estudio comparado de campo | 1 Europa | 745 | 560 | cuaderno_1 | — | Operativa | Nuevo |
 | n_conducta_1 | Registro de conducta | 2 Asia | 845 | 635 | etologia_1 | — | Operativa | Nuevo |
 | d4_campanas | Campañas regionales | 1 Europa | 345 | 260 | astillero | — | Operativa | Nuevo |
@@ -168,7 +168,7 @@ Generada con `node scripts/bal02-b2-matrix.cjs`. 96 operativas, 1 por activar. 4
 | metodo_5 | Búsqueda automática cada 0,75 s. | Intervalo automático (s): 1 → 0.75 |
 | metodo_6 | Búsqueda automática cada 0,5 s. | Intervalo automático (s): 0.75 → 0.5 |
 | n_turnos_1 | +15 % relativo a la probabilidad de encuentro en búsquedas manuales nocturnas. Habilita expediciones nocturnas de 8 h. | Probabilidad manual de noche: 0.62 → 0.713 |
-| n_series_1 | Series de observación tras publicar. | No se cobra: En preparación: su función aún no está disponible |
+| n_series_1 | Tras publicar, el estudio poblacional único de cada especie pide 60 individuos adicionales en vez de 100. | Individuos del estudio poblacional: 100 → 60 |
 | n_metodo_1 | −15 % del coste en libras de las etapas II y III del Cuaderno. | £ de etapa II/III: 50/100 → 43/85 |
 | n_conducta_1 | +25 % relativo a la probabilidad de observar alimentación en encuentros manuales. | Alimentación observada con tirada 0,13: 0 → 1 |
 | d4_campanas | Modalidad Estudio local en el Astillero. | Habilita campaña: false → true |

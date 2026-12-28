@@ -64,6 +64,8 @@ test('MEC09D-C1 normalizeMEC01 es idempotente y su cadena completa (MEC-01…MEC
   assert.deepEqual(a.bal02.equivalent,grants,f);
   assert.equal(a.bal02.schema,1);
   assert.deepEqual(a.bal02.orders,{seq:0,active:[],waiting:[],history:[],evidence:{}});
+  // B8/MG-04: único ingreso añadido, el reconocimiento único de colecciones ya descubiertas.
+  b.knowledge+=a.bal02.retro?.museo?.K||0;
   assert.deepEqual(a,{...b,bal02:a.bal02},f);
   // Idempotencia: normalizar de nuevo no cambia nada.
   now.t.normalizeMEC01(now.g.state);const again=strip(now.g.state);assert.deepEqual(again,a,f+' idempotencia');

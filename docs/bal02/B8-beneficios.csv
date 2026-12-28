@@ -1,0 +1,22 @@
+fuente,estado,parametro,unidad,alcance,condicion,limite,persistencia,prueba
+Colecciones históricas (fósiles y relictos),Ya vigente,Valores previos,pp sobre muestras,Ingreso animal,Conjunto completo,"12,5 pp (alerta 12)",museum.collections/relicts,"T01, MEC-05 17"
+Medallón de ámbar (B7),Ya vigente,+10 % de la base expuesta,% base,Ingreso animal,Equipado,Fuera del tope nuevo,equipment,medallón
+Desarrollo paleontológico,Nuevo,"puntos 0/1/2,5/4,5/7 × factor × 0,01838",pp,Ingreso animal,Nivel actual del montaje,"4,5 pp",Se calcula,T03–T05
+Series anatómicas,Nuevo,"III 0,04; V 0,08 por serie",pp,Ingreso animal,Todos los miembros al grado,"0,8 pp",Se calcula,T07
+Réplicas,Nuevo,pp por receta (60),pp,Ingreso animal,Réplica hecha y nivel III/V,"1,2 pp",Se calcula,"T08, T11"
+Salas,Nuevo,"0,15 por sala",pp,Ingreso animal,Abierta y montaje en vitrina,"0,9 pp",bal02.museo.salas,R1
+Maestría,Nuevo,"0,0125 por nivel; 4 duplicados",pp,Ingreso animal,Galería 2/4/5,"1,2 pp",bal02.museo.maestria,T18
+Reconocimiento de relictos y legendarios,Nuevo,"0,1 por tramo",pp,Ingreso animal,Relictos expuestos; 1/3/5/10 legendarios,"0,8 pp",Se calcula,P8-1
+Autómata ave,Nuevo,"+0,10",pp,Ingreso animal,Expuesto y huevos en gabinete,Dentro de 10 pp,Se calcula,P8-4
+Exposición especial X6,Nuevo temporal,"1,2; 12 h (13 h linterna); cada 24 h",pp,Ingreso animal,Montaje III en vitrina,Margen restante hasta 10 pp; temporal ≤2 pp,bal02.museo.especial,"R3, T06"
+Primer hallazgo,Nuevo,"10/25/60/150 × 0,5 (15 % cámara)",K,Única vez por identificador,Descubierto,"431 piezas; mitades, sellos, familias ¼, indicios",bal02.museo.pagados,"P8-2, T15, T17"
+Donaciones,Nuevo,"¼ × K rareza × [1; 0,5; 0,25; 0,1; 0,1] × 0,5",K,Por pieza,Duplicado libre,5 por pieza,bal02.museo.donado,"T19, T20"
+Estudio X3,Nuevo,"150 × 0,8ⁿ, mínimo 40",K,Repetible,Dos montajes de la serie,Sin límite de número (coste 6 huellas + 3 garras),bal02.museo.estudios,T12
+Monografía X5,Nuevo,"200 K, £120, 1 P","K, £, P",Una por montaje,Nivel III y muestra,5 en total,bal02.museo.monografias,R1
+Preparación X4,Nuevo,"4 h (3,2 h microscopio)",muestras,Taller del Museo,Materiales,6 en total,bal02.museo.preparadas,R5
+Canje X7,Nuevo,1 fósil menor de rareza ≤1,pieza,Por renovación de mercado,Caravana II,1 por renovación,bal02.museo.canje,T13
+Series poblacionales,Nuevo,100 (60 con n_series_1) − evidencia ≤20,avistamientos,Por especie publicada,Monografía publicada,"Premio único de 1 pergamino, sin K ni P",bal02.museo.poblacion,series poblacionales
+Gabinetes,Nuevo sobre MEC-05,"×1/1,10/1,15/1,25 al límite interno; tema ×1,25 ≤+0,12",factor,Actividades de campo,Porcentaje descubierto,Topes propios MEC-05,Se calcula / destacada,R7
+Astrolabio,Nuevo,+3 % K,%,Reserva de expedición programada,Expuesto,Una vez,instantánea,R4
+Bobina de inducción,Nuevo,−4 % duración,%,Expediciones desde Extendida,Expuesto,Una vez,instantánea,R4
+Máquina electrostática,Nuevo,−10 % £,%,Réplica X1,Expuesto,Una vez,—,R5
