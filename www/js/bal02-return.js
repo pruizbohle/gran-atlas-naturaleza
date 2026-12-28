@@ -43,16 +43,24 @@ function html(d,names){
  out+='<p class="small">Observación automática: '+duration(d.field.used)+' aprovechadas (máximo '+duration(d.field.window)+'). Museo: '+duration(d.museum.used)+' (máximo '+duration(d.museum.window)+'). Los trabajos con plazo terminan en su fecha.</p>';
  return out+'<form method="dialog"><button type="submit" class="btn">Continuar</button></form>';
 }
-function show(d,names,doc=root.document){
- if(!doc?.body||typeof doc.createElement!=='function'||empty(d))return false;
- doc.getElementById?.('b9-return')?.remove?.();
+function open(d,names,doc){
  const box=doc.createElement('dialog');box.id='b9-return';box.className='b9-return';
  box.setAttribute('aria-labelledby','b9-return-title');box.innerHTML=html(d,names);
  doc.body.appendChild(box);
- if(typeof box.showModal!=='function')return false;
+ if(typeof box.showModal!=='function')return;
  const previous=doc.activeElement;
  box.addEventListener('close',()=>{box.remove();previous?.focus?.();});
  box.showModal();box.querySelector('h2')?.focus();
+}
+// Aviso que no bloquea la pantalla: el resumen completo se abre solo si se pide.
+function show(d,names,doc=root.document){
+ if(!doc?.body||typeof doc.createElement!=='function'||empty(d))return false;
+ doc.getElementById?.('b9-return-notice')?.remove?.();
+ const note=doc.createElement('aside');note.id='b9-return-notice';note.className='b9-return-notice';note.setAttribute('role','status');
+ note.innerHTML='<button type="button" class="b9-open">Has estado fuera '+duration(d.away)+' · <strong>Ver resumen</strong></button><button type="button" class="b9-dismiss" aria-label="Cerrar aviso de regreso">×</button>';
+ doc.body.appendChild(note);
+ note.querySelector?.('.b9-open')?.addEventListener('click',()=>{note.remove();open(d,names,doc);});
+ note.querySelector?.('.b9-dismiss')?.addEventListener('click',()=>note.remove());
  return true;
 }
 root.AtlasReturn=Object.freeze({MIN_AWAY,diff,empty,html,show,duration});
