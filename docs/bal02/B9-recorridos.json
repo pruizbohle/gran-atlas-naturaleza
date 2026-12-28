@@ -1,0 +1,262 @@
+[
+ {
+  "recorrido": "A · inicio",
+  "estado": "A",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "abrir field",
+    "hecho": true
+   },
+   {
+    "paso": "Observar fauna",
+    "hecho": false
+   },
+   {
+    "paso": "abrir journal",
+    "hecho": true
+   },
+   {
+    "paso": "abrir atlas",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ },
+ {
+  "recorrido": "B · territorial",
+  "estado": "C",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "abrir research",
+    "hecho": true
+   },
+   {
+    "paso": "rama Expediciones",
+    "hecho": true
+   },
+   {
+    "paso": "abrir proyecto",
+    "hecho": true
+   },
+   {
+    "paso": "abrir atlas",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · atlas",
+    "hecho": true
+   },
+   {
+    "paso": "abrir bestiary",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ },
+ {
+  "recorrido": "C · expediciones",
+  "estado": "I",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "abrir expeditions",
+    "hecho": true
+   },
+   {
+    "paso": "Astillero",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · astillero",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ },
+ {
+  "recorrido": "D · fabricación",
+  "estado": "I",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "abrir expeditions",
+    "hecho": true
+   },
+   {
+    "paso": "Taller",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · taller",
+    "hecho": true
+   },
+   {
+    "paso": "abrir objects",
+    "hecho": true
+   },
+   {
+    "paso": "Equipo",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ },
+ {
+  "recorrido": "E · paleontología",
+  "estado": "I",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "abrir museum",
+    "hecho": true
+   },
+   {
+    "paso": "sala Fósiles",
+    "hecho": true
+   },
+   {
+    "paso": "yacimientos",
+    "hecho": true
+   },
+   {
+    "paso": "ficha de reconstrucción",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · fósiles",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ },
+ {
+  "recorrido": "F · museo",
+  "estado": "H",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "abrir museum",
+    "hecho": true
+   },
+   {
+    "paso": "ingresos",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · economía",
+    "hecho": true
+   },
+   {
+    "paso": "sala samples",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · samples",
+    "hecho": true
+   },
+   {
+    "paso": "sala relicts",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · relicts",
+    "hecho": true
+   },
+   {
+    "paso": "sala artifacts",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · artifacts",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ },
+ {
+  "recorrido": "G · ausencia de 30 h",
+  "estado": "J",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "Ver resumen",
+    "hecho": true
+   },
+   {
+    "paso": "Continuar",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ },
+ {
+  "recorrido": "H · avanzado, rotación y vuelta",
+  "estado": "H",
+  "sintetico": true,
+  "pasos": [
+   {
+    "paso": "abrir field",
+    "hecho": true
+   },
+   {
+    "paso": "abrir journal",
+    "hecho": true
+   },
+   {
+    "paso": "abrir research",
+    "hecho": true
+   },
+   {
+    "paso": "abrir society",
+    "hecho": true
+   },
+   {
+    "paso": "abrir bestiary",
+    "hecho": true
+   },
+   {
+    "paso": "abrir expeditions",
+    "hecho": true
+   },
+   {
+    "paso": "abrir objects",
+    "hecho": true
+   },
+   {
+    "paso": "abrir museum",
+    "hecho": true
+   },
+   {
+    "paso": "abrir atlas",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · horizontal",
+    "hecho": true
+   },
+   {
+    "paso": "abrir museum",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · museo horizontal",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · vertical",
+    "hecho": true
+   },
+   {
+    "paso": "abrir society",
+    "hecho": true
+   },
+   {
+    "paso": "sin desborde · sociedad",
+    "hecho": true
+   }
+  ],
+  "errores": []
+ }
+]

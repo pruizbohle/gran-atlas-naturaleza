@@ -31,7 +31,7 @@ async function worker(www,reps,out){
    await page.evaluate(()=>document.querySelector('[data-action="museum-tab"][data-id="fossils"]')?.click());
    await put('ficha de museo · abrir','main#panel [data-action="m27-open"]');await put('ficha de museo · cerrar','[data-action="m27-close"]');
    await page.keyboard.press('Escape');
-   await put('excavaciones · abrir','[data-m27-fold="excavations"]>summary');
+   await put('excavaciones · abrir','[data-m27-fold="dig-sites"]>summary');
    await page.evaluate(()=>document.querySelector('.mobile-dock [data-tab="objects"]').click());
    await put('inventario · ficha abrir','main#panel [data-action="inv-f-item"]');await page.keyboard.press('Escape');
    await put('filtros · abrir','.ux02-filter-tool');await page.keyboard.press('Escape');
