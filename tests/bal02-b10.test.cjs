@@ -1,0 +1,55 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict');
+const {make}=require('./helpers/mec01-game.cjs');
+const api=require('../www/js/bal02-return.js');
+const key='gran_atlas_v05',now=Date.UTC(2027,9,30,15),hour=3600000;
+function open(save,time){
+ return make({store:{[key]:JSON.stringify(save)},now:time,full:true,headless:true,rng:()=>.42});
+}
+function advance(h,time){
+ h.now=time;h.x.tick();
+ for(let i=0;i<500&&h.g.state.autoPending.length;i++)h.x.tick();
+ assert.equal(h.g.state.autoPending.length,0);
+}
+test('B10 · dos ausencias, evidencia efectiva, exportación, importación y lectura sin cobro',()=>{
+ const save=require('./helpers/bal02-b9-states.cjs')(now).I;
+ const id=Object.keys(save.discovered)[0];
+ assert.ok(id);
+ // Reserva sintética. El motor debe limitar el abono a una sola evidencia.
+ save.bal02.orders.evidence[id]=19;
+ save.bal02.orders.active[0].evidence={species:id,n:5};
+ const h=open(save,now);
+ advance(h,now+30*hour);
+ const pending=h.x.returnLastB9;
+ assert.deepEqual(JSON.parse(JSON.stringify(pending.evidence)),[[id,1],["buho_comun",15]]);
+ assert.match(api.html(pending,{item:String,source:String,species:String}),/Evidencias científicas/);
+ const backup=JSON.parse(JSON.stringify(h.window.AtlasSaveBridge.getSaveData()));
+ assert.ok(api.valid(backup.bal02.returnNotice));
+ const next=open(JSON.parse(h.store[key]),h.now);
+ assert.equal(next.x.returnLastB9.periods,1);
+ advance(next,h.now+hour);
+ const merged=next.x.returnLastB9;
+ assert.equal(merged.periods,2);
+ assert.equal(merged.away,31*hour);
+ assert.equal(merged.evidence[0][1],1);
+ assert.equal(merged.money,next.g.state.money-save.money);
+ next.window.AtlasSaveBridge.restoreGame(backup);
+ assert.equal(next.x.returnLastB9.periods,1);
+ const before=JSON.parse(next.store[key]);
+ next.g.readReturnB10();
+ next.g.readReturnB10();
+ const after=JSON.parse(next.store[key]);
+ delete before.bal02.returnNotice;
+ assert.deepEqual(after,before);
+ assert.equal(open(after,next.now).x.returnLastB9,null);
+});
+test('B10 · un cursor repetido no acumula y el detalle tiene límite',()=>{
+ const snap={money:0,knowledge:0,sightings:{},discovered:{},published:{},inventory:{},income:{},fieldMs:hour,museumMs:hour,jobs:[],history:[],historyRows:[],waiting:[]};
+ const d=api.diff(snap,{...snap,historyRows:[{uid:1,kind:'dig',label:'Prueba'}]},hour);
+ let notice;
+ for(let i=1;i<=70;i++)notice=api.consolidate(notice,d,i);
+ assert.equal(notice.count,70);
+ assert.equal(notice.completed.length,40);
+ assert.equal(api.consolidate(notice,d,70),notice);
+ assert.equal(api.valid({...notice,evidence:[null]}),false);
+});

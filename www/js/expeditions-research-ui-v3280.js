@@ -32,7 +32,9 @@
  function project(m){return `<article class="er28-project ${m.complete?'complete':''}" id="er28-project" tabindex="-1" data-er28-project="${esc(m.id)}"><div class="er28-card-heading">${symbol(m.branch)}<div><span class="er28-eyebrow">${m.repeat?'PROYECTO REPETIBLE':'PROYECTO CIENTÍFICO'}</span><h2>${esc(m.name)}</h2><span class="er28-project-status">${stateTag(m.status,m.ready||m.complete)}</span></div></div>${m.repeat?'<div class="er28-level">Nivel '+m.count+'/'+(m.max??'∞')+(m.complete?'':'. Próxima compra: '+(m.count+1)+'.')+'</div>':''}<div class="er28-dependencies">${m.requirements.length?m.requirements.map(r=>`<button type="button" class="${r.met?'met':'missing'}" data-action="er28-project" data-id="${esc(r.id)}"><span aria-hidden="true">${r.met?'✓':'○'}</span> ${esc(r.name)}</button>`).join(''):'<span class="met">Sin proyectos previos</span>'}</div>${m.material?`<div class="er28-project-material ${m.material.met?'met':'missing'}">${art(m.material.art)}<span>${esc(m.material.name)} <b>${number(m.material.have)}/${number(m.material.qty)}</b><small>${m.material.consumed?'Se consume al investigar':'Se conserva después de investigar'}</small></span>${button('er28-inventory',m.material.id,'Ver',true,true)}</div>`:''}<div class="er28-project-purchase"><div class="er28-costs"><span data-er28-money class="${m.moneyMet?'met':'missing'}">£${number(m.money)}</span><span data-er28-knowledge class="${m.knowledgeMet?'met':'missing'}">${number(m.knowledge)} conocimiento</span></div>${button('buy-node',m.id,m.complete?'Nivel completado':m.repeat?'Investigar siguiente nivel':'Investigar proyecto',m.ready)}</div><p class="er28-effect">${esc(m.description)}</p>${m.notice?'<p class="er28-effect er28-notice">'+esc(m.notice)+'.</p>':''}</article>`;}
  function buffs(m){return `<div class="er28-effective"><p><b>Encuentro manual ${esc(m.manual)}</b> · automático ${esc(m.automatic)}. Probabilidad por intento con fauna y cupo.</p><p>${m.helpers} naturalistas · búsqueda cada ${m.interval} s · conocimiento por observación ${esc(m.knowledge)}.</p><p>Censo manual ×${m.manualCensus} · automático ×${m.autoCensus}. Grupos manuales: ${esc(m.manualGroup)}. Automáticos: ${esc(m.autoGroup)}.</p><h3>Especializaciones · peso relativo</h3>${m.specialties.map(s=>'<p><b>'+esc(s.label)+' '+s.level+'/2</b><br>'+esc(s.weights)+'</p>').join('')}<p>Etología ${m.ethology}/2 · Paleontología ${m.paleo}/3. Excavaciones simultáneas ${m.excavations} · prospecciones ${m.surveys}.</p><p>Mejora de economía museológica +${m.museumIncome} %. ${esc(m.museum)}</p><p class="er28-note">La ponderación no modifica la presencia regional ni la probabilidad base de encuentro. Se conservan los cupos y velocidades originales.</p></div>`;}
  const branchIcon={exploracion:'exploracion',naturalismo:'cuaderno',expediciones:'navegacion',museologia:'museo',sociedad:'sociedad'};
- function treeStatus(node){
+ function treeStatus(node,linked=[]){
+  const reason=blockReason(node);
+  if(!node.complete&&!node.ready&&!node.pending&&linked.some(name=>reason==='Requiere '+name))return 'Dependencia pendiente';
   if(node.complete)return node.repeat?'Nivel máximo':'Completada';
   if(node.ready)return 'Disponible';
   return node.pending?'En preparación':blockReason(node);
@@ -69,7 +71,7 @@
    const linkedByLabel=deepSiblings||children.length>2||(depth>0&&children.length>1);
    const icon=root.AtlasIcons530?.image(branchIcon[node.branch],24)||symbol(node.branch);
    return `<div class="ux02-research-path"><div class="ux02-research-node ${matchesTreeFilter(node,m.filter)?'':'muted'}" data-er28-project="${esc(node.id)}" data-state="${treeState(node)}"${node.id===m.selected?.id?' id="er28-project" tabindex="-1"':''}>
-    <button type="button" class="ux02-node-button" data-action="er28-project" data-id="${esc(node.id)}" aria-haspopup="dialog">${icon}<strong>${esc(node.name)}</strong><small class="ux02-status" data-tree-status>${treeStatus(node)}${node.repeat?' · '+node.count+'/'+(node.max||'∞'):''}</small></button>
+    <button type="button" class="ux02-node-button" data-action="er28-project" data-id="${esc(node.id)}" aria-haspopup="dialog">${icon}<strong>${esc(node.name)}</strong><small class="ux02-status" data-tree-status>${treeStatus(node,related.map(r=>r.name))}${node.repeat?' · '+node.count+'/'+(node.max||'∞'):''}</small></button>
     ${related.length?`<div class="ux02-edge-links">${related.map(req=>`<button type="button" data-action="er28-project" data-id="${esc(req.id)}" aria-haspopup="dialog" aria-label="Requisito de ${esc(node.name)}: ${esc(req.name)}">Requiere ${esc(req.name)}</button>`).join('')}</div>`:''}</div>
     ${children.length?`<div class="ux02-tree-children${linkedByLabel?' linked-by-label':''}${deepSiblings?' ux02-tree-stack':''}">${children.map(child=>renderNode(child,depth+1,linkedByLabel)).join('')}</div>`:''}</div>`;
   }
@@ -103,7 +105,8 @@
    if(card.dataset.state!==state)card.dataset.state=state;
    card.classList.toggle('muted',!matchesTreeFilter(node,filter));
    const badge=card.querySelector('[data-tree-status]');
-   const text=treeStatus(node)+(node.repeat?' · '+node.count+'/'+(node.max||'∞'):'');
+   const linked=Array.from(card.querySelectorAll('.ux02-edge-links button'),el=>el.textContent.replace(/^Requiere /,''));
+   const text=treeStatus(node,linked)+(node.repeat?' · '+node.count+'/'+(node.max||'∞'):'');
    if(badge&&badge.textContent!==text)badge.textContent=text;
   }
  }

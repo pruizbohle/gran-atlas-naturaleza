@@ -2818,6 +2818,7 @@ function persist({verify=false,skipUnchanged=false}={}){
  if(unreadableSave){showStorageFault('La partida almacenada no se pudo leer y se conserva sin reemplazar. Abre Respaldos para recuperarla.');return false;}
  try{
   syncPrestigeB1();
+  returnRecordB10();
   verify=verify||bal02Pending;
   const previous=verify?localStorage.getItem(STORAGE_KEY):null;
   const raw=JSON.stringify(state);
@@ -2950,6 +2951,7 @@ window.AtlasSaveBridge={
      renderCounters();
      renderPanel();
      if(!persist({verify:true}))throw new Error('No se pudo guardar la partida restaurada. Conserva el archivo de respaldo y libera almacenamiento.');
+     returnRestoreB10();
      return atlasLiveReceipt();
    }catch(error){
      state=before;
@@ -6839,11 +6841,12 @@ function scheduleAutomaticFrame(){
  });
 }
 // BAL-02 B9.17 · resumen de regreso: fotografiar antes de liquidar, mostrar después.
-let returnPendingB9=null,returnHiddenB9=null,returnLastB9=null;
+var returnPendingB9,returnHiddenB9,returnLastB9;
+returnLastB9=null;
 function returnSnapshotB9(){
  const book=bookB4();
  return {money:state.money,knowledge:state.knowledge,sightings:{...state.sightings},discovered:{...state.discovered},published:{...state.published},
-  inventory:{...state.inventory},income:{...state.moneyLedger?.bySource},
+  evidence:{...book.evidence},inventory:{...state.inventory},income:{...state.moneyLedger?.bySource},
   fieldMs:fieldHoursB4()*3600000,museumMs:MAX_OFFLINE_MS,
   jobs:runningB4().map(x=>({key:x.kind+':'+x.job.id,kind:x.kind,tracked:!!x.meta,label:x.meta?.label||VOYAGES.find(v=>v.id===x.job.type)?.name||'Trabajo'})),
   history:book.history.map(h=>h.uid),historyRows:book.history.map(h=>({uid:h.uid,kind:h.kind,label:h.label})),
@@ -6852,13 +6855,33 @@ function returnSnapshotB9(){
 function returnCheckB9(now=Date.now()){
  if(returnPendingB9||!globalThis.AtlasReturn||!state.bal02?.orders)return;
  const away=now-(Number.isFinite(state.lastTick)?state.lastTick:now);
- if(away>=globalThis.AtlasReturn.MIN_AWAY)returnPendingB9={away,at:now,before:returnSnapshotB9()};
+ if(away>=globalThis.AtlasReturn.MIN_AWAY)returnBeginB10(away,now,returnSnapshotB9());
 }
-function returnFlushB9(now=Date.now()){
- if(!returnPendingB9||(state.autoPending.length&&now-returnPendingB9.at<20000))return;
- const {before,away}=returnPendingB9;returnPendingB9=null;
- returnLastB9=globalThis.AtlasReturn.diff(before,returnSnapshotB9(),away);
- globalThis.AtlasReturn.show(returnLastB9,{
+function returnBeginB10(away,at,before){
+ returnPendingB9={game:state,away,at,before,prior:state.bal02.returnNotice};
+}
+// Recalcular desde el mismo origen al guardar lotes parciales evita acumular dos veces.
+function returnRecordB10(){
+ const p=returnPendingB9;
+ if(!p||p.game!==state)return;
+ const api=globalThis.AtlasReturn;
+ const delta=api.diff(p.before,returnSnapshotB9(),p.away);
+ if(!api.empty(delta))state.bal02.returnNotice=api.consolidate(p.prior,delta,p.at);
+}
+function readReturnB10(d=returnLastB9){
+ if(!d||state.bal02.returnNotice!==d)return;
+ delete state.bal02.returnNotice;
+ returnLastB9=null;
+ persist();
+}
+function returnRestoreB10(){
+ returnPendingB9=returnHiddenB9=returnLastB9=null;
+ document.getElementById?.('b9-return-notice')?.remove?.();
+ const d=state.bal02?.returnNotice;
+ if(!globalThis.AtlasReturn?.valid(d))return;
+ returnLastB9=d;
+ globalThis.AtlasReturn.show(d,{
+  read:()=>readReturnB10(d),
   item:id=>ITEMS[id]?.name||globalThis.AtlasBeta560Actions?.catalog?.items.get(id)?.name||id,
   species:id=>SPECIES[id]?visibleName(id):id,
   source:key=>globalThis.AtlasMEC01?.INCOME_SOURCES?.[key]||key});
@@ -6867,7 +6890,7 @@ function returnVisibilityB9(){
  if(!globalThis.AtlasReturn||!state.bal02?.orders)return;
  if(document.hidden){returnHiddenB9={at:Date.now(),before:returnSnapshotB9()};return;}
  const hidden=returnHiddenB9;returnHiddenB9=null;
- if(hidden&&Date.now()-hidden.at>=globalThis.AtlasReturn.MIN_AWAY)returnPendingB9={away:Date.now()-hidden.at,at:Date.now(),before:hidden.before};
+ if(hidden&&Date.now()-hidden.at>=globalThis.AtlasReturn.MIN_AWAY)returnBeginB10(Date.now()-hidden.at,Date.now(),hidden.before);
 }
 function tick(){
  const now=Date.now();
@@ -6936,7 +6959,7 @@ function tick(){
  if(returns&&['museum','expeditions'].includes(tab)&&!campBridgeMEC02?.overview())renderPanel();
  if(persist({skipUnchanged:true}))automaticProgressUnwritten=false;
  scheduleAutomaticFrame();
- returnFlushB9(now);
+ if(returnPendingB9&&(!state.autoPending.length||now-returnPendingB9.at>=20000))returnRestoreB10();
 }
 // BAL-02 B2 · descuentos y ahorros. El valor base queda en el dato; la investigación se aplica al leerlo.
 function discountB2(target,key,apply){
@@ -12852,7 +12875,7 @@ function rosterB4(f){
    html+='<details><summary>'+m.nombre+' · '+m.dur[2]/60+' min</summary>';
    for(const [target,o] of Object.entries(m.obj)){
     const q=campaignB4(mode,target);
-    html+=line({label:o.nombre},price(q)+'<br>Retorno £'+q.money+' · '+q.knowledge+' K. Posibles materiales, piezas de colección y evidencia'+(o.cart?' · '+o.cart+' tiradas de mapa':'')+'.<br>'+Object.keys(o.w).map(k=>esc(ITEMS[k]?.name||k)).join(', ')+'<br>'+
+    html+=line({label:o.nombre},price(q)+'<br>Retorno £'+q.money+' · '+q.knowledge+' K. Posibles materiales, piezas de colección y evidencia'+(o.cart?' · '+o.cart+' tiradas de mapa':'')+'.<details><summary>Materiales posibles</summary>'+Object.keys(o.w).map(k=>esc(ITEMS[k]?.name||k)).join(', ')+'</details>'+
      (q.missing.length?'Falta '+q.missing.map(esc).join(' · '):'<button class="btn" data-b4-start="'+mode+' '+target+'">'+(rows.length>=c.simultaneous?'Reservar':'Iniciar')+'</button>'));
    }
    html+='</details>';
@@ -12875,6 +12898,7 @@ document.addEventListener('click',e=>{
 installDiscountsB2();
 installCampGatesB3();
 bal02Ready=true;
+returnRestoreB10();
 returnCheckB9();
 syncPrestigeB1();
 render();
