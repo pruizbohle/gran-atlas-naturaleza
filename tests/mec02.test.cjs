@@ -1,3 +1,4 @@
+// MEC-09D · B10. Conservación de títulos y adaptaciones B2–B4 de acceso y cartografía registradas en cp9.
 'use strict';
 // MEC-02 · V5.6.2 Beta · Campamento evolutivo. Pruebas de efectos reales sobre el motor
 // (sección 15 del encargo MEC-02), no solo de nombres o botones.

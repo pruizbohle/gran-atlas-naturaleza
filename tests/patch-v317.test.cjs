@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 // Beta 3.17 · Integración del motor de fósiles, guardados y bestiario.
 const test=require('node:test');
 const assert=require('node:assert/strict');
@@ -73,7 +74,7 @@ test('Excavaciones requieren fondos, región, y solo ocupan una ranura inicialme
  const g=game();
  assert.equal(g.canStartExcavation('british_cliffs'),false);
  g.state.money=10000;g.state.knowledge=10000;
- assert.equal(g.canStartExcavation('british_cliffs'),true);
+ require('./helpers/bal02-b10-visits.cjs')(g);assert.equal(g.canStartExcavation('british_cliffs'),true);
  assert.equal(g.canStartExcavation('alpine_basin'),false,'Alps initially locked');
  const m=g.state.money,k=g.state.knowledge;
  assert.equal(g.startExcavation('british_cliffs',10000),true);
@@ -81,8 +82,8 @@ test('Excavaciones requieren fondos, región, y solo ocupan una ranura inicialme
  assert.equal(g.state.knowledge,k-15);
  assert.equal(g.startExcavation('british_cliffs',10000),false);
  assert.equal(g.state.museum.excavations.length,1);
- assert.equal(g.collectExcavation(1,189999,()=>0),false,'not ready');
- assert.equal(g.collectExcavation(1,190000,()=>0),true);
+ const due=g.state.museum.excavations[0].endAt;assert.equal(due-g.state.museum.excavations[0].startedAt,180000);assert.equal(g.collectExcavation(1,due-1,()=>0),false,'not ready');
+ assert.equal(g.collectExcavation(1,due,()=>0),true);
  assert.equal(g.state.museum.excavationsCompleted,1);
  assert.equal(g.state.museum.excavations.length,0);
  assert.equal(g.state.inventory.fossil_fragment,2);
@@ -90,18 +91,18 @@ test('Excavaciones requieren fondos, región, y solo ocupan una ranura inicialme
  assert.equal(g.state.inventory.fossil_claw,1);
  assert.equal(g.state.inventory.fossil_tooth,1);
  assert.equal(g.state.inventory.fossil_skull,1);
- assert.equal(g.collectExcavation(1,190000,()=>0),false,'cannot double collect');
+ assert.equal(g.collectExcavation(1,due,()=>0),false,'cannot double collect');
 });
 test('Paleontología avanzada habilita dos campañas y mejora recompensas',()=>{
  const g=game();
  Object.assign(g.state.upgrades,{excavationTier:1,specimenPrep:1});
  g.state.purchases.africa_1=1;
- g.state.regionUnlocked['HX-02-09']=true;
+ require('./helpers/bal02-b10-visits.cjs')(g);g.state.regionUnlocked['HX-02-09']=true;
  g.state.money=10000;g.state.knowledge=10000;
  assert.equal(g.startExcavation('british_cliffs',10000),true);
  assert.equal(g.startExcavation('alpine_basin',10000),true);
  assert.equal(g.startExcavation('alpine_basin',10000),false,'no third parallel site');
- assert.equal(g.collectExcavation(1,190000,()=>0.8),true);
+ assert.equal(g.collectExcavation(1,g.state.museum.excavations[0].endAt,()=>0.8),true);
  assert.equal(g.state.inventory.fossil_fragment,4,'3 max + 1 by research');
 });
 test('Restauración usa materiales, exige esqueleto y puede continuar después del montaje',()=>{

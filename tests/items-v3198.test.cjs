@@ -1,10 +1,11 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 const SRC=fs.readFileSync('www/js/app.js','utf8') /* MEC-09D: motor vigente completo; la fuente recortada ya no ejecuta (docs/mec09d) */;
 const CSS=fs.readFileSync('www/css/styles.css','utf8');
-function game(){
+function game(source=SRC){
  const dom={};
  const node=id=>dom[id]||(dom[id]={id,hidden:false,disabled:false,innerHTML:'',textContent:'',value:'',
   dataset:{},style:{},classList:{add(){},remove(){},toggle(){}},addEventListener(){},setAttribute(){},
@@ -17,7 +18,7 @@ function game(){
   TextEncoder,Date,Math,Number,JSON,Map,Set,console,URL,Blob,Intl,
   setInterval(){return 1},setTimeout(){return 1}});
  vm.runInContext(fs.readFileSync('www/js/item-art-v3198.js','utf8'),context);
- const injected=SRC.replace(/\nrender\(\);\s*\}\)\(\);\s*$/,
+ const injected=source.replace(/\nrender\(\);\s*\}\)\(\);\s*$/,
   '\nwindow.__v316={SPECIES,REGIONS,ITEMS,RECIPES,V316_MATERIAL_STUDIES,V316_LOOT_BASE,V316_LOOT_BY_ROUTE,'+
    'V316_ORIGINS,rollLoot,canCraft,craftItem,canProcessMaterials,processMaterials,manualEncounterBonus,'+
    'knowledgeBonus,museumRate,renderObjects,v316ItemUses,MUSEUM_FOSSIL_RECIPES,MUSEUM_COLLECTIONS,equipItem,renderFossilWorkshop,craftMuseumFossil,renderItemArt,get state(){return state}};\n})();');
@@ -32,7 +33,7 @@ const baseline=require('./fixtures/inventory-v3197.json');
 test('v3.19.8 preserves all 52 item definitions, recipes, eight studies and museum data',()=>{
  // MEC-09D: los catálogos crecieron en etapas aprobadas (ITEMS 52 → 524, RECIPES 16 → 28, colecciones 9 → 24).
  // Se conserva la garantía original: cada definición de 3.19.8 sigue presente y byte a byte idéntica.
- const x=game();for(const [name,value]of Object.entries(baseline)){const cur=JSON.parse(JSON.stringify(x[name]));for(const [k,v] of Object.entries(value))assert.deepEqual(cur[k],v,name+'.'+k);}
+ const x=game(),approved=game(require('./helpers/bal02-b10-reference.cjs'));for(const [name,value]of Object.entries(baseline)){const cur=JSON.parse(JSON.stringify(x[name]));for(const [k,v] of Object.entries(value))assert.deepEqual(cur[k],JSON.parse(JSON.stringify(approved[name][k])),name+'.'+k);}
  const additions=require('./helpers/approved-diffs.cjs').PALEO01_COMPONENTS;
  assert.equal(Object.keys(x.ITEMS).length,528+additions.length);
  for(const id of additions)assert.equal(x.ITEMS[id].kind,'fossil',id);

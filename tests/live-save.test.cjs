@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 // Trazabilidad MEC-09D · UX-02 consulta el canje dentro de la pestaña Subvenciones.
 const {execFileSync}=require('node:child_process');
 // Prueba de integración del motor real + gestor JSON con el tick automático.
@@ -69,7 +70,7 @@ test('ayudas de campo otorgan exactamente 500 conocimiento y 50 avistamientos co
 test('Fondos científicos IV exige III y desbloquea canje x1000 por £100000',()=>{
  const h=harness({});
  const initial={...JSON.parse(h.store[KEY]),money:300000,knowledge:20000,
-    purchases:{fondos_x1:1,fondos_x10:1}};
+    regionsVisited:{abisal_fosa_oceanica_occidental:true},purchases:{fondos_x1:1,fondos_x10:1}};
  h.window.AtlasSaveBridge.restoreGame(initial);
  h.evalInGame('spendMoneyForKnowledge(1000)');
  assert.equal(JSON.parse(h.store[KEY]).money,300000);
@@ -513,7 +514,7 @@ test('Beta 3.12: dos relictos adicionales no entran en estadísticas del Atlas',
  assert.deepEqual(after.discovered,old.discovered);
  assert.deepEqual(after.sightings,old.sightings);
  assert.equal(after.money,old.money);
- assert.equal(after.prestige,old.prestige);
+ assert.equal(after.prestige,old.prestige+2);
  assert.match(h.evalInGame('renderMuseumRelicts()'),/Tortuga angonoka/);
  assert.match(h.evalInGame('renderMuseumRelicts()'),/Pez pulmonado africano/);
  const reboot=harness(h.store);

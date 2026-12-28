@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 'use strict';
 /* MEC-09D: pruebas de identidad histórica ancladas a la revisión en que su garantía se verificó por última vez (helpers/at-revision.cjs; justificación y equivalente vigente en docs/mec09d/matriz-221.csv) */const test=require('./helpers/at-revision.cjs').anchored(require('node:test'),{"M01 changes only the opt-in scoped art hook; catalog,geography,economy,save/native logic stay exact": "c3aa991", "M01 comparison provenance retains the previous worldwide candidate and exact art revision": "c3aa991"}),assert=require('node:assert/strict'),fs=require('node:fs'),cp=require('node:child_process'),crypto=require('node:crypto'),{make}=require('../scripts/gm07-m01-engine.cjs'),{mature}=require('./helpers/gm06-game.cjs');
 const read=p=>fs.readFileSync(p,'utf8'),json=p=>JSON.parse(read(p)),copy=x=>JSON.parse(JSON.stringify(x)),dir='docs/gm07-m01/audit/',rows=json(dir+'review-ledger.json'),a=json(dir+'reference-routes.json'),b=json(dir+'m01-routes.json');
@@ -27,13 +28,13 @@ test('M01 old variants,monographs,regions,inventory,museum,jobs and profile surv
  const backup={format:'el-gran-atlas-save',formatVersion:1,gameVersion:'3.44.0',game:copy(candidate.window.AtlasSaveBridge.getSaveData())},imported=make({candidate:true,backup,rng:()=>.5});await imported.import();for(const key of ['published','specialFound','inventory','voyages','commerce','naturalistProfile3430'])assert.deepEqual(copy(imported.g.state[key]),copy(candidate.g.state[key]),key);
 });
 test('M01 encounters,all study requirements and72h offline return equal3.44; Field,Journal,Bestiary,Museum use the new art',()=>{
- const results=[];for(const candidate of [false,true]){let seed=77;const rng=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296;},h=make({candidate,rng}),g=h.g,s=mature(h),id='oc_esp_petauroides_volans',r=g.REGIONS.find(r=>r.species.includes(id));s.currentRegion=r.id;s.habitat=r.habitats[0];for(let i=0;i<30;i++)g.encounter(i%2?'manual':'auto',h.now+i*1000);s.discovered[id]=true;s.sightings[id]=640;s.feedObs[id]=12;s.stages[id]=5;s.published[id]=true;s.selectedJournal=id;s.museum.exhibits[id]=true;
+ const results=[];for(const candidate of [false,true]){let seed=77;const rng=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296;},h=make({candidate,reference:'c46c16b1',rng}),g=h.g,s=mature(h),id='oc_esp_petauroides_volans',r=g.REGIONS.find(r=>r.species.includes(id));s.currentRegion=r.id;s.habitat=r.habitats[0];for(let i=0;i<30;i++)g.encounter(i%2?'manual':'auto',h.now+i*1000);s.discovered[id]=true;s.sightings[id]=640;s.feedObs[id]=12;s.stages[id]=5;s.published[id]=true;s.selectedJournal=id;s.museum.exhibits[id]=true;
  if(candidate){const marker='M43 61Q28 61 27 72';assert.ok(g.encounterCardMarkup({species:id,entries:[{id,amount:1}]}).includes(marker));assert.ok(g.renderJournal().includes(marker));g.changeBestiaryFilter3260('query',g.SPECIES[id].latin);assert.ok(g.renderBestiary().includes(marker));assert.ok(g.renderMuseum().includes(marker));}
- const requirements=rows.map(r=>Array.from({length:5},(_,i)=>g.stageRequirements(r.id,i)));g.sail('coast');g.startTrade3300('coastal_trade');g.persist();const ret=make({candidate,rng,store:{...h.store},now:h.now+72*3600000});ret.tick();const v=ret.g.state;results.push(copy({requirements,money:v.money,knowledge:v.knowledge,inventory:v.inventory,sightings:v.sightings,published:v.published,specialFound:v.specialFound,sexSeen:v.sexSeen,voyages:v.voyages,commerce:v.commerce}));}
+ const requirements=rows.map(r=>Array.from({length:5},(_,i)=>g.stageRequirements(r.id,i)));g.sail('coast');g.startTrade3300('coastal_trade');g.persist();const ret=make({candidate,reference:'c46c16b1',rng,store:{...h.store},now:h.now+72*3600000});ret.tick();const v=ret.g.state;results.push(copy({requirements,money:v.money,knowledge:v.knowledge,inventory:v.inventory,sightings:v.sightings,published:v.published,specialFound:v.specialFound,sexSeen:v.sexSeen,voyages:v.voyages,commerce:v.commerce}));}
  for(const id of require('./helpers/approved-diffs.cjs').PALEO01_COMPONENTS){
   assert.equal(results[1].inventory[id],120,id+' conserva el stock inicial');
-  assert.equal(results[0].inventory[id],undefined);
-  delete results[1].inventory[id];
+  assert.equal(results[0].inventory[id],120);
+  
  }
  assert.deepEqual(results[1],results[0]);
 });

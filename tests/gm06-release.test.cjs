@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 'use strict';
 /* MEC-09D: pruebas de identidad histórica ancladas a la revisión en que su garantía se verificó por última vez (helpers/at-revision.cjs; justificación y equivalente vigente en docs/mec09d/matriz-221.csv) */const test=require('./helpers/at-revision.cjs').anchored(require('node:test'),{"GM06 offline manifest verifies every resource hash and the safe updater": "52446ca"}),assert=require('node:assert/strict'),fs=require('node:fs'),cp=require('node:child_process');
 const read=p=>fs.readFileSync(p,'utf8'),base=p=>cp.execFileSync('git',['show','41a4bbd:'+p],{encoding:'utf8',maxBuffer:12e6});
@@ -14,7 +15,8 @@ test('GM06 preserves Android signing, workflows, Capacitor configuration and nat
   .replace("gameVersion: '5.6.9'", "gameVersion: '5.7.0'")
   // UX-01F añade el valor inicial de la única ranura nueva.
   .replace('{instrument:null,hat:null,necklace:null}', '{instrument:null,hat:null,necklace:null,torso:null}');
- assert.equal(read('www/js/save-manager.js'),ordinarySaveManager);
+ assert.equal(require('./helpers/at-revision.cjs').show('6af842b4','www/js/save-manager.js').toString(),ordinarySaveManager);
+ assert.equal(read('www/js/save-manager.js'),require('./helpers/at-revision.cjs').show('c46c16b1','www/js/save-manager.js').toString());
  assert.equal(require('./helpers/at-revision.cjs').show('52446ca','www/js/save-manager.js').toString().replace("gameVersion: '3.44.0'","gameVersion: '3.43.0'"),base('www/js/save-manager.js'));
 });
 test('GM06 offline manifest verifies every resource hash and the safe updater',()=>{

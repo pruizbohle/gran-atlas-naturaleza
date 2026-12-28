@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -59,7 +60,7 @@ test('El avance se adquiere por niveles y las mejoras automáticas no quedan dis
  const get=id=>g.RESEARCH_NODES.find(n=>n.id===id);
  assert.equal(g.canBuy(get('grupos_auto_1')),false);
  assert.equal(g.canBuy(get('censo_auto_1')),false);
- g.buyNode('prismaticos_1');g.buyNode('grupos_1');
+ require('./helpers/bal02-b10-visits.cjs')(g);g.buyNode('prismaticos_1');g.buyNode('grupos_1');
  assert.equal(g.state.upgrades.groupTier,1);
  assert.equal(g.researchEncounterTargets('auto'),1);
  g.buyNode('grupos_2');g.buyNode('grupos_3');

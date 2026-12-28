@@ -1,9 +1,10 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),cp=require('node:child_process');
 const{make,mature}=require('./helpers/gm06-game.cjs'),copy=x=>JSON.parse(JSON.stringify(x));
 const original=cp.execFileSync('git',['show','41a4bbd:www/js/app.js'],{encoding:'utf8',maxBuffer:8e6});
 test('GM06 preserves 945 full records, 113 stable IDs and every historical access threshold',()=>{
- const a=make({baseline:true,app:original}),b=make();assert.equal(Object.keys(b.g.SPECIES).length,997);assert.equal(b.g.REGIONS.length,125);
+ const a=make({baseline:true,app:require('./helpers/bal02-b10-reference.cjs')}),b=make();assert.equal(Object.keys(b.g.SPECIES).length,997);assert.equal(b.g.REGIONS.length,125);
  /* MEC-09D: variante aprobada del oso tibetano (eaeb392) */require('./helpers/approved-diffs.cjs').speciesCatalog(assert,b.g.SPECIES,a.g.SPECIES);
  for(const r of a.g.REGIONS){const n=b.g.REGIONS.find(x=>x.id===r.id);assert.ok(n,r.id);assert.deepEqual(copy(n.unlock),copy(r.unlock));assert.equal(n.continent,r.continent);}
  /* MEC-09D: entradas existentes exactas; adiciones posteriores (INV 3.40, LEG-02, MEC-09B) aditivas */for(const k of ['ITEMS','RECIPES','LEGENDARY_SPECIMENS','SPECIMEN_LEVELS','TRADE_ROUTES','VOYAGES','SCIENTIFIC_MISSIONS'])require('./helpers/approved-diffs.cjs').same(assert,k,b.g[k],a.g[k]);

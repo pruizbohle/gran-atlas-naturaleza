@@ -1,3 +1,4 @@
+// MEC-09D · B10. Conservación de títulos y adaptaciones B2–B4 de acceso y cartografía registradas en cp9.
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),{make,copy,baseFile}=require('./helpers/inv3400-game.cjs');
 function visit(g,continent){

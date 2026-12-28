@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 'use strict';
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -40,7 +41,7 @@ async function load(page, changes = {}) {
    save.museum.excavations=[{id:save.museum.excavationSeq+1,site:'british_cliffs',endAt:now+180000}];
    save.prospections.jobs=[{id:save.prospections.seq+1,type:'regional',region:save.currentRegion,startedAt:now,endAt:now+1200000}];
   }
-  AtlasSaveBridge.restoreGame(save);
+  save.regionsVisited.polar_hielo_artico_occidental=true;AtlasSaveBridge.restoreGame(save);
   // B8/MG-04: la primera carga reconoce una vez las colecciones ya descubiertas; fija los saldos después.
   AtlasSaveBridge.restoreGame(Object.assign(AtlasSaveBridge.getSaveData(),{money,knowledge}));
  },{fixture,changes,ids});

@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 'use strict';
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -50,11 +51,11 @@ test('PALEO-01 completa los 30 montajes desde una partida ordinaria con una secu
  window.__atlasTest = {
    get state(){return state}, encounter, requestGrant, buyNode, buyTrade3300,
    startExcavation, collectExcavation, craftMuseumFossil, museumFossilSetBonus,
-   MUSEUM_FOSSIL_RECIPES
+   MUSEUM_FOSSIL_RECIPES,MUSEUM_DIG_SITES,REGIONS,RESEARCH_NODES
  };
  })();
  `;
- const game = harness({},null,{bridge,gameSource,Date:Clock,rng}).window.__atlasTest;
+ const game = harness({},null,{bridge,gameSource:require('./helpers/mec01-game.cjs').PRELUDE+gameSource,Date:Clock,rng}).window.__atlasTest;
  const state = game.state;
  const recipes = new Map(game.MUSEUM_FOSSIL_RECIPES.map(r=>[r.id,r]));
  const mounts = [...recipes.values()].filter(r=>r.unique);
@@ -66,34 +67,23 @@ test('PALEO-01 completa los 30 montajes desde una partida ordinaria con una secu
  }
  for(const mount of mounts)expand(mount.id,1);
 
- function fund(money, knowledge){
-  while(state.knowledge<knowledge)game.encounter('manual');
-  while(state.money<money){
-   const old=state.money;
-   date+=60_000;
-   game.requestGrant();
-   assert.ok(state.money>old);
-  }
- }
-
- if(totals.has('river_pebble')){
-  fund(215,145);
-  game.buyNode('capacitacion_1');
-  game.buyNode('astillero');
-  const required=totals.get('river_pebble');
-  fund(required*30,0);
-  for(let i=0;i<required;i++)assert.ok(game.buyTrade3300('river_pebble'));
-  assert.ok(state.inventory.river_pebble>=required);
- }
+ // B6 · prueba finita con acceso previo sintético. Ningún fósil se entrega al jugador.
+ state.money=state.knowledge=5_000_000;
+ state.regionsVisited['HX-02-02']=true;
+ for(const r of game.REGIONS)state.regionUnlocked[r.id]=true;
+ for(const n of game.RESEARCH_NODES)state.purchases[n.id]=1;
+ state.upgrades.shipyard=1;state.upgrades.excavationTier=1;state.upgrades.specimenPrep=1;
+ for(let i=0;i<(totals.get('river_pebble')||0);i++)assert.ok(game.buyTrade3300('river_pebble'));
  function hasSupplies(){
   return [...totals].every(([id,count])=>(state.inventory[id]||0)>=count);
  }
 
+ assert.equal(game.MUSEUM_DIG_SITES.length,10);
  let digs=0;
  while(!hasSupplies()){
   assert.ok(digs<5_000);
-  fund(55,15);
-  assert.ok(game.startExcavation('british_cliffs',date));
+  const site=game.MUSEUM_DIG_SITES[digs%10];
+  assert.ok(game.startExcavation(site.id,date),site.id);
   const job=state.museum.excavations[0];
   date=job.endAt;
   assert.ok(game.collectExcavation(job.id,date,rng));

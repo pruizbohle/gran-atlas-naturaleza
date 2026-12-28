@@ -1,3 +1,4 @@
+// MEC-09D · B10. Justificación individual en docs/bal02/B10-deuda.json.
 const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -42,8 +43,8 @@ test('Norteamérica tiene exactamente dos regiones iniciales con fauna del Excel
 test('Investigaciones encadenadas requieren artefacto y mapa, sin consumirlos',()=>{
  const g=game();
  // MEC-09D: desde 3.30 cada continente exige además preparaciones fabricadas acumulativas (no consumidas).
- g.patch({money:20000,knowledge:20000,prestige:130,purchases:{asia_1:1},inventory:{africa_map:1,north_america_map_piece:8},craftedItems:{brass_compass:true}});
- const alaska=g.REGIONS.find(x=>x.name==='Alaska');
+ g.patch({money:20000,knowledge:20000,prestige:130,purchases:{asia_1:1},inventory:{africa_map:1,north_america_map_piece:10},craftedItems:{brass_compass:true}});
+ require('./helpers/bal02-b10-visits.cjs')(g);const alaska=g.REGIONS.find(x=>x.name==='Alaska');
  assert.equal(g.regionRequirementsMet(alaska),false);
  assert.equal(g.canBuy(g.RESEARCH_NODES.find(x=>x.id==='nuevo_mundo_1')),false);
  g.buyNode('africa_1');assert.equal(g.state.purchases.africa_1,1);assert.equal(g.state.inventory.africa_map,1);
@@ -63,7 +64,7 @@ test('Las investigaciones nuevas no modifican los códigos de África',()=>{
  assert.equal(af.length,25);assert.equal(af.filter(r=>/^HX-/.test(r.id)).length,24);
  assert.equal(new Set(g.REGIONS.map(x=>x.id)).size,g.REGIONS.length);
  assert.ok(g.RECIPES.oceanic_quadrant.requires.brass_shard>0);
- assert.equal(g.RECIPES.north_america_map.requires.north_america_map_piece,8);
+ assert.equal(g.RECIPES.north_america_map.requires.north_america_map_piece,10);
 });
 
 test('Fauna de África: ninguna especie regional queda sin bioma ni horario posible',()=>{
