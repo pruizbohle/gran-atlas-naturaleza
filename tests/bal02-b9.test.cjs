@@ -65,7 +65,7 @@ has('26 gabinetes sin ampliar (capacidad por nivel de galería)',()=>assert.matc
 has('27 series anatómicas dentro de Fósiles',()=>{x.museumUI3270.folds['b8-ciencia']=true;assert.match(room('fossils'),/Series anatómicas|Disponible tras visitar Norteamérica/);});
 has('28 artefactos: solo los catalogados se describen',()=>{x.museumUI3270.folds['b8-artefactos']=true;assert.match(room('artifacts'),/sin catalogar|vitrina o instrumento/);});
 has('29 paleontología conserva 30 reconstrucciones',()=>assert.match(room('fossils'),/\/30 montadas/));
-has('30 láminas de reconstrucción a todo el ancho',()=>assert.match(read('www/css/ux02.css'),/m27-mounts>\.m27-piece:has\(>\.m27-plate:only-child\)\{display:flex\}/));
+has('30 láminas de reconstrucción a todo el ancho',()=>assert.match(read('www/css/bal02-b9.css'),/m27-mounts>\.m27-piece:has\(>\.m27-plate:only-child\)\{display:flex\}/));
 has('31 economía del Museo: efectivo, límite y £/min',()=>{
  x.museumUI3270.folds['b8-economia']=true;const t=room('exhibitions');
  assert.match(t,/Ingreso efectivo/);assert.match(t,/límite 10 pp/);assert.match(t,/£\/s/);
@@ -74,9 +74,9 @@ has('32 Sociedad y prestigio',()=>assert.match(text('society'),/Sociedad/));
 has('33 resumen de regreso informativo',()=>{const h=late();assert.ok(h.x.returnLastB9.completed.length>=3);});
 has('34 navegación: nueve módulos accesibles y sin dobles',()=>{for(const t of ['atlas','field','journal','research','society','bestiary','expeditions','objects','museum'])assert.equal((html.match(new RegExp('<button[^>]*data-tab="'+t+'"','g'))||[]).length>=1,true,t);});
 has('35 posición: el panel guarda y restaura el desplazamiento',()=>assert.match(app,/uxViewKey3410/));
-has('36 accesibilidad: foco visible y movimiento reducido',()=>{const css=read('www/css/ux02.css');assert.match(css,/:focus-visible\{outline:3px/);assert.match(css,/prefers-reduced-motion:reduce/);});
+has('36 accesibilidad: foco visible y movimiento reducido',()=>{const css=read('www/css/bal02-b9.css');assert.match(css,/:focus-visible\{outline:3px/);assert.match(css,/prefers-reduced-motion:reduce/);});
 has('37 rendimiento: los pliegues cerrados no calculan su contenido',()=>{for(const k of Object.keys(x.museumUI3270.folds))delete x.museumUI3270.folds[k];const t=room('samples');assert.doesNotMatch(t,/Series poblacionales/);});
-has('38 móvil: viewport con área segura y aviso sobre la barra',()=>{assert.match(html,/viewport-fit=cover/);assert.match(read('www/css/ux02.css'),/safe-area-inset-bottom/);});
+has('38 móvil: viewport con área segura y aviso sobre la barra',()=>{assert.match(html,/viewport-fit=cover/);assert.match(read('www/css/bal02-b9.css'),/safe-area-inset-bottom/);});
 has('39 persistencia: exportar e importar no repaga',()=>{
  const h=late(),data=clone(h.window.AtlasSaveBridge.getSaveData());h.window.AtlasSaveBridge.restoreGame(clone(data));h.x.tick();
  const after=h.window.AtlasSaveBridge.getSaveData();
