@@ -38,3 +38,9 @@ main#panel .ux02-edge-links button{min-height:36px}
 main#panel .mec01-filters input,main#panel .mec01-filters select{min-height:40px}
 main#panel button:focus-visible,main#panel summary:focus-visible,main#panel select:focus-visible,.b9-return button:focus-visible,.b9-return summary:focus-visible,.b9-return-notice button:focus-visible{outline:3px solid #b8862b;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.b9-return,.b9-return-notice{animation:none;transition:none}}
+
+/* B10 · P11. El pie mantiene la navegación y los botones de cada actividad. */
+@media(max-width:700px){
+  .experience-v3410 .ach-toast{top:calc(8px + var(--frame-safe-top))!important;bottom:auto}
+  body .enc-notice{position:relative;inset:auto;margin:4px 8px;max-height:22dvh;overflow:auto}
+}

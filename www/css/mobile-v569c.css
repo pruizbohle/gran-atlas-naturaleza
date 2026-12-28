@@ -47,9 +47,9 @@
   /* Diálogos de módulo (perfil, Bestiario, Museo, MEC-01): ancho del teléfono y altura máxima. */
   #cp3430-dialog section[role=dialog],.mec01-dialog-card,[class*=dialog][aria-modal=true]:not(.mec01-dialog){max-width:calc(100vw - 16px - var(--frame-safe-left) - var(--frame-safe-right));max-height:calc(var(--frame-vh) - 32px - var(--frame-safe-top) - var(--frame-safe-bottom));overflow:auto;box-sizing:border-box}
 
-  /* ── Avisos (logros, eventos): dejar libre el pie y sus acciones ── */
-  .experience-v3410 .ach-toast{top:calc(8px + var(--frame-safe-top))!important;bottom:auto;right:8px;left:8px;width:auto!important;border-width:1px;box-shadow:0 4px 14px #0003}
-  .enc-notice{position:relative;margin:4px 8px;max-height:22dvh;overflow:auto}
+  /* ── Avisos (logros, eventos): una línea sobre la barra inferior, sin tapar el contenido central ── */
+  .ach-toast{top:auto!important;bottom:calc(66px + var(--frame-safe-bottom));right:8px;left:8px;width:auto!important;border-width:1px;box-shadow:0 4px 14px #0003}
+  .enc-notice{position:fixed;z-index:22;bottom:calc(66px + var(--frame-safe-bottom));left:calc(8px + var(--frame-safe-left));right:calc(8px + var(--frame-safe-right));margin:0}
   .ach-toast-open{padding:6px 10px;gap:1px}
   .ach-toast-open span{font-size:10.5px}
   .ach-toast-open strong{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
