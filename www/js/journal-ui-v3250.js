@@ -27,7 +27,7 @@
    </div><footer class="j25-colophon">EL GRAN ATLAS · SOCIEDAD DE HISTORIA NATURAL</footer>
   </article>`;
  }
- function railButton(p,selected,q){return `<button type="button" class="j25-animal ${p.slot===selected?'selected':''}${p.monograph?' monograph-complete':''}" data-action="select-journal" data-journal-slot="${p.slot}" ${p.slot===selected?'aria-current="true"':''} ${!q||normalize(p.name).includes(q)?'':'hidden'} aria-label="${escape(railLabel(p))}"><span class="j25-avatar">${p.discovered?illustration(p.sprite):unknown}</span><span class="j25-animal-name">${escape(p.name)}</span><span class="j25-animal-progress">${p.stage}/5 · ${p.sightings}</span></button>`;}
+ function railButton(p,selected,q,defer){return `<button type="button" class="j25-animal ${p.slot===selected?'selected':''}${p.monograph?' monograph-complete':''}" data-action="select-journal" data-journal-slot="${p.slot}" ${p.slot===selected?'aria-current="true"':''} ${!q||normalize(p.name).includes(q)?'':'hidden'} aria-label="${escape(railLabel(p))}"><span class="j25-avatar">${p.discovered?(defer?'':illustration(p.sprite)):unknown}</span><span class="j25-animal-name">${escape(p.name)}</span><span class="j25-animal-progress">${p.stage}/5 · ${p.sightings}</span></button>`;}
  function updateRail(rail,m,previous){
   const q=normalize(m.query);
   const buttons=Array.from(rail.children),bySlot=new Map(buttons.map(button=>[Number(button.dataset.journalSlot),button]));
@@ -50,11 +50,32 @@
   }
  }
  const railLabel=p=>p.name+', '+p.sightings+' avistamientos, '+p.stage+' de 5'+(p.monograph?', monografía completa':'');
- function render(m,reuseRail=false){
+ function render(m,reuseRail=false,lazyRail=false){
   const q=normalize(m.query),visible=q?m.items.filter(p=>normalize(p.name).includes(q)).length:m.items.length;
   const filterControls=`<div class="j25-filters"><label class="sr-only" for="journalRailSearch">Buscar especie conocida</label><input id="journalRailSearch" type="search" placeholder="Buscar especie" autocomplete="off" value="${escape(m.query)}"><label class="sr-only" for="journalRailSort">Ordenar especies</label><select id="journalRailSort" aria-label="Ordenar especies"><option value="catalog" ${m.sort==='catalog'?'selected':''}>Catálogo</option><option value="sightings" ${m.sort==='sightings'?'selected':''}>Más avistadas</option></select><span id="journalRailCount" aria-live="polite">${visible?visible+' especies':'Sin resultados'}</span></div>`;
   const filters=root.AtlasFieldUI?.filters(filterControls,q||m.sort!=='sightings')||filterControls;
-  return `<div class="journal-v3250"><header class="j25-heading"><span>${escape(m.region)} · ${m.identified}/${m.items.length} identificadas</span></header>${filters}<div class="j25-layout"><aside class="j25-directory" aria-label="Especies de la región"><nav id="journalSpeciesRail" class="j25-rail" aria-label="Selector de especies de la región">${reuseRail?'':m.items.map(p=>railButton(p,m.selected.slot,q)).join('')}</nav></aside><div id="journalSelectedSheet">${sheet(m)}</div></div></div>`;
+  return `<div class="journal-v3250"><header class="j25-heading"><span>${escape(m.region)} · ${m.identified}/${m.items.length} identificadas</span></header>${filters}<div class="j25-layout"><aside class="j25-directory" aria-label="Especies de la región"><nav id="journalSpeciesRail" class="j25-rail" aria-label="Selector de especies de la región">${reuseRail?'':m.items.map((p,i)=>railButton(p,m.selected.slot,q,lazyRail&&i>=10&&p.slot!==m.selected.slot&&typeof root.IntersectionObserver==='function')).join('')}</nav></aside><div id="journalSelectedSheet">${sheet(m)}</div></div></div>`;
  }
- root.AtlasJournalUI=Object.freeze({render,sheet,updateRail,illustration,normalize});
+ // Las láminas lejanas no deben competir por decodificación con la ficha.
+ // Mantener todos los botones, sus nombres accesibles y las medidas del carril.
+ let portraits;
+ function observeRail(rail,items){
+  portraits?.disconnect();
+  portraits=null;
+  if(!root.IntersectionObserver)return;
+  const pending=rail.querySelectorAll('.j25-avatar:empty');
+  if(!pending.length)return;
+  const observer=new root.IntersectionObserver(entries=>{
+   if(observer!==portraits)return;
+   for(const {target,isIntersecting} of entries){
+    if(!isIntersecting)continue;
+    observer.unobserve(target);
+    const item=items.get(Number(target.parentElement.dataset.journalSlot));
+    if(item?.discovered&&!target.firstChild)target.innerHTML=illustration(item.sprite);
+   }
+  },{root:rail,rootMargin:'200px'});
+  portraits=observer;
+  pending.forEach(node=>observer.observe(node));
+ }
+ root.AtlasJournalUI=Object.freeze({render,sheet,updateRail,observeRail,illustration,normalize});
 })(globalThis);

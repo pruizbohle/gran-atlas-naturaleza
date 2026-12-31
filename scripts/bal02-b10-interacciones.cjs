@@ -68,6 +68,24 @@ async function run(browser,url,width,height){
  await p.reload();const last=await read();
  assert.equal(last.bal02.returnNotice,undefined);
  for(const k of ['money','knowledge','inventory','prestige'])assert.deepEqual(last[k],first[k],k);
+ // La última miniatura debe cargar al entrar en el carril, también al filtrar.
+ await restore(states.H);
+ await tab('journal');
+ const rail=p.locator('#journalSpeciesRail');
+ const end=rail.locator('.j25-animal').last();
+ assert.ok(await rail.locator('.j25-animal').count()>15);
+ const name=await end.locator('.j25-animal-name').innerText();
+ const image=end.locator('.j25-avatar img');
+ await end.scrollIntoViewIfNeeded();
+ await image.evaluate(img=>img.decode());
+ assert.ok(await image.evaluate(img=>img.naturalWidth)>0);
+ await tab('field');await tab('journal');
+ await p.evaluate(query=>{
+  const search=document.getElementById('journalRailSearch');
+  search.value=query;search.dispatchEvent(new Event('input',{bubbles:true}));
+ },name);
+ assert.equal(await end.isVisible(),true);
+ assert.ok(await image.evaluate(img=>img.naturalWidth)>0);
  assert.deepEqual(errors,[]);await ctx.close();
  console.log(width,height,'OK');
 }

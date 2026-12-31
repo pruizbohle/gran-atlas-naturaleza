@@ -3816,7 +3816,7 @@ function renderJournal(){
   if(globalThis.AtlasJournalUI){
     const model=journalViewModel3250();
     journalRailModel3250=model;
-    return globalThis.AtlasJournalUI.render(model,journalRailCache3250?.ids===ids);
+    return globalThis.AtlasJournalUI.render(model,journalRailCache3250?.ids===ids,true);
   }
   // J-3250 END render
   const id=state.selectedJournal || ids[0];
@@ -6545,6 +6545,7 @@ function bindPanel(){
       },{passive:true});
     }
     journalRailCache3250={ids,rail,items:new Map(model.items.map(item=>[item.slot,item]))};
+    globalThis.AtlasJournalUI.observeRail(rail,journalRailCache3250.items);
     rail.scrollLeft=journalRailScrollLeft3250;
     if(journalRailRegion3250!==state.currentRegion||journalRailSelection3250!==state.selectedJournal){
       const selected=rail.querySelector('.selected');
