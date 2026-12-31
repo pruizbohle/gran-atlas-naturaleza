@@ -89,3 +89,29 @@ test('B10 · el parte continúa desde el cursor durable tras cerrar a mitad de l
  assert.ok(d.knowledge>partial.bal02.returnNotice.knowledge);
  assert.equal(d.partial,false);
 });
+
+test('B10 · navegar en cadena aplaza el guardado con límite y conserva el intervalo real',()=>{
+ const app=require('node:fs').readFileSync('www/js/app.js','utf8')
+  .replace('setInterval(tick,1000);','window.navigate=()=>{navigationUntilB10=performance.now()+100;};setInterval(tick,1000);');
+ let ms=0;
+ const h=make({now,app,full:true,headless:true,performance:{now:()=>ms}});
+ const initial=h.g.state.lastTick;
+ h.now=now+1000;
+ h.window.navigate();
+ h.x.tick();
+ assert.equal(h.g.state.lastTick,initial);
+ for(ms=100;ms<=800;ms+=100){
+  h.now=now+1000+ms;
+  h.window.navigate();
+  h.finishTimers();
+  if(ms<800)assert.equal(h.g.state.lastTick,initial);
+ }
+ assert.equal(h.g.state.lastTick,now+1800);
+ assert.equal(JSON.parse(h.store[key]).lastTick,now+1800);
+ const first=h.store[key];
+ h.finishTimers();
+ assert.equal(h.store[key],first);
+ h.now=now+2000;
+ h.x.tick();
+ assert.equal(h.g.state.lastTick,now+2000);
+});
