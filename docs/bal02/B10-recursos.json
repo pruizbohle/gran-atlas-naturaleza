@@ -166,10 +166,10 @@
   }
  },
  "despues": {
-  "version": "c31e3e7019badc3f15c1d63426922dd41039a230",
+  "version": "3f7295cf7f078abe51ad78079d64156793795fd5",
   "arbol": {
-   "archivos": 14539,
-   "bytes": 631856096
+   "archivos": 14540,
+   "bytes": 631870689
   },
   "www": {
    "archivos": 10628,
@@ -184,12 +184,12 @@
    "bytes": 2129977
   },
   "documentacion": {
-   "archivos": 3224,
-   "bytes": 419544639
+   "archivos": 3225,
+   "bytes": 419559232
   },
   "capturas": {
    "archivos": 2023,
-   "bytes": 347679551
+   "bytes": 347681415
   },
   "pruebas": {
    "archivos": 238,

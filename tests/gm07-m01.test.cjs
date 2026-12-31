@@ -34,7 +34,7 @@ test('M01 encounters,all study requirements and72h offline return equal3.44; Fie
  for(const id of require('./helpers/approved-diffs.cjs').PALEO01_COMPONENTS){
   assert.equal(results[1].inventory[id],120,id+' conserva el stock inicial');
   assert.equal(results[0].inventory[id],120);
-  
+
  }
  assert.deepEqual(results[1],results[0]);
 });
