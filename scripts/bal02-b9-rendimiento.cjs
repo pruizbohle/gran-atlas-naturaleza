@@ -43,7 +43,9 @@ async function worker(www,reps,out){
   }
   if(process.env.B10_PERF){
    add('restaurar',await page.evaluate(()=>{const s=AtlasSaveBridge.getSaveData(),t=performance.now();AtlasSaveBridge.restoreGame(s);return performance.now()-t;}));
-   await page.evaluate(save=>localStorage.setItem('gran_atlas_v05',JSON.stringify(save)),states.J);
+   // Sembrar J después del pagehide anterior y antes de arrancar el motor.
+   // La pestaña saliente puede persistir su propio estado durante la navegación.
+   await page.addInitScript(save=>localStorage.setItem('gran_atlas_v05',JSON.stringify(save)),states.J);
    await page.reload();await page.waitForSelector('.b9-open',{timeout:45000});
    await put('resumen de regreso','.b9-open');
   }
@@ -61,7 +63,7 @@ else{
   if(r.status)process.exit(r.status);
   const rows=JSON.parse(fs.readFileSync(tmp,'utf8'));
   for(const [op,v] of Object.entries(rows)){(all[k][op]??=[]).push(...v);byserie.push([i+1,current?(k==="cp8"?"cp9":"b10"):k,op,...Object.values(stats(v))]);}
-  console.log('serie',i+1,k,'lista');
+  console.log('serie',i+1,current?(k==='cp8'?'cp9':'b10'):k,'lista');
  }
  const out=path.resolve(root,arg('--out','docs/bal02'));
  const table=Object.keys(all.cp8).map(op=>({operacion:op,cp8:stats(all.cp8[op]),b9:all.b9[op]?stats(all.b9[op]):null}));

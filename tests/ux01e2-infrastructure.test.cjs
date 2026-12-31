@@ -129,6 +129,13 @@ browserTest('UX-01E2 · requisitos consultables, destino exacto y transacción r
  assert.equal(await action(page,'mec02-infra-select','workshop').getAttribute('aria-pressed'),'true');
 
  await load(page);
+ // B10 · la excavación 1557 de la fixture C ya venció. Aislar la transacción
+ // después del abono de Q0, sin retirar el trabajo ni ignorar su inventario.
+ const due=fixture.museum.excavations[0];
+ await page.waitForFunction(id=>{
+  const museum=AtlasSaveBridge.getSaveData().museum;
+  return !museum.excavations.some(job=>job.id===id)&&museum.excavationSettled[id];
+ },due.id);
  await choose(page,'workshop');
  const button=action(page,'mec02-infra-upgrade');
  await button.evaluate(el=>{el.dataset.id='workshop|3';el.click();el.dataset.id='workshop|2';});
