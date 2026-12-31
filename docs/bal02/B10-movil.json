@@ -1,0 +1,103 @@
+{
+ "navegador": "Chromium 156.0.8078.79, Playwright 1.62.1",
+ "estados": "A inicio, H avanzado e I con reservas. Datos sintéticos.",
+ "command": "node scripts/bal02-b9-audit.cjs --states=A,H,I --views=320x568,360x640,390x844,412x915,1366x768 --json=/tmp/views10.json",
+ "resultados": [
+  {
+   "ancho": 320,
+   "alto": 568,
+   "vistas": 66,
+   "estados": [
+    "A",
+    "H",
+    "I"
+   ],
+   "desbordes": 0,
+   "recortes": 0,
+   "sinNombre": 0,
+   "menores32": 0,
+   "errores": 0
+  },
+  {
+   "ancho": 360,
+   "alto": 640,
+   "vistas": 66,
+   "estados": [
+    "A",
+    "H",
+    "I"
+   ],
+   "desbordes": 0,
+   "recortes": 0,
+   "sinNombre": 0,
+   "menores32": 0,
+   "errores": 0
+  },
+  {
+   "ancho": 390,
+   "alto": 844,
+   "vistas": 66,
+   "estados": [
+    "A",
+    "H",
+    "I"
+   ],
+   "desbordes": 0,
+   "recortes": 0,
+   "sinNombre": 0,
+   "menores32": 0,
+   "errores": 0
+  },
+  {
+   "ancho": 412,
+   "alto": 915,
+   "vistas": 66,
+   "estados": [
+    "A",
+    "H",
+    "I"
+   ],
+   "desbordes": 0,
+   "recortes": 0,
+   "sinNombre": 0,
+   "menores32": 0,
+   "errores": 0
+  },
+  {
+   "ancho": 1366,
+   "alto": 768,
+   "vistas": 66,
+   "estados": [
+    "A",
+    "H",
+    "I"
+   ],
+   "desbordes": 0,
+   "recortes": 0,
+   "sinNombre": 0,
+   "menores32": 0,
+   "errores": 0
+  }
+ ],
+ "acciones": {
+  "anchos": [
+   320,
+   390
+  ],
+  "scripts": [
+   "bal02-b6-mobile",
+   "bal02-b7-mobile",
+   "bal02-b8-mobile",
+   "bal02-b10-interacciones"
+  ],
+  "estado": "Aprobadas",
+  "teclado": "Enter en investigación y Escape en diálogo de regreso. Foco inicial verificado.",
+  "rotacion": "390×844 → 844×390 → 390×844"
+ },
+ "pendientes": [
+  "Android físico",
+  "teclado virtual",
+  "lector de pantalla",
+  "contraste integral"
+ ]
+}
