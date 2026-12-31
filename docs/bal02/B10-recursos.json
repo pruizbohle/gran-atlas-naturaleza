@@ -1,0 +1,343 @@
+{
+ "criterio": "Bytes de blobs versionados por ruta. Duplicados por identidad de contenido en www, descontada la primera copia. No se infiere desuso por falta de referencia literal.",
+ "antes": {
+  "version": "c46c16b15b783611d501b851a5254ee0947a15d3",
+  "arbol": {
+   "archivos": 14508,
+   "bytes": 630840846
+  },
+  "www": {
+   "archivos": 10628,
+   "bytes": 204092543
+  },
+  "graficos": {
+   "archivos": 10327,
+   "bytes": 172295183
+  },
+  "scripts": {
+   "archivos": 365,
+   "bytes": 2107638
+  },
+  "documentacion": {
+   "archivos": 3202,
+   "bytes": 418571662
+  },
+  "capturas": {
+   "archivos": 2010,
+   "bytes": 347132558
+  },
+  "pruebas": {
+   "archivos": 234,
+   "bytes": 5443597
+  },
+  "temporales": [
+   "docs/gm07-m01/checks/browser-final.log",
+   "docs/gm07-m01/checks/browser.log",
+   "docs/gm07-m01/checks/pwa-final.log",
+   "docs/gm07-m01/checks/raster-final.log",
+   "docs/gm07-m01/checks/raster.log",
+   "docs/gm07-m01/checks/release-final.log",
+   "docs/gm07-m01/checks/tests-final.log",
+   "docs/gm07-m01/checks/tests.log"
+  ],
+  "duplicadosWWW": {
+   "grupos": 21,
+   "archivos": 21,
+   "bytes": 518259,
+   "rutas": [
+    [
+     "www/actualizar-v3220.html",
+     "www/actualizar-v3221.html"
+    ],
+    [
+     "www/actualizar-v3260.html",
+     "www/actualizar-v3260b.html"
+    ],
+    [
+     "www/actualizar-v3380.html",
+     "www/actualizar.html"
+    ],
+    [
+     "www/iconoteca/arte/animal_trace.webp",
+     "www/objetos-cientificos/arte/animal_trace/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/antler_fragment.webp",
+     "www/objetos-cientificos/arte/antler_fragment/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/beaver_tail_scale.webp",
+     "www/objetos-cientificos/arte/beaver_tail_scale/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/boar_tusk.webp",
+     "www/objetos-cientificos/arte/boar_tusk/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/heron_feather.webp",
+     "www/objetos-cientificos/arte/heron_feather/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/otter_whisker.webp",
+     "www/objetos-cientificos/arte/otter_whisker/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/owl_feather.webp",
+     "www/objetos-cientificos/arte/owl_feather/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/wolf_tooth.webp",
+     "www/objetos-cientificos/arte/wolf_tooth/inventario-128.webp"
+    ],
+    [
+     "www/naturalist-art/plates/af_suricata--albino.webp",
+     "www/naturalist-art/review/compression/90/af_suricata--albino.webp"
+    ],
+    [
+     "www/naturalist-art/plates/asia_esp_0007--normal.webp",
+     "www/naturalist-art/review/compression/90/asia_esp_0007--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/asia_esp_0402--ambar.webp",
+     "www/naturalist-art/review/compression/90/asia_esp_0402--ambar.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_myrmecobius_fasciatus--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_myrmecobius_fasciatus--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_ornithorhynchus_anatinus--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_ornithorhynchus_anatinus--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_petauroides_volans--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_petauroides_volans--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_tachyglossus_aculeatus--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_tachyglossus_aculeatus--normal.webp"
+    ],
+    [
+     "www/naturalist-art/review/art01/nutria_europea--melanico.webp",
+     "www/naturalist-art/review/compression/90/nutria_europea--melanico.webp"
+    ],
+    [
+     "www/naturalist-art/review/art01/zorro_rojo--albino.webp",
+     "www/naturalist-art/review/compression/90/zorro_rojo--albino.webp"
+    ],
+    [
+     "www/naturalist-art/review/compression/90/lobo_gris--fenrir.webp",
+     "www/naturalist-art/review/leg01/lobo_gris--fenrir.webp"
+    ]
+   ]
+  },
+  "fueraDelManifiesto": [
+   "www/atlas-integrity.json",
+   "www/atlas-release.json",
+   "www/iconoteca/index.html",
+   "www/iconoteca/lote2-revision.html",
+   "www/js/gm06/lab-bridge.js",
+   "www/js/gm06/lab-host.js",
+   "www/js/gm06/lab-shell.html",
+   "www/js/lab/campamento-perfil-adapter-v3430.js",
+   "www/js/lab/campamento-perfil-fixtures-v3430.js",
+   "www/js/lab/campamento-perfil-host-v3430.js",
+   "www/js/lab/campamento-perfil-shell-v3430.html",
+   "www/naturalist-art/CATALOGO.md",
+   "www/naturalist-art/README.md",
+   "www/objetos-cientificos/arte/animal_trace/inventario-128.webp",
+   "www/objetos-cientificos/arte/antler_fragment/inventario-128.webp",
+   "www/objetos-cientificos/arte/beaver_tail_scale/inventario-128.webp",
+   "www/objetos-cientificos/arte/boar_tusk/inventario-128.webp",
+   "www/objetos-cientificos/arte/heron_feather/inventario-128.webp",
+   "www/objetos-cientificos/arte/otter_whisker/inventario-128.webp",
+   "www/objetos-cientificos/arte/owl_feather/inventario-128.webp",
+   "www/objetos-cientificos/arte/wolf_tooth/inventario-128.webp",
+   "www/sw.js"
+  ],
+  "revisionGrafica": 1004,
+  "files": {
+   "archivos": 9172,
+   "bytes": 158403163
+  },
+  "onDemand": {
+   "archivos": 430,
+   "bytes": 23504042
+  }
+ },
+ "despues": {
+  "version": "c31e3e7019badc3f15c1d63426922dd41039a230",
+  "arbol": {
+   "archivos": 14539,
+   "bytes": 631856096
+  },
+  "www": {
+   "archivos": 10628,
+   "bytes": 204098541
+  },
+  "graficos": {
+   "archivos": 10327,
+   "bytes": 172295183
+  },
+  "scripts": {
+   "archivos": 370,
+   "bytes": 2129977
+  },
+  "documentacion": {
+   "archivos": 3224,
+   "bytes": 419544639
+  },
+  "capturas": {
+   "archivos": 2023,
+   "bytes": 347679551
+  },
+  "pruebas": {
+   "archivos": 238,
+   "bytes": 5457533
+  },
+  "temporales": [
+   "docs/gm07-m01/checks/browser-final.log",
+   "docs/gm07-m01/checks/browser.log",
+   "docs/gm07-m01/checks/pwa-final.log",
+   "docs/gm07-m01/checks/raster-final.log",
+   "docs/gm07-m01/checks/raster.log",
+   "docs/gm07-m01/checks/release-final.log",
+   "docs/gm07-m01/checks/tests-final.log",
+   "docs/gm07-m01/checks/tests.log"
+  ],
+  "duplicadosWWW": {
+   "grupos": 21,
+   "archivos": 21,
+   "bytes": 518259,
+   "rutas": [
+    [
+     "www/actualizar-v3220.html",
+     "www/actualizar-v3221.html"
+    ],
+    [
+     "www/actualizar-v3260.html",
+     "www/actualizar-v3260b.html"
+    ],
+    [
+     "www/actualizar-v3380.html",
+     "www/actualizar.html"
+    ],
+    [
+     "www/iconoteca/arte/animal_trace.webp",
+     "www/objetos-cientificos/arte/animal_trace/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/antler_fragment.webp",
+     "www/objetos-cientificos/arte/antler_fragment/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/beaver_tail_scale.webp",
+     "www/objetos-cientificos/arte/beaver_tail_scale/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/boar_tusk.webp",
+     "www/objetos-cientificos/arte/boar_tusk/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/heron_feather.webp",
+     "www/objetos-cientificos/arte/heron_feather/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/otter_whisker.webp",
+     "www/objetos-cientificos/arte/otter_whisker/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/owl_feather.webp",
+     "www/objetos-cientificos/arte/owl_feather/inventario-128.webp"
+    ],
+    [
+     "www/iconoteca/arte/wolf_tooth.webp",
+     "www/objetos-cientificos/arte/wolf_tooth/inventario-128.webp"
+    ],
+    [
+     "www/naturalist-art/plates/af_suricata--albino.webp",
+     "www/naturalist-art/review/compression/90/af_suricata--albino.webp"
+    ],
+    [
+     "www/naturalist-art/plates/asia_esp_0007--normal.webp",
+     "www/naturalist-art/review/compression/90/asia_esp_0007--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/asia_esp_0402--ambar.webp",
+     "www/naturalist-art/review/compression/90/asia_esp_0402--ambar.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_myrmecobius_fasciatus--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_myrmecobius_fasciatus--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_ornithorhynchus_anatinus--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_ornithorhynchus_anatinus--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_petauroides_volans--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_petauroides_volans--normal.webp"
+    ],
+    [
+     "www/naturalist-art/plates/oc_esp_tachyglossus_aculeatus--normal.webp",
+     "www/naturalist-art/review/compression/90/oc_esp_tachyglossus_aculeatus--normal.webp"
+    ],
+    [
+     "www/naturalist-art/review/art01/nutria_europea--melanico.webp",
+     "www/naturalist-art/review/compression/90/nutria_europea--melanico.webp"
+    ],
+    [
+     "www/naturalist-art/review/art01/zorro_rojo--albino.webp",
+     "www/naturalist-art/review/compression/90/zorro_rojo--albino.webp"
+    ],
+    [
+     "www/naturalist-art/review/compression/90/lobo_gris--fenrir.webp",
+     "www/naturalist-art/review/leg01/lobo_gris--fenrir.webp"
+    ]
+   ]
+  },
+  "fueraDelManifiesto": [
+   "www/atlas-integrity.json",
+   "www/atlas-release.json",
+   "www/iconoteca/index.html",
+   "www/iconoteca/lote2-revision.html",
+   "www/js/gm06/lab-bridge.js",
+   "www/js/gm06/lab-host.js",
+   "www/js/gm06/lab-shell.html",
+   "www/js/lab/campamento-perfil-adapter-v3430.js",
+   "www/js/lab/campamento-perfil-fixtures-v3430.js",
+   "www/js/lab/campamento-perfil-host-v3430.js",
+   "www/js/lab/campamento-perfil-shell-v3430.html",
+   "www/naturalist-art/CATALOGO.md",
+   "www/naturalist-art/README.md",
+   "www/objetos-cientificos/arte/animal_trace/inventario-128.webp",
+   "www/objetos-cientificos/arte/antler_fragment/inventario-128.webp",
+   "www/objetos-cientificos/arte/beaver_tail_scale/inventario-128.webp",
+   "www/objetos-cientificos/arte/boar_tusk/inventario-128.webp",
+   "www/objetos-cientificos/arte/heron_feather/inventario-128.webp",
+   "www/objetos-cientificos/arte/otter_whisker/inventario-128.webp",
+   "www/objetos-cientificos/arte/owl_feather/inventario-128.webp",
+   "www/objetos-cientificos/arte/wolf_tooth/inventario-128.webp",
+   "www/sw.js"
+  ],
+  "revisionGrafica": 1004,
+  "files": {
+   "archivos": 9172,
+   "bytes": 158409161
+  },
+  "onDemand": {
+   "archivos": 430,
+   "bytes": 23504042
+  }
+ },
+ "cambiosWWW": [
+  "www/atlas-integrity.json",
+  "www/atlas-release.json",
+  "www/css/bal02-b9.css",
+  "www/js/app.js",
+  "www/js/bal02-return.js",
+  "www/js/expeditions-research-ui-v3280.js",
+  "www/js/journal-ui-v3250.js",
+  "www/sw.js"
+ ]
+}
