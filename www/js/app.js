@@ -6709,7 +6709,12 @@ panel.addEventListener('toggle',event=>{
  if(content&&!content.hasChildNodes())content.innerHTML=specialBadges(details.dataset.specimenCollection);
 },true);
 
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{ if(uxRuntime3410)uxRuntime3410.trail=[];tab=b.dataset.tab;renderPanel(); }));
+// Dejar pintar la navegación antes del guardado periódico de partidas grandes.
+let navigationUntilB10=0, deferredTickB10=null, tickDeadlineB10=0;
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
+ if(uxRuntime3410)uxRuntime3410.trail=[];tab=b.dataset.tab;renderPanel();
+ if(animatedAutomaticWork())navigationUntilB10=performance.now()+100;
+}));
 
 function campReadyFirst(jobs){
  if(!jobs)return;
@@ -6903,6 +6908,25 @@ function returnVisibilityB9(){
  }
 }
 function tick(){
+ // Si llega el siguiente intervalo, absorber cualquier temporizador pendiente.
+ if(deferredTickB10!==null){
+  clearTimeout(deferredTickB10);
+  return runTickB10();
+ }
+ if(navigationUntilB10&&!document.hidden&&navigationUntilB10>performance.now()){
+  tickDeadlineB10=performance.now()+800;
+  return scheduleTickB10();
+ }
+ runTickB10();
+}
+function scheduleTickB10(){
+ // Agrupar cambios rápidos, sin posponer indefinidamente el progreso.
+ const wait=Math.min(navigationUntilB10,tickDeadlineB10)-performance.now();
+ if(wait>0&&!document.hidden){deferredTickB10=setTimeout(scheduleTickB10,wait);return;}
+ runTickB10();
+}
+function runTickB10(){
+ deferredTickB10=null;
  const now=Date.now();
  returnCheckB9(now);
  const previous=Number.isFinite(state.lastTick)?state.lastTick:now;
