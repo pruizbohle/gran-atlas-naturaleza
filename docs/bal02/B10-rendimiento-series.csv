@@ -1,0 +1,391 @@
+serie,version,operacion,n,min,mediana,p95,max,mas250
+1,"cp9","I · carga en frío",1,2115.0,2115.0,2115.0,2115.0,1.0
+1,"cp9","I · carga con caché",3,1122.0,1286.0,1758.0,1758.0,3.0
+1,"cp9","I · primera apertura · atlas",1,150.9,150.9,150.9,150.9,0.0
+1,"cp9","I · primera apertura · field",1,27.1,27.1,27.1,27.1,0.0
+1,"cp9","I · primera apertura · journal",1,217.9,217.9,217.9,217.9,0.0
+1,"cp9","I · primera apertura · research",1,101.1,101.1,101.1,101.1,0.0
+1,"cp9","I · primera apertura · society",1,84.5,84.5,84.5,84.5,0.0
+1,"cp9","I · primera apertura · bestiary",1,137.2,137.2,137.2,137.2,0.0
+1,"cp9","I · primera apertura · expeditions",1,80.1,80.1,80.1,80.1,0.0
+1,"cp9","I · primera apertura · objects",1,87.1,87.1,87.1,87.1,0.0
+1,"cp9","I · primera apertura · museum",1,102.5,102.5,102.5,102.5,0.0
+1,"cp9","I · museo · sala samples",6,62.6,109.8,229.3,229.3,0.0
+1,"cp9","I · museo · sala fossils",6,40.1,69.9,124.2,124.2,0.0
+1,"cp9","I · museo · sala artifacts",6,22.7,64.3,169.5,169.5,0.0
+1,"cp9","I · museo · sala exhibitions",6,27.2,34.4,57.0,57.0,0.0
+1,"cp9","I · ficha de museo · abrir",6,16.2,18.2,86.5,86.5,0.0
+1,"cp9","I · ficha de museo · cerrar",6,17.1,22.4,31.3,31.3,0.0
+1,"cp9","I · excavaciones · abrir",6,4.7,11.1,18.9,18.9,0.0
+1,"cp9","I · inventario · ficha abrir",6,14.9,17.4,37.5,37.5,0.0
+1,"cp9","I · filtros · abrir",6,6.9,14.8,28.3,28.3,0.0
+1,"cp9","I · investigación · rama",6,18.0,28.4,52.8,52.8,0.0
+1,"cp9","I · guardar (exportación)",6,2.8,5.7,10.0,10.0,0.0
+1,"cp9","I · cambio · atlas",5,23.5,39.3,46.4,46.4,0.0
+1,"cp9","I · cambio · field",5,12.2,21.1,36.5,36.5,0.0
+1,"cp9","I · cambio · journal",5,41.3,56.8,81.4,81.4,0.0
+1,"cp9","I · cambio · research",5,14.3,32.6,43.8,43.8,0.0
+1,"cp9","I · cambio · society",5,23.6,38.4,81.4,81.4,0.0
+1,"cp9","I · cambio · bestiary",5,33.3,72.5,147.1,147.1,0.0
+1,"cp9","I · cambio · expeditions",5,18.7,27.8,36.9,36.9,0.0
+1,"cp9","I · cambio · objects",5,23.8,59.4,71.8,71.8,0.0
+1,"cp9","I · cambio · museum",5,27.8,45.3,68.0,68.0,0.0
+1,"cp9","I · restaurar",1,51.1,51.1,51.1,51.1,0.0
+1,"cp9","I · resumen de regreso",1,17.3,17.3,17.3,17.3,0.0
+1,"cp9","H · carga en frío",1,2003.0,2003.0,2003.0,2003.0,1.0
+1,"cp9","H · carga con caché",3,1106.0,1497.0,1864.0,1864.0,3.0
+1,"cp9","H · primera apertura · atlas",1,53.7,53.7,53.7,53.7,0.0
+1,"cp9","H · primera apertura · field",1,28.3,28.3,28.3,28.3,0.0
+1,"cp9","H · primera apertura · journal",1,109.5,109.5,109.5,109.5,0.0
+1,"cp9","H · primera apertura · research",1,49.9,49.9,49.9,49.9,0.0
+1,"cp9","H · primera apertura · society",1,56.0,56.0,56.0,56.0,0.0
+1,"cp9","H · primera apertura · bestiary",1,99.6,99.6,99.6,99.6,0.0
+1,"cp9","H · primera apertura · expeditions",1,39.7,39.7,39.7,39.7,0.0
+1,"cp9","H · primera apertura · objects",1,19.0,19.0,19.0,19.0,0.0
+1,"cp9","H · primera apertura · museum",1,89.0,89.0,89.0,89.0,0.0
+1,"cp9","H · museo · sala samples",6,110.6,188.8,242.6,242.6,0.0
+1,"cp9","H · museo · sala fossils",6,43.0,106.0,146.9,146.9,0.0
+1,"cp9","H · museo · sala artifacts",6,27.5,41.1,174.2,174.2,0.0
+1,"cp9","H · museo · sala exhibitions",6,62.0,101.1,160.2,160.2,0.0
+1,"cp9","H · ficha de museo · abrir",6,15.0,27.7,63.9,63.9,0.0
+1,"cp9","H · ficha de museo · cerrar",6,15.6,20.6,44.9,44.9,0.0
+1,"cp9","H · excavaciones · abrir",6,8.1,11.4,32.8,32.8,0.0
+1,"cp9","H · filtros · abrir",6,1.0,3.7,23.1,23.1,0.0
+1,"cp9","H · investigación · rama",6,29.2,79.7,111.8,111.8,0.0
+1,"cp9","H · guardar (exportación)",6,16.5,38.5,92.1,92.1,0.0
+1,"cp9","H · cambio · atlas",5,25.1,42.0,75.5,75.5,0.0
+1,"cp9","H · cambio · field",5,25.8,38.5,52.3,52.3,0.0
+1,"cp9","H · cambio · journal",5,41.1,74.9,128.2,128.2,0.0
+1,"cp9","H · cambio · research",5,18.2,20.4,43.6,43.6,0.0
+1,"cp9","H · cambio · society",5,35.4,41.1,76.3,76.3,0.0
+1,"cp9","H · cambio · bestiary",5,60.5,79.8,203.3,203.3,0.0
+1,"cp9","H · cambio · expeditions",5,41.1,49.8,75.9,75.9,0.0
+1,"cp9","H · cambio · objects",5,12.0,26.6,48.5,48.5,0.0
+1,"cp9","H · cambio · museum",5,26.7,41.6,47.2,47.2,0.0
+1,"cp9","H · restaurar",1,123.5,123.5,123.5,123.5,0.0
+1,"cp9","H · resumen de regreso",1,17.2,17.2,17.2,17.2,0.0
+1,"b10","I · carga en frío",1,1758.0,1758.0,1758.0,1758.0,1.0
+1,"b10","I · carga con caché",3,1041.0,1374.0,1511.0,1511.0,3.0
+1,"b10","I · primera apertura · atlas",1,124.9,124.9,124.9,124.9,0.0
+1,"b10","I · primera apertura · field",1,26.3,26.3,26.3,26.3,0.0
+1,"b10","I · primera apertura · journal",1,162.1,162.1,162.1,162.1,0.0
+1,"b10","I · primera apertura · research",1,114.8,114.8,114.8,114.8,0.0
+1,"b10","I · primera apertura · society",1,65.2,65.2,65.2,65.2,0.0
+1,"b10","I · primera apertura · bestiary",1,125.0,125.0,125.0,125.0,0.0
+1,"b10","I · primera apertura · expeditions",1,59.9,59.9,59.9,59.9,0.0
+1,"b10","I · primera apertura · objects",1,71.5,71.5,71.5,71.5,0.0
+1,"b10","I · primera apertura · museum",1,87.5,87.5,87.5,87.5,0.0
+1,"b10","I · museo · sala samples",6,83.3,106.9,163.1,163.1,0.0
+1,"b10","I · museo · sala fossils",6,35.3,66.9,228.5,228.5,0.0
+1,"b10","I · museo · sala artifacts",6,18.6,35.6,70.8,70.8,0.0
+1,"b10","I · museo · sala exhibitions",6,25.1,39.0,60.0,60.0,0.0
+1,"b10","I · ficha de museo · abrir",6,12.8,24.7,67.1,67.1,0.0
+1,"b10","I · ficha de museo · cerrar",6,13.4,22.6,31.7,31.7,0.0
+1,"b10","I · excavaciones · abrir",6,4.4,6.4,20.5,20.5,0.0
+1,"b10","I · inventario · ficha abrir",6,12.5,21.8,38.8,38.8,0.0
+1,"b10","I · filtros · abrir",6,10.5,17.0,28.5,28.5,0.0
+1,"b10","I · investigación · rama",6,22.6,35.5,83.3,83.3,0.0
+1,"b10","I · guardar (exportación)",6,2.7,4.5,7.9,7.9,0.0
+1,"b10","I · cambio · atlas",5,33.6,34.9,64.8,64.8,0.0
+1,"b10","I · cambio · field",5,15.3,19.5,28.4,28.4,0.0
+1,"b10","I · cambio · journal",5,31.7,47.2,60.2,60.2,0.0
+1,"b10","I · cambio · research",5,24.4,44.5,78.4,78.4,0.0
+1,"b10","I · cambio · society",5,23.2,61.0,65.6,65.6,0.0
+1,"b10","I · cambio · bestiary",5,50.0,88.6,100.2,100.2,0.0
+1,"b10","I · cambio · expeditions",5,16.6,25.0,92.7,92.7,0.0
+1,"b10","I · cambio · objects",5,57.8,61.0,110.3,110.3,0.0
+1,"b10","I · cambio · museum",5,40.8,75.3,110.5,110.5,0.0
+1,"b10","I · restaurar",1,32.7,32.7,32.7,32.7,0.0
+1,"b10","I · resumen de regreso",1,43.3,43.3,43.3,43.3,0.0
+1,"b10","H · carga en frío",1,1551.0,1551.0,1551.0,1551.0,1.0
+1,"b10","H · carga con caché",3,1566.0,1574.0,1708.0,1708.0,3.0
+1,"b10","H · primera apertura · atlas",1,106.6,106.6,106.6,106.6,0.0
+1,"b10","H · primera apertura · field",1,234.5,234.5,234.5,234.5,0.0
+1,"b10","H · primera apertura · journal",1,161.7,161.7,161.7,161.7,0.0
+1,"b10","H · primera apertura · research",1,91.9,91.9,91.9,91.9,0.0
+1,"b10","H · primera apertura · society",1,93.1,93.1,93.1,93.1,0.0
+1,"b10","H · primera apertura · bestiary",1,104.2,104.2,104.2,104.2,0.0
+1,"b10","H · primera apertura · expeditions",1,93.6,93.6,93.6,93.6,0.0
+1,"b10","H · primera apertura · objects",1,87.6,87.6,87.6,87.6,0.0
+1,"b10","H · primera apertura · museum",1,126.2,126.2,126.2,126.2,0.0
+1,"b10","H · museo · sala samples",6,121.1,206.2,325.6,325.6,1.0
+1,"b10","H · museo · sala fossils",6,55.9,93.8,114.7,114.7,0.0
+1,"b10","H · museo · sala artifacts",6,31.6,44.7,57.0,57.0,0.0
+1,"b10","H · museo · sala exhibitions",6,69.5,83.2,118.7,118.7,0.0
+1,"b10","H · ficha de museo · abrir",6,20.0,21.6,58.1,58.1,0.0
+1,"b10","H · ficha de museo · cerrar",6,10.4,16.8,50.1,50.1,0.0
+1,"b10","H · excavaciones · abrir",6,8.5,10.0,30.8,30.8,0.0
+1,"b10","H · filtros · abrir",6,1.2,4.6,5.9,5.9,0.0
+1,"b10","H · investigación · rama",6,27.8,51.3,104.7,104.7,0.0
+1,"b10","H · guardar (exportación)",6,20.5,26.7,35.2,35.2,0.0
+1,"b10","H · cambio · atlas",5,26.7,41.2,49.7,49.7,0.0
+1,"b10","H · cambio · field",5,16.1,26.2,34.5,34.5,0.0
+1,"b10","H · cambio · journal",5,48.3,66.7,97.1,97.1,0.0
+1,"b10","H · cambio · research",5,19.4,38.3,61.5,61.5,0.0
+1,"b10","H · cambio · society",5,25.4,41.2,45.2,45.2,0.0
+1,"b10","H · cambio · bestiary",5,43.6,55.1,87.4,87.4,0.0
+1,"b10","H · cambio · expeditions",5,22.2,24.9,57.3,57.3,0.0
+1,"b10","H · cambio · objects",5,11.4,17.6,22.9,22.9,0.0
+1,"b10","H · cambio · museum",5,28.4,43.0,92.2,92.2,0.0
+1,"b10","H · restaurar",1,192.7,192.7,192.7,192.7,0.0
+1,"b10","H · resumen de regreso",1,16.7,16.7,16.7,16.7,0.0
+2,"b10","I · carga en frío",1,1397.0,1397.0,1397.0,1397.0,1.0
+2,"b10","I · carga con caché",3,1055.0,1151.0,1196.0,1196.0,3.0
+2,"b10","I · primera apertura · atlas",1,142.8,142.8,142.8,142.8,0.0
+2,"b10","I · primera apertura · field",1,32.0,32.0,32.0,32.0,0.0
+2,"b10","I · primera apertura · journal",1,316.2,316.2,316.2,316.2,1.0
+2,"b10","I · primera apertura · research",1,73.5,73.5,73.5,73.5,0.0
+2,"b10","I · primera apertura · society",1,79.9,79.9,79.9,79.9,0.0
+2,"b10","I · primera apertura · bestiary",1,92.5,92.5,92.5,92.5,0.0
+2,"b10","I · primera apertura · expeditions",1,54.3,54.3,54.3,54.3,0.0
+2,"b10","I · primera apertura · objects",1,87.1,87.1,87.1,87.1,0.0
+2,"b10","I · primera apertura · museum",1,141.6,141.6,141.6,141.6,0.0
+2,"b10","I · museo · sala samples",6,66.4,101.1,178.6,178.6,0.0
+2,"b10","I · museo · sala fossils",6,29.3,57.4,187.2,187.2,0.0
+2,"b10","I · museo · sala artifacts",6,26.6,27.6,77.4,77.4,0.0
+2,"b10","I · museo · sala exhibitions",6,29.0,30.8,128.0,128.0,0.0
+2,"b10","I · ficha de museo · abrir",6,19.0,25.5,86.7,86.7,0.0
+2,"b10","I · ficha de museo · cerrar",6,17.6,22.3,93.1,93.1,0.0
+2,"b10","I · excavaciones · abrir",6,9.5,10.3,13.6,13.6,0.0
+2,"b10","I · inventario · ficha abrir",6,13.4,17.3,45.8,45.8,0.0
+2,"b10","I · filtros · abrir",6,8.4,14.8,29.0,29.0,0.0
+2,"b10","I · investigación · rama",6,20.2,22.2,62.4,62.4,0.0
+2,"b10","I · guardar (exportación)",6,2.2,2.6,7.3,7.3,0.0
+2,"b10","I · cambio · atlas",5,23.0,36.6,56.9,56.9,0.0
+2,"b10","I · cambio · field",5,17.4,22.4,76.7,76.7,0.0
+2,"b10","I · cambio · journal",5,31.3,42.8,62.3,62.3,0.0
+2,"b10","I · cambio · research",5,18.9,19.4,33.2,33.2,0.0
+2,"b10","I · cambio · society",5,20.0,26.3,39.5,39.5,0.0
+2,"b10","I · cambio · bestiary",5,45.2,58.2,78.4,78.4,0.0
+2,"b10","I · cambio · expeditions",5,20.1,26.6,173.3,173.3,0.0
+2,"b10","I · cambio · objects",5,33.3,54.1,104.0,104.0,0.0
+2,"b10","I · cambio · museum",5,40.4,60.8,71.7,71.7,0.0
+2,"b10","I · restaurar",1,24.1,24.1,24.1,24.1,0.0
+2,"b10","I · resumen de regreso",1,27.8,27.8,27.8,27.8,0.0
+2,"b10","H · carga en frío",1,1704.0,1704.0,1704.0,1704.0,1.0
+2,"b10","H · carga con caché",3,1294.0,1337.0,1605.0,1605.0,3.0
+2,"b10","H · primera apertura · atlas",1,69.6,69.6,69.6,69.6,0.0
+2,"b10","H · primera apertura · field",1,32.5,32.5,32.5,32.5,0.0
+2,"b10","H · primera apertura · journal",1,221.2,221.2,221.2,221.2,0.0
+2,"b10","H · primera apertura · research",1,89.8,89.8,89.8,89.8,0.0
+2,"b10","H · primera apertura · society",1,64.8,64.8,64.8,64.8,0.0
+2,"b10","H · primera apertura · bestiary",1,97.8,97.8,97.8,97.8,0.0
+2,"b10","H · primera apertura · expeditions",1,89.4,89.4,89.4,89.4,0.0
+2,"b10","H · primera apertura · objects",1,92.4,92.4,92.4,92.4,0.0
+2,"b10","H · primera apertura · museum",1,128.9,128.9,128.9,128.9,0.0
+2,"b10","H · museo · sala samples",6,87.0,116.9,357.8,357.8,1.0
+2,"b10","H · museo · sala fossils",6,61.3,82.5,146.9,146.9,0.0
+2,"b10","H · museo · sala artifacts",6,29.4,61.4,147.1,147.1,0.0
+2,"b10","H · museo · sala exhibitions",6,60.7,116.5,161.4,161.4,0.0
+2,"b10","H · ficha de museo · abrir",6,24.2,30.3,55.3,55.3,0.0
+2,"b10","H · ficha de museo · cerrar",6,14.2,22.4,105.3,105.3,0.0
+2,"b10","H · excavaciones · abrir",6,6.1,7.9,17.1,17.1,0.0
+2,"b10","H · filtros · abrir",6,2.8,8.8,15.0,15.0,0.0
+2,"b10","H · investigación · rama",6,32.5,38.5,115.7,115.7,0.0
+2,"b10","H · guardar (exportación)",6,20.1,21.7,28.6,28.6,0.0
+2,"b10","H · cambio · atlas",5,24.5,39.2,51.6,51.6,0.0
+2,"b10","H · cambio · field",5,18.1,21.3,40.5,40.5,0.0
+2,"b10","H · cambio · journal",5,40.8,69.1,163.1,163.1,0.0
+2,"b10","H · cambio · research",5,25.7,37.1,39.2,39.2,0.0
+2,"b10","H · cambio · society",5,33.0,56.0,73.5,73.5,0.0
+2,"b10","H · cambio · bestiary",5,47.0,85.1,107.2,107.2,0.0
+2,"b10","H · cambio · expeditions",5,24.6,43.1,119.4,119.4,0.0
+2,"b10","H · cambio · objects",5,16.3,28.8,59.9,59.9,0.0
+2,"b10","H · cambio · museum",5,31.4,44.8,72.5,72.5,0.0
+2,"b10","H · restaurar",1,186.3,186.3,186.3,186.3,0.0
+2,"b10","H · resumen de regreso",1,53.0,53.0,53.0,53.0,0.0
+2,"cp9","I · carga en frío",1,2662.0,2662.0,2662.0,2662.0,1.0
+2,"cp9","I · carga con caché",3,951.0,1150.0,1210.0,1210.0,3.0
+2,"cp9","I · primera apertura · atlas",1,111.4,111.4,111.4,111.4,0.0
+2,"cp9","I · primera apertura · field",1,11.5,11.5,11.5,11.5,0.0
+2,"cp9","I · primera apertura · journal",1,193.2,193.2,193.2,193.2,0.0
+2,"cp9","I · primera apertura · research",1,77.2,77.2,77.2,77.2,0.0
+2,"cp9","I · primera apertura · society",1,50.7,50.7,50.7,50.7,0.0
+2,"cp9","I · primera apertura · bestiary",1,109.9,109.9,109.9,109.9,0.0
+2,"cp9","I · primera apertura · expeditions",1,55.1,55.1,55.1,55.1,0.0
+2,"cp9","I · primera apertura · objects",1,112.1,112.1,112.1,112.1,0.0
+2,"cp9","I · primera apertura · museum",1,194.6,194.6,194.6,194.6,0.0
+2,"cp9","I · museo · sala samples",6,106.3,127.0,165.7,165.7,0.0
+2,"cp9","I · museo · sala fossils",6,33.0,60.6,89.8,89.8,0.0
+2,"cp9","I · museo · sala artifacts",6,29.7,40.8,44.3,44.3,0.0
+2,"cp9","I · museo · sala exhibitions",6,27.0,37.6,80.5,80.5,0.0
+2,"cp9","I · ficha de museo · abrir",6,18.8,30.1,306.9,306.9,1.0
+2,"cp9","I · ficha de museo · cerrar",6,15.0,23.2,37.1,37.1,0.0
+2,"cp9","I · excavaciones · abrir",6,6.6,9.8,27.6,27.6,0.0
+2,"cp9","I · inventario · ficha abrir",6,16.3,19.1,79.2,79.2,0.0
+2,"cp9","I · filtros · abrir",6,9.0,13.0,37.5,37.5,0.0
+2,"cp9","I · investigación · rama",6,20.1,27.0,63.6,63.6,0.0
+2,"cp9","I · guardar (exportación)",6,2.3,3.7,11.3,11.3,0.0
+2,"cp9","I · cambio · atlas",5,23.3,27.6,83.9,83.9,0.0
+2,"cp9","I · cambio · field",5,12.7,21.9,53.0,53.0,0.0
+2,"cp9","I · cambio · journal",5,53.7,78.1,88.8,88.8,0.0
+2,"cp9","I · cambio · research",5,20.0,30.3,53.0,53.0,0.0
+2,"cp9","I · cambio · society",5,26.3,39.4,76.7,76.7,0.0
+2,"cp9","I · cambio · bestiary",5,42.1,68.2,187.0,187.0,0.0
+2,"cp9","I · cambio · expeditions",5,15.3,22.4,36.8,36.8,0.0
+2,"cp9","I · cambio · objects",5,43.3,70.7,116.3,116.3,0.0
+2,"cp9","I · cambio · museum",5,36.3,49.1,68.9,68.9,0.0
+2,"cp9","I · restaurar",1,36.8,36.8,36.8,36.8,0.0
+2,"cp9","I · resumen de regreso",1,26.8,26.8,26.8,26.8,0.0
+2,"cp9","H · carga en frío",1,2256.0,2256.0,2256.0,2256.0,1.0
+2,"cp9","H · carga con caché",3,1013.0,1360.0,1531.0,1531.0,3.0
+2,"cp9","H · primera apertura · atlas",1,128.4,128.4,128.4,128.4,0.0
+2,"cp9","H · primera apertura · field",1,20.8,20.8,20.8,20.8,0.0
+2,"cp9","H · primera apertura · journal",1,167.3,167.3,167.3,167.3,0.0
+2,"cp9","H · primera apertura · research",1,178.1,178.1,178.1,178.1,0.0
+2,"cp9","H · primera apertura · society",1,80.3,80.3,80.3,80.3,0.0
+2,"cp9","H · primera apertura · bestiary",1,339.5,339.5,339.5,339.5,1.0
+2,"cp9","H · primera apertura · expeditions",1,59.2,59.2,59.2,59.2,0.0
+2,"cp9","H · primera apertura · objects",1,161.6,161.6,161.6,161.6,0.0
+2,"cp9","H · primera apertura · museum",1,173.0,173.0,173.0,173.0,0.0
+2,"cp9","H · museo · sala samples",6,120.2,176.1,247.2,247.2,0.0
+2,"cp9","H · museo · sala fossils",6,51.8,53.1,88.2,88.2,0.0
+2,"cp9","H · museo · sala artifacts",6,42.8,63.2,124.7,124.7,0.0
+2,"cp9","H · museo · sala exhibitions",6,76.1,134.8,587.0,587.0,1.0
+2,"cp9","H · ficha de museo · abrir",6,17.5,25.0,156.7,156.7,0.0
+2,"cp9","H · ficha de museo · cerrar",6,15.0,21.9,65.8,65.8,0.0
+2,"cp9","H · excavaciones · abrir",6,8.5,10.5,18.8,18.8,0.0
+2,"cp9","H · filtros · abrir",6,1.0,9.7,20.2,20.2,0.0
+2,"cp9","H · investigación · rama",6,32.8,42.7,88.7,88.7,0.0
+2,"cp9","H · guardar (exportación)",6,15.1,22.6,72.8,72.8,0.0
+2,"cp9","H · cambio · atlas",5,21.0,44.4,61.8,61.8,0.0
+2,"cp9","H · cambio · field",5,16.2,35.7,41.6,41.6,0.0
+2,"cp9","H · cambio · journal",5,47.2,77.6,92.6,92.6,0.0
+2,"cp9","H · cambio · research",5,32.6,42.9,84.0,84.0,0.0
+2,"cp9","H · cambio · society",5,34.8,42.8,92.1,92.1,0.0
+2,"cp9","H · cambio · bestiary",5,54.8,87.5,179.9,179.9,0.0
+2,"cp9","H · cambio · expeditions",5,31.4,73.3,125.7,125.7,0.0
+2,"cp9","H · cambio · objects",5,14.5,22.5,41.0,41.0,0.0
+2,"cp9","H · cambio · museum",5,48.2,59.0,61.9,61.9,0.0
+2,"cp9","H · restaurar",1,131.9,131.9,131.9,131.9,0.0
+2,"cp9","H · resumen de regreso",1,40.7,40.7,40.7,40.7,0.0
+3,"cp9","I · carga en frío",1,1893.0,1893.0,1893.0,1893.0,1.0
+3,"cp9","I · carga con caché",3,1056.0,1175.0,1197.0,1197.0,3.0
+3,"cp9","I · primera apertura · atlas",1,108.1,108.1,108.1,108.1,0.0
+3,"cp9","I · primera apertura · field",1,20.0,20.0,20.0,20.0,0.0
+3,"cp9","I · primera apertura · journal",1,263.0,263.0,263.0,263.0,1.0
+3,"cp9","I · primera apertura · research",1,63.5,63.5,63.5,63.5,0.0
+3,"cp9","I · primera apertura · society",1,53.5,53.5,53.5,53.5,0.0
+3,"cp9","I · primera apertura · bestiary",1,77.0,77.0,77.0,77.0,0.0
+3,"cp9","I · primera apertura · expeditions",1,49.8,49.8,49.8,49.8,0.0
+3,"cp9","I · primera apertura · objects",1,67.5,67.5,67.5,67.5,0.0
+3,"cp9","I · primera apertura · museum",1,165.7,165.7,165.7,165.7,0.0
+3,"cp9","I · museo · sala samples",6,59.7,88.9,166.2,166.2,0.0
+3,"cp9","I · museo · sala fossils",6,41.7,48.4,89.1,89.1,0.0
+3,"cp9","I · museo · sala artifacts",6,22.1,32.7,61.7,61.7,0.0
+3,"cp9","I · museo · sala exhibitions",6,22.3,36.7,69.1,69.1,0.0
+3,"cp9","I · ficha de museo · abrir",6,14.1,23.8,64.4,64.4,0.0
+3,"cp9","I · ficha de museo · cerrar",6,13.9,21.2,64.0,64.0,0.0
+3,"cp9","I · excavaciones · abrir",6,4.8,12.9,15.8,15.8,0.0
+3,"cp9","I · inventario · ficha abrir",6,14.6,36.5,58.1,58.1,0.0
+3,"cp9","I · filtros · abrir",6,8.3,14.5,48.7,48.7,0.0
+3,"cp9","I · investigación · rama",6,20.6,23.5,46.8,46.8,0.0
+3,"cp9","I · guardar (exportación)",6,2.1,4.1,8.9,8.9,0.0
+3,"cp9","I · cambio · atlas",5,37.9,41.0,106.2,106.2,0.0
+3,"cp9","I · cambio · field",5,15.9,27.1,29.5,29.5,0.0
+3,"cp9","I · cambio · journal",5,37.6,40.3,112.6,112.6,0.0
+3,"cp9","I · cambio · research",5,16.6,23.2,39.7,39.7,0.0
+3,"cp9","I · cambio · society",5,20.9,26.6,76.8,76.8,0.0
+3,"cp9","I · cambio · bestiary",5,44.8,48.9,123.7,123.7,0.0
+3,"cp9","I · cambio · expeditions",5,16.5,25.7,97.4,97.4,0.0
+3,"cp9","I · cambio · objects",5,38.5,43.3,104.5,104.5,0.0
+3,"cp9","I · cambio · museum",5,31.5,38.0,105.7,105.7,0.0
+3,"cp9","I · restaurar",1,33.1,33.1,33.1,33.1,0.0
+3,"cp9","I · resumen de regreso",1,41.4,41.4,41.4,41.4,0.0
+3,"cp9","H · carga en frío",1,2022.0,2022.0,2022.0,2022.0,1.0
+3,"cp9","H · carga con caché",3,1224.0,1404.0,1467.0,1467.0,3.0
+3,"cp9","H · primera apertura · atlas",1,191.6,191.6,191.6,191.6,0.0
+3,"cp9","H · primera apertura · field",1,29.0,29.0,29.0,29.0,0.0
+3,"cp9","H · primera apertura · journal",1,96.2,96.2,96.2,96.2,0.0
+3,"cp9","H · primera apertura · research",1,39.4,39.4,39.4,39.4,0.0
+3,"cp9","H · primera apertura · society",1,48.2,48.2,48.2,48.2,0.0
+3,"cp9","H · primera apertura · bestiary",1,64.5,64.5,64.5,64.5,0.0
+3,"cp9","H · primera apertura · expeditions",1,52.9,52.9,52.9,52.9,0.0
+3,"cp9","H · primera apertura · objects",1,75.6,75.6,75.6,75.6,0.0
+3,"cp9","H · primera apertura · museum",1,77.2,77.2,77.2,77.2,0.0
+3,"cp9","H · museo · sala samples",6,129.3,138.3,237.4,237.4,0.0
+3,"cp9","H · museo · sala fossils",6,47.2,69.8,96.2,96.2,0.0
+3,"cp9","H · museo · sala artifacts",6,30.0,40.5,119.4,119.4,0.0
+3,"cp9","H · museo · sala exhibitions",6,53.7,54.7,132.8,132.8,0.0
+3,"cp9","H · ficha de museo · abrir",6,18.5,33.0,48.7,48.7,0.0
+3,"cp9","H · ficha de museo · cerrar",6,9.4,16.8,33.6,33.6,0.0
+3,"cp9","H · excavaciones · abrir",6,5.7,10.4,17.7,17.7,0.0
+3,"cp9","H · filtros · abrir",6,1.5,7.5,9.5,9.5,0.0
+3,"cp9","H · investigación · rama",6,34.7,57.6,75.8,75.8,0.0
+3,"cp9","H · guardar (exportación)",6,20.6,23.4,36.2,36.2,0.0
+3,"cp9","H · cambio · atlas",5,22.3,42.8,63.0,63.0,0.0
+3,"cp9","H · cambio · field",5,15.6,29.7,39.4,39.4,0.0
+3,"cp9","H · cambio · journal",5,42.4,63.4,125.5,125.5,0.0
+3,"cp9","H · cambio · research",5,25.2,39.1,47.5,47.5,0.0
+3,"cp9","H · cambio · society",5,32.7,46.6,58.9,58.9,0.0
+3,"cp9","H · cambio · bestiary",5,63.4,80.7,118.3,118.3,0.0
+3,"cp9","H · cambio · expeditions",5,25.1,43.1,51.0,51.0,0.0
+3,"cp9","H · cambio · objects",5,10.7,19.8,100.8,100.8,0.0
+3,"cp9","H · cambio · museum",5,28.0,42.8,85.1,85.1,0.0
+3,"cp9","H · restaurar",1,143.5,143.5,143.5,143.5,0.0
+3,"cp9","H · resumen de regreso",1,113.8,113.8,113.8,113.8,0.0
+3,"b10","I · carga en frío",1,2144.0,2144.0,2144.0,2144.0,1.0
+3,"b10","I · carga con caché",3,953.0,1028.0,1163.0,1163.0,3.0
+3,"b10","I · primera apertura · atlas",1,67.0,67.0,67.0,67.0,0.0
+3,"b10","I · primera apertura · field",1,19.8,19.8,19.8,19.8,0.0
+3,"b10","I · primera apertura · journal",1,138.6,138.6,138.6,138.6,0.0
+3,"b10","I · primera apertura · research",1,54.7,54.7,54.7,54.7,0.0
+3,"b10","I · primera apertura · society",1,36.8,36.8,36.8,36.8,0.0
+3,"b10","I · primera apertura · bestiary",1,91.1,91.1,91.1,91.1,0.0
+3,"b10","I · primera apertura · expeditions",1,44.5,44.5,44.5,44.5,0.0
+3,"b10","I · primera apertura · objects",1,214.2,214.2,214.2,214.2,0.0
+3,"b10","I · primera apertura · museum",1,167.8,167.8,167.8,167.8,0.0
+3,"b10","I · museo · sala samples",6,79.1,87.7,174.1,174.1,0.0
+3,"b10","I · museo · sala fossils",6,35.0,44.7,100.6,100.6,0.0
+3,"b10","I · museo · sala artifacts",6,23.3,39.0,94.7,94.7,0.0
+3,"b10","I · museo · sala exhibitions",6,24.9,35.5,85.1,85.1,0.0
+3,"b10","I · ficha de museo · abrir",6,16.6,26.3,53.0,53.0,0.0
+3,"b10","I · ficha de museo · cerrar",6,13.7,23.1,81.3,81.3,0.0
+3,"b10","I · excavaciones · abrir",6,7.3,12.0,28.0,28.0,0.0
+3,"b10","I · inventario · ficha abrir",6,20.1,23.1,40.2,40.2,0.0
+3,"b10","I · filtros · abrir",6,11.8,16.5,26.8,26.8,0.0
+3,"b10","I · investigación · rama",6,25.4,34.3,93.1,93.1,0.0
+3,"b10","I · guardar (exportación)",6,2.6,6.7,28.9,28.9,0.0
+3,"b10","I · cambio · atlas",5,26.8,42.8,78.5,78.5,0.0
+3,"b10","I · cambio · field",5,10.6,17.7,61.2,61.2,0.0
+3,"b10","I · cambio · journal",5,42.7,61.0,75.9,75.9,0.0
+3,"b10","I · cambio · research",5,20.6,30.3,76.3,76.3,0.0
+3,"b10","I · cambio · society",5,30.2,37.0,172.4,172.4,0.0
+3,"b10","I · cambio · bestiary",5,80.6,92.8,135.2,135.2,0.0
+3,"b10","I · cambio · expeditions",5,19.7,27.1,46.1,46.1,0.0
+3,"b10","I · cambio · objects",5,54.2,73.6,80.1,80.1,0.0
+3,"b10","I · cambio · museum",5,32.5,35.6,102.6,102.6,0.0
+3,"b10","I · restaurar",1,34.2,34.2,34.2,34.2,0.0
+3,"b10","I · resumen de regreso",1,23.1,23.1,23.1,23.1,0.0
+3,"b10","H · carga en frío",1,1550.0,1550.0,1550.0,1550.0,1.0
+3,"b10","H · carga con caché",3,1243.0,1414.0,1585.0,1585.0,3.0
+3,"b10","H · primera apertura · atlas",1,86.1,86.1,86.1,86.1,0.0
+3,"b10","H · primera apertura · field",1,122.4,122.4,122.4,122.4,0.0
+3,"b10","H · primera apertura · journal",1,177.5,177.5,177.5,177.5,0.0
+3,"b10","H · primera apertura · research",1,106.8,106.8,106.8,106.8,0.0
+3,"b10","H · primera apertura · society",1,95.1,95.1,95.1,95.1,0.0
+3,"b10","H · primera apertura · bestiary",1,123.5,123.5,123.5,123.5,0.0
+3,"b10","H · primera apertura · expeditions",1,84.5,84.5,84.5,84.5,0.0
+3,"b10","H · primera apertura · objects",1,87.6,87.6,87.6,87.6,0.0
+3,"b10","H · primera apertura · museum",1,165.9,165.9,165.9,165.9,0.0
+3,"b10","H · museo · sala samples",6,129.4,160.5,335.9,335.9,1.0
+3,"b10","H · museo · sala fossils",6,38.0,64.1,116.7,116.7,0.0
+3,"b10","H · museo · sala artifacts",6,40.3,41.8,86.3,86.3,0.0
+3,"b10","H · museo · sala exhibitions",6,49.9,84.0,133.5,133.5,0.0
+3,"b10","H · ficha de museo · abrir",6,20.1,23.9,51.4,51.4,0.0
+3,"b10","H · ficha de museo · cerrar",6,15.5,17.0,94.5,94.5,0.0
+3,"b10","H · excavaciones · abrir",6,5.8,6.2,13.2,13.2,0.0
+3,"b10","H · filtros · abrir",6,2.9,10.7,26.3,26.3,0.0
+3,"b10","H · investigación · rama",6,27.4,48.3,73.4,73.4,0.0
+3,"b10","H · guardar (exportación)",6,16.4,19.6,71.3,71.3,0.0
+3,"b10","H · cambio · atlas",5,23.9,33.9,71.7,71.7,0.0
+3,"b10","H · cambio · field",5,12.6,20.6,26.0,26.0,0.0
+3,"b10","H · cambio · journal",5,48.2,51.6,56.7,56.7,0.0
+3,"b10","H · cambio · research",5,20.7,22.8,34.6,34.6,0.0
+3,"b10","H · cambio · society",5,28.1,39.8,85.2,85.2,0.0
+3,"b10","H · cambio · bestiary",5,41.1,67.1,74.5,74.5,0.0
+3,"b10","H · cambio · expeditions",5,18.2,29.2,63.7,63.7,0.0
+3,"b10","H · cambio · objects",5,10.2,17.8,24.9,24.9,0.0
+3,"b10","H · cambio · museum",5,34.5,54.2,62.8,62.8,0.0
+3,"b10","H · restaurar",1,193.2,193.2,193.2,193.2,0.0
+3,"b10","H · resumen de regreso",1,30.2,30.2,30.2,30.2,0.0

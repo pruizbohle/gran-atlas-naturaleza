@@ -1,4 +1,6 @@
-# BAL-02 · Integración hasta B8
+# BAL-02 · Integración hasta B10
+
+[B10 · Consolidación técnica](B10.md) · [91 casos](B10-deuda.json) · [Parámetros](B10-parametros.json) · [Migraciones](B10-migraciones.json) · [Móvil](B10-movil.json) · [Reservas](B10-reservas.csv)
 
 [B8 · Museo moderado](B8.md) · [Matriz de beneficios](B8-beneficios.csv) · [Parámetros E.10](B8-parametros.csv)
 
